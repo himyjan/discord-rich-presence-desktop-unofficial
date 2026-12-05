@@ -17,7 +17,7 @@
     <string name="apply_custom_presence">ಕಸ್ಟಮ್ ಸ್ಥಿತಿಯನ್ನು ಅನ್ವಯಿಸಿ</string>
     <string name="artist_album">ಕಲಾವಿದ · ಆಲ್ಪಮ್</string>
     <string name="authorize">ಅಧಿಕೃತಗೊಳಿಸಿ</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ Music Presence ಅನ್ನು ಅಧಿಕೃತಗೊಳಿಸಿ, ನಂತರ Finish sign-in ಕ್ಲಿಕ್ ಮಾಡಿ.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ Discord Rich Presence Desktop (UnOfficial) ಅನ್ನು ಅಧಿಕೃತಗೊಳಿಸಿ, ನಂತರ Finish sign-in ಕ್ಲಿಕ್ ಮಾಡಿ.</string>
     <string name="activity_type_auto">ಆಟೋ</string>
     <string name="auto_detect">ಸ್ವಯಂ ಪತ್ತeಸರಿಕೆ</string>
     <string name="auto_detect_activity_type">ಚಟುವಟಿಕೆ ಪ್ರಕಾರದ ಸ್ವಯಂ ಪತ್ತeಸರಿಕೆ</string>
@@ -105,7 +105,7 @@
     <string name="media_players">ಮೀಡಿಯಾ ಪ್ಲೇಯರ್‌ಗಳು</string>
     <string name="media_detection">ಮೀಡಿಯಾ ಪತ್ತeಸರಿಕೆ</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">ಮೀಡಿಯಾ ಟೈಮ್‌ಲೈನ್ Discord ನ ಟೈಮ್‌ಸ್ಟಾಂಪ್ ಮಿತಿಯನ್ನು ಮೀರಿದೆ.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced ನ ಡೆಸ್ಕ್‌ಟಾಪ್ ಮರುಉತ್ಪಾದನಾ.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced ನ ಡೆಸ್ಕ್‌ಟಾಪ್ ಮರುಉತ್ಪಾದನಾ.</string>
     <string name="native_now_playing">ಸ್ಥಳೀಯ ಈಗ ಪ್ಲೇ ಆಗುತ್ತಿದೆ.</string>
     <string name="no_about_me_text_is_set_on_this_account">ಈ ಅಕೌಂಟ್‌ನಲ್ಲಿ about-me ಪಠ್ಯ ನಿಗದಿಗೊಳಿಸಿಲ್ಲ.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">ಕಸ್ಟಮ್ ಅವತಾರ ಅಥವಾ ಪ್ರೊಫೈಲ್ ಬ್ಯಾನರ್ ನಿಗದಿಗೊಳಿಸಿಲ್ಲ.</string>

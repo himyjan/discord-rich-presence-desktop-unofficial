@@ -73,7 +73,7 @@ pub fn presence_from_detected(
     } else if !media.app.trim().is_empty() {
         media.app.trim().to_string()
     } else {
-        "Music Presence".to_string()
+        "Discord Rich Presence Desktop (UnOfficial)".to_string()
     };
 
     let mut state_parts = Vec::new();

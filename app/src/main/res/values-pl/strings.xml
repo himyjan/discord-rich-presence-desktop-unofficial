@@ -657,7 +657,7 @@
     <string name="apply_custom_presence">Zastosuj niestandardową obecność</string>
     <string name="artist_album">Artysta · Album</string>
     <string name="authorize">Autoryzuj</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autoryzuj Music Presence w przeglądarce, a następnie kliknij Zakończ logowanie.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autoryzuj Discord Rich Presence Desktop (UnOfficial) w przeglądarce, a następnie kliknij Zakończ logowanie.</string>
     <string name="auto_detect">Automatyczne wykrywanie</string>
     <string name="bot_gateway">Brama bota</string>
     <string name="bot_gateway_is_ready">Brama bota jest gotowa.</string>
@@ -722,7 +722,7 @@
     <string name="media_players">Odtwarzacze multimedialne</string>
     <string name="media_detection">Wykrywanie mediów</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Oś czasu mediów przekracza limity sygnatur czasowych Discorda.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktopowa replika Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — desktopowa replika Kizzy Enhanced.</string>
     <string name="native_now_playing">Natywne odtwarzanie</string>
     <string name="no_about_me_text_is_set_on_this_account">Nie ustawiono opisu o sobie na tym koncie.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Nie ustawiono niestandardowego awatara ani baneru profilu.</string>

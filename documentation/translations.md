@@ -1,6 +1,6 @@
 # How to help with translations
 
-[![](https://translate.codeberg.org/widget/music-presence/desktop-application/287x66-grey.png)](https://translate.codeberg.org/projects/music-presence/desktop-application)
+[![](https://translate.codeberg.org/widget/discord-rich-presence-desktop-unofficial/desktop-application/287x66-grey.png)](https://translate.codeberg.org/projects/discord-rich-presence-desktop-unofficial/desktop-application)
 
 ## Table of Contents
 
@@ -28,14 +28,14 @@ It contains in-depth information on what to look out for and how it all works.
 First and foremost, if you found that a translation sounds bad or is incorrect,
 please open an issue here to bring it to my attention:
 
-- https://github.com/music-presence/translations/issues
+- https://github.com/discord-rich-presence-desktop-unofficial/translations/issues
 
 ### Checking if your language still needs translations
 
 Please head over to the Weblate project and check whether your language is listed there
 and how much it has been translated already:
 
-- https://translate.codeberg.org/projects/music-presence/desktop-application
+- https://translate.codeberg.org/projects/discord-rich-presence-desktop-unofficial/desktop-application
 
 If you can't find it or it's not at 100% already, there's still work to do!
 
@@ -65,7 +65,7 @@ While you're at it, you can already provide the following information,
 preferrably in one message, so I pin your message:
 
 - Your Codeberg account name. If you don't have one yet, register it
-by opening the [Weblate project](https://translate.codeberg.org/projects/music-presence/desktop-application/)
+by opening the [Weblate project](https://translate.codeberg.org/projects/discord-rich-presence-desktop-unofficial/desktop-application/)
 and then clicking "Register" at the top.
 Make sure you have logged into `translate.codeberg.org`
 at the end of the registration process at least once,
@@ -107,7 +107,7 @@ to easily find who translated which languages.
 
 Your translations are stored in the Weblate project
 until they are pushed to the GitHub repository automatically
-[here](https://github.com/music-presence/translations).
+[here](https://github.com/discord-rich-presence-desktop-unofficial/translations).
 It may take a few hours for your changes to be pushed
 as this is done in intervals.
 You will get a notification in the `#translations` announcement channel
@@ -117,39 +117,39 @@ It is always a good idea to look at your translations directly in the app,
 as it gives a different perspective, since you'll see them
 in the place and context where the translations are actually used.
 To do that you can ping me in the `#translations` channel
-and I will send you an updated version of Music Presence
+and I will send you an updated version of Discord Rich Presence Desktop (UnOfficial)
 that has your translations built-in.
 
 Please check for the following things once you see your translations in the app:
 - Does every translation read naturally and does it convey its intended meaning?
 - Is the name of the language under the Settings > Language menu accurate?
 - Adjust your translations, if you see any room for improvement.
-You can ping me again, if you want another version of Music Presence
+You can ping me again, if you want another version of Discord Rich Presence Desktop (UnOfficial)
 with any updated translations.
 
-Before every release of Music Presence
+Before every release of Discord Rich Presence Desktop (UnOfficial)
 I lock the Weblate project and review the translations in the GitHub repository,
-after which they make their way into the next Music Presence release.
+after which they make their way into the next Discord Rich Presence Desktop (UnOfficial) release.
 In some cases I might come back to you,
 if I find anything that does not seem right to me.
 
-Thank you for helping with making Music Presence accessible to more people!
+Thank you for helping with making Discord Rich Presence Desktop (UnOfficial) accessible to more people!
 
 ## Attribution of your work
 
 Your work will be attributed in the following places:
 
 - Translations are stored in this GitHub repository:
-[**music-presence/translations**](https://github.com/music-presence/translations).
+[**discord-rich-presence-desktop-unofficial/translations**](https://github.com/discord-rich-presence-desktop-unofficial/translations).
 If you want your translations to be linked to your GitHub account
 please follow the instructions below!
 This might not be the case by default.
-- The "About" window in the Music Presence app (Help > About)
+- The "About" window in the Discord Rich Presence Desktop (UnOfficial) app (Help > About)
 mentions all translators and optionally links to their GitHub profile.
-Please **comment on [this issue](https://github.com/music-presence/translations/issues/1)**
+Please **comment on [this issue](https://github.com/discord-rich-presence-desktop-unofficial/translations/issues/1)**
 if you want your name to be visible in the About window.
 - All translations are licensed under the MIT License,
-see [**here**](https://github.com/music-presence/translations/blob/main/LICENSE).
+see [**here**](https://github.com/discord-rich-presence-desktop-unofficial/translations/blob/main/LICENSE).
 Please keep that in mind when making a contribution.
 
 ### Ensuring your contributions appear on your GitHub profile
@@ -179,7 +179,7 @@ You might have to log out and in again for it to show up.
 - New commits should now properly link to your GitHub account.
 - Older commits won't automatically be linked
 but they can be, by adding your e-mail address to this
-file in the repository: [`.mailmap`](https://github.com/music-presence/translations/blob/main/.mailmap). Let me know and I will add it for you.
+file in the repository: [`.mailmap`](https://github.com/discord-rich-presence-desktop-unofficial/translations/blob/main/.mailmap). Let me know and I will add it for you.
 You may also create a pull request.
 
 Feel free to ping me if you want to test it out.
@@ -187,7 +187,7 @@ Make a single translation, then I'll push it to the repo
 for you to check if everything's working.
 
 You can check if your contributions are linked properly
-by visiting the commit history: https://github.com/music-presence/translations/commits/main.
+by visiting the commit history: https://github.com/discord-rich-presence-desktop-unofficial/translations/commits/main.
 If your name is clickable and opens your GitHub profile,
 everything's good!
 
@@ -205,7 +205,7 @@ if you meet any of the following criteria:
   at the point where it wasn't available in the app yet.
   Reviewing translations after they were already published is not sufficient
 - You were quick to translate a good amount of new strings
-  that came in for the next version of Music Presence,
+  that came in for the next version of Discord Rich Presence Desktop (UnOfficial),
   which ultimately helped me publish the next version sooner
 
 In rare cases you might lose your role again,
@@ -215,7 +215,7 @@ and/or you abandon your translation efforts.
 Ultimately the "Translator" role is a thank you for your effort!
 
 The "Original Translator" role is reserved for those people
-that helped with the translations for version 2.2.6 of Music Presence,
+that helped with the translations for version 2.2.6 of Discord Rich Presence Desktop (UnOfficial),
 which was the first version that had translations to other languages.
 
 ---

@@ -654,7 +654,7 @@
     <string name="apply_custom_presence">Terapkan kehadiran kustom</string>
     <string name="artist_album">Artis · Album</string>
     <string name="authorize">Otorisasi</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Otorisasi Music Presence di browser Anda, lalu klik Selesaikan masuk.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Otorisasi Discord Rich Presence Desktop (UnOfficial) di browser Anda, lalu klik Selesaikan masuk.</string>
     <string name="auto_detect">Deteksi otomatis</string>
     <string name="bot_gateway_is_ready">Bot Gateway siap.</string>
     <string name="bot_activity_updated">Aktivitas bot diperbarui.</string>
@@ -718,7 +718,7 @@
     <string name="media_players">Pemutar Media</string>
     <string name="media_detection">Deteksi media</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Garis waktu media melebihi batas stempel waktu Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — reproduksi desktop dari Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — reproduksi desktop dari Kizzy Enhanced.</string>
     <string name="native_now_playing">Sedang diputar asli</string>
     <string name="no_about_me_text_is_set_on_this_account">Tidak ada teks tentang saya yang diatur pada akun ini.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Tidak ada avatar atau banner profil kustom yang diatur.</string>

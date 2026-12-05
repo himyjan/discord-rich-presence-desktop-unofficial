@@ -693,7 +693,7 @@
     <string name="apply_custom_presence">Aangepaste aanwezigheid toepassen</string>
     <string name="artist_album">Artiest · Album</string>
     <string name="authorize">Autoriseer</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autoriseer Music Presence in je browser, klik vervolgens op Aanmelding voltooien.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autoriseer Discord Rich Presence Desktop (UnOfficial) in je browser, klik vervolgens op Aanmelding voltooien.</string>
     <string name="auto_detect">Automatisch detecteren</string>
     <string name="bot_gateway_is_ready">Bot Gateway is gereed.</string>
     <string name="bot_activity_updated">Bot-activiteit bijgewerkt.</string>
@@ -756,6 +756,6 @@
     <string name="media_players">Media-spelers</string>
     <string name="media_detection">Mediadetectie</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Mediatijdlijn overschrijdt de tijdstempelgrenzen van Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — een desktopweergave van Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — een desktopweergave van Kizzy Enhanced.</string>
     <string name="native_now_playing">Speelt nu</string>
 </resources>

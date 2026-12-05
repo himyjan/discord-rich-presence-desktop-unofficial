@@ -57,7 +57,7 @@ body:
       description: |
         **Please complete the following information**
       value: |
-        - Music Presence version: [e.g. 2.0.0]
+        - Discord Rich Presence Desktop (UnOfficial) version: [e.g. 2.0.0]
         - Operating system and version: [e.g. Windows 11 or macOS Sequoia]
         - The media player you used (if applicable): [e.g. Spotify]
         - Is the media player a desktop application? [Yes or no]

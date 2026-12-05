@@ -659,7 +659,7 @@
     <string name="apply_custom_presence">Özel bolsa işlegin</string>
     <string name="artist_album">Sanatkar · Albom</string>
     <string name="authorize">Rasylaň</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Web brauzerde Music Presence rasylaň, danny Finish sign-in-e basyň.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Web brauzerde Discord Rich Presence Desktop (UnOfficial) rasylaň, danny Finish sign-in-e basyň.</string>
     <string name="auto_detect">Avtomatik şygarýar</string>
     <string name="bot_gateway_is_ready">Bot Gateway reydi.</string>
     <string name="bot_activity_updated">Bot harekaty üýtgedildi.</string>
@@ -722,7 +722,7 @@
     <string name="media_players">Media eýýijkileri</string>
     <string name="media_detection">Media tapşyrygy</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Media uzynyň Discord time limits-yny geçdi.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktop reproduction Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — desktop reproduction Kizzy Enhanced.</string>
     <string name="no_about_me_text_is_set_on_this_account">Bu hesabyň şuzy barada söz sazlanmady.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Goşmaça avatar ýa-da profil banneri sazlanmady.</string>
     <string name="no_media_detected_yet">Indiä-gi medianiň ýazyldy.</string>

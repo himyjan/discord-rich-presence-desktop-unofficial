@@ -690,7 +690,7 @@
     <string name="apply_custom_presence">Whakamahia custom presence</string>
     <string name="artist_album">Toi · Puka Whakapakari</string>
     <string name="authorize">Aromatawai</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Aromatawai Music Presence i tō waea-ata, kia tere kia tīkina Whakamūmūtia te ā-paepae.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Aromatawai Discord Rich Presence Desktop (UnOfficial) i tō waea-ata, kia tere kia tīkina Whakamūmūtia te ā-paepae.</string>
     <string name="auto_detect">Te Mahi Auto-detect</string>
     <string name="bot_gateway_is_ready">Ko te Bot Gateway e mahara ana.</string>
     <string name="bot_activity_updated">Te hoko o te Bot i te nohoanga tino whakahou.</string>

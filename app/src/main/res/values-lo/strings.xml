@@ -687,7 +687,7 @@
     <string name="apply_custom_presence">ກຳນົດການຕົ້ງຕົວ</string>
     <string name="artist_album">ອາຕິສັດ · ອັນບັມ</string>
     <string name="authorize">ອະນຸຍາດ</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">ອະນຸຍາດ Music Presence ໃນເວັບເບຍຊີຂອງທ່ານ, ແລ້ວຄລິກ ສົ່ງເຂົ້າລະບົບ.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">ອະນຸຍາດ Discord Rich Presence Desktop (UnOfficial) ໃນເວັບເບຍຊີຂອງທ່ານ, ແລ້ວຄລິກ ສົ່ງເຂົ້າລະບົບ.</string>
     <string name="auto_detect">ອັດໂຕ-ກວດສອບ</string>
     <string name="bot_gateway_is_ready">Bot Gateway ພ້າມໃຊ້ໄດ້ແລ້ວ.</string>
     <string name="bot_activity_updated">ກ່ຽວກັບ Bot ອັບເດດແລ້ວ.</string>

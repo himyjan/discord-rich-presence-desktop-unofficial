@@ -98,34 +98,34 @@ jobs:
           set -euo pipefail
           version="$(awk -F '"' '/^version = / { print $2; exit }' app/Cargo.toml)"
           assets="$RUNNER_TEMP/release-assets"
-          app_bundle="$RUNNER_TEMP/Music Presence.app"
+          app_bundle="$RUNNER_TEMP/Discord Rich Presence Desktop (UnOfficial).app"
           staging="$RUNNER_TEMP/dmg-staging"
           mkdir -p "$assets" "$app_bundle/Contents/MacOS" "$app_bundle/Contents/Resources" "$staging"
-          cp "app/target/$TARGET/release/music-presence" "$app_bundle/Contents/MacOS/music-presence"
+          cp "app/target/$TARGET/release/discord-rich-presence-desktop-unofficial" "$app_bundle/Contents/MacOS/discord-rich-presence-desktop-unofficial"
           cp app/README.md "$app_bundle/Contents/Resources/README.md"
-          iconset="$RUNNER_TEMP/music-presence.iconset"
+          iconset="$RUNNER_TEMP/discord-rich-presence-desktop-unofficial.iconset"
           mkdir -p "$iconset"
           for size in 16 32 64 128 256 512; do
-            sips -s format png -z "$size" "$size" app/packaging/music-presence.svg \
+            sips -s format png -z "$size" "$size" app/packaging/discord-rich-presence-desktop-unofficial.svg \
               --out "$iconset/icon_${size}x${size}.png" >/dev/null
           done
-          sips -s format png -z 1024 1024 app/packaging/music-presence.svg \
+          sips -s format png -z 1024 1024 app/packaging/discord-rich-presence-desktop-unofficial.svg \
             --out "$iconset/icon_512x512@2x.png" >/dev/null
           cp "$iconset/icon_32x32.png" "$iconset/icon_16x16@2x.png"
           cp "$iconset/icon_64x64.png" "$iconset/icon_32x32@2x.png"
           cp "$iconset/icon_256x256.png" "$iconset/icon_128x128@2x.png"
           cp "$iconset/icon_512x512.png" "$iconset/icon_256x256@2x.png"
-          iconutil -c icns "$iconset" -o "$app_bundle/Contents/Resources/MusicPresence.icns"
+          iconutil -c icns "$iconset" -o "$app_bundle/Contents/Resources/DiscordRichPresenceDesktopUnofficial.icns"
           cat > "$app_bundle/Contents/Info.plist" <<PLIST
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
           <plist version="1.0">
           <dict>
-            <key>CFBundleExecutable</key><string>music-presence</string>
-            <key>CFBundleIdentifier</key><string>com.musicpresence.desktop</string>
-            <key>CFBundleName</key><string>Music Presence</string>
-            <key>CFBundleDisplayName</key><string>Music Presence</string>
-            <key>CFBundleIconFile</key><string>MusicPresence</string>
+            <key>CFBundleExecutable</key><string>discord-rich-presence-desktop-unofficial</string>
+            <key>CFBundleIdentifier</key><string>com.discord.richpresence.desktop.unofficial</string>
+            <key>CFBundleName</key><string>Discord Rich Presence Desktop (UnOfficial)</string>
+            <key>CFBundleDisplayName</key><string>Discord Rich Presence Desktop (UnOfficial)</string>
+            <key>CFBundleIconFile</key><string>DiscordRichPresenceDesktopUnofficial</string>
             <key>CFBundlePackageType</key><string>APPL</string>
             <key>CFBundleShortVersionString</key><string>$version</string>
             <key>CFBundleVersion</key><string>$version</string>
@@ -136,12 +136,12 @@ jobs:
           cp -R "$app_bundle" "$staging/"
           ln -s /Applications "$staging/Applications"
           hdiutil create \
-            -volname "Music Presence" \
+            -volname "Discord Rich Presence Desktop (UnOfficial)" \
             -srcfolder "$staging" \
             -ov \
             -format UDZO \
             -imagekey zlib-level=9 \
-            "$assets/music-presence-${GITHUB_REF_NAME}-${ASSET}.dmg"
+            "$assets/discord-rich-presence-desktop-unofficial-${GITHUB_REF_NAME}-${ASSET}.dmg"
 
       - name: Package Windows archives
         if: runner.os == 'Windows'
@@ -152,20 +152,20 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           $assets = Join-Path $env:RUNNER_TEMP 'release-assets'
-          $package = Join-Path $env:RUNNER_TEMP 'music-presence'
+          $package = Join-Path $env:RUNNER_TEMP 'discord-rich-presence-desktop-unofficial'
           New-Item -ItemType Directory -Force -Path $assets, $package | Out-Null
-          Copy-Item "app/target/$env:TARGET/release/music-presence.exe" $package
+          Copy-Item "app/target/$env:TARGET/release/discord-rich-presence-desktop-unofficial.exe" $package
           Copy-Item app/README.md $package
           $sevenZip = Join-Path $env:ProgramFiles '7-Zip\7z.exe'
           if (-not (Test-Path $sevenZip)) {
             throw "7-Zip executable not found at $sevenZip"
           }
-          $archiveZip = Join-Path $assets "music-presence-$env:GITHUB_REF_NAME-$env:ASSET.zip"
+          $archiveZip = Join-Path $assets "discord-rich-presence-desktop-unofficial-$env:GITHUB_REF_NAME-$env:ASSET.zip"
           & $sevenZip a -tzip -mx=9 -mm=Deflate $archiveZip "$package\*"
           if ($LASTEXITCODE -ne 0) {
             throw "7-Zip ZIP compression failed with exit code $LASTEXITCODE"
           }
-          $archive7z = Join-Path $assets "music-presence-$env:GITHUB_REF_NAME-$env:ASSET.7z"
+          $archive7z = Join-Path $assets "discord-rich-presence-desktop-unofficial-$env:GITHUB_REF_NAME-$env:ASSET.7z"
           & $sevenZip a -t7z -mx=9 -m0=lzma2 -mmt=on $archive7z "$package\*"
           if ($LASTEXITCODE -ne 0) {
             throw "7-Zip failed with exit code $LASTEXITCODE"
@@ -198,7 +198,7 @@ jobs:
       - name: Publish GitHub release
         uses: softprops/action-gh-release@v3
         with:
-          name: Music Presence ${{ github.ref_name }}
+          name: Discord Rich Presence Desktop (UnOfficial) ${{ github.ref_name }}
           tag_name: ${{ github.ref_name }}
           prerelease: false
           make_latest: true

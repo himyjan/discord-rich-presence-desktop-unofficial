@@ -665,7 +665,7 @@
     <string name="apply_custom_presence">Tumia Amani ya Kuweka</string>
     <string name="artist_album">Mwanaimara · Albamu</string>
     <string name="authorize">Ruhusu</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Ruhusu Music Presence kwenye browser yako, tafadhali sawa Finish sign-in.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Ruhusu Discord Rich Presence Desktop (UnOfficial) kwenye browser yako, tafadhali sawa Finish sign-in.</string>
     <string name="auto_detect">Tatuzi ya Kiotomati</string>
     <string name="bot_gateway">Mfungu wa Boti</string>
     <string name="bot_gateway_is_ready">Mfungu wa Boti umeingia.</string>
@@ -724,7 +724,7 @@
     <string name="media_players">Wanya media</string>
     <string name="media_detection">Utabiri wa media</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Mstari wa wakti wa media umekwisha kama za Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktop reproduction Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — desktop reproduction Kizzy Enhanced.</string>
     <string name="native_now_playing">Asili ujze</string>
     <string name="no_about_me_text_is_set_on_this_account">Hakuna maelezo ya kuhusu mwenyewe yaliyopatikana akaunti hii.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Hakuna avatar au baneni ya profili inayosogezwa yaliyopatikana.</string>

@@ -665,7 +665,7 @@
     <string name="apply_custom_presence">Иҷрои мавҷудати махсус</string>
     <string name="artist_album">Иҷодкор · Албом</string>
     <string name="authorize">Рӯйҳатгирӣ</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Music Presence-ро дар интернет рӯйҳатгирӣ кунед, баъд дугмаи 'Ҳаҳангкордани хосилот' баланд кунед.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Discord Rich Presence Desktop (UnOfficial)-ро дар интернет рӯйҳатгирӣ кунед, баъд дугмаи 'Ҳаҳангкордани хосилот' баланд кунед.</string>
     <string name="auto_detect">Авто таҷвизия</string>
     <string name="bio">БИО</string>
     <string name="bot_gateway">Бот-дарвоза</string>
@@ -721,7 +721,7 @@
     <string name="media_players">Инструментҳои media</string>
     <string name="media_detection">Пеҷёндгирии media</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Хатҳаи вақти media ҳадди сенаи Discордаро ме珠ҳад.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhancedning stul kompyuter nusxasi.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhancedning stul kompyuter nusxasi.</string>
     <string name="native_now_playing">Натив</string>
     <string name="no_about_me_text_is_set_on_this_account">Матни бояд дар ин ҳисоб сохта нашудааст.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Аватарӣ ё банери профили махсус сохта нашудааст.</string>

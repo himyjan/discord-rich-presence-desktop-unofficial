@@ -661,7 +661,7 @@
     <string name="apply_custom_presence">Defnyddio presenwch personaidd</string>
     <string name="artist_album">Arlwydd · Albwm</string>
     <string name="authorize">Awdrysu</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Awdryswch Music Presence yn eich porthwr, yna cliciwch 'Gorffen membran'.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Awdryswch Discord Rich Presence Desktop (UnOfficial) yn eich porthwr, yna cliciwch 'Gorffen membran'.</string>
     <string name="auto_detect">Darganfod awtomataidd</string>
     <string name="bot_gateway_is_ready">Bot Gateway yn barod.</string>
     <string name="bot_activity_updated">Weithgaredd y bot wedi'i ddiweddaru.</string>
@@ -725,7 +725,7 @@
     <string name="media_players">Chwaraewyr Cyfryngau</string>
     <string name="media_detection">Dadannu Cyfryngau</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Mae lâm amser y cyfryngau'n tynnu tua’r terfynau amser-stamp Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — copi desktop o Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — copi desktop o Kizzy Enhanced.</string>
     <string name="native_now_playing">Chwarae natyw nawr</string>
     <string name="no_about_me_text_is_set_on_this_account">Does dim testun amdanoch yn y cyfrif hon.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Does dim awtar neu baner profi personig wedi'i osod.</string>

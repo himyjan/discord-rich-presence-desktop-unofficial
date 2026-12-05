@@ -657,7 +657,7 @@
     <string name="apply_custom_presence">কাস্টম স্ট্যাটাস প্রয়োগ করুন</string>
     <string name="artist_album">শিল্পী · অ্যালবাম</string>
     <string name="authorize">অনুমতি দিন</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">আপনার ব্রাউজারে Music Presence অনুমোদন করুন, তারপর 'সাইন-ইন শেষ করুন' ক্লিক করুন।</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">আপনার ব্রাউজারে Discord Rich Presence Desktop (UnOfficial) অনুমোদন করুন, তারপর 'সাইন-ইন শেষ করুন' ক্লিক করুন।</string>
     <string name="auto_detect">স্বয়ংক্রিয় শনাক্তকরণ</string>
     <string name="bot_gateway">বোট গেটওয়ে</string>
     <string name="bot_gateway_is_ready">বোট গেটওয়ে প্রস্তুত।</string>
@@ -722,7 +722,7 @@
     <string name="media_players">মিডিয়া প্লেয়ার</string>
     <string name="media_detection">মিডিয়া ডিটেকশন</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">মিডিয়া টাইমলাইন Discord-এর টাইমস্ট্যাম্প সীমার চেয়ে বেশি।</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced-র ডেস্কটপ সংস্করণ।</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced-র ডেস্কটপ সংস্করণ।</string>
     <string name="native_now_playing">নেটিভ এখন চলছে</string>
     <string name="no_about_me_text_is_set_on_this_account">এই অ্যাকাউন্টে কোনও আত্মকথন টেক্সট সেট নেই।</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">কাস্টম অবতার বা প্রোফাইল ব্যানার সেট করা নেই।</string>

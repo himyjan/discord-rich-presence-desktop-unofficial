@@ -655,7 +655,7 @@
     <string name="apply_custom_presence">Применить пользовательское присутствие</string>
     <string name="artist_album">Исполнитель · Альбом</string>
     <string name="authorize">Авторизовать</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Авторизуйте Music Presence в браузере, затем нажмите Завершить вход.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Авторизуйте Discord Rich Presence Desktop (UnOfficial) в браузере, затем нажмите Завершить вход.</string>
     <string name="auto_detect">Автообнаружение</string>
     <string name="bot_gateway">Шлюз бота</string>
     <string name="bot_gateway_is_ready">Шлюз бота готов.</string>
@@ -720,7 +720,7 @@
     <string name="media_players">Медиаплееры</string>
     <string name="media_detection">Обнаружение медиа</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Временная шкала медиа превышает лимиты временных меток Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktopовое воспроизведение Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — desktopовое воспроизведение Kizzy Enhanced.</string>
     <string name="native_now_playing">Нативное воспроизведение</string>
     <string name="no_about_me_text_is_set_on_this_account">Для этой учётной записи не задано описание о себе.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Пользовательский аватар или баннер профиля не установлен.</string>

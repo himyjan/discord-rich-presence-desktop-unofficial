@@ -651,7 +651,7 @@
     <string name="apply_custom_presence">వ్యక్తిగతీకరించిన ఉనತಿ వర్తింపజేయండి</string>
     <string name="artist_album">కళాకారుడు · ఆల్బమ్</string>
     <string name="authorize">అనుమతి ఇవ్వండి</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">మీ బ్రౌజర్ లో Music Presence ni అనుమతించండి, ఆపై 'ఫినిష్ సైన్-ఇన్'పై క్లిక్ చేయండి.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">మీ బ్రౌజర్ లో Discord Rich Presence Desktop (UnOfficial) ni అనుమతించండి, ఆపై 'ఫినిష్ సైన్-ఇన్'పై క్లిక్ చేయండి.</string>
     <string name="auto_detect">స్వయంగా కనుగొనండి</string>
     <string name="bio">జీవచరిత్ర</string>
     <string name="bot_gateway">బోట్ గేట్‌వే</string>
@@ -713,7 +713,7 @@
     <string name="logged_out_saved_bot_credentials_were_removed">Logged out; saved bot credentials removed.</string>
     <string name="login_with_discord">Discord tho login cheyandi</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Media timeline exceeds Discord timestamp limits.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktop reproduction Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — desktop reproduction Kizzy Enhanced.</string>
     <string name="no_about_me_text_is_set_on_this_account">ఈ ఖాతాలో గురించి రచన అమర్చబడలేదు.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">ప్రోఫైల్ అవతార్ లేదా బ్యానర్ సెట్ చేయబడలేదు.</string>
     <string name="no_media_detected_yet">ఇంకా మీడియా గుర్తించబడలేదు.</string>

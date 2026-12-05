@@ -691,7 +691,7 @@
     <string name="apply_custom_presence">사용자 지정 상태 적용</string>
     <string name="artist_album">아티스트 · 앨범</string>
     <string name="authorize">승인</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">브라우저에서 Music Presence를 승인한 후 [로그인 완료]를 클릭하세요.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">브라우저에서 Discord Rich Presence Desktop (UnOfficial)를 승인한 후 [로그인 완료]를 클릭하세요.</string>
     <string name="auto_detect">자동 감지</string>
     <string name="bio">소개</string>
     <string name="bot_gateway_is_ready">Bot Gateway 준비 완료.</string>
@@ -756,6 +756,6 @@
     <string name="media_players">미디어 플레이어</string>
     <string name="media_detection">미디어 감지</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">미디어 타임라인이 Discord의 타임스탬프 제한을 초과합니다.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced의 데스크톱 버전입니다.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced의 데스크톱 버전입니다.</string>
     <string name="native_now_playing">재생 중</string>
 </resources>

@@ -687,7 +687,7 @@
     <string name="apply_custom_presence">Pasang panggunaan kustom</string>
     <string name="artist_album">Penyanyi · Album</string>
     <string name="authorize">Otorisasi</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Otorisasi Music Presence ing browser, sesuk mbok klik Selesai ngrahak.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Otorisasi Discord Rich Presence Desktop (UnOfficial) ing browser, sesuk mbok klik Selesai ngrahak.</string>
     <string name="auto_detect">Deteksi otomatis</string>
     <string name="bot_gateway_is_ready">Bot Gateway siap.</string>
     <string name="bot_activity_updated">Aktivitas Bot diperbarui.</string>
@@ -750,6 +750,6 @@
     <string name="media_players">Pemutar media</string>
     <string name="media_detection">Deteksi media</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Garis waktu media melebihi batas stempel waktu Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — nyethak desktop Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — nyethak desktop Kizzy Enhanced.</string>
     <string name="native_now_playing">Nglengseri</string>
 </resources>

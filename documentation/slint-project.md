@@ -17,7 +17,7 @@ validation is still required on every target operating system.
 ## Goals
 
 - Replace the desktop UI with [Slint](https://slint.dev/) while preserving the
-  existing Music Presence features and user-visible behavior.
+  existing Discord Rich Presence Desktop (UnOfficial) features and user-visible behavior.
 - Build and validate for every platform and architecture currently distributed.
 - Keep the UI responsive while media detection, artwork handling, Discord
   communication and updates run independently.

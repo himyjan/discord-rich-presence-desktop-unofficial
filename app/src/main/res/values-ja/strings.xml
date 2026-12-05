@@ -693,7 +693,7 @@
     <string name="apply_custom_presence">カスタム プレゼンスを適用</string>
     <string name="artist_album">アーティスト · アルバム</string>
     <string name="authorize">承認</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">ブラウザで Music Presence を承認し、[サインインを完了] をクリックしてください。</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">ブラウザで Discord Rich Presence Desktop (UnOfficial) を承認し、[サインインを完了] をクリックしてください。</string>
     <string name="auto_detect">自動検出</string>
     <string name="bot_gateway_is_ready">ボット ゲートウェイの準備ができました。</string>
     <string name="bot_activity_updated">ボット アクティビティが更新されました。</string>
@@ -757,6 +757,6 @@
     <string name="media_players">メディアプレーヤー</string>
     <string name="media_detection">メディア検出</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">メディアのタイムラインが Discord のタイムスタンプ制限を超えています。</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced のデスクトップ版。</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced のデスクトップ版。</string>
     <string name="native_now_playing">再生中</string>
 </resources>

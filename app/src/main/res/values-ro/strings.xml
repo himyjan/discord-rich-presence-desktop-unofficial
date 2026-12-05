@@ -665,7 +665,7 @@
     <string name="app_detection">Detecție aplicație</string>
     <string name="apply_custom_presence">Aplicare prezență personalizată</string>
     <string name="authorize">Autorizare</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizați Music Presence în browserul dvs., apoi faceți clic pe Finalizare autentificare.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizați Discord Rich Presence Desktop (UnOfficial) în browserul dvs., apoi faceți clic pe Finalizare autentificare.</string>
     <string name="auto_detect">Detecție automată</string>
     <string name="bot_gateway">Gateway bot</string>
     <string name="bot_gateway_is_ready">Gateway-ul botului este gata.</string>
@@ -730,7 +730,7 @@
     <string name="media_players">Redătoare media</string>
     <string name="media_detection">Detectare media</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Linia de timp a media depășește limitele de timestamp ale Discordului.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — o reproducere desktop a lui Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — o reproducere desktop a lui Kizzy Enhanced.</string>
     <string name="native_now_playing">Redare nativă</string>
     <string name="no_about_me_text_is_set_on_this_account">Nu este setat niciun text despre mine pe acest cont.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Nicio avatară sau banner de profil personalizat nu este setat.</string>

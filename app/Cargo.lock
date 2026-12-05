@@ -1128,6 +1128,42 @@ dependencies = [
 ]
 
 [[package]]
+name = "discord-rich-presence-desktop-unofficial"
+version = "0.1.0"
+dependencies = [
+ "aes-gcm",
+ "base64 0.22.1",
+ "block2 0.6.2",
+ "discord-rich-presence",
+ "dispatch2",
+ "getrandom 0.4.3",
+ "keyring",
+ "libloading",
+ "md-5",
+ "objc2 0.6.5",
+ "objc2-app-kit 0.3.2",
+ "objc2-foundation 0.3.2",
+ "png",
+ "roxmltree",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "slint",
+ "slint-build",
+ "tempfile",
+ "tokio",
+ "twilight-gateway",
+ "twilight-model",
+ "ureq",
+ "url",
+ "webbrowser",
+ "windows",
+ "zbus",
+ "zeroize",
+ "zvariant",
+]
+
+[[package]]
 name = "dispatch"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2908,42 +2944,6 @@ dependencies = [
  "quote",
  "syn 2.0.119",
  "target-features",
-]
-
-[[package]]
-name = "music-presence"
-version = "0.1.0"
-dependencies = [
- "aes-gcm",
- "base64 0.22.1",
- "block2 0.6.2",
- "discord-rich-presence",
- "dispatch2",
- "getrandom 0.4.3",
- "keyring",
- "libloading",
- "md-5",
- "objc2 0.6.5",
- "objc2-app-kit 0.3.2",
- "objc2-foundation 0.3.2",
- "png",
- "roxmltree",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "slint",
- "slint-build",
- "tempfile",
- "tokio",
- "twilight-gateway",
- "twilight-model",
- "ureq",
- "url",
- "webbrowser",
- "windows",
- "zbus",
- "zeroize",
- "zvariant",
 ]
 
 [[package]]

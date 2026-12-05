@@ -656,7 +656,7 @@
     <string name="apply_custom_presence">Áp dụng hiện diện tùy chỉnh</string>
     <string name="artist_album">Nghệ sĩ · Album</string>
     <string name="authorize">Xác thực</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Xác thực Music Presence trên trình duyệt của bạn, sau đó nhấn Complete sign-in.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Xác thực Discord Rich Presence Desktop (UnOfficial) trên trình duyệt của bạn, sau đó nhấn Complete sign-in.</string>
     <string name="auto_detect">Tự động phát hiện</string>
     <string name="bot_gateway">Cổng bot</string>
     <string name="bot_gateway_is_ready">Cổng bot đã sẵn sàng.</string>
@@ -721,7 +721,7 @@
     <string name="media_players">Trình phát đa phương tiện</string>
     <string name="media_detection">Phát hiện đa phương tiện</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Thời gian đa phương tiện vượt quá giới hạn thời gian của Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — bản mô phỏng máy tính để bàn của Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — bản mô phỏng máy tính để bàn của Kizzy Enhanced.</string>
     <string name="native_now_playing">Đang phát bản địa</string>
     <string name="no_about_me_text_is_set_on_this_account">Không có văn bản về bản thân nào được đặt trên tài khoản này.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Không có avatar hoặc biểu tượng hồ sơ tùy chỉnh nào được đặt.</string>

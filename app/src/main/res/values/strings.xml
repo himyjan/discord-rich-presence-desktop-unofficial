@@ -679,7 +679,7 @@
     <string name="apply_custom_presence">Apply custom presence</string>
     <string name="artist_album">Artist · Album</string>
     <string name="authorize">Authorize</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Authorize Music Presence in your browser, then click Finish sign-in.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Authorize Discord Rich Presence Desktop (UnOfficial) in your browser, then click Finish sign-in.</string>
     <string name="auto_detect">Auto-detect</string>
     <string name="bio">BIO</string>
     <string name="bot_gateway">Bot Gateway</string>
@@ -745,7 +745,7 @@
     <string name="media_players">Media Players</string>
     <string name="media_detection">Media detection</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Media timeline exceeds Discord's timestamp limits.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — a desktop reproduction of Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — a desktop reproduction of Kizzy Enhanced.</string>
     <string name="native_now_playing">Native Now Playing</string>
     <string name="no_about_me_text_is_set_on_this_account">No about-me text is set on this account.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">No custom avatar or profile banner is set.</string>

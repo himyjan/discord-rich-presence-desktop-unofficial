@@ -699,7 +699,7 @@
     <string name="app_detection">ការស្វែងរកកម្មវិធី</string>
     <string name="apply_custom_presence">គ្រប់គ្រងសកម្មភាពផ្សេងៗ</string>
     <string name="authorize">អានុញ្ញាតិការ</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">អានុញ្ញាតិការ Music Presence ក្នុង browser, បញ្ចប់ការចូល។</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">អានុញ្ញាតិការ Discord Rich Presence Desktop (UnOfficial) ក្នុង browser, បញ្ចប់ការចូល។</string>
     <string name="auto_detect">ស្វែងរកដោយស្វ័យប្រវត្តិ</string>
     <string name="bot_gateway_is_ready">Bot Gateway សម្រាប់ប្រើប្រាស់ហើយ.</string>
     <string name="bot_activity_updated">សកម្មភាព Bot ត្រូវបានធ្វើបច្ចុប្បន្ន។</string>

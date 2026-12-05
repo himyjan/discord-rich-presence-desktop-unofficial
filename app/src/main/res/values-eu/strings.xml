@@ -665,7 +665,7 @@
     <string name="apply_custom_presence">Ezpeztresun pertsonalizatua aplikatu</string>
     <string name="artist_album">Artista · Albuma</string>
     <string name="authorize">Autorizatu</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizatu Music Presence zure webgunean, ondoren klikatu 'Hasiera amaitu'.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizatu Discord Rich Presence Desktop (UnOfficial) zure webgunean, ondoren klikatu 'Hasiera amaitu'.</string>
     <string name="auto_detect">Detektazioa automatikoki</string>
     <string name="bot_gateway_is_ready">Bot Gateway prestagoa da.</string>
     <string name="bot_activity_updated">Botaren gertaera eguneratua da.</string>
@@ -729,7 +729,7 @@
     <string name="media_players">Media-reproductoak</string>
     <string name="media_detection">Media detektaketa</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Media-linikoa Diskords-denbora karrikalak ukatzen du.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced konputadoreko ereinakin.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced konputadoreko ereinakin.</string>
     <string name="native_now_playing">Nativa orain egiten</string>
     <string name="no_about_me_text_is_set_on_this_account">Hurrengo kontuan ez dago hiriari buruzko testurik.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Ez du auzarik personalizatuta edo profil-en bannera.</string>

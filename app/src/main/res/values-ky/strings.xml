@@ -686,7 +686,7 @@
     <string name="apply_custom_presence">Özgörümlü presentacionu qullan</string>
     <string name="artist_album">Artist · Albom</string>
     <string name="authorize">Avtorizatsiya</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Brauzerde Music Presence-ni avtorizatsiya qıl, soñ 'Finish sign-in' düymenin bos.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Brauzerde Discord Rich Presence Desktop (UnOfficial)-ni avtorizatsiya qıl, soñ 'Finish sign-in' düymenin bos.</string>
     <string name="auto_detect">Avtomatik teeshee</string>
     <string name="bot_gateway_is_ready">Bot Gateway tayyyr.</string>
     <string name="bot_activity_updated">Bot jeneenini yangıladı.</string>

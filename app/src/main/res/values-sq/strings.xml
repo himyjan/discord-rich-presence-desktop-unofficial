@@ -651,7 +651,7 @@
     <string name="app_detection">Detektimi i Aplikacioneve</string>
     <string name="apply_custom_presence">Apliko Pjesën Personalizuar</string>
     <string name="authorize">Autorizo</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizoni Music Presence në shfletuesin tuaj, pastaj klikoni në Mbaroni Kyçjen.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizoni Discord Rich Presence Desktop (UnOfficial) në shfletuesin tuaj, pastaj klikoni në Mbaroni Kyçjen.</string>
     <string name="auto_detect">Detektim Automatik</string>
     <string name="bot_gateway">Gateway Bot</string>
     <string name="bot_gateway_is_ready">Gateway Bot është i gatshëm.</string>
@@ -716,7 +716,7 @@
     <string name="media_players">Lexues medie</string>
     <string name="media_detection">Detektim medie</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Linja e kohës e medisë kalon kufirat e timestamp-it të Discordit.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — një reproduksion desktop i Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — një reproduksion desktop i Kizzy Enhanced.</string>
     <string name="native_now_playing">Redim natyror</string>
     <string name="no_about_me_text_is_set_on_this_account">Nuk është vendosur asnjë tekst rreth veten në këtë llogari.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Nuk është vendosur asnjë avatar ose baner profil i personalizuar.</string>

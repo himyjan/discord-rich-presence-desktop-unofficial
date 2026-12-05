@@ -666,7 +666,7 @@
     <string name="apply_custom_presence">دخصوصی وجود وکړي</string>
     <string name="artist_album">هنرمند · البم</string>
     <string name="authorize">مجاز کول</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Music Presence په براوېزره مجاز کول، نه لږي 'تکمیل ساین-ان' کول.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Discord Rich Presence Desktop (UnOfficial) په براوېزره مجاز کول، نه لږي 'تکمیل ساین-ان' کول.</string>
     <string name="auto_detect">خودکار کېشیړول</string>
     <string name="bio">ژوند وړه</string>
     <string name="bot_gateway">بوټ ګیټوې</string>
@@ -723,7 +723,7 @@
     <string name="logged_out_saved_bot_credentials_were_removed">Logged out; saved bot credentials removed shu.</string>
     <string name="login_with_discord">Login with Discord</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Media timeline Discord timestamp limits pažhi kaw.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced desktop reproduction.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced desktop reproduction.</string>
     <string name="no_about_me_text_is_set_on_this_account">په دا حساب په ‘about-me’ متن نه شته و کرید.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">په دا حساب د custom avatar یا profile banner نه شته و کرید.</string>
     <string name="no_media_detected_yet">Media هېدۀ پایل وپاړئ.</string>

@@ -700,7 +700,7 @@
     <string name="apply_custom_presence">Bikujî xweşekî bikin</string>
     <string name="artist_album">Hunar · Albûm</string>
     <string name="authorize">Rûpeyîstîn</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Music Presence ji bo browser-ê rûpeyîst bikin, paşî 'Finish sign-in' bikin.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Discord Rich Presence Desktop (UnOfficial) ji bo browser-ê rûpeyîst bikin, paşî 'Finish sign-in' bikin.</string>
     <string name="auto_detect">Têkîlî otomatik</string>
     <string name="bot_gateway_is_ready">Bot Gateway amade ye.</string>
     <string name="bot_activity_updated">Faaliyeta Bot guhartinî hatiye.</string>

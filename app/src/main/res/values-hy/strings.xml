@@ -682,7 +682,7 @@
     <string name="apply_custom_presence">Yez custom presence hamapatuvel</string>
     <string name="artist_album">Mghat · Gorts</string>
     <string name="authorize">Hanapatuvel</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Hanapatuvel Music Presence brauzeryan, arajin khndir Finish sign-in:</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Hanapatuvel Discord Rich Presence Desktop (UnOfficial) brauzeryan, arajin khndir Finish sign-in:</string>
     <string name="auto_detect">Avto-chshmarutyun</string>
     <string name="bot_gateway_is_ready">Bot Gateway tayti e.</string>
     <string name="bot_activity_updated">Bot gortsavory tayti e.</string>

@@ -702,7 +702,7 @@
     <string name="apply_custom_presence">କଷ୍ଟମ ପ୍ରେଜେନ୍ସ ପ୍ରୟୋଗ କରନ୍ତୁ</string>
     <string name="artist_album">ଆର୍ଟିଷ୍ଟ · ଆଲବମ</string>
     <string name="authorize">ଅଧିକୃତ</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">ଆପଣଙ୍କ ବ୍ରାଉଜରରେ Music Presence ଅଧିକୃତ କରନ୍ତୁ, ତଥାପି Finish sign-in ଉପରେ କ୍ଲିକ୍ କରନ୍ତୁ.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">ଆପଣଙ୍କ ବ୍ରାଉଜରରେ Discord Rich Presence Desktop (UnOfficial) ଅଧିକୃତ କରନ୍ତୁ, ତଥାପି Finish sign-in ଉପରେ କ୍ଲିକ୍ କରନ୍ତୁ.</string>
     <string name="auto_detect">ଅଟୋ-ଡିଟେକ୍ଟ</string>
     <string name="bot_gateway_is_ready">Bot Gateway ପ୍ରସ୍ତୁତ.</string>
     <string name="bot_activity_updated">Bot ଆକ୍ଟିଭିଟି ଅପଡେଟ୍ ହୋଇଛି.</string>
@@ -762,6 +762,6 @@
     <string name="media_players">ମିଡିଆ ପ୍ଲେୟର</string>
     <string name="media_detection">ମିଡିଆ ଡିଟେକସନ</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">ମିଡିଆ ଟାଇମଲାଇନ Discord's timestamp limits ଅତिक୍ରମ କରେ.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced ର ଡେସ୍କଟପ ପୁନର୍ବର୍ଣ୍ଣନ.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced ର ଡେସ୍କଟପ ପୁନର୍ବର୍ଣ୍ଣନ.</string>
     <string name="native_now_playing">ବର୍ତ୍ତମାନ ଚାଲୁଛି</string>
 </resources>

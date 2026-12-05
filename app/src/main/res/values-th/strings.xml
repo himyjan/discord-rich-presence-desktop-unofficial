@@ -665,7 +665,7 @@
     <string name="apply_custom_presence">ใช้สถานะที่กำหนดเอง</string>
     <string name="artist_album">ศิลปิน · อัลบั้ม</string>
     <string name="authorize">อนุญาต</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">อนุญาต Music Presence ในเบราว์เซอร์ของคุณ จากนั้นคลิก Finish sign-in</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">อนุญาต Discord Rich Presence Desktop (UnOfficial) ในเบราว์เซอร์ของคุณ จากนั้นคลิก Finish sign-in</string>
     <string name="auto_detect">ตรวจจับอัตโนมัติ</string>
     <string name="bot_gateway">บอทเกตเวย์</string>
     <string name="bot_gateway_is_ready">บอทเกตเวย์พร้อมแล้ว</string>
@@ -730,7 +730,7 @@
     <string name="media_players">เครื่องเล่นสื่อ</string>
     <string name="media_detection">การตรวจจับสื่อ</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">เส้นเวลาสื่อเกินขีดจำกัดเวลาของ Discord</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — การจำลองเดสก์ท็อปของ Kizzy Enhanced</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — การจำลองเดสก์ท็อปของ Kizzy Enhanced</string>
     <string name="native_now_playing">กำลังเล่นในตัว</string>
     <string name="no_about_me_text_is_set_on_this_account">ไม่มีข้อความเกี่ยวกับตัวคุณที่ตั้งค่าบนบัญชีนี้</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">ไม่มีอวตารหรือแบนเนอร์โปรไฟล์ที่ปรับแต่ง</string>

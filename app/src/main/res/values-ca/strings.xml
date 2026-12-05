@@ -660,7 +660,7 @@
     <string name="apply_custom_presence">Aplica presència personalitzada</string>
     <string name="artist_album">Artista · Àlbum</string>
     <string name="authorize">Autoritza</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autoritza Music Presence al navegador, després clica 'Finalitza sessió'.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autoritza Discord Rich Presence Desktop (UnOfficial) al navegador, després clica 'Finalitza sessió'.</string>
     <string name="auto_detect">Auto-detecció</string>
     <string name="bot_gateway_is_ready">Bot Gateway està llest.</string>
     <string name="bot_activity_updated">Activitat del bot actualitzada.</string>
@@ -724,7 +724,7 @@
     <string name="media_players">Reproductors de mitjans</string>
     <string name="media_detection">Detecció de mitjans</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">La línia de temps de mitjans supera els límits de marques de temps de Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — una reproducció d'escriptori de Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — una reproducció d'escriptori de Kizzy Enhanced.</string>
     <string name="native_now_playing">Reproducció nativa ara</string>
     <string name="no_about_me_text_is_set_on_this_account">No s'ha configurat cap text sobre mí en aquest compte.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">No s'ha configurat cap avatar o baner de perfil personalitzat.</string>

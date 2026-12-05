@@ -665,7 +665,7 @@
     <string name="apply_custom_presence">اجرا شدن حضور سفارشی</string>
     <string name="artist_album">هنرمند · آلبوم</string>
     <string name="authorize">اجازه دادن</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Music Presence را در مرورگر خود مجاز کنید، سپس روی ' پایان دادن به ورود ' کلیک کنید.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Discord Rich Presence Desktop (UnOfficial) را در مرورگر خود مجاز کنید، سپس روی ' پایان دادن به ورود ' کلیک کنید.</string>
     <string name="auto_detect">شناسایی خودکار</string>
     <string name="bio">بیوگرافی</string>
     <string name="bot_gateway">گیت‌وی بات</string>
@@ -731,7 +731,7 @@
     <string name="media_players">پخش‌کننده‌های رسانه‌ای</string>
     <string name="media_detection">شناسایی رسانه</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">زمن‌خط رسانه از محدودیت‌های تایم‌استمپ Discord بیشتر است.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — یک کپی دسکتاپی از Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — یک کپی دسکتاپی از Kizzy Enhanced.</string>
     <string name="native_now_playing">پخش بومی کنونی</string>
     <string name="no_about_me_text_is_set_on_this_account">متنی درباره من در این حساب کاربری تنظیم نشده است.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">آواتار شخصی یا بنر پروفایل تنظیم نشده است.</string>

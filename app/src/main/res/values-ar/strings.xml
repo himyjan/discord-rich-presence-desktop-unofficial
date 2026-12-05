@@ -651,7 +651,7 @@
     <string name="apply_custom_presence">تطبيق الحضور المخصص</string>
     <string name="artist_album">الفنان · الألبوم</string>
     <string name="authorize">تفويض</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">قم بتفويض Music Presence في متصفحك، ثم انقر على إنهاء تسجيل الدخول.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">قم بتفويض Discord Rich Presence Desktop (UnOfficial) في متصفحك، ثم انقر على إنهاء تسجيل الدخول.</string>
     <string name="auto_detect">كشف تلقائي</string>
     <string name="bio">نبذة</string>
     <string name="bot_gateway">بوابة البوت</string>
@@ -717,7 +717,7 @@
     <string name="media_players">مشغلات الوسائط</string>
     <string name="media_detection">كشف الوسائط</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">يتجاوز جدول الوسائط حدود الطابع الزمني لـ Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — نسخة سطح مكتب من Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — نسخة سطح مكتب من Kizzy Enhanced.</string>
     <string name="native_now_playing">التشغيل الأصلي الآن</string>
     <string name="no_about_me_text_is_set_on_this_account">لا يوجد نص حولي مضبوط على هذا الحساب.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">لا يوجد صورة شخصية مخصصة أو بنر ملف شخصي مضبوط.</string>

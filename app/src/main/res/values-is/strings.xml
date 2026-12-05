@@ -702,7 +702,7 @@
     <string name="apply_custom_presence">Veldu sérstakar stöður</string>
     <string name="artist_album">Listamaður · Tónplata</string>
     <string name="authorize">Samþykkir</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Samþykktu Music Presence í vafranum þínum, síðan smelltu á "Lokið á innskráningu".</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Samþykktu Discord Rich Presence Desktop (UnOfficial) í vafranum þínum, síðan smelltu á "Lokið á innskráningu".</string>
     <string name="auto_detect">Sjálfvirk uppköst</string>
     <string name="bot_gateway_is_ready">Bot Gateway er klár.</string>
     <string name="bot_activity_updated">Bot stöður uppfærðar.</string>
@@ -765,6 +765,6 @@
     <string name="media_players">Miðlar</string>
     <string name="media_detection">Míðagreining</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Míðatímalína er yfir Discord tímamörkum stempla.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — skjáborðsútgáfa af Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — skjáborðsútgáfa af Kizzy Enhanced.</string>
     <string name="native_now_playing">Spilar núna</string>
 </resources>

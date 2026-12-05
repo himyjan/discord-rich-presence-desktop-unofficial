@@ -654,7 +654,7 @@
     <string name="apply_custom_presence">Appliquer une présence personnalisée</string>
     <string name="artist_album">Artiste · Album</string>
     <string name="authorize">Autoriser</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorisez Music Presence dans votre navigateur, puis cliquez sur 'Terminer la connexion'.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorisez Discord Rich Presence Desktop (UnOfficial) dans votre navigateur, puis cliquez sur 'Terminer la connexion'.</string>
     <string name="auto_detect">Détection automatique</string>
     <string name="bio">Biographie</string>
     <string name="bot_gateway_is_ready">Bot Gateway est prêt.</string>
@@ -719,7 +719,7 @@
     <string name="media_players">Lecteurs multimédia</string>
     <string name="media_detection">Détection de médias</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">La chronologie des médias dépasse les limites d'horodatage de Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — une version de bureau de Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — une version de bureau de Kizzy Enhanced.</string>
     <string name="native_now_playing">Lecture native maintenant</string>
     <string name="no_about_me_text_is_set_on_this_account">Aucun texte « à propos » n'est défini pour ce compte.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Aucun avatar ni bannière de profil personnalisé n'est défini.</string>

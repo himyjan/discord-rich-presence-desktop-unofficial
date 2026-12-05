@@ -665,7 +665,7 @@
     <string name="apply_custom_presence">རང་བཞག་སྤྱིར་འབྱུང་བསྒྱུར།</string>
     <string name="artist_album">དམར་གསེར། · སྒྲིག་ཚོམ།</string>
     <string name="authorize">བསྐོར།</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Music Presence དཔྱད་ཡིག་ཅན་ནས་བསྐོར། འཕེལ་ཚུལ་ལ་གཅིག་བཅས་རྒྱུར།</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Discord Rich Presence Desktop (UnOfficial) དཔྱད་ཡིག་ཅན་ནས་བསྐོར། འཕེལ་ཚུལ་ལ་གཅིག་བཅས་རྒྱུར།</string>
     <string name="auto_detect">རང་འབྱུང་རྩེག་སུ་གནད།</string>
     <string name="bot_gateway_is_ready">Bot Gateway བརྡ་གཞན་གནད།</string>
     <string name="bot_activity_updated">གཞན་ཚོགས་ལས་ཀུན་དགོས་པོར་བཞུགས།</string>
@@ -729,7 +729,7 @@
     <string name="media_players">དམག་འཕྲེན་ཕྲེན།</string>
     <string name="media_detection">དམག་འཕྲེན་བརྟག་དབྱེར།</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">དམག་རྒྱུད་དུས་གཅིག་ཡོངས།</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — ནོར་བཞུགས་ཀྱི་Kizzy Enhanced དཔེ་ཚུལ།</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — ནོར་བཞུགས་ཀྱི་Kizzy Enhanced དཔེ་ཚུལ།</string>
     <string name="native_now_playing">གནས་ལྟར་དུས།</string>
     <string name="no_about_me_text_is_set_on_this_account">དེའི་ཚོགས་ནང་དངོས་འགྲུལ་ཚིག་མེད།</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">རྣམ་གཞིག་དཔེ་རྣམས་ཀྱི་དཔེ་རིས་མེད།</string>

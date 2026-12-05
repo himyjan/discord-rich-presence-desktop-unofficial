@@ -2,7 +2,7 @@
 
 > At the moment this feature is only available for Windows users.
 
-Starting with version 2.2.0, Music Presence ships with the option
+Starting with version 2.2.0, Discord Rich Presence Desktop (UnOfficial) ships with the option
 to install updates directly within the application,
 either automatically in the background or manually with a single click.
 Visiting the download page is not required anymore.
@@ -77,7 +77,7 @@ but from the following URLs (at the example of version 2.2.0):
 - https://pages.musicpresence.app/releases/2.2.0/sha256sum.txt.sig
 
 These files are hosted
-[on GitHub](https://github.com/music-presence/checksums) as well
+[on GitHub](https://github.com/discord-rich-presence-desktop-unofficial/checksums) as well
 and have the same content as the files attached to the release.
 The reason for not downloading them from the release
 is to not artifically inflate the GitHub download counter.
@@ -85,15 +85,15 @@ Otherwise one in-app or automatic update
 would cause the download counter to increase by 3 instead of 1.
 
 [^1]:
-    Music Presence releases:
-    https://github.com/himyjan/discord-music-presence/releases
+    Discord Rich Presence Desktop (UnOfficial) releases:
+    https://github.com/himyjan/discord-rich-presence-desktop-unofficial/releases
 
 [^2]: GitHub API documentation: https://docs.github.com/en/rest
 
 [^3]:
     Example GitHub API request
     to retrieve information about the latest version:
-    https://api.github.com/repos/himyjan/discord-music-presence/releases/latest
+    https://api.github.com/repos/himyjan/discord-rich-presence-desktop-unofficial/releases/latest
 
 [^4]:
     By verifying the integrity of a file,
@@ -111,7 +111,7 @@ would cause the download counter to increase by 3 instead of 1.
 Follow these instructions to verify the integrity and authenticity
 of a release.
 
-Music Presence performs these steps automatically for each downloaded release
+Discord Rich Presence Desktop (UnOfficial) performs these steps automatically for each downloaded release
 and rejects and deletes any update files
 which do not have a valid checksum and signature.
 
@@ -125,7 +125,7 @@ which do not have a valid checksum and signature.
 
 Download the release file you wish to verify,
 `sha256sum.txt` and `sha256sum.txt.sig` from the
-[release page](https://github.com/himyjan/discord-music-presence/releases).
+[release page](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/releases).
 
 Also download the public key that was used to sign the release
 from any of the following sources:
@@ -147,7 +147,7 @@ e.g. by adding `(1)` to the name.
 Then compute the checksum with the following command:
 
 ```
-certutil -hashfile .\music-presence-2.1.3-win64.exe SHA256
+certutil -hashfile .\discord-rich-presence-desktop-unofficial-2.1.3-win64.exe SHA256
 ```
 
 Look at the contents of `sha256sum.txt`
@@ -160,16 +160,16 @@ type sha256sum.txt
 Example output:
 
 ```
-C:\> certutil -hashfile .\music-presence-2.1.3-win64.exe SHA256
-SHA256 hash of .\music-presence-2.1.3-win64.exe:
+C:\> certutil -hashfile .\discord-rich-presence-desktop-unofficial-2.1.3-win64.exe SHA256
+SHA256 hash of .\discord-rich-presence-desktop-unofficial-2.1.3-win64.exe:
 08d686713fabe2208593483802752ed0c44fb5f86513fb077da2131a74b21ccc
 CertUtil: -hashfile command completed successfully.
 
 C:\> type sha256sum.txt
-69a7f9658fb9bf697cddec0fc10c8524c3788ef7d8cab25fb8ad09ab0bb396df *music-presence-2.1.3-mac-arm64.dmg
-bea276349c2fa7a75c7f1c33019970b9aadcabad13a5e8d759632ee15cf49b30 *music-presence-2.1.3-mac-x64.dmg
-08d686713fabe2208593483802752ed0c44fb5f86513fb077da2131a74b21ccc *music-presence-2.1.3-win64.exe
-00e1e00e4583fc91d29efb7fd9c6aeede252d4348843b2315fb28f6b92bd5ba1 *music-presence-2.1.3-win64.zip
+69a7f9658fb9bf697cddec0fc10c8524c3788ef7d8cab25fb8ad09ab0bb396df *discord-rich-presence-desktop-unofficial-2.1.3-mac-arm64.dmg
+bea276349c2fa7a75c7f1c33019970b9aadcabad13a5e8d759632ee15cf49b30 *discord-rich-presence-desktop-unofficial-2.1.3-mac-x64.dmg
+08d686713fabe2208593483802752ed0c44fb5f86513fb077da2131a74b21ccc *discord-rich-presence-desktop-unofficial-2.1.3-win64.exe
+00e1e00e4583fc91d29efb7fd9c6aeede252d4348843b2315fb28f6b92bd5ba1 *discord-rich-presence-desktop-unofficial-2.1.3-win64.zip
 ```
 
 Both outputs contain
@@ -202,7 +202,7 @@ or report this error, if you are sure you followed all steps correctly.
 ## Source code
 
 The logic for automatic updates
-has been decoupled from the Music Presence application
+has been decoupled from the Discord Rich Presence Desktop (UnOfficial) application
 and is available as an open-source C++ library.
 It is licensed under the MIT license:
 

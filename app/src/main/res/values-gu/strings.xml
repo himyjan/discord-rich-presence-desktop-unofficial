@@ -656,7 +656,7 @@
     <string name="apply_custom_presence">કસ્ટમ સ્થિતિ લાગુ કરો</string>
     <string name="artist_album">કલાકાર · એલબમ</string>
     <string name="authorize">અધિકૃત કરો</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">બ્રાઉઝરમાં Music Presence ને અધિકૃત કરો, પછી 'સાઈન-ઇન પૂર્ણ કરો' પર ક્લિક કરો.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">બ્રાઉઝરમાં Discord Rich Presence Desktop (UnOfficial) ને અધિકૃત કરો, પછી 'સાઈન-ઇન પૂર્ણ કરો' પર ક્લિક કરો.</string>
     <string name="auto_detect">ઓટો-ડિટેક્ટ</string>
     <string name="bot_gateway">બોટ ગેટવે</string>
     <string name="bot_gateway_is_ready">બોટ ગેટવે તૈયાર છે.</string>
@@ -721,7 +721,7 @@
     <string name="media_players">મીડિયા પ્લેયર્સ</string>
     <string name="media_detection">મીડિયા ડિટેક્શન</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">મીડિયા ટાઇમલાઇન Discord ના ટાઇમસ્ટેમ્પ મર્યાદાઓ વધારે છે.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced નું ડેસ્કટોપ પુનઉત્પાદન.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced નું ડેસ્કટોપ પુનઉત્પાદન.</string>
     <string name="native_now_playing">નેટિવ હવે ચાલી રહ્યું છે</string>
     <string name="no_about_me_text_is_set_on_this_account">આ ખાતામાં કોઈ 'બોધ-મે' લખાણ સેટ કરેલું નથી.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">કસ્ટમ અવતાર અથવા પ્રોફાઇલ બેનર સેટ કરેલું નથી.</string>

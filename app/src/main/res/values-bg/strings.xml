@@ -666,7 +666,7 @@
     <string name="apply_custom_presence">Прилагане на персонализиран статус</string>
     <string name="artist_album">Изпълнител · Албум</string>
     <string name="authorize">Разрешаване</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Разрешете Music Presence в браузъра си, след това кликнете «Заверши вход».</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Разрешете Discord Rich Presence Desktop (UnOfficial) в браузъра си, след това кликнете «Заверши вход».</string>
     <string name="auto_detect">Автоматично разкриване</string>
     <string name="bot_gateway_is_ready">Bot Gateway е готов.</string>
     <string name="bot_activity_updated">Дейността на бота е актуализирана.</string>
@@ -730,7 +730,7 @@
     <string name="media_players">Медиен плейър</string>
     <string name="media_detection">Откриване на медии</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Хронологията на медиите надхвърля ограниченията на временни отпечатъци на Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — работна версия на Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — работна версия на Kizzy Enhanced.</string>
     <string name="native_now_playing">Сегачасно</string>
     <string name="no_about_me_text_is_set_on_this_account">Няма зададен текст «за мен» за този акаунт.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Няма зададена персонализирана аватарка или банер на профила.</string>

@@ -651,7 +651,7 @@
     <string name="apply_custom_presence">Oggan Taag ah</string>
     <string name="artist_album">Qaraami · Albamka</string>
     <string name="authorize">Rukhso</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Music Presence-ka rukhso uga la webigga, iska dhicin Finish sign-in.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Discord Rich Presence Desktop (UnOfficial)-ka rukhso uga la webigga, iska dhicin Finish sign-in.</string>
     <string name="auto_detect">Oga Tagaamo</string>
     <string name="bot_gateway">Gaadiidka Botka</string>
     <string name="bot_gateway_is_ready">Gaadiidka Botka wuu qaybgalay.</string>
@@ -704,7 +704,7 @@
     <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Logged in as bot. Token-ka OS credential store-ka encrypted-ka ah.</string>
     <string name="logged_out_saved_bot_credentials_were_removed">Logged out; saved bot credentials removed.</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Media timeline-ka Discord timestamp limits u dhex-</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktop reproduction Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — desktop reproduction Kizzy Enhanced.</string>
     <string name="no_about_me_text_is_set_on_this_account">Wax kama qaban karin aftan ka kooban tani xisaabka.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Avatar ka xusan ah ama bannar-ka profile lama qaban karin.</string>
     <string name="no_media_detected_yet">Media lama helin hadda.</string>

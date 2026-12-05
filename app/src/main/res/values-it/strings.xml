@@ -690,7 +690,7 @@
     <string name="apply_custom_presence">Applica presenza personalizzata</string>
     <string name="artist_album">Artista · Album</string>
     <string name="authorize">Autorizza</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizza Music Presence nel tuo browser, poi clicca Completa accesso.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizza Discord Rich Presence Desktop (UnOfficial) nel tuo browser, poi clicca Completa accesso.</string>
     <string name="auto_detect">Rilevamento automatico</string>
     <string name="bot_gateway_is_ready">Bot Gateway pronto.</string>
     <string name="bot_activity_updated">Attività bot aggiornata.</string>
@@ -753,6 +753,6 @@
     <string name="media_players">Lettori Media</string>
     <string name="media_detection">Rilevamento media</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">La timeline dei media supera i limiti di timestamp di Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — riproduzione desktop di Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — riproduzione desktop di Kizzy Enhanced.</string>
     <string name="native_now_playing">In riproduzione</string>
 </resources>

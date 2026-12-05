@@ -28,8 +28,8 @@ is enabled in your Discord settings:
 
 ![Screenshot of the "Activity Privacy" settings](../assets/screenshot-discord-activity-settings.png)
 
-Also make sure you didn't add "Music Presence" as a game.
-If you see "Playing Music Presence" in your status,
+Also make sure you didn't add "Discord Rich Presence Desktop (UnOfficial)" as a game.
+If you see "Playing Discord Rich Presence Desktop (UnOfficial)" in your status,
 then you most likely added it as a game and you should remove it again.
 
 If that does not help, read on.
@@ -46,9 +46,9 @@ These players require a plugin or helper program:
 
 If you have issues with any of these players,
 please refer to the "Additional notes" in
-[**this document**](https://github.com/himyjan/discord-music-presence/blob/master/documentation/supported-media-players.md)
+[**this document**](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/blob/master/documentation/supported-media-players.md)
 for instructions on which external plugins or helper programs are required
-to get them to be detected by Music Presence.
+to get them to be detected by Discord Rich Presence Desktop (UnOfficial).
 
 Otherwise, continue reading the next section.
 
@@ -58,13 +58,13 @@ For now, please use the desktop version of your streaming service.
 
 If you're not using a web player, move on to the next section.
 
-Music Presence won't detect media from websites yet,
+Discord Rich Presence Desktop (UnOfficial) won't detect media from websites yet,
 if you are on Mac or Windows.
 That is because these operating systems do not report
 what website the media is being played on,
 which makes it impossible to determine the source.
 Support for browsers will arrive
-[in a future update](https://github.com/himyjan/discord-music-presence/issues/5).
+[in a future update](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/issues/5).
 
 For now you can try [WebCatalog](https://webcatalog.io)
 to install a website as a desktop application.
@@ -99,7 +99,7 @@ If you are running Discord as administrator,
 running it without these elevated privileges should fix your issue.
 
 If you insist on running Discord as administrator though,
-you won't get around running Music Presence as administrator as well,
+you won't get around running Discord Rich Presence Desktop (UnOfficial) as administrator as well,
 as otherwise it won't be able to communicate with the Discord client.
 This not recommended though, as running third-party software
 as administrator is a choice you should think at least twice about.
@@ -117,14 +117,14 @@ Otherwise read on.
 ## If your media player is still not detected
 
 First make sure you played some media with your media player
-while Music Presence is running.
+while Discord Rich Presence Desktop (UnOfficial) is running.
 
 After that, navigate to the **Help** menu and click on
 
 - **Submit detected media players**
 
 This will open a new GitHub issue with information about all media players
-that have been detected since you started Music Presence.
+that have been detected since you started Discord Rich Presence Desktop (UnOfficial).
 Submit the issue and I will come back to you as soon as I can.
 
 You will need a GitHub account to submit the issue.
@@ -158,7 +158,7 @@ the developers of the media player need to get started:
 ## Reporting a different problem
 
 If you have a different issue, please open a
-[GitHub issue](https://github.com/himyjan/discord-music-presence/issues/new/choose)
+[GitHub issue](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/issues/new/choose)
 or join the [Discord server](https://discord-invite.musicpresence.app).
 
 ## Edge cases
@@ -180,17 +180,17 @@ On Mac it is possible that AppleScript automation does not work
 and re-enabling the media player causes it to always be disabled,
 even though automation permission is granted.
 Usually this issue can be resolved by resetting the automation permissions
-for Music Presence in the TCC database.
+for Discord Rich Presence Desktop (UnOfficial) in the TCC database.
 The TCC database is sensitive, so use the following command at your own risk,
 but this should reset all permissions and allow you to enable the player again:
 
 ```sh
-tccutil reset AppleEvents app.musicpresence.desktop
+tccutil reset AppleEvents com.discord.richpresence.desktop.unofficial
 ```
 
 #### Custom Windows ISO installs may interfere
 
-For users on Windows, some custom ISOs may interfere with Music Presence by making irreversible and other changes to the OS that disable or completely break SMTC. Support on these versions may not receive support officially as they make changes that interfere with SMTC. This mainly affects optimization scripts that remove core Windows elements such as Atlas OS, ReviOS, Ghost Spectre, and some other projects that modify Windows components. While some operating systems mods such as Tiny11 may have SMTC, they may not be officially supported.
+For users on Windows, some custom ISOs may interfere with Discord Rich Presence Desktop (UnOfficial) by making irreversible and other changes to the OS that disable or completely break SMTC. Support on these versions may not receive support officially as they make changes that interfere with SMTC. This mainly affects optimization scripts that remove core Windows elements such as Atlas OS, ReviOS, Ghost Spectre, and some other projects that modify Windows components. While some operating systems mods such as Tiny11 may have SMTC, they may not be officially supported.
 
 Instructions on how to restore SMTC will vary between mod to mod. For some mods, you may not be able to restore SMTC, and will need to reinstall an official Windows version. Some mods, such as Reunion7, will not be affected. If you are unsure if your mod supports SMTC, try pausing your music with your keyboard, if your keyboard has media keys.
 
@@ -201,15 +201,15 @@ Some software that only make cosmetic and other minor changes to the system, suc
 
 #### Windows 10 or later is needed
 
-You must be using a windows version that is at least Windows 10 or above. Any version of Windows 10 or 11 should be perfectly fine, as long as it is not corrupted or heavily modified. If you are using a version under Windows 10 Build 10240 (2015), including a version of Windows with an extended kernel, you will have to update to use Music Presence.
+You must be using a windows version that is at least Windows 10 or above. Any version of Windows 10 or 11 should be perfectly fine, as long as it is not corrupted or heavily modified. If you are using a version under Windows 10 Build 10240 (2015), including a version of Windows with an extended kernel, you will have to update to use Discord Rich Presence Desktop (UnOfficial).
 
 #### explorer7 is not supported
 
-If you are using explorer7, you will have to switch back to the Windows 10 explorer to use Music Presence. Because of how explorer7 works, it uses the official Windows 7 shell, which disables features such as Microsoft Store apps and SMTC, which Music Presence relies on. Please revert the shell mode to Windows 10 before continuing.
+If you are using explorer7, you will have to switch back to the Windows 10 explorer to use Discord Rich Presence Desktop (UnOfficial). Because of how explorer7 works, it uses the official Windows 7 shell, which disables features such as Microsoft Store apps and SMTC, which Discord Rich Presence Desktop (UnOfficial) relies on. Please revert the shell mode to Windows 10 before continuing.
 
 ---
 
 If none of these edge cases apply to you,
 feel free to open a
-[GitHub issue](https://github.com/himyjan/discord-music-presence/issues/new/choose)
+[GitHub issue](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/issues/new/choose)
 or join the [Discord server](https://discord-invite.musicpresence.app).

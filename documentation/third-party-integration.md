@@ -1,7 +1,7 @@
-# Integrating with Music Presence
+# Integrating with Discord Rich Presence Desktop (UnOfficial)
 
 Are you interested in integrating
-your application or service with Music Presence?
+your application or service with Discord Rich Presence Desktop (UnOfficial)?
 
 This is a work-in-progress,
 but the plan is to allow our users to integrate external services
@@ -15,7 +15,7 @@ on my [GitHub profile](https://github.com/himyjan).
 
 If you are a user and you wish to see integration of a specific service
 (or a service that does not exist yet but should), feel free to
-[open an issue](https://github.com/himyjan/discord-music-presence/issues/new/choose).
+[open an issue](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/issues/new/choose).
 
 Real-time playback information includes:
 
@@ -27,7 +27,7 @@ Real-time playback information includes:
   or a TIDAL URL if played by TIDAL)
 - The album cover image from the user's media player
   (either the raw data or a temporary URL to it)
-- and [more](https://github.com/himyjan/discord-music-presence/blob/master/PRIVACY.md#media-metadata)...
+- and [more](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/blob/master/PRIVACY.md#media-metadata)...
 
 Ideas how this data could be used:
 

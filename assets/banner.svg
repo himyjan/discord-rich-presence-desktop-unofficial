@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#292a30"/>
+      <stop offset="1" stop-color="#15161a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c8cff"/>
+      <stop offset="1" stop-color="#5865f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="240" rx="18" fill="url(#background)"/>
+  <circle cx="69" cy="67" r="25" fill="url(#accent)"/>
+  <path d="M58 67a11 11 0 0 1 11-11h5v8h-5a3 3 0 0 0 0 6h5v8h-5a11 11 0 0 1-11-11Zm19-11h5a11 11 0 0 1 0 22h-5v-8h5a3 3 0 0 0 0-6h-5Z" fill="#fff"/>
+  <text x="109" y="61" fill="#fff" font-family="Arial, sans-serif" font-size="22" font-weight="700">Discord Rich Presence Desktop</text>
+  <text x="110" y="88" fill="#b9bbbe" font-family="Arial, sans-serif" font-size="17" font-weight="600">(UnOfficial)</text>
+  <text x="48" y="133" fill="#dcddde" font-family="Arial, sans-serif" font-size="16">Cross-platform activity controls for Discord</text>
+  <g transform="translate(48 160)">
+    <rect width="88" height="28" rx="14" fill="#34363d"/>
+    <text x="44" y="19" text-anchor="middle" fill="#dcddde" font-family="Arial, sans-serif" font-size="12" font-weight="600">Windows</text>
+    <rect x="98" width="78" height="28" rx="14" fill="#34363d"/>
+    <text x="137" y="19" text-anchor="middle" fill="#dcddde" font-family="Arial, sans-serif" font-size="12" font-weight="600">macOS</text>
+    <rect x="186" width="64" height="28" rx="14" fill="#34363d"/>
+    <text x="218" y="19" text-anchor="middle" fill="#dcddde" font-family="Arial, sans-serif" font-size="12" font-weight="600">Linux</text>
+  </g>
+  <rect x="472" y="34" width="286" height="172" rx="14" fill="#111214" stroke="#42444b"/>
+  <text x="492" y="61" fill="#b9bbbe" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">DISCORD ACTIVITY</text>
+  <circle cx="505" cy="91" r="9" fill="#5865f2"/>
+  <circle cx="505" cy="91" r="3" fill="#fff"/>
+  <text x="523" y="96" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="700">Listening to music</text>
+  <text x="493" y="127" fill="#dcddde" font-family="Arial, sans-serif" font-size="18" font-weight="600">Track title</text>
+  <text x="493" y="149" fill="#b9bbbe" font-family="Arial, sans-serif" font-size="14">Artist · Album</text>
+  <rect x="493" y="169" width="208" height="5" rx="2.5" fill="#34363d"/>
+  <rect x="493" y="169" width="91" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="715" y="175" text-anchor="end" fill="#b9bbbe" font-family="Arial, sans-serif" font-size="11">03:25</text>
+</svg>

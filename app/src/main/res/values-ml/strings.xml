@@ -686,7 +686,7 @@
     <string name="apply_custom_presence">കസ്റ്റം പ്രെസൻസ് പ്രയോഗിക്കുക</string>
     <string name="artist_album">ആർട്ടിസ്റ്റ് · ആൽബം</string>
     <string name="authorize">അംഗീകാരം</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">നിങ്ങളുടെ ബ്രൗസറിൽ Music Presence അംഗീകരിക്കുക, പിന്നെ Finish sign-in ക്ലിക്ക് ചെയ്യുക.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">നിങ്ങളുടെ ബ്രൗസറിൽ Discord Rich Presence Desktop (UnOfficial) അംഗീകരിക്കുക, പിന്നെ Finish sign-in ക്ലിക്ക് ചെയ്യുക.</string>
     <string name="auto_detect">ഓട്ടോ-ഡിറ്റെക്ട്</string>
     <string name="bot_gateway_is_ready">Bot Gateway തയ്യാറാണ്.</string>
     <string name="bot_activity_updated">Bot പ്രവൃത്തി അപ്‌ഡേറ്റ് ചെയ്തു.</string>

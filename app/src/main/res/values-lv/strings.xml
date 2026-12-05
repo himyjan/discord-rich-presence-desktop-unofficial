@@ -694,7 +694,7 @@
     <string name="apply_custom_presence">Pieņemt pielāgotu prezentāciju</string>
     <string name="artist_album">Mākslinieks · Albums</string>
     <string name="authorize">Autorizējies</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizējiet Music Presence savā pārlūkprogrammā, tad noklikšķiniet uz Pabeigt pierakstīšanos.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizējiet Discord Rich Presence Desktop (UnOfficial) savā pārlūkprogrammā, tad noklikšķiniet uz Pabeigt pierakstīšanos.</string>
     <string name="auto_detect">Automātiskā noteikšana</string>
     <string name="bot_gateway_is_ready">Bot Gateway ir gatavs.</string>
     <string name="bot_activity_updated">Bot aktivitāte atjaunināta.</string>
@@ -757,6 +757,6 @@
     <string name="media_players">Medija atskaņātāji</string>
     <string name="media_detection">Medijas atklājums</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Medijas laikaeile pārsniedz Discord laikaeiles ierobežojumus.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced darbdiskas atjaunināšana.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced darbdiskas atjaunināšana.</string>
     <string name="native_now_playing">Tagad atskaņojas</string>
 </resources>

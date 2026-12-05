@@ -1,9 +1,9 @@
 [package]
-name = "music-presence"
+name = "discord-rich-presence-desktop-unofficial"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.95"
-description = "Rust and Slint desktop UI scaffold for Music Presence"
+description = "Unofficial Discord Rich Presence desktop client built with Rust and Slint"
 
 [dependencies]
 aes-gcm = "0.11"

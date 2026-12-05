@@ -688,7 +688,7 @@
     <string name="app_detection">Programos aptikimas</string>
     <string name="apply_custom_presence">Eksport custom presence</string>
     <string name="authorize">Autorizuoti</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizuokite Music Presence savo naršyklėje, tada spustelėkite Užbaigti prisijungimą.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizuokite Discord Rich Presence Desktop (UnOfficial) savo naršyklėje, tada spustelėkite Užbaigti prisijungimą.</string>
     <string name="auto_detect">Automatinis aptikimas</string>
     <string name="bot_gateway_is_ready">Bot Gateway paruošta.</string>
     <string name="bot_activity_updated">Bot veikla atnaujinta.</string>
@@ -751,6 +751,6 @@
     <string name="media_players">Medijos grotuvai</string>
     <string name="media_detection">Medijos aptikimas</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Medijos laikoėilė viršija Discord laikožymės ribas.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced darbastalio atkūrimas.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced darbastalio atkūrimas.</string>
     <string name="native_now_playing">Dabar grojama</string>
 </resources>

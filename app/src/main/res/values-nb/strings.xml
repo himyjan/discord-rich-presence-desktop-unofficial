@@ -693,7 +693,7 @@
     <string name="app_detection">App-deteksjon</string>
     <string name="apply_custom_presence">Bruk tilpasset tilstedeværelse</string>
     <string name="authorize">Godkjenn</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Godkjenn Music Presence i nettleseren din, klikk deretter Fullfør pålogging.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Godkjenn Discord Rich Presence Desktop (UnOfficial) i nettleseren din, klikk deretter Fullfør pålogging.</string>
     <string name="auto_detect">Automatisk deteksjon</string>
     <string name="bot_gateway_is_ready">Bot Gateway er klar.</string>
     <string name="bot_activity_updated">Bot-aktivitet oppdatert.</string>
@@ -757,6 +757,6 @@
     <string name="media_players">Medieavspillere</string>
     <string name="media_detection">Mediedeteksjon</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Medietidslinje overskrider Discords tidsstempelgrenser.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — en skrivebordsgjengivelse av Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — en skrivebordsgjengivelse av Kizzy Enhanced.</string>
     <string name="native_now_playing">Spilles nå</string>
 </resources>

@@ -666,7 +666,7 @@
     <string name="apply_custom_presence">विनियोजित उपस्थितिं कुर्वा।</string>
     <string name="artist_album">कलाकार · Album</string>
     <string name="authorize">अधिकृतं कुर्वा।</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">तव ब्राउज़र Music Presence अधिकृतं कुर्वा, ततः Finish sign-in क्लिक।</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">तव ब्राउज़र Discord Rich Presence Desktop (UnOfficial) अधिकृतं कुर्वा, ततः Finish sign-in क्लिक।</string>
     <string name="auto_detect">स्वतः आस्थानम्</string>
     <string name="bot_gateway">बॉट गेटवे</string>
     <string name="bot_gateway_is_ready">बॉट गेटवे तयारं।</string>
@@ -726,7 +726,7 @@
     <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Bot-iti labhah. Tokenam OS credential-store-ni encrypted-rakshitam.</string>
     <string name="logged_out_saved_bot_credentials_were_removed">Logged out; saved bot credentials removed.</string>
     <string name="login_with_discord">Discord saha login</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktop reproduction Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — desktop reproduction Kizzy Enhanced.</string>
     <string name="no_about_me_text_is_set_on_this_account">इस खाते पर about-me पाठ सेट नहीं है।</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">कोई कस्टम अवतार या प्रोफ़ाइल बैनर सेट नहीं है।</string>
     <string name="no_media_detected_yet">अभी तक कोई मीडिया नहीं पाया गया।</string>

@@ -651,7 +651,7 @@
     <string name="apply_custom_presence">Uporabi lastno prisotnost</string>
     <string name="artist_album">Izvajalec · Album</string>
     <string name="authorize">Avtoriziraj</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Avtorizirajte Music Presence v brskalniku, nato kliknite na Končajte prijavo.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Avtorizirajte Discord Rich Presence Desktop (UnOfficial) v brskalniku, nato kliknite na Končajte prijavo.</string>
     <string name="auto_detect">Samodejna detekcija</string>
     <string name="bot_gateway">Bruna botja</string>
     <string name="bot_gateway_is_ready">Bruna botja je pripravljena.</string>
@@ -716,7 +716,7 @@
     <string name="media_players">Predvajalci medijev</string>
     <string name="media_detection">Zaznavanje medijev</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Časna os medijev presega omejitve časovnih žigov Discorda.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktopna replika Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — desktopna replika Kizzy Enhanced.</string>
     <string name="native_now_playing">Native predvajanje</string>
     <string name="no_about_me_text_is_set_on_this_account">Na tem računu ni nastavljen noben tekst o sebi.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Ni nastavljena nobena lastna slika profila ali baner.</string>

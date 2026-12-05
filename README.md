@@ -1,13 +1,13 @@
-![Music Presence running in the system tray and showing a Discord status](./assets/banner.png)
+![Discord Rich Presence Desktop (UnOfficial) running in the system tray and showing a Discord status](./assets/banner.png)
 
 [![GitHub stars](https://img.shields.io/github/stars/himyjan/discord-rich-presence-desktop-unofficial?style=flat&label=Stars&logo=github&labelColor=444&color=DAAA3F&cacheSeconds=3600)](https://star-history.com/#himyjan/discord-rich-presence-desktop-unofficial&Date)
 &nbsp;[![Total downloads](https://img.shields.io/github/downloads/himyjan/discord-rich-presence-desktop-unofficial/total?style=flat&label=Downloads&labelColor=444&logo=hack-the-box&logoColor=white&cacheSeconds=600)](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/releases)
 &nbsp;[![Latest release downloads](https://img.shields.io/github/downloads/himyjan/discord-rich-presence-desktop-unofficial/latest/total?style=flat&label=Downloads%20@latest&labelColor=444&logo=hack-the-box&logoColor=white&cacheSeconds=600)](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/releases/latest)
 &nbsp;[![Discord community](https://img.shields.io/discord/1224509771068211292?logo=discord&logoColor=eee&label=Discord&labelColor=464ce5&color=fff&cacheSeconds=43200)](https://discord-invite.musicpresence.app)
 
-# Music Presence — Discord Rich Presence Desktop (Unofficial)
+# Discord Rich Presence Desktop (UnOfficial)
 
-Share what you listen to on Discord. Music Presence detects playback from more
+Share what you listen to on Discord. Discord Rich Presence Desktop (UnOfficial) detects playback from more
 than 100 media players and displays it as a Discord Rich Presence status, with
 controls for what gets shared and how it appears.
 
@@ -28,8 +28,8 @@ or choose a download for your platform:
 
 Package-manager options:
 
-- macOS: `brew install music-presence`
-- Arch Linux (unofficial): `yay -S music-presence-bin`
+- macOS: `brew install discord-rich-presence-desktop-unofficial`
+- Arch Linux (unofficial): `yay -S discord-rich-presence-desktop-unofficial-bin`
 
 See the [installation instructions](./documentation/installation-instructions.md)
 for help choosing and installing a package. Choose the build that matches your
@@ -52,7 +52,7 @@ operating system and processor architecture.
   as you want.
 - **Spotify podcasts:** show podcasts as "Listening to a Podcast" with Music
   Presence while leaving Spotify music to the official Spotify integration, or
-  customize podcast sharing in Music Presence.
+  customize podcast sharing in Discord Rich Presence Desktop (UnOfficial).
 - **Player links and extra artists:** show a "Play on" button for Apple Music,
   TIDAL, Deezer and Spotify, and optionally show additional artists. Button
   availability depends on the player's API and may be affected by rate limits.
@@ -105,6 +105,22 @@ Animated artwork is disabled by default. Leave it disabled if you do not need
 video covers; enabling it converts them on the fly and may take a few seconds
 to load. Keeping it off avoids that optional conversion step.
 
+### Credential security
+
+Bot tokens saved with **Remember bot token** are encrypted with
+AES-256-GCM; the encryption key is stored separately in the operating system
+credential store. Discord OAuth and scrobbling credentials are stored in that
+credential store rather than the app's settings files. If secure credential
+storage is unavailable, the app does not fall back to writing secrets in
+plaintext. RPC Application IDs and ordinary preferences are not credentials
+and are stored in the user's configuration directory.
+
+The app clears submitted secret fields and zeroizes secret buffers where it
+controls their lifetime, but complete memory erasure cannot be guaranteed by
+an application runtime. Malware or another process running as the same user,
+an unlocked account, or a compromised operating system can still access data.
+This is defense in depth, not a claim of "bank-level" security.
+
 ## Documentation
 
 - [Installation and setup](./documentation/installation-instructions.md)
@@ -141,7 +157,7 @@ and discussed with TIDAL
 
 ## Disclaimer
 
-Music Presence is not affiliated with or endorsed by Discord, any streaming
+Discord Rich Presence Desktop (UnOfficial) is not affiliated with or endorsed by Discord, any streaming
 service, media player or music distributor.
 
 Copyright (c) 2024-2025 Jonas van den Berg

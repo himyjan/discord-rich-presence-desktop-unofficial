@@ -1,10 +1,15 @@
-# Music Presence — Rust + Slint preview
+# Discord Rich Presence Desktop (UnOfficial)
 
-This is a desktop preview of the RPC features, not a feature-complete
-replacement for Music Presence. The **Manual RPC** page supports manually
-entered Custom RPC and Media RPC, activity links, and timeline metadata.
-Media-player detection, playback control, player settings, album-art retrieval,
-the system tray and updates are not implemented.
+A cross-platform desktop client for Windows, macOS and Linux, built with Rust
+and Slint. It detects playback from supported system media sessions, browser
+tabs and local players, then shares configurable Discord Rich Presence. Media,
+Manual and Custom RPC modes use independent desktop sessions and may use
+different Discord Application IDs. The app also supports bot Gateway activity,
+Discord profile preview and Last.fm, ListenBrainz and Libre.fm scrobbling.
+
+The desktop build does not use Android-only services or APIs. Its operating
+system media readers, OAuth URL handler and credential storage are selected
+for the current desktop platform.
 
 ## Discord connections
 
@@ -36,11 +41,11 @@ the system tray and updates are not implemented.
 OAuth2 credentials are not bot tokens and are never passed to the bot Gateway.
 Personal Rich Presence uses Discord desktop IPC; bot activity uses a bot token.
 
-Media metadata is entered manually. Turning off the Playing option marks the
-activity as paused and removes the RPC timeline; it does not pause the media
-player. The YouTube Music helper creates a search URL from the entered title,
-artist, album or media kind; it does not resolve a canonical song, video,
-album, playlist or channel URL.
+Media RPC can use automatically detected playback or manually entered media.
+Turning off the Playing option marks the activity as paused and removes the RPC
+timeline; it does not pause the media player. When a browser exposes a page URL,
+the app includes canonical media and artist/channel links. The YouTube Music
+helper creates a search URL when a canonical URL is unavailable.
 
 To publish a manual activity, open **Manual RPC**, choose **Custom RPC**, fill
 in the activity name and optional details/state, then connect to Discord
@@ -59,13 +64,11 @@ ListenBrainz uses a user token from
 [your settings](https://listenbrainz.org/settings/). All session keys and
 tokens are saved in the OS credential store.
 
-Scrobbling uses the manually entered **Media RPC** track. Enter both a title
-and artist, choose **Song** or **Music video**, and connect the desktop RPC or
-bot Gateway. The app sends a now-playing update when the track starts, then
-submits one listen after half the duration or four minutes, whichever comes
-first; tracks shorter than 30 seconds are ignored. Update the connected
-presence when you change tracks, seek or pause; automatic media-player
-detection is not implemented.
+Scrobbling uses the current detected or manually entered **Media RPC** track.
+The app sends a now-playing update when the track starts, then submits one
+listen after half the duration or four minutes, whichever comes first; tracks
+shorter than 30 seconds are ignored. Automatically detected playback updates
+as it changes; manually entered tracks can be refreshed from the UI.
 
 ## Requirements
 

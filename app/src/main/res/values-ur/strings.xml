@@ -653,7 +653,7 @@
     <string name="apply_custom_presence">خودمختار موجودگی ترتیب دیں</string>
     <string name="artist_album">فنکار · البم</string>
     <string name="authorize">مجاز کریں</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">اپنے براؤزر میں Music Presence کو مجاز کریں، پھر 'سائن-ان مکمل کریں' پر کلک کریں۔</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">اپنے براؤزر میں Discord Rich Presence Desktop (UnOfficial) کو مجاز کریں، پھر 'سائن-ان مکمل کریں' پر کلک کریں۔</string>
     <string name="auto_detect">خودکار دریافت</string>
     <string name="bot_gateway">بوٹ گیٹ وے</string>
     <string name="bot_gateway_is_ready">بوٹ گیٹ وے تیار ہے۔</string>
@@ -716,7 +716,7 @@
     <string name="login">لاگ ان</string>
     <string name="login_with_discord">Discord کے ساتھ لاگ ان</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Media timeline Discord کے ٹائم سٹیمپ حدود سے بڑھ گیا ہے۔</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktop reproduction Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — desktop reproduction Kizzy Enhanced.</string>
     <string name="no_about_me_text_is_set_on_this_account">اس اکاؤنٹ پر کوئی about-me متن نہیں سیٹ کیا گیا ہے۔</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">کوئی Custom avatar یا profile banner سیٹ نہیں ہے۔</string>
     <string name="no_media_detected_yet">ابھی تک کوئی media نہیں ملا۔</string>

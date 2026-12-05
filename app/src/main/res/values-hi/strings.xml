@@ -655,7 +655,7 @@
     <string name="apply_custom_presence">कस्टम स्थिति लागू करें</string>
     <string name="artist_album">कलाकार · एल्बम</string>
     <string name="authorize">अधिकृत करें</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">अपने ब्राउज़र में Music Presence को अधिकृत करें, फिर 'साइन-इन समाप्त करें' पर क्लिक करें।</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">अपने ब्राउज़र में Discord Rich Presence Desktop (UnOfficial) को अधिकृत करें, फिर 'साइन-इन समाप्त करें' पर क्लिक करें।</string>
     <string name="auto_detect">स्वतः पहचान</string>
     <string name="bio">जीवनी</string>
     <string name="bot_gateway">बॉट गेटवे</string>
@@ -721,7 +721,7 @@
     <string name="media_players">मीडिया प्लेयर्स</string>
     <string name="media_detection">मीडिया डिटेक्शन</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">मीडिया टाइमलाइन Discord के टाइमस्टैम्प सीमाओं से अधिक है.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced का डेस्कटॉप पुनरुत्पादन.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced का डेस्कटॉप पुनरुत्पादन.</string>
     <string name="native_now_playing">नेटिव अब बज रहा है</string>
     <string name="no_about_me_text_is_set_on_this_account">इस खाते पर कोई 'बाय-मी' टेक्स्ट सेट नहीं है।</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">कोई कस्टम अवतार या प्रोफ़ाइल बैनर सेट नहीं है।</string>

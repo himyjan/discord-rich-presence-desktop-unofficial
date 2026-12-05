@@ -654,7 +654,7 @@
     <string name="apply_custom_presence">החלת נוכחות מותאמת אישית</string>
     <string name="artist_album">אמן · אלבום</string>
     <string name="authorize">לאשר</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">לאשר את Music Presence בדפדפן שלך, ולאחר מכן לחץ על 'סיום התחברות'.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">לאשר את Discord Rich Presence Desktop (UnOfficial) בדפדפן שלך, ולאחר מכן לחץ על 'סיום התחברות'.</string>
     <string name="auto_detect">זיהוי אוטומטי</string>
     <string name="bio">ביוגרפיה</string>
     <string name="bot_gateway">שער הבוט</string>
@@ -720,7 +720,7 @@
     <string name="media_players">נגני מדיה</string>
     <string name="media_detection">זיהוי מדיה</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">ציר הזמן של המדיה חורג ממגבלות טיימסטאמפ של Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — עותק שולחני של Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — עותק שולחני של Kizzy Enhanced.</string>
     <string name="native_now_playing">נגינה מקורית עכשיו</string>
     <string name="no_about_me_text_is_set_on_this_account">אין טקסט אודותיי שנקבע עבור חשבון זה.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">לא מוגדר אווטאר מותאם אישית או באנר פרופיל.</string>

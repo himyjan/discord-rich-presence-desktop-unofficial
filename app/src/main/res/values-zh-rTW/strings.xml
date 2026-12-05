@@ -651,7 +651,7 @@
     <string name="apply_custom_presence">套用自訂狀態</string>
     <string name="artist_album">藝術家 · 專輯</string>
     <string name="authorize">授權</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">在瀏覽器中授權 Music Presence，然後點擊「完成登入」。</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">在瀏覽器中授權 Discord Rich Presence Desktop (UnOfficial)，然後點擊「完成登入」。</string>
     <string name="auto_detect">自動檢測</string>
     <string name="bot_gateway">機器人閘道</string>
     <string name="bot_gateway_is_ready">機器人閘道已就緒。</string>
@@ -716,7 +716,7 @@
     <string name="media_players">媒體播放器</string>
     <string name="media_detection">媒體偵測</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">媒體時間軸超過了 Discord 的時間戳記限制。</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced 的桌面複刻版。</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced 的桌面複刻版。</string>
     <string name="native_now_playing">原生播放中</string>
     <string name="no_about_me_text_is_set_on_this_account">此帳戶未設定關於我的文本。</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">未設定自定義頭像或個人資料橫幅。</string>

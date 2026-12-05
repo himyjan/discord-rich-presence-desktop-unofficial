@@ -652,7 +652,7 @@
     <string name="app_detection">App-detektering</string>
     <string name="apply_custom_presence">Tillämpa anpassad närvaro</string>
     <string name="authorize">Godkänn</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Godkänn Music Presence i din webbläsare, klicka sedan på Avsluta inloggning.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Godkänn Discord Rich Presence Desktop (UnOfficial) i din webbläsare, klicka sedan på Avsluta inloggning.</string>
     <string name="auto_detect">Automatisk detektering</string>
     <string name="bot_gateway_is_ready">Bot Gateway är redo.</string>
     <string name="bot_activity_updated">Bot-aktivitet uppdaterad.</string>
@@ -716,7 +716,7 @@
     <string name="media_players">Mediespelare</string>
     <string name="media_detection">Mediedetektering</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Medietidslinjen överskrider Discords tidsstämpelgränser.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — en skrivbordsversion av Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — en skrivbordsversion av Kizzy Enhanced.</string>
     <string name="native_now_playing">Inbyggd uppspelning</string>
     <string name="no_about_me_text_is_set_on_this_account">Ingen om-mig-text är inställd på detta konto.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Ingen anpassad avatar eller profilbanner är inställd.</string>

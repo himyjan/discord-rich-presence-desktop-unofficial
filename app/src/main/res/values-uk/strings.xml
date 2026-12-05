@@ -651,7 +651,7 @@
     <string name="apply_custom_presence">Застосувати власне присутння</string>
     <string name="artist_album">Виконавець · Альбом</string>
     <string name="authorize">Авторизувати</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Авторизуйте Music Presence у браузері, потім натисніть Завершити вхід.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Авторизуйте Discord Rich Presence Desktop (UnOfficial) у браузері, потім натисніть Завершити вхід.</string>
     <string name="auto_detect">Автоматичне виявлення</string>
     <string name="bot_gateway">Шлюз бота</string>
     <string name="bot_gateway_is_ready">Шлюз бота готовий.</string>
@@ -716,7 +716,7 @@
     <string name="media_players">Медіаплеєри</string>
     <string name="media_detection">Виявлення медіа</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Хронологія медіа перевищує лиміти міток часу Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — десктопна репліка Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — десктопна репліка Kizzy Enhanced.</string>
     <string name="native_now_playing">Нативне відтворення</string>
     <string name="no_about_me_text_is_set_on_this_account">Опис про себе для цього облікового запису не задано.</string>
     <string name="no_custom_avatar_or_profile_banner_is_set">Користувацький аватар або банер профілю не встановлено.</string>

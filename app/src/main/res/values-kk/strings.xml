@@ -701,7 +701,7 @@
     <string name="apply_custom_presence">Özel óziqiǵe újtıru</string>
     <string name="artist_album">Sánatçı · Albom</string>
     <string name="authorize">Rúxsat berú</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Music Presence-ni brauzerde rúxsat beríń, soñ ‘Finish sign-in’ túsines basiń.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Discord Rich Presence Desktop (UnOfficial)-ni brauzerde rúxsat beríń, soñ ‘Finish sign-in’ túsines basiń.</string>
     <string name="auto_detect">Avtomatik anısyp tabu</string>
     <string name="bot_gateway_is_ready">Bot Gateway órtedi.</string>
     <string name="bot_activity_updated">Bot óziqiǵe júyrıdy.</string>
@@ -764,6 +764,6 @@
     <string name="media_players">Медия оynaушылары</string>
     <string name="media_detection">Медияны анықтау</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Медия хронологиясы Discord_time_stamp…</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktoppan Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — desktoppan Kizzy Enhanced.</string>
     <string name="native_now_playing">Оynaalda</string>
 </resources>

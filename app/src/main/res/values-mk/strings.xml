@@ -691,7 +691,7 @@
     <string name="apply_custom_presence">Примена на custom presence</string>
     <string name="artist_album">Артист · Álbum</string>
     <string name="authorize">Авторизирај</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Авторизирај Music Presence во вашиот прелистувач, па кликнете Заврши најава.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Авторизирај Discord Rich Presence Desktop (UnOfficial) во вашиот прелистувач, па кликнете Заврши најава.</string>
     <string name="auto_detect">Автоматска детекција</string>
     <string name="bot_gateway_is_ready">Bot Gateway е готов.</string>
     <string name="bot_activity_updated">Активноста на ботот е ажурирана.</string>
@@ -755,6 +755,6 @@
     <string name="media_players">Медија плейери</string>
     <string name="media_detection">Медија Detectigon</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Хронологијата на медиите надмива timestamps limits на Discord.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — деktop репродукција на Kizzy Enhanced.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — деktop репродукција на Kizzy Enhanced.</string>
     <string name="native_now_playing">Сега плиека</string>
 </resources>

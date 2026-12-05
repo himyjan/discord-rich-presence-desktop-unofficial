@@ -3,29 +3,29 @@
 ## Work in progress
 
 - **Scrobbling support** for last.fm, ListenBrainz and libre.fm
-  ([#53](https://github.com/himyjan/discord-music-presence/issues/53))
+  ([#53](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/issues/53))
 - A **Listening to "Artist"** status, similar to how Spotify has it
-  ([#229](https://github.com/himyjan/discord-music-presence/issues/229))
+  ([#229](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/issues/229))
 - Support for **browser media** in tandem with a custom
   [browser extension](https://github.com/himyjan/media-control-extension)
-  ([#5](https://github.com/himyjan/discord-music-presence/issues/5))
+  ([#5](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/issues/5))
 - A **Linux release** &ndash; you can already test a preview build on the
   [Discord server](https://discord-invite.musicpresence.app)
   by checking the pinned messages in the #linux channel.
 
 ## Planned features
 
-- **Listening along** with other Music Presence users and your friends
+- **Listening along** with other Discord Rich Presence Desktop (UnOfficial) users and your friends
 - A button in your status that has links for the song
   to all major platforms (Spotify, TIDAL, etc.)
 - Integrations with other platforms,
   so you can stream what you are listening to elsewhere in real-time.
   This might gain traction in the future,
-  where other platforms can integrate with Music Presence
+  where other platforms can integrate with Discord Rich Presence Desktop (UnOfficial)
   in order to power listening along natively within your music player.
 - An updated user interface with an actual window instead of just a tray menu
 - Closing open issues and implementing suggestions from users
-  [here](https://github.com/himyjan/discord-music-presence/issues)
+  [here](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/issues)
 
 ## Help with development
 
@@ -51,7 +51,7 @@ Thank you for your support and your interest in this project!
 ## Feature requests
 
 If you have an idea or a feature request,
-feel free to [open an issue](https://github.com/himyjan/discord-music-presence/issues).
+feel free to [open an issue](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/issues).
 
 I am always happy to hear about new ideas!
 

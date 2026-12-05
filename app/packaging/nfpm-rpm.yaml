@@ -1,24 +1,24 @@
-name: music-presence
+name: discord-rich-presence-desktop-unofficial
 arch: amd64
 platform: linux
 version: __VERSION__
 release: "1"
 section: sound
 priority: optional
-maintainer: Music Presence contributors
+maintainer: Discord Rich Presence Desktop (UnOfficial) contributors
 description: Desktop music presence and Discord Rich Presence
 license: Unspecified
 contents:
-  - src: app/target/x86_64-unknown-linux-gnu/release/music-presence
-    dst: /usr/bin/music-presence
+  - src: app/target/x86_64-unknown-linux-gnu/release/discord-rich-presence-desktop-unofficial
+    dst: /usr/bin/discord-rich-presence-desktop-unofficial
     file_info:
       mode: 0755
-  - src: app/packaging/music-presence.desktop
-    dst: /usr/share/applications/music-presence.desktop
-  - src: app/packaging/music-presence.svg
-    dst: /usr/share/icons/hicolor/scalable/apps/music-presence.svg
+  - src: app/packaging/discord-rich-presence-desktop-unofficial.desktop
+    dst: /usr/share/applications/discord-rich-presence-desktop-unofficial.desktop
+  - src: app/packaging/discord-rich-presence-desktop-unofficial.svg
+    dst: /usr/share/icons/hicolor/scalable/apps/discord-rich-presence-desktop-unofficial.svg
   - src: app/README.md
-    dst: /usr/share/doc/music-presence/README.md
+    dst: /usr/share/doc/discord-rich-presence-desktop-unofficial/README.md
 depends:
   - glibc
   - fontconfig

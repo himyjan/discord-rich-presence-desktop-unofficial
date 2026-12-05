@@ -693,7 +693,7 @@
     <string name="apply_custom_presence">कस्टम प्रेसेन्स लागू गर्नुहोस्</string>
     <string name="artist_album">कलाकार · एल्बम</string>
     <string name="authorize">अधिकृत</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">तपाईंको ब्राउजरमा Music Presence अधिकृत गर्नुहोस्, त्यसपछि Finish sign-in मा क्लिक गर्नुहोस्.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">तपाईंको ब्राउजरमा Discord Rich Presence Desktop (UnOfficial) अधिकृत गर्नुहोस्, त्यसपछि Finish sign-in मा क्लिक गर्नुहोस्.</string>
     <string name="auto_detect">स्वचालित पहिचान</string>
     <string name="bot_gateway_is_ready">Bot Gateway तयार छ.</string>
     <string name="bot_activity_updated">Bot गतिविधि अद्यावधिक गरिएको छ.</string>
@@ -753,6 +753,6 @@
     <string name="media_players">मिडिया खेलाडी</string>
     <string name="media_detection">मिडिया पहिचान</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">मिडिया टाइमलाइनले Discord का टाइमस्ट्याम्प सीमाहरू नाघ्यो.</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced को डेस्कटॉप पुनरुत्पादन.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced को डेस्कटॉप पुनरुत्पादन.</string>
     <string name="native_now_playing">अहिले बज्दैछ</string>
 </resources>

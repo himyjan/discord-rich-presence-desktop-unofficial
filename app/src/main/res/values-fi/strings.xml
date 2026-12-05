@@ -657,7 +657,7 @@
     <string name="apply_custom_presence">Ota käyttöön mukautettu läsnäolo</string>
     <string name="artist_album">Taiteilija · Albumi</string>
     <string name="authorize">Valtuuta</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Valtuuta Music Presence selaimessasi, klikkaa sitten 'Lopeta kirjautuminen'.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Valtuuta Discord Rich Presence Desktop (UnOfficial) selaimessasi, klikkaa sitten 'Lopeta kirjautuminen'.</string>
     <string name="auto_detect">Automaattinen havaitseminen</string>
     <string name="bot_gateway_is_ready">Bot Gateway on valmis.</string>
     <string name="bot_activity_updated">Botin aktiviteetti päivitetty.</string>

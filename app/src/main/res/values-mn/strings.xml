@@ -687,7 +687,7 @@
     <string name="apply_custom_presence">Custom presence применити</string>
     <string name="artist_album">Артистин · Альбом</string>
     <string name="authorize">Зөвшөөрөх</string>
-    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Зөвшөөрөх Music Presence в вэб хөтөч, дараа Finish sign-in ба licenses.</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Зөвшөөрөх Discord Rich Presence Desktop (UnOfficial) в вэб хөтөч, дараа Finish sign-in ба licenses.</string>
     <string name="auto_detect">Автоматрик хайлт</string>
     <string name="bot_gateway_is_ready">Bot Gateway багтаамжтай.</string>
     <string name="bot_activity_updated">Bot өрсөл боломж шинэчлэгдлээ.</string>
@@ -747,6 +747,6 @@
     <string name="media_players">Медиа тоглоогчид</string>
     <string name="media_detection">Медиа асуудал</string>
     <string name="media_timeline_exceeds_discord_s_timestamp_limits">Медиа боловсроллос Discord timestamp limits…</string>
-    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced desktop боловсроллос.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced desktop боловсроллос.</string>
     <string name="native_now_playing">Одоогоор тогтвортой</string>
 </resources>
