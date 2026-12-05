@@ -31,9 +31,9 @@ const MAX_PROFILE_IMAGE_BYTES: u64 = 4 * 1024 * 1024;
 const MAX_PROFILE_IMAGE_DIMENSION: u32 = 2048;
 
 pub fn open_authorization_url(url: &str) -> Result<(), String> {
-    webbrowser::open(url).map(|_| ()).map_err(|error| {
-        format!("Could not open the system browser automatically: {error}")
-    })
+    webbrowser::open(url)
+        .map(|_| ())
+        .map_err(|error| format!("Could not open the system browser automatically: {error}"))
 }
 
 #[derive(Serialize, Deserialize)]

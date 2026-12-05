@@ -152,10 +152,7 @@ pub fn inspect_url(raw: &str) -> Option<LinkInfo> {
         if let Some(artist) = parts.first()
             && !artist.is_empty()
         {
-            info.channel_url = format!(
-                "https://soundcloud.com/{}",
-                artist.trim_end_matches('/')
-            );
+            info.channel_url = format!("https://soundcloud.com/{}", artist.trim_end_matches('/'));
         }
         return Some(info);
     }
@@ -170,9 +167,7 @@ pub fn inspect_url(raw: &str) -> Option<LinkInfo> {
             // For song pages we don't have the artist name in the URL, so only set video_url.
             ["tw", "songs", ..] | ["tw", "song", ..] | ["songs", ..] | ["song", ..] => {}
             // streetvoice.com/tw/artist/artistname / streetvoice.com/artist/artistname
-            ["tw", "artist", artist, ..] | ["artist", artist, ..]
-                if !artist.is_empty() =>
-            {
+            ["tw", "artist", artist, ..] | ["artist", artist, ..] if !artist.is_empty() => {
                 info.channel_url = format!("https://streetvoice.com/artist/{artist}");
             }
             _ => {}
@@ -222,7 +217,11 @@ pub fn clean_title(raw: &str) -> String {
     title = title.trim_start_matches(glyphs).trim().to_string();
     title = title.trim_end_matches(glyphs).trim().to_string();
     // Remove very common official-video decorations.
-    for marker in ["(Official Video)", "(Official Music Video)", "[Official Video]"] {
+    for marker in [
+        "(Official Video)",
+        "(Official Music Video)",
+        "[Official Video]",
+    ] {
         if let Some(index) = title.find(marker) {
             title.replace_range(index..index + marker.len(), "");
         }
@@ -236,10 +235,8 @@ mod tests {
 
     #[test]
     fn youtube_watch_link_gets_video_and_channel() {
-        let info = inspect_url(
-            "https://www.youtube.com/watch?v=abc123&channelId=UCxyz&t=42s",
-        )
-        .unwrap();
+        let info =
+            inspect_url("https://www.youtube.com/watch?v=abc123&channelId=UCxyz&t=42s").unwrap();
         assert_eq!(info.site, "YouTube");
         assert!(info.watching);
         assert_eq!(info.video_url, "https://www.youtube.com/watch?v=abc123");
@@ -283,7 +280,10 @@ mod tests {
     fn soundcloud_gets_video_and_channel_urls() {
         let info = inspect_url("https://soundcloud.com/djshadow/organ-donor").unwrap();
         assert_eq!(info.site, "SoundCloud");
-        assert_eq!(info.video_url, "https://soundcloud.com/djshadow/organ-donor");
+        assert_eq!(
+            info.video_url,
+            "https://soundcloud.com/djshadow/organ-donor"
+        );
         assert_eq!(info.channel_url, "https://soundcloud.com/djshadow");
     }
 
@@ -291,21 +291,30 @@ mod tests {
     fn streetvoice_artist_page_gets_channel_url() {
         let info = inspect_url("https://streetvoice.com/tw/artist/someartist/").unwrap();
         assert_eq!(info.site, "StreetVoice");
-        assert_eq!(info.channel_url, "https://streetvoice.com/artist/someartist");
+        assert_eq!(
+            info.channel_url,
+            "https://streetvoice.com/artist/someartist"
+        );
     }
 
     #[test]
     fn streetvoice_artist_without_locale() {
         let info = inspect_url("https://streetvoice.com/artist/someartist/").unwrap();
         assert_eq!(info.site, "StreetVoice");
-        assert_eq!(info.channel_url, "https://streetvoice.com/artist/someartist");
+        assert_eq!(
+            info.channel_url,
+            "https://streetvoice.com/artist/someartist"
+        );
     }
 
     #[test]
     fn streetvoice_song_page_gets_video_url() {
         let info = inspect_url("https://streetvoice.com/tw/songs/123456-test-song/").unwrap();
         assert_eq!(info.site, "StreetVoice");
-        assert_eq!(info.video_url, "https://streetvoice.com/tw/songs/123456-test-song");
+        assert_eq!(
+            info.video_url,
+            "https://streetvoice.com/tw/songs/123456-test-song"
+        );
         assert!(info.channel_url.is_empty());
     }
 
@@ -313,19 +322,28 @@ mod tests {
     fn streetvoice_song_singular_path() {
         let info = inspect_url("https://streetvoice.com/tw/song/123456-test-song/").unwrap();
         assert_eq!(info.site, "StreetVoice");
-        assert_eq!(info.video_url, "https://streetvoice.com/tw/song/123456-test-song");
+        assert_eq!(
+            info.video_url,
+            "https://streetvoice.com/tw/song/123456-test-song"
+        );
     }
 
     #[test]
     fn streetvoice_song_without_locale() {
         let info = inspect_url("https://streetvoice.com/songs/123456-test-song/").unwrap();
         assert_eq!(info.site, "StreetVoice");
-        assert_eq!(info.video_url, "https://streetvoice.com/songs/123456-test-song");
+        assert_eq!(
+            info.video_url,
+            "https://streetvoice.com/songs/123456-test-song"
+        );
     }
 
     #[test]
     fn titles_are_cleaned_and_split() {
-        assert_eq!(clean_title("Bohemian Rhapsody - YouTube"), "Bohemian Rhapsody");
+        assert_eq!(
+            clean_title("Bohemian Rhapsody - YouTube"),
+            "Bohemian Rhapsody"
+        );
         assert_eq!(clean_title("▶ Artist - Song 🎵"), "Artist - Song");
         let (artist, title) = split_artist_title("Daft Punk - Get Lucky");
         assert_eq!(artist, "Daft Punk");

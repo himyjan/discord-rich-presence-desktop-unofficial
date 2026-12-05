@@ -156,9 +156,7 @@ async fn run_gateway(
             }
             Input::Command(Some(Command::ClearPresence)) => {
                 current_presence = None;
-                if connected
-                    && let Some(active_shard) = shard.as_ref()
-                {
+                if connected && let Some(active_shard) = shard.as_ref() {
                     send_cleared_presence(active_shard);
                 }
             }

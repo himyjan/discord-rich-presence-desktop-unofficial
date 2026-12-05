@@ -198,7 +198,9 @@ fn register_macos() -> Result<(), String> {
                 .args(["-c", "Print :CFBundleIdentifier"])
                 .arg(&info_plist)
                 .output()
-                .map_err(|error| format!("Could not inspect the existing OAuth handler: {error}"))?;
+                .map_err(|error| {
+                    format!("Could not inspect the existing OAuth handler: {error}")
+                })?;
             output.status.success()
                 && String::from_utf8_lossy(&output.stdout).trim() == MACOS_HANDLER_BUNDLE_ID
         };
@@ -296,7 +298,9 @@ fn configure_macos_handler(info_plist: &Path) -> Result<(), String> {
         }
     };
 
-    run_plist(&format!("Set :CFBundleIdentifier {MACOS_HANDLER_BUNDLE_ID}"))?;
+    run_plist(&format!(
+        "Set :CFBundleIdentifier {MACOS_HANDLER_BUNDLE_ID}"
+    ))?;
 
     // Remove any pre-existing CFBundleURLTypes so re-configuring never fails on duplicate keys.
     let _ = Command::new("/usr/libexec/PlistBuddy")
@@ -308,7 +312,9 @@ fn configure_macos_handler(info_plist: &Path) -> Result<(), String> {
     run_plist("Add :CFBundleURLTypes:0 dict")?;
     run_plist("Add :CFBundleURLTypes:0:CFBundleURLName string Music Presence OAuth Callback")?;
     run_plist("Add :CFBundleURLTypes:0:CFBundleURLSchemes array")?;
-    run_plist(&format!("Add :CFBundleURLTypes:0:CFBundleURLSchemes:0 string {SCHEME}"))?;
+    run_plist(&format!(
+        "Add :CFBundleURLTypes:0:CFBundleURLSchemes:0 string {SCHEME}"
+    ))?;
 
     Ok(())
 }

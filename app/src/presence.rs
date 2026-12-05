@@ -400,7 +400,9 @@ fn validate_link_url(field: &str, url: &str) -> Result<(), String> {
         return Ok(());
     }
     if url.len() > BUTTON_URL_LIMIT {
-        return Err(format!("{field} must be {BUTTON_URL_LIMIT} characters or fewer."));
+        return Err(format!(
+            "{field} must be {BUTTON_URL_LIMIT} characters or fewer."
+        ));
     }
     if !(url.starts_with("https://") || url.starts_with("http://")) {
         return Err(format!("{field} must use HTTP or HTTPS."));
@@ -497,14 +499,32 @@ mod tests {
         assert_eq!(presence.large_image, media.artwork_url);
         assert_eq!(presence.large_url, media.video_url);
         let ipc = serde_json::to_value(presence.ipc_activity()).unwrap();
-        assert_eq!(ipc["details_url"], "https://www.youtube.com/watch?v=dQw4w9WgXcQ");
+        assert_eq!(
+            ipc["details_url"],
+            "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+        );
         assert_eq!(ipc["state_url"], "https://www.youtube.com/@RickAstley");
-        assert_eq!(ipc["assets"]["large_url"], "https://www.youtube.com/watch?v=dQw4w9WgXcQ");
+        assert_eq!(
+            ipc["assets"]["large_url"],
+            "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+        );
         let gateway = presence.gateway_activity();
-        assert_eq!(gateway.details_url.as_deref(), Some(media.video_url.as_str()));
-        assert_eq!(gateway.state_url.as_deref(), Some(media.channel_url.as_str()));
-        assert_eq!(gateway.assets.unwrap().large_url.as_deref(), Some(media.video_url.as_str()));
-        assert_eq!(gateway.status_display_type, Some(ActivityStatusDisplayType::Details));
+        assert_eq!(
+            gateway.details_url.as_deref(),
+            Some(media.video_url.as_str())
+        );
+        assert_eq!(
+            gateway.state_url.as_deref(),
+            Some(media.channel_url.as_str())
+        );
+        assert_eq!(
+            gateway.assets.unwrap().large_url.as_deref(),
+            Some(media.video_url.as_str())
+        );
+        assert_eq!(
+            gateway.status_display_type,
+            Some(ActivityStatusDisplayType::Details)
+        );
         let ipc_value = serde_json::to_value(presence.ipc_activity()).unwrap();
         assert_eq!(ipc_value["status_display_type"], 2);
 
