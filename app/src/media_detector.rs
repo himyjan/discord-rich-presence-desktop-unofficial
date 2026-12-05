@@ -388,24 +388,26 @@ pub fn detect_all(settings: &Settings) -> DetectedMedia {
 }
 
 pub fn battery_percentage() -> Option<u8> {
-    use battery::units::energy::joule;
+    use battery::units::ratio::percent;
 
     let manager = battery::Manager::new().ok()?;
     let batteries = manager.batteries().ok()?;
-    let (charge, full) =
+    average_battery_percentage(
         batteries
             .filter_map(Result::ok)
-            .fold((0.0_f32, 0.0_f32), |(charge, full), battery| {
-                (
-                    charge + battery.energy().get::<joule>(),
-                    full + battery.energy_full().get::<joule>(),
-                )
-            });
-    if !charge.is_finite() || !full.is_finite() || full <= 0.0 {
-        return None;
-    }
+            .map(|battery| battery.state_of_charge().get::<percent>()),
+    )
+}
 
-    Some(((charge / full * 100.0).round() as u8).min(100))
+fn average_battery_percentage(percentages: impl IntoIterator<Item = f32>) -> Option<u8> {
+    let (sum, count) = percentages
+        .into_iter()
+        .filter(|percentage| percentage.is_finite())
+        .fold((0.0_f32, 0_u32), |(sum, count), percentage| {
+            (sum + percentage.clamp(0.0, 100.0), count + 1)
+        });
+
+    (count > 0).then(|| (sum / count as f32).round() as u8)
 }
 
 fn score(media: &DetectedMedia) -> u32 {
@@ -974,8 +976,8 @@ fn player_apps() -> Option<DetectedMedia> {
 #[cfg(test)]
 mod tests {
     use super::{
-        Settings, detect_all, mpris_duration_seconds, prefer_playing_media,
-        resolve_presence_template, score,
+        Settings, average_battery_percentage, detect_all, mpris_duration_seconds,
+        prefer_playing_media, resolve_presence_template, score,
     };
     use crate::presence::{DetectedMedia, PresenceDraft, TimestampMode};
 
@@ -1087,5 +1089,15 @@ mod tests {
     fn mpris_duration_converts_microseconds_and_clamps_negative_values() {
         assert_eq!(mpris_duration_seconds(125_000_000), 125);
         assert_eq!(mpris_duration_seconds(-1), 0);
+    }
+
+    #[test]
+    fn battery_percentage_uses_reported_values_and_ignores_invalid_samples() {
+        assert_eq!(
+            average_battery_percentage([73.0, 51.0, f32::NAN, f32::INFINITY]),
+            Some(62)
+        );
+        assert_eq!(average_battery_percentage([120.0, -4.0]), Some(50));
+        assert_eq!(average_battery_percentage([f32::NAN]), None);
     }
 }

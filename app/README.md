@@ -72,7 +72,8 @@ Manual and Custom presets are stored separately as
 bounded, versioned JSON in the user configuration directory; they contain
 presence settings, not credentials.
 `{{battery}}` is reported as a percentage when the operating system exposes a
-battery; it is empty on desktops without a battery or where battery telemetry
+battery (the reported percentages are averaged when multiple batteries are
+present); it is empty on desktops without a battery or where battery telemetry
 is unavailable.
 Manual and Custom RPC include an in-app draft preview; it is a text preview and
 does not claim to reproduce Discord's exact rendering.
