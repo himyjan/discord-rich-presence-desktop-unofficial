@@ -712,12 +712,12 @@ async fn native_now_playing_async() -> Option<DetectedMedia> {
             continue;
         };
         let lookup = |key: &str| -> Option<String> {
-            let value = dict.get::<&str, zbus::Value<'_>>(&key).ok().flatten()?;
+            let value = dict.get::<&str, zbus::Variant<'_>>(&key).ok().flatten()?;
             match value {
-                zbus::Value::Str(text) => Some(text.to_string()),
-                zbus::Value::I64(number) => Some(number.to_string()),
-                zbus::Value::U64(number) => Some(number.to_string()),
-                zbus::Value::Array(array) => array
+                zbus::Variant::Str(text) => Some(text.to_string()),
+                zbus::Variant::I64(number) => Some(number.to_string()),
+                zbus::Variant::U64(number) => Some(number.to_string()),
+                zbus::Variant::Array(array) => array
                     .iter()
                     .find_map(|value| value.downcast_ref::<String>().ok()),
                 _ => None,
