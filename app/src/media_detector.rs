@@ -19,7 +19,9 @@ use crate::presence::{
     DetectedMedia, PresenceDraft, apply_media_placeholders, presence_from_detected,
 };
 use crate::scrobbling;
-use crate::urls::{clean_title, inspect_url, split_artist_title};
+#[cfg(target_os = "macos")]
+use crate::urls::inspect_url;
+use crate::urls::{clean_title, split_artist_title};
 
 /// Commands accepted by the detector worker.
 #[derive(Debug)]
@@ -633,11 +635,11 @@ fn native_now_playing() -> Option<DetectedMedia> {
         // Windows TimeSpan is expressed in 100-nanosecond ticks.
         duration = (timeline
             .EndTime()
-            .map(|value| value.Duration.max(0) / 10_000_000)
+            .map(|value| value.duration.max(0) / 10_000_000)
             .unwrap_or(0)) as u64;
         position = (timeline
             .Position()
-            .map(|value| value.Duration.max(0) / 10_000_000)
+            .map(|value| value.duration.max(0) / 10_000_000)
             .unwrap_or(0)) as u64;
     }
     let playing = session
@@ -671,7 +673,7 @@ fn native_now_playing() -> Option<DetectedMedia> {
 )]
 trait MprisPlayer {
     #[zbus(property)]
-    fn metadata(&self) -> zbus::Result<zvariant::OwnedValue>;
+    fn metadata(&self) -> zbus::Result<zbus::OwnedVariant>;
     #[zbus(property)]
     fn playback_status(&self) -> zbus::Result<String>;
     #[zbus(property)]
@@ -680,41 +682,42 @@ trait MprisPlayer {
 
 #[cfg(target_os = "linux")]
 fn native_now_playing() -> Option<DetectedMedia> {
-    use zbus::blocking::Connection;
-    use zvariant::Value;
+    zbus::block_on(native_now_playing_async())
+}
 
-    let connection = Connection::session().ok()?;
-    let names = connection
-        .call_method(
-            Some("org.freedesktop.DBus"),
-            "/org/freedesktop/DBus",
-            Some("org.freedesktop.DBus"),
-            "ListNames",
-            &(),
-        )
-        .ok()?;
-    let names: Vec<String> = names.body().deserialize().ok()?;
+#[cfg(target_os = "linux")]
+async fn native_now_playing_async() -> Option<DetectedMedia> {
+    let connection = zbus::Connection::session().await.ok()?;
+    let dbus = zbus::Proxy::new(
+        &connection,
+        "org.freedesktop.DBus",
+        "/org/freedesktop/DBus",
+        "org.freedesktop.DBus",
+    )
+    .await
+    .ok()?;
+    let names: Vec<String> = dbus.call("ListNames", &()).await.ok()?;
     let mut candidates = Vec::new();
     for service in names
         .into_iter()
         .filter(|name| name.starts_with("org.mpris.MediaPlayer2."))
     {
-        let Ok(proxy) = MprisPlayerProxyBlocking::new(&connection, service.as_str()) else {
+        let Ok(proxy) = MprisPlayerProxy::new(&connection, service.as_str()).await else {
             continue;
         };
-        let Ok(metadata) = proxy.metadata() else {
+        let Ok(metadata) = proxy.metadata().await else {
             continue;
         };
-        let Ok(dict) = metadata.downcast_ref::<zvariant::Dict<'_, '_>>() else {
+        let Ok(dict) = zbus::Dict::try_from(metadata) else {
             continue;
         };
         let lookup = |key: &str| -> Option<String> {
-            let value = dict.get::<&str, Value<'_>>(&key).ok().flatten()?;
+            let value = dict.get::<&str, zbus::Value<'_>>(&key).ok().flatten()?;
             match value {
-                Value::Str(text) => Some(text.to_string()),
-                Value::I64(number) => Some(number.to_string()),
-                Value::U64(number) => Some(number.to_string()),
-                Value::Array(array) => array
+                zbus::Value::Str(text) => Some(text.to_string()),
+                zbus::Value::I64(number) => Some(number.to_string()),
+                zbus::Value::U64(number) => Some(number.to_string()),
+                zbus::Value::Array(array) => array
                     .iter()
                     .find_map(|value| value.downcast_ref::<String>().ok()),
                 _ => None,
@@ -729,8 +732,8 @@ fn native_now_playing() -> Option<DetectedMedia> {
             .and_then(|value| value.parse::<i64>().ok())
             .map(mpris_duration_seconds)
             .unwrap_or(0);
-        let position = proxy.position().unwrap_or(0).max(0) as u64 / 1_000_000;
-        let playback_status = proxy.playback_status().unwrap_or_default();
+        let position = proxy.position().await.unwrap_or(0).max(0) as u64 / 1_000_000;
+        let playback_status = proxy.playback_status().await.unwrap_or_default();
         if playback_status != "Playing" && playback_status != "Paused" {
             continue;
         }
