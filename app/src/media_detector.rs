@@ -6,6 +6,7 @@
 //!   2. The foreground browser tab (and, on macOS, player apps via AppleScript)
 //!      for canonical video / channel URLs that the OS session does not expose.
 
+use std::collections::HashMap;
 use std::process::Command as ProcessCommand;
 use std::sync::Arc;
 use std::sync::mpsc;
@@ -13,8 +14,10 @@ use std::time::Duration;
 
 use crate::MainWindow;
 use crate::bot_gateway;
-use crate::discord_rpc;
-use crate::presence::{DetectedMedia, presence_from_detected};
+use crate::discord_rpc::{self, Mode as RpcMode};
+use crate::presence::{
+    DetectedMedia, PresenceDraft, apply_media_placeholders, presence_from_detected,
+};
 use crate::scrobbling;
 use crate::urls::{clean_title, inspect_url, split_artist_title};
 
@@ -29,6 +32,11 @@ pub enum Control {
     DetectNow,
     /// Replace the user-configured source toggles / behaviour.
     Configure(Settings),
+    /// Keep a raw activity draft for live media placeholder expansion.
+    SetPresenceTemplate {
+        mode: RpcMode,
+        draft: Option<PresenceDraft>,
+    },
 }
 
 #[derive(Clone, Debug)]
@@ -73,11 +81,15 @@ pub fn run_worker(
     gateway_tx: mpsc::Sender<bot_gateway::Command>,
     scrobble_tx: mpsc::Sender<scrobbling::Command>,
     media_rpc_enabled: Arc<std::sync::atomic::AtomicBool>,
+    manual_rpc_enabled: Arc<std::sync::atomic::AtomicBool>,
+    custom_rpc_enabled: Arc<std::sync::atomic::AtomicBool>,
 ) {
     let mut settings = Settings::default();
     let mut running = false;
     let mut last_signature = String::new();
     let mut force_update = false;
+    let mut presence_templates = HashMap::<RpcMode, PresenceDraft>::new();
+    let mut last_template_updates = HashMap::<RpcMode, Result<PresenceDraft, String>>::new();
 
     loop {
         let control = if running {
@@ -107,6 +119,16 @@ pub fn run_worker(
             Some(Control::Configure(next)) => {
                 settings = next;
                 force_update = true;
+            }
+            Some(Control::SetPresenceTemplate { mode, draft }) => {
+                if mode != RpcMode::Media {
+                    if let Some(draft) = draft {
+                        presence_templates.insert(mode, draft);
+                    } else {
+                        presence_templates.remove(&mode);
+                    }
+                    last_template_updates.remove(&mode);
+                }
             }
             None => {}
         }
@@ -168,12 +190,68 @@ pub fn run_worker(
                 }
             }
         }
+
+        for (&mode, template) in &presence_templates {
+            let mode_enabled = match mode {
+                RpcMode::Media => false,
+                RpcMode::Manual => manual_rpc_enabled.load(std::sync::atomic::Ordering::Relaxed),
+                RpcMode::Custom => custom_rpc_enabled.load(std::sync::atomic::Ordering::Relaxed),
+            };
+            if !mode_enabled {
+                continue;
+            }
+            let result = resolve_presence_template(template, &detected);
+            if last_template_updates.get(&mode) == Some(&result) {
+                continue;
+            }
+            last_template_updates.insert(mode, result.clone());
+            match result {
+                Ok(presence) => {
+                    if let Err(error) = rpc_tx.send(discord_rpc::Command::Update { mode, presence })
+                    {
+                        set_rpc_mode_status(
+                            &ui,
+                            format!(
+                                "Could not refresh {} RPC placeholders: {error}",
+                                mode.label()
+                            ),
+                        );
+                    }
+                }
+                Err(error) => set_rpc_mode_status(
+                    &ui,
+                    format!(
+                        "Could not refresh {} RPC placeholders: {error}",
+                        mode.label()
+                    ),
+                ),
+            }
+        }
     }
 }
 
 use crate::scrobbling::ScrobbleTrack;
 
 const DETECTION_INTERVAL: Duration = Duration::from_secs(2);
+
+fn resolve_presence_template(
+    template: &PresenceDraft,
+    media: &DetectedMedia,
+) -> Result<PresenceDraft, String> {
+    let mut presence = template.clone();
+    apply_media_placeholders(&mut presence, media);
+    presence.validate()?;
+    Ok(presence)
+}
+
+fn set_rpc_mode_status(ui: &slint::Weak<MainWindow>, status: String) {
+    let ui = ui.clone();
+    let _ = slint::invoke_from_event_loop(move || {
+        if let Some(window) = ui.upgrade() {
+            window.set_rpc_mode_status(status.into());
+        }
+    });
+}
 
 fn detection_signature(media: &DetectedMedia) -> String {
     format!(
@@ -895,8 +973,67 @@ fn player_apps() -> Option<DetectedMedia> {
 
 #[cfg(test)]
 mod tests {
-    use super::{Settings, detect_all, mpris_duration_seconds, prefer_playing_media, score};
-    use crate::presence::DetectedMedia;
+    use super::{
+        Settings, detect_all, mpris_duration_seconds, prefer_playing_media,
+        resolve_presence_template, score,
+    };
+    use crate::presence::{DetectedMedia, PresenceDraft, TimestampMode};
+
+    fn template() -> PresenceDraft {
+        PresenceDraft {
+            name: "Desktop activity".into(),
+            details: "{{media_title}} · {{media_position}}".into(),
+            state: "{{playback}}".into(),
+            activity_type: 0,
+            playing: false,
+            position_seconds: 0,
+            duration_seconds: 0,
+            large_image: String::new(),
+            large_text: String::new(),
+            details_url: String::new(),
+            state_url: String::new(),
+            large_url: String::new(),
+            small_url: String::new(),
+            status_display_type: String::new(),
+            button1_label: String::new(),
+            button1_url: String::new(),
+            button2_label: String::new(),
+            button2_url: String::new(),
+            timestamp_mode: TimestampMode::Media,
+            custom_start_timestamp_ms: None,
+            custom_end_timestamp_ms: None,
+        }
+    }
+
+    #[test]
+    fn resolves_live_templates_from_each_media_snapshot() {
+        let template = template();
+        let first = resolve_presence_template(
+            &template,
+            &DetectedMedia {
+                title: "First track".into(),
+                position_seconds: 10,
+                playing: true,
+                ..DetectedMedia::default()
+            },
+        )
+        .unwrap();
+        let second = resolve_presence_template(
+            &template,
+            &DetectedMedia {
+                title: "Second track".into(),
+                position_seconds: 12,
+                playing: false,
+                ..DetectedMedia::default()
+            },
+        )
+        .unwrap();
+
+        assert_eq!(first.details, "First track · 0:10");
+        assert_eq!(first.state, "Playing");
+        assert_eq!(second.details, "Second track · 0:12");
+        assert_eq!(second.state, "Paused");
+    }
 
     #[test]
     fn empty_detection_reports_help() {

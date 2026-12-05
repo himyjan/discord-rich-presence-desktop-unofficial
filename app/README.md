@@ -64,8 +64,11 @@ Unix timestamps in milliseconds. Activity text fields also support
 `{{app_name}}`, `{{battery}}`, `{{media_source}}`, `{{media_site}}`, and
 `{{media_kind}}`.
 Metadata placeholders resolve only when exposed by the active desktop media
-source. Placeholders are expanded when an activity is applied. Named Manual and
-Custom presets are stored separately as
+source. Placeholders are expanded when an activity is applied and refreshed
+from detected media every two seconds while automatic detection is running.
+Refreshes update only the corresponding desktop IPC session; Discord Gateway
+supports one activity and is not changed by per-mode template refreshes. Named
+Manual and Custom presets are stored separately as
 bounded, versioned JSON in the user configuration directory; they contain
 presence settings, not credentials.
 `{{battery}}` is reported as a percentage when the operating system exposes a

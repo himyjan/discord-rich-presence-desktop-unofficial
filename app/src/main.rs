@@ -244,6 +244,8 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let detector_gateway_tx = gateway_tx.clone();
     let detector_scrobble_tx = scrobble_tx.clone();
     let detector_media_enabled = Arc::clone(&rpc_modes.media);
+    let detector_manual_enabled = Arc::clone(&rpc_modes.manual);
+    let detector_custom_enabled = Arc::clone(&rpc_modes.custom);
     let detector_worker =
         thread::Builder::new()
             .name("media-detector".into())
@@ -255,10 +257,13 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     detector_gateway_tx,
                     detector_scrobble_tx,
                     detector_media_enabled,
+                    detector_manual_enabled,
+                    detector_custom_enabled,
                 )
             })?;
 
     let connect_tx = rpc_tx.clone();
+    let connect_detector_tx = detector_tx.clone();
     let connect_scrobble_tx = scrobble_tx.clone();
     let connect_flags = Arc::clone(&rpc_modes);
     let connect_ui = window.as_weak();
@@ -274,6 +279,13 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     );
                     return;
                 }
+                let template = match presence_template_from_ui(&window, RpcMode::Manual) {
+                    Ok(template) => template,
+                    Err(error) => {
+                        window.set_connection_status(error.into());
+                        return;
+                    }
+                };
                 if let Err(error) = connect_tx.send(RpcCommand::Start {
                     mode: RpcMode::Manual,
                     application_id: rpc_application_id_for_mode(&window, RpcMode::Manual),
@@ -285,6 +297,11 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 } else {
                     connect_flags.set(RpcMode::Manual, true);
                     set_rpc_mode_enabled(&window, RpcMode::Manual, true);
+                    if let Err(error) =
+                        set_presence_template(&connect_detector_tx, RpcMode::Manual, template)
+                    {
+                        window.set_rpc_mode_status(error.into());
+                    }
                     set_scrobble_track(&connect_scrobble_tx, &window);
                 }
             }
@@ -296,6 +313,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     });
 
     let disconnect_tx = rpc_tx.clone();
+    let disconnect_detector_tx = detector_tx.clone();
     let disconnect_flags = Arc::clone(&rpc_modes);
     let disconnect_ui = window.as_weak();
     window.on_disconnect_requested(move || {
@@ -306,13 +324,20 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             } else {
                 disconnect_flags.set(RpcMode::Manual, false);
                 set_rpc_mode_enabled(&window, RpcMode::Manual, false);
+                if let Err(error) =
+                    set_presence_template(&disconnect_detector_tx, RpcMode::Manual, None)
+                {
+                    window.set_rpc_mode_status(error.into());
+                }
             }
         }
     });
 
     let update_rpc_tx = rpc_tx.clone();
+    let update_detector_tx = detector_tx.clone();
     let update_gateway_tx = gateway_tx.clone();
     let update_scrobble_tx = scrobble_tx.clone();
+    let update_rpc_flags = Arc::clone(&rpc_modes);
     let update_ui = window.as_weak();
     window.on_presence_update_requested(move || {
         let Some(window) = update_ui.upgrade() else {
@@ -326,6 +351,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 });
                 let gateway_result =
                     update_gateway_tx.send(GatewayCommand::UpdatePresence(presence));
+                let rpc_updated = rpc_result.is_ok();
                 if let Err(error) = rpc_result {
                     window.set_connection_status(
                         format!("Could not update desktop RPC: {error}").into(),
@@ -335,6 +361,20 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     window.set_gateway_status(
                         format!("Could not update bot activity: {error}").into(),
                     );
+                }
+                if rpc_updated && update_rpc_flags.manual.load(Ordering::Relaxed) {
+                    match presence_template_from_ui(&window, RpcMode::Manual) {
+                        Ok(template) => {
+                            if let Err(error) = set_presence_template(
+                                &update_detector_tx,
+                                RpcMode::Manual,
+                                template,
+                            ) {
+                                window.set_rpc_mode_status(error.into());
+                            }
+                        }
+                        Err(error) => window.set_connection_status(error.into()),
+                    }
                 }
                 set_scrobble_track(&update_scrobble_tx, &window);
             }
@@ -630,6 +670,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     });
 
     let mode_tx = rpc_tx.clone();
+    let mode_detector_tx = detector_tx.clone();
     let mode_gateway_tx = gateway_tx.clone();
     let mode_ui = window.as_weak();
     let mode_flags = Arc::clone(&rpc_modes);
@@ -669,6 +710,11 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     );
                 }
             }
+            if let Err(error) = set_presence_template(&mode_detector_tx, mode, None)
+                && let Some(window) = mode_ui.upgrade()
+            {
+                window.set_rpc_mode_status(error.into());
+            }
             if !mode_flags.any()
                 && let Err(error) = mode_gateway_tx.send(GatewayCommand::ClearPresence)
                 && let Some(window) = mode_ui.upgrade()
@@ -701,6 +747,15 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     );
                     return;
                 }
+                let template = match presence_template_from_ui(&window, mode) {
+                    Ok(template) => template,
+                    Err(error) => {
+                        mode_flags.set(mode, false);
+                        set_rpc_mode_enabled(&window, mode, false);
+                        window.set_rpc_mode_status(error.into());
+                        return;
+                    }
+                };
                 if let Err(error) = mode_tx.send(RpcCommand::Start {
                     mode,
                     application_id: rpc_application_id_for_mode(&window, mode),
@@ -712,6 +767,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                         format!("Could not start {} RPC: {error}", mode.label()).into(),
                     );
                     return;
+                }
+                if let Err(error) = set_presence_template(&mode_detector_tx, mode, template) {
+                    window.set_rpc_mode_status(error.into());
                 }
                 if let Some(presence) = presence
                     && let Err(error) =
@@ -733,6 +791,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     });
 
     let custom_tx = rpc_tx.clone();
+    let custom_detector_tx = detector_tx.clone();
     let custom_gateway_tx = gateway_tx.clone();
     let custom_ui = window.as_weak();
     let custom_flags = Arc::clone(&rpc_modes);
@@ -747,12 +806,28 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 } else {
                     RpcMode::Manual
                 };
+                let template = if custom_flags.custom.load(Ordering::Relaxed)
+                    || custom_flags.manual.load(Ordering::Relaxed)
+                {
+                    match presence_template_from_ui(&window, mode) {
+                        Ok(template) => template,
+                        Err(error) => {
+                            window.set_rpc_mode_status(error.into());
+                            return;
+                        }
+                    }
+                } else {
+                    None
+                };
                 if let Err(error) = custom_tx.send(RpcCommand::Update {
                     mode,
                     presence: presence.clone(),
                 }) {
                     window.set_rpc_mode_status(format!("Could not update RPC: {error}").into());
                     return;
+                }
+                if let Err(error) = set_presence_template(&custom_detector_tx, mode, template) {
+                    window.set_rpc_mode_status(error.into());
                 }
                 if let Err(error) = custom_gateway_tx.send(GatewayCommand::UpdatePresence(presence))
                 {
@@ -1037,6 +1112,34 @@ fn custom_presence_from_ui(window: &MainWindow) -> Result<PresenceDraft, String>
 
 fn custom_presence_for_preset_from_ui(window: &MainWindow) -> Result<PresenceDraft, String> {
     custom_presence_from_ui_with_templates(window, false)
+}
+
+fn presence_template_from_ui(
+    window: &MainWindow,
+    mode: RpcMode,
+) -> Result<Option<PresenceDraft>, String> {
+    match mode {
+        RpcMode::Media => Ok(None),
+        RpcMode::Manual => presence_for_preset_from_ui(window).map(Some),
+        RpcMode::Custom => custom_presence_for_preset_from_ui(window).map(Some),
+    }
+}
+
+fn set_presence_template(
+    tx: &mpsc::Sender<media_detector::Control>,
+    mode: RpcMode,
+    draft: Option<PresenceDraft>,
+) -> Result<(), String> {
+    if mode == RpcMode::Media {
+        return Ok(());
+    }
+    tx.send(media_detector::Control::SetPresenceTemplate { mode, draft })
+        .map_err(|error| {
+            format!(
+                "Could not configure live {} placeholder updates: {error}",
+                mode.label()
+            )
+        })
 }
 
 fn custom_presence_from_ui_with_templates(
