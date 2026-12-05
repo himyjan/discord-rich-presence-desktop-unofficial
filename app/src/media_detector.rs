@@ -7,16 +7,16 @@
 //!      for canonical video / channel URLs that the OS session does not expose.
 
 use std::process::Command as ProcessCommand;
-use std::sync::mpsc;
 use std::sync::Arc;
+use std::sync::mpsc;
 use std::time::Duration;
 
+use crate::MainWindow;
 use crate::bot_gateway;
 use crate::discord_rpc;
 use crate::presence::{DetectedMedia, presence_from_detected};
 use crate::scrobbling;
 use crate::urls::{clean_title, inspect_url, split_artist_title};
-use crate::MainWindow;
 
 /// Commands accepted by the detector worker.
 #[derive(Debug)]
@@ -77,6 +77,7 @@ pub fn run_worker(
     let mut settings = Settings::default();
     let mut running = false;
     let mut last_signature = String::new();
+    let mut force_update = false;
 
     loop {
         let control = if running {
@@ -94,10 +95,19 @@ pub fn run_worker(
 
         let mut detect_now = false;
         match control {
-            Some(Control::Start) => running = true,
+            Some(Control::Start) => {
+                running = true;
+                force_update = true;
+            }
             Some(Control::Stop) => running = false,
-            Some(Control::DetectNow) => detect_now = true,
-            Some(Control::Configure(next)) => settings = next,
+            Some(Control::DetectNow) => {
+                detect_now = true;
+                force_update = true;
+            }
+            Some(Control::Configure(next)) => {
+                settings = next;
+                force_update = true;
+            }
             None => {}
         }
 
@@ -112,7 +122,8 @@ pub fn run_worker(
         publish_ui(&ui, &detected);
 
         let signature = detection_signature(&detected);
-        let should_update = signature != last_signature && !detected.is_empty();
+        let should_update = force_update || signature != last_signature;
+        force_update = false;
         last_signature = signature;
 
         if should_update
@@ -120,7 +131,9 @@ pub fn run_worker(
             && (media_rpc_enabled.load(std::sync::atomic::Ordering::Relaxed) || running)
         {
             let skip_paused = settings.hide_paused && !detected.playing;
-            if !skip_paused {
+            if detected.is_empty() || skip_paused {
+                let _ = rpc_tx.send(discord_rpc::Command::Clear(discord_rpc::Mode::Media));
+            } else {
                 let mut presence_media = detected.clone();
                 if !settings.show_artist {
                     presence_media.artist.clear();
@@ -138,7 +151,10 @@ pub fn run_worker(
                     settings.show_album,
                     &settings.status_display_type,
                 ) {
-                    let _ = rpc_tx.send(discord_rpc::Command::Update(presence.clone()));
+                    let _ = rpc_tx.send(discord_rpc::Command::Update {
+                        mode: discord_rpc::Mode::Media,
+                        presence: presence.clone(),
+                    });
                     let _ = gateway_tx.send(bot_gateway::Command::UpdatePresence(presence));
                     let _ = scrobble_tx.send(scrobbling::Command::SetTrack(Some(ScrobbleTrack {
                         title: detected.title.clone(),
@@ -519,7 +535,13 @@ fn native_now_playing() -> Option<DetectedMedia> {
 
     let connection = Connection::session().ok()?;
     let names = connection
-        .call_method(Some("org.freedesktop.DBus"), "/org/freedesktop/DBus", Some("org.freedesktop.DBus"), "ListNames", &())
+        .call_method(
+            Some("org.freedesktop.DBus"),
+            "/org/freedesktop/DBus",
+            Some("org.freedesktop.DBus"),
+            "ListNames",
+            &(),
+        )
         .ok()?;
     let names: Vec<String> = names.body().deserialize().ok()?;
     let mut candidates = Vec::new();
@@ -615,11 +637,15 @@ fn browser_tab() -> Option<DetectedMedia> {
                 "tell application \"{app}\"\nif it is running then\nset activeTab to active tab of front window\nreturn (URL of activeTab) & linefeed & (title of activeTab)\nend if\nend tell"
             )
         };
-        let Some(text) = osascript(&script) else { continue };
+        let Some(text) = osascript(&script) else {
+            continue;
+        };
         let lines = from_lines(&text);
         let url = line(&lines, 0);
         let title = line(&lines, 1);
-        let Some(info) = inspect_url(&url) else { continue };
+        let Some(info) = inspect_url(&url) else {
+            continue;
+        };
 
         let cleaned = clean_title(&title);
         let (mut artist, mut track) = split_artist_title(&cleaned);
@@ -645,14 +671,17 @@ fn browser_tab() -> Option<DetectedMedia> {
 #[cfg(target_os = "windows")]
 fn browser_tab() -> Option<DetectedMedia> {
     let script = "Add-Type -TypeDefinition 'using System;using System.Runtime.InteropServices;using System.Text;public class W{[DllImport(\"user32.dll\")]public static extern IntPtr GetForegroundWindow();[DllImport(\"user32.dll\")]public static extern int GetWindowText(IntPtr h,StringBuilder s,int n);}';$h=[W]::GetForegroundWindow();$sb=New-Object System.Text.StringBuilder 512;[void][W]::GetWindowText($h,$sb,512);$sb.ToString()";
-    let title = run("powershell", &["-NoProfile", "-NonInteractive", "-Command", script])?;
+    let title = run(
+        "powershell",
+        &["-NoProfile", "-NonInteractive", "-Command", script],
+    )?;
     title_from_window(&title)
 }
 
 #[cfg(target_os = "linux")]
 fn browser_tab() -> Option<DetectedMedia> {
-    let title = run("xdotool", &["getactivewindow", "getwindowname"])
-        .or_else(|| run("wmctrl", &["-l"]))?;
+    let title =
+        run("xdotool", &["getactivewindow", "getwindowname"]).or_else(|| run("wmctrl", &["-l"]))?;
     title_from_window(&title)
 }
 
@@ -731,7 +760,10 @@ fn player_apps() -> Option<DetectedMedia> {
             let channel_url = if artist.is_empty() {
                 String::new()
             } else {
-                format!("https://open.spotify.com/search/{}", artist.replace(' ', "%20"))
+                format!(
+                    "https://open.spotify.com/search/{}",
+                    artist.replace(' ', "%20")
+                )
             };
             let duration = line(&lines, 4).parse::<u64>().unwrap_or(0);
             let position = line(&lines, 3).parse::<u64>().unwrap_or(0);
@@ -753,7 +785,9 @@ fn player_apps() -> Option<DetectedMedia> {
     }
 
     for (script, app) in [(music, "Apple Music"), (itunes.as_str(), "iTunes")] {
-        let Some(text) = osascript(script) else { continue };
+        let Some(text) = osascript(script) else {
+            continue;
+        };
         let lines = from_lines(&text);
         let title = clean_title(&line(&lines, 0));
         if title.is_empty() {
@@ -783,9 +817,7 @@ fn player_apps() -> Option<DetectedMedia> {
 
 #[cfg(test)]
 mod tests {
-    use super::{
-        detect_all, mpris_duration_seconds, prefer_playing_media, score, Settings,
-    };
+    use super::{Settings, detect_all, mpris_duration_seconds, prefer_playing_media, score};
     use crate::presence::DetectedMedia;
 
     #[test]

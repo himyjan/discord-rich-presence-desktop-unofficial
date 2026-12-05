@@ -5,14 +5,15 @@ mod media_detector;
 mod oauth;
 mod oauth_protocol;
 mod presence;
+mod rpc_settings;
 mod scrobbling;
 mod token_store;
 mod urls;
 
 use bot_gateway::Command as GatewayCommand;
-use discord_rpc::Command as RpcCommand;
-use oauth::Command as OAuthCommand;
+use discord_rpc::{Command as RpcCommand, Mode as RpcMode};
 use localization::Localizer;
+use oauth::Command as OAuthCommand;
 use presence::{DetectedMedia, PresenceDraft, presence_from_detected, youtube_music_search_url};
 use scrobbling::{Command as ScrobbleCommand, Provider as ScrobbleProvider, ScrobbleTrack};
 use slint::{ComponentHandle, ModelRc, SharedString, VecModel};
@@ -25,27 +26,8 @@ use std::{
     thread,
 };
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-enum RpcMode {
-    Media,
-    Manual,
-    Custom,
-}
-
-impl RpcMode {
-    fn parse(value: &str) -> Option<Self> {
-        match value {
-            "Media" => Some(Self::Media),
-            "Manual" => Some(Self::Manual),
-            "Custom" => Some(Self::Custom),
-            _ => None,
-        }
-    }
-}
-
-/// Three independent on/off flags — all RPC modes may run in parallel.
-/// Discord only shows the most recently sent presence, so the last writer wins.
-struct RpcModeFlags {
+/// Independent on/off flags for the separate desktop RPC sessions.
+pub(crate) struct RpcModeFlags {
     media: Arc<AtomicBool>,
     manual: Arc<AtomicBool>,
     custom: Arc<AtomicBool>,
@@ -62,7 +44,7 @@ impl Default for RpcModeFlags {
 }
 
 impl RpcModeFlags {
-    fn set(&self, mode: RpcMode, value: bool) {
+    pub(crate) fn set(&self, mode: RpcMode, value: bool) {
         let flag = match mode {
             RpcMode::Media => &self.media,
             RpcMode::Manual => &self.manual,
@@ -139,6 +121,19 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     register_kizzy_fonts();
     let window = MainWindow::new()?;
     let rpc_modes = Arc::new(RpcModeFlags::default());
+    match rpc_settings::load() {
+        Ok(ids) => {
+            window.set_rpc_media_application_id(ids.media.into());
+            window.set_rpc_manual_application_id(ids.manual.into());
+            window.set_rpc_custom_application_id(ids.custom.into());
+        }
+        Err(error) => window.set_rpc_mode_status(error.into()),
+    }
+    let (rpc_settings_tx, rpc_settings_rx) = mpsc::channel();
+    let rpc_settings_ui = window.as_weak();
+    let rpc_settings_worker = thread::Builder::new()
+        .name("rpc-settings".into())
+        .spawn(move || rpc_settings::run_worker(rpc_settings_rx, rpc_settings_ui))?;
     let localizer = Arc::new(Localizer::bundled());
     let localization = window.global::<AppLocalization>();
     localization.set_language_options(ModelRc::new(VecModel::from_iter(
@@ -200,9 +195,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
     let (rpc_tx, rpc_rx) = mpsc::channel();
     let rpc_ui = window.as_weak();
+    let rpc_worker_modes = Arc::clone(&rpc_modes);
     let rpc_worker = thread::Builder::new()
         .name("discord-rich-presence".into())
-        .spawn(move || discord_rpc::run_worker(rpc_rx, rpc_ui))?;
+        .spawn(move || discord_rpc::run_worker(rpc_rx, rpc_ui, rpc_worker_modes))?;
 
     let (gateway_tx, gateway_rx) = mpsc::channel();
     let gateway_ui = window.as_weak();
@@ -239,21 +235,23 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let detector_gateway_tx = gateway_tx.clone();
     let detector_scrobble_tx = scrobble_tx.clone();
     let detector_media_enabled = Arc::clone(&rpc_modes.media);
-    let detector_worker = thread::Builder::new()
-        .name("media-detector".into())
-        .spawn(move || {
-            media_detector::run_worker(
-                detector_rx,
-                detector_ui,
-                detector_rpc_tx,
-                detector_gateway_tx,
-                detector_scrobble_tx,
-                detector_media_enabled,
-            )
-        })?;
+    let detector_worker =
+        thread::Builder::new()
+            .name("media-detector".into())
+            .spawn(move || {
+                media_detector::run_worker(
+                    detector_rx,
+                    detector_ui,
+                    detector_rpc_tx,
+                    detector_gateway_tx,
+                    detector_scrobble_tx,
+                    detector_media_enabled,
+                )
+            })?;
 
     let connect_tx = rpc_tx.clone();
     let connect_scrobble_tx = scrobble_tx.clone();
+    let connect_flags = Arc::clone(&rpc_modes);
     let connect_ui = window.as_weak();
     window.on_connect_requested(move || {
         let Some(window) = connect_ui.upgrade() else {
@@ -261,14 +259,23 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         };
         match presence_from_ui(&window) {
             Ok(presence) => {
-                if let Err(error) = connect_tx.send(RpcCommand::Connect {
-                    application_id: window.get_application_id().to_string(),
-                    presence,
+                if !application_id_is_unique(&window, RpcMode::Manual, &connect_flags) {
+                    window.set_connection_status(
+                        "Manual RPC needs a different Discord Application ID.".into(),
+                    );
+                    return;
+                }
+                if let Err(error) = connect_tx.send(RpcCommand::Start {
+                    mode: RpcMode::Manual,
+                    application_id: rpc_application_id_for_mode(&window, RpcMode::Manual),
+                    presence: Some(presence),
                 }) {
                     window.set_connected(false);
                     window.set_connecting(false);
                     window.set_connection_status(format!("Could not connect: {error}").into());
                 } else {
+                    connect_flags.set(RpcMode::Manual, true);
+                    set_rpc_mode_enabled(&window, RpcMode::Manual, true);
                     set_scrobble_track(&connect_scrobble_tx, &window);
                 }
             }
@@ -280,13 +287,17 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     });
 
     let disconnect_tx = rpc_tx.clone();
+    let disconnect_flags = Arc::clone(&rpc_modes);
     let disconnect_ui = window.as_weak();
     window.on_disconnect_requested(move || {
-        if let Err(error) = disconnect_tx.send(RpcCommand::Disconnect)
-            && let Some(window) = disconnect_ui.upgrade()
-        {
-            window.set_connecting(false);
-            window.set_connection_status(format!("Could not disconnect: {error}").into());
+        if let Some(window) = disconnect_ui.upgrade() {
+            if let Err(error) = disconnect_tx.send(RpcCommand::Stop(RpcMode::Manual)) {
+                window.set_connecting(false);
+                window.set_connection_status(format!("Could not disconnect: {error}").into());
+            } else {
+                disconnect_flags.set(RpcMode::Manual, false);
+                set_rpc_mode_enabled(&window, RpcMode::Manual, false);
+            }
         }
     });
 
@@ -300,7 +311,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         };
         match presence_from_ui(&window) {
             Ok(presence) => {
-                let rpc_result = update_rpc_tx.send(RpcCommand::Update(presence.clone()));
+                let rpc_result = update_rpc_tx.send(RpcCommand::Update {
+                    mode: RpcMode::Manual,
+                    presence: presence.clone(),
+                });
                 let gateway_result =
                     update_gateway_tx.send(GatewayCommand::UpdatePresence(presence));
                 if let Err(error) = rpc_result {
@@ -553,9 +567,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         let Some(window) = detect_now_ui.upgrade() else {
             return;
         };
-        let _ = detect_now_tx.send(media_detector::Control::Configure(detector_settings_from_ui(
-            &window,
-        )));
+        let _ = detect_now_tx.send(media_detector::Control::Configure(
+            detector_settings_from_ui(&window),
+        ));
         if let Err(error) = detect_now_tx.send(media_detector::Control::DetectNow) {
             window.set_detection_status(format!("Could not start detection: {error}").into());
         }
@@ -567,9 +581,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         let Some(window) = auto_detect_ui.upgrade() else {
             return;
         };
-        let _ = auto_detect_tx.send(media_detector::Control::Configure(detector_settings_from_ui(
-            &window,
-        )));
+        let _ = auto_detect_tx.send(media_detector::Control::Configure(
+            detector_settings_from_ui(&window),
+        ));
         let control = if enabled {
             media_detector::Control::Start
         } else {
@@ -584,8 +598,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let detector_settings_ui = window.as_weak();
     window.on_detector_settings_changed(move || {
         if let Some(window) = detector_settings_ui.upgrade() {
-            let _ = detector_settings_tx
-                .send(media_detector::Control::Configure(detector_settings_from_ui(&window)));
+            let _ = detector_settings_tx.send(media_detector::Control::Configure(
+                detector_settings_from_ui(&window),
+            ));
         }
     });
 
@@ -634,9 +649,18 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             );
         }
         if !enabled {
-            if !mode_flags.any() {
-                let _ = mode_tx.send(RpcCommand::Clear);
-                let _ = mode_gateway_tx.send(GatewayCommand::ClearPresence);
+            if let Err(error) = mode_tx.send(RpcCommand::Stop(mode)) {
+                if let Some(window) = mode_ui.upgrade() {
+                    window.set_rpc_mode_status(
+                        format!("Could not stop {} RPC: {error}", mode.label()).into(),
+                    );
+                }
+            }
+            if !mode_flags.any()
+                && let Err(error) = mode_gateway_tx.send(GatewayCommand::ClearPresence)
+                && let Some(window) = mode_ui.upgrade()
+            {
+                window.set_gateway_status(format!("Could not clear bot activity: {error}").into());
             }
             return;
         }
@@ -644,17 +668,51 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             return;
         };
         let presence = match mode {
-            RpcMode::Media => media_presence_from_ui(&window),
-            RpcMode::Manual => presence_from_ui(&window),
-            RpcMode::Custom => custom_presence_from_ui(&window),
+            RpcMode::Media
+                if window.get_media_title().trim().is_empty()
+                    && window.get_media_artist().trim().is_empty() =>
+            {
+                Ok(None)
+            }
+            RpcMode::Media => media_presence_from_ui(&window).map(Some),
+            RpcMode::Manual => presence_from_ui(&window).map(Some),
+            RpcMode::Custom => custom_presence_from_ui(&window).map(Some),
         };
         match presence {
             Ok(presence) => {
-                let _ = mode_tx.send(RpcCommand::Update(presence.clone()));
-                let _ = mode_gateway_tx.send(GatewayCommand::UpdatePresence(presence));
+                if !application_id_is_unique(&window, mode, &mode_flags) {
+                    mode_flags.set(mode, false);
+                    set_rpc_mode_enabled(&window, mode, false);
+                    window.set_rpc_mode_status(
+                        "Each active RPC mode needs a different Discord Application ID.".into(),
+                    );
+                    return;
+                }
+                if let Err(error) = mode_tx.send(RpcCommand::Start {
+                    mode,
+                    application_id: rpc_application_id_for_mode(&window, mode),
+                    presence: presence.clone(),
+                }) {
+                    mode_flags.set(mode, false);
+                    set_rpc_mode_enabled(&window, mode, false);
+                    window.set_rpc_mode_status(
+                        format!("Could not start {} RPC: {error}", mode.label()).into(),
+                    );
+                    return;
+                }
+                if let Some(presence) = presence
+                    && let Err(error) =
+                        mode_gateway_tx.send(GatewayCommand::UpdatePresence(presence))
+                {
+                    window.set_gateway_status(
+                        format!("Could not update bot activity: {error}").into(),
+                    );
+                }
             }
             Err(error) => {
+                mode_flags.set(mode, false);
                 if let Some(window) = mode_ui.upgrade() {
+                    set_rpc_mode_enabled(&window, mode, false);
                     window.set_rpc_mode_status(error.into());
                 }
             }
@@ -671,14 +729,42 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         };
         match custom_presence_from_ui(&window) {
             Ok(presence) => {
-                let _ = custom_tx.send(RpcCommand::Update(presence.clone()));
-                let _ = custom_gateway_tx.send(GatewayCommand::UpdatePresence(presence));
-                window.set_rpc_mode_status("Custom RPC applied.".into());
+                let mode = if custom_flags.custom.load(Ordering::Relaxed) {
+                    RpcMode::Custom
+                } else {
+                    RpcMode::Manual
+                };
+                if let Err(error) = custom_tx.send(RpcCommand::Update {
+                    mode,
+                    presence: presence.clone(),
+                }) {
+                    window.set_rpc_mode_status(format!("Could not update RPC: {error}").into());
+                    return;
+                }
+                if let Err(error) = custom_gateway_tx.send(GatewayCommand::UpdatePresence(presence))
+                {
+                    window.set_gateway_status(
+                        format!("Could not update bot activity: {error}").into(),
+                    );
+                } else {
+                    window.set_rpc_mode_status("Custom RPC applied.".into());
+                }
             }
             Err(error) => window.set_rpc_mode_status(error.into()),
         }
     });
-    let _ = custom_flags;
+
+    let save_rpc_settings_tx = rpc_settings_tx.clone();
+    let rpc_settings_ui = window.as_weak();
+    window.on_rpc_application_ids_changed(move || {
+        let Some(window) = rpc_settings_ui.upgrade() else {
+            return;
+        };
+        if let Err(error) = save_rpc_settings_tx.send(rpc_application_ids_from_ui(&window)) {
+            window
+                .set_rpc_mode_status(format!("Could not queue RPC settings save: {error}").into());
+        }
+    });
 
     let run_result = window.run();
     drop(window);
@@ -688,6 +774,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     drop(oauth_tx);
     drop(scrobble_tx);
     drop(detector_tx);
+    drop(rpc_settings_tx);
 
     if rpc_worker.join().is_err() {
         eprintln!("Discord Rich Presence worker stopped unexpectedly");
@@ -703,6 +790,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     }
     if detector_worker.join().is_err() {
         eprintln!("Media detector worker stopped unexpectedly");
+    }
+    if rpc_settings_worker.join().is_err() {
+        eprintln!("RPC settings worker stopped unexpectedly");
     }
 
     run_result?;
@@ -722,6 +812,51 @@ fn detector_settings_from_ui(window: &MainWindow) -> media_detector::Settings {
         show_artist: window.get_media_show_artist(),
         cover_art: window.get_media_cover_art(),
         timestamps: window.get_media_timestamps(),
+    }
+}
+
+fn rpc_application_ids_from_ui(window: &MainWindow) -> rpc_settings::ApplicationIds {
+    rpc_settings::ApplicationIds {
+        media: window.get_rpc_media_application_id().to_string(),
+        manual: window.get_rpc_manual_application_id().to_string(),
+        custom: window.get_rpc_custom_application_id().to_string(),
+    }
+}
+
+fn rpc_application_id_for_mode(window: &MainWindow, mode: RpcMode) -> String {
+    let configured = match mode {
+        RpcMode::Media => window.get_rpc_media_application_id(),
+        RpcMode::Manual => window.get_rpc_manual_application_id(),
+        RpcMode::Custom => window.get_rpc_custom_application_id(),
+    };
+    let configured = configured.trim();
+    if configured.is_empty() {
+        window.get_application_id().trim().to_owned()
+    } else {
+        configured.to_owned()
+    }
+}
+
+fn application_id_is_unique(window: &MainWindow, mode: RpcMode, flags: &RpcModeFlags) -> bool {
+    let application_id = rpc_application_id_for_mode(window, mode);
+    [
+        (RpcMode::Media, flags.media.load(Ordering::Relaxed)),
+        (RpcMode::Manual, flags.manual.load(Ordering::Relaxed)),
+        (RpcMode::Custom, flags.custom.load(Ordering::Relaxed)),
+    ]
+    .into_iter()
+    .all(|(other_mode, enabled)| {
+        other_mode == mode
+            || !enabled
+            || rpc_application_id_for_mode(window, other_mode) != application_id
+    })
+}
+
+fn set_rpc_mode_enabled(window: &MainWindow, mode: RpcMode, enabled: bool) {
+    match mode {
+        RpcMode::Media => window.set_rpc_media_enabled(enabled),
+        RpcMode::Manual => window.set_rpc_manual_enabled(enabled),
+        RpcMode::Custom => window.set_rpc_custom_enabled(enabled),
     }
 }
 

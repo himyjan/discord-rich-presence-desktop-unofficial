@@ -16,7 +16,8 @@ png = "0.18"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.10"
-slint = { version = "1.19", default-features = false, features = ["std", "backend-winit", "renderer-software", "compat-1-18", "unstable-fontique-012", "image-default-formats"] }
+slint = { version = "1.19.1", default-features = false, features = ["std", "backend-winit", "renderer-software", "compat-1-18", "unstable-fontique-012", "image-default-formats"] }
+tempfile = "3.27"
 tokio = { version = "1", features = ["macros", "rt", "time", "net", "sync"] }
 twilight-gateway = { version = "0.18", default-features = false, features = ["rustls-native-roots"] }
 twilight-model = "0.18"
@@ -29,7 +30,7 @@ zeroize = "1"
 roxmltree = "0.21"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-slint-build = "1.19"
+slint-build = "1.19.1"
 
 # Native Now Playing readers (one per platform, compiled only for that target).
 [target.'cfg(target_os = "macos")'.dependencies]

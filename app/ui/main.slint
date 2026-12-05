@@ -203,6 +203,8 @@ component RpcField inherits VerticalLayout {
     in property<string> placeholder;
     in property<bool> secret: false;
     in property<bool> enabled: true;
+    callback edited();
+    changed value => { root.edited(); }
     spacing: 4px;
     Text { text: root.label; color: AppTheme.on-surface-variant; font-size: 14px; }
     Rectangle {
@@ -338,6 +340,9 @@ export component MainWindow inherits Window {
 
     // ---- connection / activity (Rust contract) ----
     in-out property<string> application-id: "1571063796418744412";
+    in-out property<string> rpc-media-application-id: "";
+    in-out property<string> rpc-manual-application-id: "";
+    in-out property<string> rpc-custom-application-id: "";
     in-out property<string> rpc-mode: "Custom RPC";
     in-out property<string> activity-name: "Music Presence";
     in-out property<string> activity-details: "Listening to music";
@@ -475,6 +480,7 @@ export component MainWindow inherits Window {
     callback open-url-requested(string);
     callback rpc-mode-toggled(string, bool);
     callback custom-presence-update-requested();
+    callback rpc-application-ids-changed();
 
     function navigate(page: string) { root.current-page = page; }
     function openDrawer() { root.drawer-open = true; }
@@ -608,6 +614,13 @@ export component MainWindow inherits Window {
                         checked <=> root.rpc-media-enabled;
                         toggled => { root.rpc-mode-toggled("Media", root.rpc-media-enabled); }
                     }
+                    RpcField {
+                        label: "Media RPC Application ID";
+                        value <=> root.rpc-media-application-id;
+                        placeholder: AppLocalization.translate(AppLocalization.current_locale, "Numeric Application ID");
+                        enabled: !root.rpc-media-enabled;
+                        edited => { root.rpc-application-ids-changed(); }
+                    }
                     Rectangle {
                         height: 44px;
                         HorizontalLayout {
@@ -663,6 +676,13 @@ export component MainWindow inherits Window {
                         checked <=> root.rpc-manual-enabled;
                         toggled => { root.rpc-mode-toggled("Manual", root.rpc-manual-enabled); }
                     }
+                    RpcField {
+                        label: "Manual RPC Application ID";
+                        value <=> root.rpc-manual-application-id;
+                        placeholder: AppLocalization.translate(AppLocalization.current_locale, "Numeric Application ID");
+                        enabled: !root.rpc-manual-enabled;
+                        edited => { root.rpc-application-ids-changed(); }
+                    }
                     SubtitleText { label: AppLocalization.translate(AppLocalization.current_locale, "Advanced Settings"); }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Name"); value <=> root.activity-name; placeholder: "Music Presence"; }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Details"); value <=> root.activity-details; placeholder: AppLocalization.translate(AppLocalization.current_locale, "Listening to music"); }
@@ -687,6 +707,13 @@ export component MainWindow inherits Window {
                         title: AppLocalization.translate(AppLocalization.current_locale, "Enable Custom RPC");
                         checked <=> root.rpc-custom-enabled;
                         toggled => { root.rpc-mode-toggled("Custom", root.rpc-custom-enabled); }
+                    }
+                    RpcField {
+                        label: "Custom RPC Application ID";
+                        value <=> root.rpc-custom-application-id;
+                        placeholder: AppLocalization.translate(AppLocalization.current_locale, "Numeric Application ID");
+                        enabled: !root.rpc-custom-enabled;
+                        edited => { root.rpc-application-ids-changed(); }
                     }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Name"); value <=> root.custom-name; placeholder: "Music Presence"; }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Details"); value <=> root.custom-details; placeholder: AppLocalization.translate(AppLocalization.current_locale, "Listening to music"); }

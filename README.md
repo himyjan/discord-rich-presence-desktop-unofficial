@@ -79,6 +79,12 @@ automatically detect playback from:
   Spotify and SoundCloud, and
 - local player apps on macOS (Spotify, Apple Music and iTunes) via AppleScript.
 
+Media, Manual and Custom RPC use independent desktop connections. Each mode can
+have its own numeric Discord Application ID; blank mode-specific IDs use the ID
+on the Connections page. IDs are saved in the current user's configuration
+directory and are not credentials. Simultaneously enabled modes must use
+different IDs.
+
 Press **Detect now** for a single scan, or enable **Auto-detect** to keep the
 connected Discord activity in sync. When a full tab URL is unavailable, a
 canonical search link is generated from the window title instead.
