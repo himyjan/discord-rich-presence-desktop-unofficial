@@ -1,0 +1,755 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy bilez</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Bi xêr hatî</string>
+    <string name="features">Taybetmendî</string>
+    <string name="account">Hesab</string>
+    <string name="display">Nîşandan</string>
+    <string name="about">Derbarê</string>
+    <string name="settings">Mîheng</string>
+    <string name="advanced_settings">Mîhengên pêşketî</string>
+    <string name="general_settings">Giştî</string>
+    <string name="language">Ziman</string>
+    <string name="version">Guherto</string>
+    <string name="more">Bêtir</string>
+    <string name="coming_soon">Di demek nêzîk de</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Veke</string>
+    <string name="state_off">Vemirîne</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Erê</string>
+    <string name="cancel">Betal bike</string>
+    <string name="confirm">Pesend bike</string>
+    <string name="save">Tomar bike</string>
+    <string name="delete">Jê bibe</string>
+    <string name="clear">Paqij bike</string>
+    <string name="clear_all_fields">Hemî qadan paqij bike</string>
+    <string name="copy">Kopî bike</string>
+    <string name="copied_to_clipboard">Hate kopîkirin bo clipboard</string>
+    <string name="paste">Pêç bike</string>
+    <string name="update">Nûve bike</string>
+    <string name="restart">Ji nû ve bide destpêkirin</string>
+    <string name="stop">Rawestîne</string>
+    <string name="exit">Derkeve</string>
+    <string name="skip">Derbas bike</string>
+    <string name="search">Lêgerîn</string>
+    <string name="search_placeholder">Bigere…</string>
+    <string name="selected">Hilbijartî</string>
+    <string name="are_you_sure">Ma hûn piştrast in?</string>
+    <string name="retry">Dîsa biceribîne</string>
+    <string name="learn_more">Bêtir fêr bibe</string>
+    <string name="mandatory">Pêwîst</string>
+    <string name="optional">Vebijarkî</string>
+    <string name="auto_scroll">Xwe-gerandin</string>
+    <string name="compact_mode">Moda kompakt</string>
+    <string name="developer_mode">Moda pêşderavê</string>
+    <string name="idling_notification">Bêkar…</string>
+    <string name="no_internet_connection">Têkiliya înternetê tune ye</string>
+    <string name="unknown_error">Çewtiyeke nenas çêbû</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC lê zêde bike</string>
+    <string name="home_add_rpc_tooltip">RPC-yeke nû lê zêde bike (Medya, Destî an Xwerû)</string>
+    <string name="add_rpc_select_type">Cureya RPC hilbijêre:</string>
+    <string name="choose_rpc">RPC-yek hilbijêre</string>
+    <string name="rich_presence_active">Rich Presence çalak e</string>
+    <string name="stop_rpc">RPC rawestîne</string>
+    <string name="stop_rpc_toast">Hemî xizmet rawestîn</string>
+    <string name="service_enabled">Xizmet çalak e</string>
+    <string name="hide_on_pause">RPC dema rawestînê veşêre</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Tespîtkirina sepanê RPC</string>
+    <string name="app_detection_rpc_details">Kizzy dihêle hûn çalakiya xwe ya niha li ser Discord parve bikin bi tespîtkirina ka hûn kîjan sepanê li ser cîhaza xwe bikar tînin bi Tespîtkirina sepanê RPC.</string>
+    <string name="enable_app_detection_rpc">Tespîtkirina sepanê RPC çalak bike</string>
+    <string name="start_app_detection_rpc">Tespîtkirina sepanê RPC bidest bixe</string>
+    <string name="start_app_detection_rpc_toast">Tespîtkirina sepanê RPC dest pê kir</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Medya RPC</string>
+    <string name="media_rpc_details">Têkeliya medyaya we ya niha ji bo Discord bi medya RPC re bikar tîne.</string>
+    <string name="enable_media_rpc">medya RPC çalak bike</string>
+    <string name="start_media_rpc">medya RPC bidest bixe</string>
+    <string name="start_media_rpc_toast">Medya RPC dest pê kir</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC-ya xwerû</string>
+    <string name="custom_rpc_details">Destûrê dide afirandina rewşa dewlemend a xwerû bi Custom RPC re.</string>
+    <string name="enable_custom_rpc">RPC-ya xwerû çalak bike</string>
+    <string name="start_custom_rpc_toast">RPC-yê bi taybet destpêkirî</string>
+    <string name="custom_rpc_running">RPC-ya xwerû dixebite</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Destûrê dide danîna rewşa we ya Discord bi karanîna pêşwextên diyarkirî bi Console RPC re.</string>
+    <string name="enable_console_rpc">konsol RPC çalak bike</string>
+    <string name="start_console_rpc_toast">RPC-yê ji bo konsolê destpêkirî</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC-ya destî</string>
+    <string name="manual_rpc_details">Li navbera Tespîtkirina sepanê RPC û medya RPC de biguhere.</string>
+    <string name="enable_manual_rpc">RPC-ya destî çalak bike</string>
+    <string name="start_manual_rpc">RPC-ya destî bidest bixe</string>
+    <string name="start_manual_rpc_toast">RPC-ya destî dest pê kir</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Niha sepanê bidest bixe</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Nav: Navê lîtir an sepanê</string>
+    <string name="activity_type_label">Cure: Yê xebatyekê çi dike (mîna “Dilîstin”, “Temaşekirin”, “Guhdarî”)</string>
+    <string name="custom_activity_type_desc">Cureya çalakiyê ya pêşwext diguherîne. Tenê ji bo medya û RPC-ya ceribandinê dixebite
+        </string>
+    <string name="activity_type_invalid">Cureyek çalakiyê ya derbasdar binivîse (0-5, ji bilî 4)</string>
+    <string name="activity_type_not_rich_presence">Rewşa xwerû (4) û Rewşa daleqandî (6) wek kartên Rewşa Dewlemend nayên nîşandan</string>
+    <string name="activity_details_label">Hûrguli: Danasîna sereke</string>
+    <string name="enter_details">Hûrguliyan binivîse</string>
+    <string name="activity_state_label">Rewş: Rewşa duvemî</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Lîstikek dilîze</string>
+    <string name="activity_listening_title">Guhdarî dike: %1$s</string>
+    <string name="activity_watching_title">Temaşe dike: %1$s</string>
+    <string name="activity_competiting_title">Pêşbaziyê dike: %1$s</string>
+    <string name="activity_competitive">Pêşbazî</string>
+    <string name="activity_streaming_title">Weşan dike: %1$s</string>
+    <string name="activity_type_playing">Dilîstin</string>
+    <string name="activity_type_streaming">Weşan</string>
+    <string name="activity_type_listening">Guhdarî</string>
+    <string name="activity_type_watching">Temaşe</string>
+    <string name="activity_type_custom_status">Rewşa xwerû</string>
+    <string name="activity_type_competing">Pêşbazî</string>
+    <string name="activity_type_hang_status">Rewşa daleqandî</string>
+    <string name="activity_type_auto">Otomatîk</string>
+    <string name="activity_fallback_music">mûzîk</string>
+    <string name="activity_fallback_video">vîdyo</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Otomatîk · %1$s</string>
+    <string name="auto_detect_activity_type">Tewza çalakliyê bi awayê otomatîk were nasîn</string>
+    <string name="auto_detect_activity_type_desc">Appên muzîkê bi awayê muzîkê û appên vîdyoyê bi awayê vîdyoyê tê nasîn, loma YouTube Music êdî wekî lêtir nîşan dide. Tewza ji bo yek app ê hilbijandî herdem serdest e.</string>
+    <string name="activity_type_fallback_desc">Ji bo appên nasîbar ne tê de, û ji bo her app de bi awayê ku nasîna otomatîk vekirin e.</string>
+    <string name="custom_activity_status">Rewşa çalakiyê ya xwerû</string>
+    <string name="custom_activity_status_desc">Rewşa çalakiyê ya pêşwext diguherîne</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Serhêl</string>
+    <string name="status_idle">Bêkar</string>
+    <string name="status_dnd">Aciz nekin</string>
+    <string name="status_invisible_offline">Veşartî û wekî ne-serhêl tê nîşandan</string>
+    <string name="status_offline">Ne serhêl</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Kom: Mezinahiya komê û kapasîteda komê nîşan dide</string>
+    <string name="party_max">Hejmara herî zêde ya komê</string>
+    <string name="user_profile_party">(%1$d ji %2$d)</string>
+    <string name="party_invalid_number">Mezinahiya komê divê jimarrek tevahî be</string>
+    <string name="party_less_than_zero">Mezinahiya komê divê ji sifirê mezintir be</string>
+    <string name="party_greater_than_max">Mezinahiya komê ya heyî divê ji ya herî zêde derbas nebe</string>
+    <string name="party_max_cannot_be_empty">Mezinahiya komê ya herî zêde nikare vala be</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Demjimêran çalak bike</string>
+    <string name="activity_start_timestamps">Demên destpêkê</string>
+    <string name="activity_stop_timestamps">Demên rawestandinê</string>
+    <string name="start_timestamp_ms">Dema destpêkê (bi mîlîçirk)</string>
+    <string name="end_timestamp_ms">Dema dawiyê (bi mîlîçirk)</string>
+    <string name="timestamp_mode">Moda demjimêrê</string>
+    <string name="timestamp_mode_default">Medya / Sepan (pêşwext)</string>
+    <string name="timestamp_mode_current">Wek dema niha ya rojê</string>
+    <string name="timestamp_mode_custom">Xwerû</string>
+    <string name="time_elapsed">%1$s derbas bû</string>
+    <string name="time_left">%1$s maye</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Platforma çalakiyê</string>
+    <string name="platform_none_desktop">Tu (Sermase)</string>
+    <string name="platform_desktop">Sermase</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Bişkokên RPC</string>
+    <string name="button1_label">Nivîsa bişkoka 1 a çalakiyê</string>
+    <string name="button1_url">URL-ya bişkoka 1</string>
+    <string name="button2_label">Nivîsa bişkoka 2 ya çalakiyê</string>
+    <string name="button2_url">URL-ya bişkoka 2</string>
+    <string name="activity_button_max_character">Sînorê herî zêde yê tîpan 31 e</string>
+    <string name="use_custom_buttons">Bişkokên xwerû bikar bîne</string>
+    <string name="use_custom_buttons_desc">Bişkokên pêşwext ji bo nîşandana li ser RPC-ya Medya û tespîtkirina sepanê RPC bikar bîne</string>
+    <string name="stream_url">URL-ya weşanê</string>
+    <string name="stream_url_info">Tenê URL-yên https://twitch.tv/ û https://youtube.com/ dixebitin.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL-ya hûrguliyan</string>
+    <string name="rpc_state_url">URL-ya rewşê</string>
+    <string name="rpc_large_url">URL-ya wêneya mezin</string>
+    <string name="rpc_small_url">URL-ya wêneya biçûk</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Wêneya mezin a çalakiyê</string>
+    <string name="small_image">Wêneya biçûk a çalakiyê</string>
+    <string name="large_text">Nivîsa mezin a çalakiyê</string>
+    <string name="small_text">Nivîsa biçûk a çalakiyê</string>
+    <string name="browse_files">Pelên gerîn</string>
+    <string name="upload_image">Wêneyê bar bike</string>
+    <string name="show_cover_art">Wêneya bergê nîşan bide</string>
+    <string name="show_cover_art_desc">Berga albûmê wek wêneya mezin nîşan bide</string>
+    <string name="rpc_hide_cover_art">Wêneyên bergê veşêre</string>
+    <string name="rpc_hide_cover_art_desc">Tenê nivîsê li hemî cureyên RPC (Medya, Xwerû, Konsol, Ceribandin) nîşan bide. Berg dê li ser Discord-ê neyên nîşandan.</string>
+    <string name="rpc_default_cover_art_large">Berga mezin a pêşwext</string>
+    <string name="rpc_default_cover_art_large_desc">URL-ya wêneyê ya ku dema agahdarî berga wê tune wek berga mezin were bikar anîn</string>
+    <string name="rpc_default_cover_art_small">Berga biçûk a pêşwext</string>
+    <string name="rpc_default_cover_art_small_desc">URL-ya wêneyê ya ku dema agahdarî berga wê tune wek berga biçûk were bikar anîn</string>
+    <string name="use_low_res_icon">Wêneyên bi çareseriya kêm bikar bîne</string>
+    <string name="use_low_res_icon_desc">Îkoneke sepanê ya bi çareseriya kêm ji bo nîşandana li ser RPC bikar bîne (heke RPC têk diçe, vê veke). Ev mîheng dê li sepanan jî were sepandin.
+        </string>
+    <string name="delete_saved_icon_urls">Girêdanên îkonê yên tomarkirî jê bibe</string>
+    <string name="delete_saved_icon_urls_desc">URL-yên îkona sepanê yên di pelên herêmî de tomarkirî jê bibe (tenê gava pêwîst bikar bîne, ji ber ku ew dê dîsa wêneyan bişîne pêşkêşkerên Discord-ê û bêtir daneyan bixwe)
+        </string>
+    <string name="use_imgur_desc">Imgur wek nûnerê wêneyan ê alternatîf bikar bîne.</string>
+    <string name="set_imgur_client_id">nasnameya xerîdar a Imgur deyne</string>
+    <string name="set_imgur_client_id_desc">Heke bi Imgur wêne nayên nîşandan, hûn dikarin Client ID ya xwe deyne
+        </string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Pêşdîtina RPC</string>
+    <string name="config_name">Nava mîhengê</string>
+    <string name="config_name_empty">Nava mîhengê nikare vala be</string>
+    <string name="load_config">Ji Pelan Bar Bike</string>
+    <string name="save_config">Mîhengê Tomar Bike</string>
+    <string name="delete_configs">Mîhengê Jê Bibe</string>
+    <string name="share_config">Mîhengê parve bike</string>
+    <string name="select_a_config">Mîhengek Hilbijêre</string>
+    <string name="configs_directory">Peldanka mîhengan</string>
+    <string name="custom_rpc_directory">Peldanka hilanîna mîhengên RPC-ya xwerû</string>
+    <string name="select_directory">Peldankê hilbijêre</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; bi serkeftî hat tomarkirin</string>
+    <string name="error_saving_config_toast">Xeletiya tomarkirina mîhengê</string>
+    <string name="delete_config_successfully_toast">%1$s bi serkeftî hat jêbirin</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Mîhenga xebata berê deyne nav qadên RPC-ya xwerû
+        </string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Qadên RPC-ya xwerû ji RPC-ya herî dawî ya hatî xebitandin bixweber deyne
+        </string>
+    <string name="copy_to_custom_rpc">Li RPC-ya xwerû kopî bike</string>
+    <string name="copy_to_custom_rpc_desc">Rewşa medya/destî ya niha li edîtorê RPC-ya xwerû kopî bike</string>
+    <string name="copied_to_custom_rpc">Li mîhenga RPC-ya xwerû hat kopîkirin</string>
+    <string name="copy_to_custom_rpc_no_presence">Tu rewş ji bo kopîkirinê tune</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Taxteya RPC-ya xwerû</string>
+    <string name="custom_rpc_board_open">Taxteya RPC-ya xwerû vekin</string>
+    <string name="custom_rpc_board_open_desc">Taxteyên rewşa xwerû birêve bibin û çalak bikin</string>
+    <string name="custom_rpc_board_add">Taxte lê zêde bike</string>
+    <string name="custom_rpc_board_edit">Taxte biguherîne</string>
+    <string name="custom_rpc_board_delete">Taxte jê bibe</string>
+    <string name="custom_rpc_board_activate">Çalak bike</string>
+    <string name="custom_rpc_board_deactivate">Neçalak bike</string>
+    <string name="custom_rpc_board_label">Etîketa taxteyê</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC bi taybet</string>
+    <string name="rpc_tab_console_presets">RPC ji bo konsolê</string>
+    <string name="rpc_tab_console_presets_desc">Ji bo ku sazî Console RPC yê hatû preset hilbijêre. Pişî tu her dewerekê di hilata Custom RPC de bipîrîn.</string>
+    <string name="rpc_tab_back_to_settings">Vegere ve Custom RPC ayarlanên</string>
+    <string name="console_options_title">Vebijarkên konsol RPC</string>
+    <string name="console_presets_title">Pêşwext</string>
+    <string name="console_games_title">Lîstik</string>
+    <string name="console_preset_games">Ji bo hatû avahandin</string>
+    <string name="console_detected">Hat nasîrandin</string>
+    <string name="console_detected_in_game">Di lêtirê de</string>
+    <string name="console_detected_games">Lîstikên tespîtkirî</string>
+    <string name="console_detected_hint">Bide da ku bi kar jêr Console RPC biÎ sûde</string>
+    <string name="console_game_selected">%1$s ji bo konsol RPC hat hilbijartin</string>
+    <string name="console_auto_detect">DroidDeck / Eden bi awayê otomatîk were nasîn</string>
+    <string name="console_include_spoofed">Çûdax buildan têbîne</string>
+    <string name="console_preset_name">Nava pêşwextê</string>
+    <string name="console_preset_new">Pêşwextê nû</string>
+    <string name="console_preset_edit">Pêşwext biguherîne</string>
+    <string name="console_preset_applied">Pêşwext hat sepandin</string>
+    <string name="console_preset_delete_title">Pêşwext were jêbirin?</string>
+    <string name="console_preset_delete_desc">Pêşwext dê ji lîsteyê were rakirin. Pêşwextên çêkirî nayên jêbirin.</string>
+    <string name="console_preset_embedded">Çêkirî</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Hilbijartina sepanê</string>
+    <string name="app_preferences">Tercihên sepanê</string>
+    <string name="app_preferences_desc">Hilbijêre ka kîjan sepan ji bo RPC-ya destî çalak in</string>
+    <string name="turn_on_all_apps">Hemî sepanan veke</string>
+    <string name="turn_on_all_apps_desc">medya RPC ji bo hemî sepanan veke</string>
+    <string name="turn_off_all_apps">Hemî sepanan vemirîne</string>
+    <string name="turn_off_all_apps_desc">medya RPC ji bo hemî sepanan vemirîne</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Nava hunermendê çalak bike</string>
+    <string name="enable_album_name">Nava albûmê çalak bike</string>
+    <string name="show_app_icon">Îkona sepanê nîşan bide</string>
+    <string name="show_channel_icon">Îkona kanalê nîşan bide</string>
+    <string name="show_channel_icon_desc">wêneya profîlêê vîdyoyê/kanalê wek wêneya biçûk nîşan bide (tenê ji bo vîdyo/muzîka yek-kanalî)</string>
+    <string name="show_playback_state">Rewşa lîstinê nîşan bide</string>
+    <string name="show_song_as_title">Stranê wek sernav nîşan bide</string>
+    <string name="show_app_name_in_details">Nava sepanê di hûrguliyan de nîşan bide</string>
+    <string name="show_app_name_in_details_desc">Li rêza hûrguliyan (rêza 2) a rewşa RPC-ya medyayê &quot; • nava sepanê&quot; lê zêde bike</string>
+    <string name="media_rpc_use_apps_rpc">Sepan û lîstikan nîşan bide</string>
+    <string name="media_rpc_use_apps_rpc_desc">Dema tu medya nayê lîstin, sepan an lîstika vekirî wek çalakiya xwe ya Discord nîşan bide</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Bişkoka medyayê lê zêde bike</string>
+    <string name="use_youtube_button_desc">Dema medya tê lîstin bixweber bişkokek klîkkirî (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) lê zêde bike
+        </string>
+    <string name="link_to_artist_channel">Girêdan bi kanala hunermend re</string>
+    <string name="link_to_artist_channel_desc">Bişkokek duyemîn lê zêde dike ku bi hunermendê medyaya hatî lîstin ve girêdide</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Destûrê bide RPC-ya destî ku sepanên dixebitin tespît bike</string>
+    <string name="manual_rpc_detect_media">Destûrê bide RPC-ya destî ku lîstina medyayê tespît bike</string>
+    <string name="manual_rpc_detect_artist">Destûrê bide RPC-ya destî ku nava hunermend nîşan bide</string>
+    <string name="manual_rpc_detect_album">Destûrê bide RPC-ya destî ku nava albûmê nîşan bide</string>
+    <string name="manual_rpc_title_toggle">Sernav</string>
+    <string name="manual_rpc_title_toggle_desc">Agahdariya stranê li şûna nava sepanê di sernavê çalakiyê de nîşan bide
+        </string>
+    <string name="title_source_song">Nava stranê</string>
+    <string name="title_source_artist">Hunermend</string>
+    <string name="rpc_settings_button_configs">Mîhenga bişkokan ji bo Media û tespîtkirina sepanê RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Nava sepanê</string>
+    <string name="completion_app_name_detected">Nava sepanê ya tespîtkirî</string>
+    <string name="completion_media_title">Sernavê stran/vîdyoyê</string>
+    <string name="completion_media_artist">Hunermendê sereke</string>
+    <string name="completion_media_author">Nivîskarê sereke</string>
+    <string name="completion_media_album">Nava albûmê</string>
+    <string name="completion_media_album_artist">Hunermendê albûmê</string>
+    <string name="completion_media_duration">Demjimêra şopê</string>
+    <string name="completion_media_writer">Nivîskar</string>
+    <string name="completion_media_composer">Bestekar</string>
+    <string name="completion_battery">Asta batterê</string>
+    <string name="completion_playback">Rewşa lîstinê</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">bijîne bitarîne Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">bijîne bitarîne programê Discordê herêma</string>
+    <string name="paste_account_token">Koda hesabê xwe bi destan bixin</string>
+    <string name="logged_in">Têketî</string>
+    <string name="logout">Derkeve</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Nasnameya sepanê</string>
+    <string name="custom_application_id">Nasnameya sepanê ya çalakiya xwerû</string>
+    <string name="custom_application_id_desc">Nasnameya sepanê ya Discord-ê ya pêşwext diguherîne</string>
+    <string name="application_id_invalid">Ji kerema xwe nasnameyeke derbasdar ya sepanê binivîse</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Şêwirmethod</string>
+    <string name="rpc_connection_method_desc">Hilbijardine Kizzy çawa bi Discordê têkev</string>
+    <string name="currently_using">Di heta niha de bikar tîne: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (hesaba Discord ya te)</string>
+    <string name="rpc_connection_method_local">Separa Discord a herêmî (bê têketin)</string>
+    <string name="discord_oauth2_authorize">Bi Discordê ve</string>
+    <string name="discord_oauth2_authorize_desc">Kizzy bê xwe bibeşê bibe ku egirtekên te di profîla Discord ya te de nîşan bide</string>
+    <string name="discord_oauth2_client_id">Nasnameya xerîdar a Discord OAuth</string>
+    <string name="discord_oauth2_client_id_desc">Nasnameya sepanê ya Discord (Client ID) ya vebijarkî ji https://discord.com/developers/applications. Ji bo bikaranîna girêdana Gateway vala bimêre.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">Sepanê RPC %1$s</string>
+    <string name="tap_to_authorize_app">Ji bo destûrbikirina sepanê %1$s bitikîne</string>
+    <string name="authorized_app">Destûr hat dayîn • sepanê %1$s</string>
+    <string name="rpc_app_authorized_toast">Sepanê RPC %1$s destûr hat dayîn</string>
+    <string name="authorization_failed">Destûrbikirin têk çû</string>
+    <string name="unexpected_error">Çewtiyeke nenas: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Profîla bikarhêner</string>
+    <string name="go_to_profile">Here profîlê</string>
+    <string name="user_profile_bio">Jînenîgarî</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Hîn jînenîgarî tune.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Jînenîgarî bi rêya Discord OAuth2 tune. Ji bo nîşandana wê bi koda hesabê têketî bibe.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Jînenîgariya temam bibîne</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Kêmtir nîşan bide</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Pêşdîtina RPC vekin</string>
+    <string name="user_profile_special_button">Bişkoka taybet</string>
+    <string name="user_profile_error">Profîla bikarhêner nehat nûvekirin:</string>
+    <string name="no_internet_user_profile">Girêdana înternetê tune. Paşê dîsa biceribîne.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Mijara Tarî</string>
+    <string name="amoled_theme">Tema AMOLED</string>
+    <string name="follow_system">Li pey pergalê</string>
+    <string name="dynamic_color">Rengê dînamîk</string>
+    <string name="dynamic_color_desc">Rengên ji dîwarê kaxezê sepandin</string>
+    <string name="primary_color">Rengê sereke</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Şêweya temayê</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Sîstema sêwiranê ya ku li seranserê sepanê tê bikar anîn hilbijêre</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Sazkirin</string>
+    <string name="setup_desc">Berî berdewamkirinê tê pêşniyarkirin ku çalakiyên pêwîst bêne kirin da ku hemî taybetmendiyên sepanê bixebitin.
+        </string>
+    <string name="discord_setup_title">Berî destpêkirinê</string>
+    <string name="discord_setup_desc">Bawerîn weke Discord dest dike çalaklıya te di pîrofilê de weke nîşan bike.</string>
+    <string name="discord_step1_title">Girêdek 1: Sazgehên bangiyê veke</string>
+    <string name="discord_step1_content">App\'a Discord veke → îkona "Tu" (wîneyê profilê) bide → Sazgeh (⚙️) bide → bihere û "Naver û civakî" (an "Bangiya çalakliyê" di awayên kevn) bide.</string>
+    <string name="discord_step2_title">Girêdek 2: Parvekirina çalakliyê veke</string>
+    <string name="discord_step2_content">"Çalaklıya xwe parve bike" bine û veke. Li bin "Li ku çalaklıya xwe parve dikim" hilbijêre "Bi hemû serveran parve bike". Li ser "Serverên xwe" da bide ser û serverên ku tu dixwazî rewşa xwe bêdît were veke.</string>
+    <string name="discord_step3_title">Girêdek 3: Rewşa xwe ya online kontrol bike</string>
+    <string name="discord_step3_content">Li statûsa xwe (bin navê tebûkerê) bide û hilbijêre Online, Bêkar an Nêh lê bêxe. ⚠️ Nexe învisible bî bi kar tîne — Discord de çalaklıya Kizzy di de wextê ku tu învisible bûyî ve dike.</string>
+    <string name="discord_tip_title">"Çalaklıya xwe parve bike" nenihêrî?</string>
+    <string name="discord_tip_content">Çendekin weşanên mobile yê Discord ev pergihên vekirinê dihejîn. discord.com di Chrome de veke → "Rûbara destdestûyê" were veke → tê veke → Sazgeh (⚙️) → Bangiya çalakliyê → "Çalaklıya xwe parve bike" veke.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Destûr pêwîst e</string>
+    <string name="permission_granted">Destûr hat dayîn</string>
+    <string name="permission_not_granted">Destûr nehat dayîn, ji bo destûrkirinê bitikîne</string>
+    <string name="grant_permission">Destûrê bide</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Gihîştina hilanînê</string>
+    <string name="request_for_storage_access">Destûra hilanînê ji bo xebitandina taybetmendiyên mîhengê pêwîst e. Ji kerema xwe destûrê bide.
+        </string>
+    <string name="text_after_permission_denied">Gihîştina hilanînê ji bo vê sepanê girîng e ku mîhengan di peldankên giştî de hilîne. Ji kerema xwe destûrê bide.
+        </string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Destûra gihîştina agahdariyan</string>
+    <string name="usage_access">Gihîştina bikaranînê pêwîst e</string>
+    <string name="usage_access_desc">Gav 1: Agahiyên sepanê vekin (⋮ → Destûrên sînorkirî), paşê Gav 2: Gihîştina bikaranînê veke.</string>
+    <string name="allow_usage_access">Gihîştina bikaranînê destûr bide</string>
+    <string name="allow_usage_access_desc">Gav 2: Mîhengên gihîştina bikaranînê vekin û Kizzy-Enhanced veke.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Ji bo tespîtkirina sepanê RPC gihîştina bikaranînê pêwîst e. Ji kerema xwe di Mîhengan de destûrê bide.</string>
+    <string name="post_notification">Agahdarî bişîne</string>
+    <string name="request_for_post_notification">Destûra nîşandana agahdariyê bide</string>
+    <string name="request_for_notification_access">Ji bo derxistina agahdariya medyayê gihîştina agahdariyan pêwîst e. Di lîsteya mîhengan a ku vedibe de &quot;Kizzy-Enhanced&quot; bibîne û bitikîne, paşê wê veke.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Başkirina batterê</string>
+    <string name="battery_optimization_desc">Kizzy di paşerojê de bixebite da ku Rewşa Dewlemend a Discord piştî demekê rawest nebe.</string>
+    <string name="battery_optimization_unrestricted">Bêsînor</string>
+    <string name="battery_optimization_restricted">Sînorkirî</string>
+    <string name="background_data_usage">Bikaranîna daneya paşîn</string>
+    <string name="background_data_usage_desc">Destûr bidin Kizzy ku daneyên mobîl di paşerojê de bikar bîne da ku dema ku serîlêdan girtî ye, hebûna dewlemend berdewam dike</string>
+    <string name="background_data_usage_allowed">Destûr kirin</string>
+    <string name="background_data_usage_restricted">Bisînorkirî</string>
+    <string name="background_data_open_settings">Mîhengên daneyan vekin</string>
+    <string name="background_data_settings_error">Nikare mîhengên daneya paşîn li ser vê cîhazê veke</string>
+    <string name="background_data_fallback_hint">Ger cîhaza we agahdariya sepanê vekir, li daneya paşîn, karanîna daneyê, an hilberkera pîlê / sepanê bigerin û destûr bidin çalakiya paşîn</string>
+    <string name="use_a_vpn_desc">Dibe ku têketina Discord-ê li welatê we bê VPN/DPI nexebite. Ji bo berdewamkirinê VPN/DPI bikar bîne.
+        </string>
+    <string name="user_data_policy">Ev sepan tu daneya bikarhêner berhev nake</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Tomar (Logs)</string>
+    <string name="pause_logs">Tomaran rawestîne</string>
+    <string name="resume_logs">Tomaran dewam bike</string>
+    <string name="filter_logs">Tomaran parzûn bike</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Here serê</string>
+    <string name="jump_to_bottom">Here jêrê</string>
+    <string name="save_logs_to_file">Têgehneyan di pelê de tom bike</string>
+    <string name="logs_saved_toast">Têgehneyan di %1$s de hatin tomkirin</string>
+    <string name="logs_save_error">Têgehneyan nehatin tomkirin</string>
+    <string name="tap_to_collapse">Ji bo bigistîne bitikîne</string>
+    <string name="app_crashed">Sepan têk çû</string>
+    <string name="share_crash_logs">LOGAN PARVE BIKE</string>
+    <string name="share_crash_logs_desc">Ji kerema xwe logan bi şopa stûnê ya jêrîn re bişînin kanalê Discord-ê:
+        </string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Tomara guhertinan</string>
+    <string name="update_check_for_update">Ji bo nûvekirinê tê kontrolkirin…</string>
+    <string name="update_no_updates_available">Tu nûvekirin tune</string>
+    <string name="update_installing">Tê sazkirin…</string>
+    <string name="update_download_error">Dakêşandin têk çû. Dîsa biceribîne.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Delta tê dakêşin</string>
+    <string name="ota_stage_applying_delta">Delta tê sepandin</string>
+    <string name="ota_stage_downloading_entry_bundle">Benda Entry tê dakêşin</string>
+    <string name="ota_stage_applying_entry_delta">Delta-ya Entry tê sepandin</string>
+    <string name="ota_stage_rebuilding_apk">APK ji nû ve tê avêkirin</string>
+    <string name="ota_stage_downloading_update">Nûvekirin tê dakêşin</string>
+    <string name="ota_stage_verifying_checksum">Checksum tê kontrolkirin</string>
+    <string name="ota_update_ready">Nûvekirin amade ye</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) ji bo sazkirinê amade ye.</string>
+    <string name="ota_reconstructed_delta">Bi patcha delta ABI ve hat avekirin &amp; hat kontrolkirin.</string>
+    <string name="ota_full_apk_verified">APK-ya temam hat dakêşin &amp; hat kontrolkirin.</string>
+    <string name="ota_install">Saz bike</string>
+    <string name="ota_update_error">Xeletiya Nûvekirinê</string>
+    <string name="update_status_ready">Amade ye</string>
+    <string name="update_status_preparing_delta">Patcha delta-ya entry tê amadekirin...</string>
+    <string name="update_status_downloading_full">APK-ya temam a guhertoyê tê dakêşin...</string>
+    <string name="update_status_patched_ready">APK-ya patch kirî ji bo sazkirinê amade ye</string>
+    <string name="update_status_full_ready">APK-ya temam ji bo sazkirinê amade ye</string>
+    <string name="update_status_update_ready">Nûvekirin ji bo sazkirinê amade ye</string>
+    <string name="update_status_installing">Pakêjkerê sazkirinê tê vekirin...</string>
+    <string name="update_status_failed">Nûvekirin têk çû</string>
+    <string name="update_install_delta">Delta saz bike</string>
+    <string name="update_install_apk">APK saz bike</string>
+    <string name="update_unable_launch_installer">Nikare sazkerê bide destpêkirinê</string>
+    <string name="update_prepare_failed">Amadekirina nûvekirinê têk çû</string>
+    <string name="update_enable_unknown_apps">Ji kerema xwe ji bo Kizzy \'Sazkirina sepanên nenasan\' çalak bike, paşê dîsa biceribîne.</string>
+    <string name="update_entry_delta_fallback">Sazkirina delta-ya entry neqed; APK-ya temam tê dakêşin.</string>
+    <string name="apk_missing_or_unreadable">Pele APK tune ye an nikare bixwîne: %1$s</string>
+    <string name="apk_fileprovider_error">Xeletiya yola FileProvider: %1$s</string>
+    <string name="apk_no_installer">Di vê cîhazê de tu sazkerê pakêjê Android tune</string>
+    <string name="apk_permission_denied">Dema sazkerê APK tê bide destpêkirinê destûr nehat dayîn</string>
+    <string name="apk_installer_launch_failed">Sazkerê APK nehat bide destpêkirinê</string>
+    <string name="apk_unknown_sources_error">Nikare Mîhengên Sepanên Nenasan veke</string>
+    <string name="auto_check_update">Nûvekirin otomatîk kontrol bike</string>
+    <string name="auto_check_update_desc">Kontrola guhertoyên nû a sepanê li destpêkê bi awayê otomatîk bike.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">Bixwîne (README)</string>
+    <string name="github_readme_desc">Depoya GitHub-ê kontrol bike</string>
+    <string name="github_latest_release">&quot;Guhertoya herî dawî &quot;</string>
+    <string name="github_latest_release_desc">Li guhertoya nû û tomara guhertinan bigere</string>
+    <string name="github_discussions">Diskûrayên GitHub</string>
+    <string name="github_discussions_desc">Pirsgirêk bîne, xeletî rapor bike, an ragerîn parve bike</string>
+    <string name="github_issue">Pirsgirêka GitHub-ê</string>
+    <string name="github_issue_desc">Ji bo rapora xeletiyê an daxwaza taybetmendiyê pirsgirêkekê bişîne</string>
+    <string name="privacy_policy">Polîtîkaya Taybetmendiyê</string>
+    <string name="privacy_policy_desc">Siyaseta nepenîtiyê kontrol bike</string>
+    <string name="credits">Spasname</string>
+    <string name="credits_desc">Spas ji bo pirtûkxaneyên bikarhatî û beşdaran</string>
+    <string name="design_credits">Spasên sêwiranê</string>
+    <string name="contributors">Beşdar</string>
+    <string name="drawer_subtitle_help">ALÎKARÎ</string>
+    <string name="drawer_faq">Pirsên pir têne pirsîn</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm çalak bike</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Navê bikarhêner</string>
+    <string name="lastfm_password">Şîfre</string>
+    <string name="lastfm_login">Têketin</string>
+    <string name="lastfm_logout">Derketin</string>
+    <string name="lastfm_get_token">Koda destûrê bigire</string>
+    <string name="lastfm_get_session">Rûniştinê bigire</string>
+    <string name="lastfm_authenticated">Erêkirî</string>
+    <string name="lastfm_not_authenticated">Ne erêkirî</string>
+    <string name="lastfm_show_password">Şîfre nîşan bide</string>
+    <string name="lastfm_hide_password">Şîfre veşêre</string>
+    <string name="login_with_username_password">Bi Navê Bikarhêner û Şîfre Têkeve</string>
+    <string name="lastfm_authorize_toast">Di borwer de destûrê bide, paşê bitikîne Rûniştinê bigire</string>
+    <string name="lastfm_enter_credentials">Pêşî navê bikarhêner û şîfre binivîse</string>
+    <string name="lastfm_get_session_failed">Last.fm rûniştinê nigirtin têk çû: %1$s</string>
+    <string name="lastfm_login_failed">Têketina Last.fm têk çû</string>
+    <string name="lastfm_login_failed_detail">Têketina Last.fm têk çû: %1$s</string>
+    <string name="lastfm_logged_in">Têketî ya Last.fm</string>
+    <string name="lastfm_logged_in_as">Têketî ya Last.fm wekî %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm çalak bike</string>
+    <string name="librefm_api_key">Kilîta API ya Libre.fm</string>
+    <string name="librefm_secret">Veşartiya API ya Libre.fm</string>
+    <string name="librefm_username">Navê bikarhêner ê Libre.fm</string>
+    <string name="librefm_password">Şîfreya Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz çalak bike</string>
+    <string name="listenbrainz_user_token">Koda bikarhêner</string>
+    <string name="listenbrainz_user_token_desc">Koda xwe ji https://listenbrainz.org/profile/ bigire.</string>
+    <string name="listenbrainz_setup_title">Koda Bikarhêner a ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Bi AuthTabIntent re profîla ListenBrainz vekin, Koda Bikarhêner kopî bike, paşê wê li jêr pêç bike.</string>
+    <string name="open_listenbrainz_profile">Profîla ListenBrainz Vekin</string>
+    <string name="connected_as">Girêdayî wekî %1$s</string>
+    <string name="verify_and_save">Kontrol bike &amp; Tomar bike</string>
+    <string name="listenbrainz_enter_token_first">Pêşî koda bikarhêner a ListenBrainz binivîse</string>
+    <string name="listenbrainz_token_saved">Koda ListenBrainz hat tomarkirin</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Hejmara heyî ya komê nîşan bide</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Tabloya puanan a Discord</string>
+    <string name="discord_leaderboard_desc">Tabloya puanan li kanalê Discord bişîne</string>
+    <string name="discord_leaderboard_enabled">Tabloya puanan a Discord çalak bike</string>
+    <string name="discord_leaderboard_bot_token">Koda botê</string>
+    <string name="discord_leaderboard_bot_token_desc">Koda botê ya Discord bi gihîştina kanalê</string>
+    <string name="discord_leaderboard_channel_id">Nasnameya kanalê</string>
+    <string name="discord_leaderboard_channel_id_desc">Nasnameya kanala Discord ji bo şandina tabloya puanan</string>
+    <string name="discord_leaderboard_interval">Navbera nûvekirinê (deqîqe)</string>
+    <string name="discord_leaderboard_interval_desc">Tabloya puanan çend caran were şandin</string>
+    <string name="discord_leaderboard_max_entries">Hejmara herî zêde ya rêzan</string>
+    <string name="discord_leaderboard_max_entries_desc">Hejmara herî zêde ya rêzan di her şandinê de</string>
+    <string name="discord_leaderboard_title">Sernavê tabloya puanan</string>
+    <string name="discord_leaderboard_title_desc">Sernavê embedkirî</string>
+    <string name="discord_leaderboard_description">Danasîn</string>
+    <string name="discord_leaderboard_description_desc">Danasîna embedkirî</string>
+    <string name="discord_leaderboard_submit_score">Puan bişîne</string>
+    <string name="discord_leaderboard_submit_score_desc">Puanê tabloyê bi destan bişîne</string>
+    <string name="discord_leaderboard_connection">Girêdan</string>
+    <string name="discord_leaderboard_embed">Embedkirin</string>
+    <string name="discord_leaderboard_updates">Nûvekirin</string>
+    <string name="discord_leaderboard_top_entries">Rêzên herî jor</string>
+    <string name="discord_leaderboard_no_entries">Hîn tu puan nehatiye şandin.</string>
+    <string name="discord_leaderboard_post_now">Niha bişîne</string>
+    <string name="discord_leaderboard_post_now_desc">Tabloya puanan a niha bişîne kanalê diyarkirî</string>
+    <string name="discord_leaderboard_post_success">Tabloya puanan hat şandin</string>
+    <string name="discord_leaderboard_post_failed">Tabloya puanan nehat şandin. Koda botê, nasnameya kanalê û destûran kontrol bike.</string>
+    <string name="discord_leaderboard_no_scores">Hîn tu puan ji bo şandinê tune.</string>
+    <string name="discord_leaderboard_config_missing">Koda botê û nasnameya kanalê lê zêde bike da ku şandin dest pê bike</string>
+    <string name="discord_leaderboard_invalid_value">Nirxek derbasdar binivîse</string>
+    <string name="discord_leaderboard_player_name">Nava lîstikvan</string>
+    <string name="discord_leaderboard_score">Puan</string>
+    <string name="discord_leaderboard_game_id_optional">Nasnameya lîstikê (vebijarkî)</string>
+    <string name="discord_leaderboard_score_saved">Puan hat şandin</string>
+    <string name="discord_leaderboard_entry_points">%1$d puan</string>
+    <string name="no_about_me_text_is_set_on_this_account">Hêj anya nûseneke tê karanandin.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Avatar û banner profilyekî xwezkar nû kirin.</string>
+    <string name="no_media_detected_yet">Medya nû hatiye didanin.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Medya nû hatiye didanin. Yekê biçar bike li ber aplikasyonekî pembanîkirî yê webbrowser.</string>
+    <string name="not_connected">Pêdbûn nû hat</string>
+    <string name="not_connected_1">Pêdbûn nû hat.</string>
+    <string name="not_logged_in">Gire nû kiriye</string>
+    <string name="not_signed_in">Gire nû kiriye</string>
+    <string name="numeric_application_id">Application ID jimara</string>
+    <string name="open">Bikeve</string>
+    <string name="open_sign_in_link">Bandora giran bikeve</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Bandora giranê Discord li nav webbrowserekî xwe hat vevir kirî.</string>
+    <string name="opening_browser">Bikeve webbrowser…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Navegera încûsê nû dikare bezave li vir zîndekê.</string>
+    <string name="profile">Profîl</string>
+    <string name="profile_artwork_loaded_from_discord">Artwork profîlî bi Discord bi kirin.</string>
+    <string name="rpc_settings">RPC settings</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL-ên botonên RPC bêjibe HTTP û HTTPS.</string>
+    <string name="remember_bot_token">Bot token binxwe</string>
+    <string name="reset_to_english">Li Inglîzkî ya piştî bikere</string>
+    <string name="save_token">Token bikeve</string>
+    <string name="saving">Bikeve…</string>
+    <string name="scanning_for_media">Skên kirin medyayê…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling tê çalakiya sû û sanayî.</string>
+    <string name="show_album_name">Nav Album biguherîne</string>
+    <string name="show_artist_name">Nav Artist biguherîne</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Bi Discord bixwazinên profîlî danûstin li vir bikeve.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Bi Discord ri xwe çû; token OAuth2 bi hat.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Bi Discord ri xwe çû. Sessionekî OAuth2 nû kara hat.</string>
+    <string name="signing_out_of_discord">Bi Discord ri xwe çû...</string>
+    <string name="signing_out">Ri xwe çû…</string>
+    <string name="starting_discord_oauth2_login">Bi Discord xwe bixwazinîn...</string>
+    <string name="system_default">Pîştekirî sistemê</string>
+    <string name="user_token">Token karbaran</string>
+    <string name="asset_key_or_url">key yê asseta or URL</string>
+    <string name="hover_text">nûseneke hover</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Esemenya Discord Gateway nakirin dikirin; xerastina bajaran dikarin bi hevpeyîstin bibêje.</string>
+    <string name="api_key">Kulîç API</string>
+    <string name="api_secret">Serr API</string>
+    <string name="activity_details">Navên faaliyeta</string>
+    <string name="activity_large_image">Wêneya mezin faaliyeta</string>
+    <string name="activity_large_text">Nûsîna mezin faaliyeta</string>
+    <string name="activity_name">Nav faaliyeta</string>
+    <string name="activity_state">Statusa faaliyeta</string>
+    <string name="activity_type">Cîhê faaliyeta</string>
+    <string name="all_rpc_modes_off">Hemû yekîmên RPC kê bûn</string>
+    <string name="app_detection">Têkiliya îfroşekan</string>
+    <string name="apply_custom_presence">Bikujî xweşekî bikin</string>
+    <string name="artist_album">Hunar · Albûm</string>
+    <string name="authorize">Rûpeyîstîn</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Music Presence ji bo browser-ê rûpeyîst bikin, paşî 'Finish sign-in' bikin.</string>
+    <string name="auto_detect">Têkîlî otomatik</string>
+    <string name="bot_gateway_is_ready">Bot Gateway amade ye.</string>
+    <string name="bot_activity_updated">Faaliyeta Bot guhartinî hatiye.</string>
+    <string name="bot_token">Token Bot</string>
+    <string name="browser_tabs">Tab-ên browserê</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Browserê ketîye. Rûpeyîstina Discord dê bi hevpeyîstin re bibêje...</string>
+    <string name="canceling_browser_sign_in">Têkiliya browserê hatino dayîn...</string>
+    <string name="channel">Kanal</string>
+    <string name="connect">Pêdan bike</string>
+    <string name="connected_to_discord_desktop">Pêdan hatiye ji bo desktop-ê Discord</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Pêdan dikirî ji bo Gateway-ê Discord ji bo botê...</string>
+    <string name="connecting_to_discord_desktop">Pêdan dikirî ji bo desktop-ê Discord...</string>
+    <string name="connecting">Pêdan dikirî…</string>
+    <string name="custom_rpc_applied">RPC xweşekî hatino bijartin.</string>
+    <string name="dark">Tare</string>
+    <string name="desktop_rpc">RPC Desktopê</string>
+    <string name="desktop_activity_updated">Faaliyeta desktopê guhartinî hatiye.</string>
+    <string name="detect_now">Têkiliya îstîwa</string>
+    <string name="detection">Têkîlî</string>
+    <string name="detection_sources">Beyên têkîlî</string>
+    <string name="disconnect">Pêdanê xemarin</string>
+    <string name="disconnected">Pêdanê xemî hatiye</string>
+    <string name="disconnecting">Pêdanê xemîn...</string>
+    <string name="disconnecting_1">Pêdanê xemîn…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway bandavîyaya bibandbû; klaynt bi hêjîya re bibe xwarin…</string>
+    <string name="discord_gateway_connection_ended">Bandavîyaya Discord Gateway hatibû.</string>
+    <string name="discord_login">Login ji bo Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Sesiya OAuth Discord hatibû; şûgin bixo.</string>
+    <string name="discord_oauth2_login_cancelled">Loginê OAuth2 Discord hatibû.</string>
+    <string name="discord_oauth2_login_timed_out">Loginê OAuth2 Discord hatibû.</string>
+    <string name="discord_bot_token">Token bot Discord</string>
+    <string name="discord_dark">Discord şîrîn…</string>
+    <string name="discord_light">Discord şîn…</string>
+    <string name="discord_login_was_cancelled">Loginê Discord hatibû.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Hêjê RPC button-an ji bo label û URL hene.</string>
+    <string name="enable_app_detection">App Detection bikîrîne</string>
+    <string name="enter_a_discord_bot_token">Token bot Discord binivîsîn.</string>
+    <string name="enter_a_listenbrainz_user_token">Token karbarê ListenBrainz binivîsîn.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Agahîyên li gorî nav û hûn ji bo bibibe…</string>
+    <string name="enter_an_activity_name">Navê agahî binivîsîn.</string>
+    <string name="enter_the_numeric_discord_application_id_first">ID ya Discord Application binivîsîn.</string>
+    <string name="field_urls">URL-an</string>
+    <string name="finish_sign_in">Biya binivîsîn</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Biya binivîsîn browser first…</string>
+    <string name="follow_system_language">Zimanê sistîma bibîne</string>
+    <string name="idle_press_detect_now">Besa — press Detect now</string>
+    <string name="light">Roj</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz bi flow-ya em baznavdan dixwaze…</string>
+    <string name="listenbrainz_token_saved_1">Token ListenBankz bibebê xwarin…</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBankz bi tokên karbar bi flow browser hene…</string>
+    <string name="listening_to_music">Mûzik dixwazin…</string>
+</resources>

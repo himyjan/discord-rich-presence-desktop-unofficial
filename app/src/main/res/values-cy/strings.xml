@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Croeso</string>
+    <string name="features">Nodiadau</string>
+    <string name="account">Cyfrif</string>
+    <string name="display">Dangos</string>
+    <string name="about">Ynghylch</string>
+    <string name="settings">Gosodiadau</string>
+    <string name="advanced_settings">Gosodiadau uwch</string>
+    <string name="general_settings">Cyffredinol</string>
+    <string name="language">Iaith</string>
+    <string name="version">Fersiwn</string>
+    <string name="more">Mwy</string>
+    <string name="coming_soon">Yn dod yn nes</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Yn</string>
+    <string name="state_off">Yn ôl</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Ydy</string>
+    <string name="cancel">Canselu</string>
+    <string name="confirm">Cadw</string>
+    <string name="save">Cadw</string>
+    <string name="delete">Dileu</string>
+    <string name="clear">Clirio</string>
+    <string name="clear_all_fields">Clirio pob maes</string>
+    <string name="copy">Copïo</string>
+    <string name="copied_to_clipboard">"Wedi\'i gopio i\'r glannau"</string>
+    <string name="paste">Gludo</string>
+    <string name="update">Diweddaru</string>
+    <string name="restart">Ailgychwyn</string>
+    <string name="stop">Stopio</string>
+    <string name="exit">Allan</string>
+    <string name="skip">Gadaw</string>
+    <string name="search">Chwilio</string>
+    <string name="search_placeholder">Chwilio…</string>
+    <string name="selected">"\"Wedi\'i ddewis\""</string>
+    <string name="are_you_sure">A ydych yn siôr?</string>
+    <string name="retry">Ceisiw eto</string>
+    <string name="learn_more">Dysgu mwy</string>
+    <string name="mandatory">Goforwiadol</string>
+    <string name="optional">Dewisol</string>
+    <string name="auto_scroll">Sgrolio awtomatig</string>
+    <string name="compact_mode">Modiwr cryno</string>
+    <string name="developer_mode">Modd Datblygwr</string>
+    <string name="idling_notification">Dim yn gwneud…</string>
+    <string name="no_internet_connection">Dim cyswllt rhyngrwyd</string>
+    <string name="unknown_error">Bu gwall annwysig</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Ychwanegu RPC</string>
+    <string name="home_add_rpc_tooltip">Ychwanegu enghraifft RPC newydd (Cyfryngau, â Llaw, neu Bersonol)</string>
+    <string name="add_rpc_select_type">Dewiswch fath RPC:</string>
+    <string name="choose_rpc">Dewiswch RPC</string>
+    <string name="rich_presence_active">Rich Presence yn weithredo</string>
+    <string name="stop_rpc">"Stopio\'r RPC"</string>
+    <string name="stop_rpc_toast">Mae pob gwasanaeth wedi stopio</string>
+    <string name="service_enabled">"Gwasanaeth wedi\'i galluogi"</string>
+    <string name="hide_on_pause">"Cuddio\'r RPC wrth gorsaf"</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Canfydiad Apps RPC</string>
+    <string name="app_detection_rpc_details">Mae Kizzy yn eich galluogi i rannu eich gweithgaredd presennol ar Discord trwy ganfod pa ap rydych chi\'n ei ddefnyddio ar eich dyfais gyda Canfydiad Apps RPC.</string>
+    <string name="enable_app_detection_rpc">Troi\'r canfydiad apps RPC ymlaen</string>
+    <string name="start_app_detection_rpc">Dechrau canfod apiau RPC</string>
+    <string name="start_app_detection_rpc_toast">Canfydiad Apps RPC wedi dechrau</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC Cyfryngau</string>
+    <string name="media_rpc_details">Yn defnyddio eich cyfuniad cyfryngau presennol ar gyfer Discord gyda Media RPC.</string>
+    <string name="enable_media_rpc">Troi Media RPC ymlaen</string>
+    <string name="start_media_rpc">Cychwyn Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC wedi dechrau</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC Personol</string>
+    <string name="custom_rpc_details">Yn caniatáu creu Rich Presence personol gyda Custom RPC.</string>
+    <string name="enable_custom_rpc">Troi Custom RPC ymlaen</string>
+    <string name="start_custom_rpc_toast">Dechrau Custom RPC</string>
+    <string name="custom_rpc_running">Mae Custom RPC yn rhedeg</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Yn caniatáu gosod eich presenoldeb Discord gan ddefnyddio rhagosodiadau diffiniedig gyda Console RPC.</string>
+    <string name="enable_console_rpc">Troi Console RPC ymlaen</string>
+    <string name="start_console_rpc_toast">Dechrau Console RPC</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC â Llaw</string>
+    <string name="manual_rpc_details">Cylchdroi rhwng Canfydiad Apps RPC a Media RPC.</string>
+    <string name="enable_manual_rpc">Troi Manual RPC ymlaen</string>
+    <string name="start_manual_rpc">Cychwyn Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC wedi dechrau</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Cychwyn yr ap yn awr</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Enw: Enw\'r gêm neu\'r ap</string>
+    <string name="activity_type_label">Math: Yr hyn y mae\'r chwaraewr yn ei wneud (e.e., “Chwarae”, “Gwylio”, “Gwrando”)</string>
+    <string name="custom_activity_type_desc">"\"Yn disodli math gweithgaredd rhagosodedig. Dim ond ar gyfer RPC cyfryngau ac arbrofol y mae\'n gweithio.\""</string>
+    <string name="activity_type_invalid">Nodwch fath gweithgaredd dilys (0-5, ac eithrio 4)</string>
+    <string name="activity_type_not_rich_presence">Nid yw Statws Personol (4) a Statws Hang (6) yn cael eu rendro fel cardiau Rich Presence</string>
+    <string name="activity_details_label">Manylion: Prif ddisgrifiad</string>
+    <string name="enter_details">Rhowch y manylion</string>
+    <string name="activity_state_label">Statws: Statws ailradd</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Yn chwarae gêm</string>
+    <string name="activity_listening_title">Yn gwrando %1$s</string>
+    <string name="activity_watching_title">Yn gwylio %1$s</string>
+    <string name="activity_competiting_title">Yn cystafu â %1$s</string>
+    <string name="activity_competitive">Cystadleuol</string>
+    <string name="activity_streaming_title">Yn ffio %1$s</string>
+    <string name="activity_type_playing">Chwarae</string>
+    <string name="activity_type_streaming">Ffrydio</string>
+    <string name="activity_type_listening">Gwrando</string>
+    <string name="activity_type_watching">Gwylio</string>
+    <string name="activity_type_custom_status">Statws personol</string>
+    <string name="activity_type_competing">Cystadlu</string>
+    <string name="activity_type_hang_status">Statws Hang</string>
+    <string name="activity_type_auto">Awtomatig</string>
+    <string name="activity_fallback_music">cerddoriaeth</string>
+    <string name="activity_fallback_video">fideo</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Awto · %1$s</string>
+    <string name="auto_detect_activity_type">Auto-dodi math gweithrediad</string>
+    <string name="auto_detect_activity_type_desc">"Mae apiau cerddoriaeth yn cael eu canfod fel cerddoriaeth a gweithrediadau fideo fel fideo, felly mae YouTube Music bellach yn cael ei ddangos fel gêm. Mae\'r math a ddewiswyd ar gyfer un ap bob amser yn ennill."</string>
+    <string name="activity_type_fallback_desc">Yn cael ei ddefnyddio ar gyfer yr apiau nad ydynt yn cael eu adnabod, ac ar gyfer pob ap pan gaethpwyd y synhudd awtomatig.</string>
+    <string name="custom_activity_status">Statws gweithredo ar gyfer</string>
+    <string name="custom_activity_status_desc">"Dyma\'n statws gweithredo rhestol"</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Ar-lein</string>
+    <string name="status_idle">Dim yn gwneud</string>
+    <string name="status_dnd">Peidiwch â chanfyd</string>
+    <string name="status_invisible_offline">Anweledig a dangosir fel all-lein</string>
+    <string name="status_offline">All-lein</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Grŵp: Yn dangos maint a cypasiti grŵp</string>
+    <string name="party_max">Maint grŵp mwyaf</string>
+    <string name="user_profile_party">(%1$d o %2$d)</string>
+    <string name="party_invalid_number">Rhaid maint y grŵp fod yn gyfrif cyfan</string>
+    <string name="party_less_than_zero">Rhaid maint y grŵp fod yn fwy na sero</string>
+    <string name="party_greater_than_max">Ni ddylid maint y grŵp presennol fod yn rhagor y maint grŵp mwyaf</string>
+    <string name="party_max_cannot_be_empty">Ni ddylid maint grŵp mwyaf fod yn wag</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">"Troi\'r stampiau ymlaen"</string>
+    <string name="activity_start_timestamps">Stampiau cychwyn</string>
+    <string name="activity_stop_timestamps">Stampiau stopio</string>
+    <string name="start_timestamp_ms">Stamp cychwyn (mewnyddiaid)</string>
+    <string name="end_timestamp_ms">Stamp diweddf (mewnyddiaid)</string>
+    <string name="timestamp_mode">Mod stampiau</string>
+    <string name="timestamp_mode_default">Cyfryngia / Ap (rhagosprwyd)</string>
+    <string name="timestamp_mode_current">"Yn union â\'r amser presennol o\'r dydd"</string>
+    <string name="timestamp_mode_custom">"Wedi\'i gyfartas"</string>
+    <string name="time_elapsed">%1$s wedi mynd</string>
+    <string name="time_left">%1$s ar ôl</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Platform gweithredo</string>
+    <string name="platform_none_desktop">Dim (pen dant y gweinydd)</string>
+    <string name="platform_desktop">Pen dant y gweinydd</string>
+    <string name="platform_web">Gwe</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Botwmau RPC</string>
+    <string name="button1_label">Testun botwm 1 gweithredo</string>
+    <string name="button1_url">URL botwm 1</string>
+    <string name="button2_label">Testun botwm 2 gweithredo</string>
+    <string name="button2_url">URL botwm 2</string>
+    <string name="activity_button_max_character">Terfyn cyfarth uchafn yn 31</string>
+    <string name="use_custom_buttons">"Defnyddio\'ch botwmau"</string>
+    <string name="use_custom_buttons_desc">Defnyddio botymau diffiniedig ar gyfer RPC Cyfryngau a Chanfod Apiau RPC</string>
+    <string name="stream_url">URL ffio</string>
+    <string name="stream_url_info">Bydd ond URL https://twitch.tv/ a https://youtube.com/ yn gweithio.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL y manylion</string>
+    <string name="rpc_state_url">URL y cyflwr</string>
+    <string name="rpc_large_url">URL delwedd fawr</string>
+    <string name="rpc_small_url">URL delwedd fach</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Delwedd mawr gweithredo</string>
+    <string name="small_image">Delwedd bach gweithredo</string>
+    <string name="large_text">Testun mawr gweithredo</string>
+    <string name="small_text">Testun bach gweithredo</string>
+    <string name="browse_files">Pori ffeiliau</string>
+    <string name="upload_image">Llwytho delwedd</string>
+    <string name="show_cover_art">Dangos y gorchenn</string>
+    <string name="show_cover_art_desc">Dangos gorchenn yr albwm fel delwedd mawr</string>
+    <string name="rpc_hide_cover_art">Cuddio delweddau clawr</string>
+    <string name="rpc_hide_cover_art_desc">Dangos testun yn unig ar draws pob math o RPC (Cyfryngau, Personol, Consol, Arbrofol). Ni fydd clawr yn ymddangos ar Discord.</string>
+    <string name="rpc_default_cover_art_large">Clawr mawr rhagosodedig</string>
+    <string name="rpc_default_cover_art_large_desc">"\"URL delwedd i\'w ddefnyddio fel clawr mawr pan nad oes gan yr hysbysiad glawr\""</string>
+    <string name="rpc_default_cover_art_small">Clawr bach rhagosodedig</string>
+    <string name="rpc_default_cover_art_small_desc">"\"URL delwedd i\'w ddefnyddio fel clawr bach pan nad oes gan yr hysbysiad glawr\""</string>
+    <string name="use_low_res_icon">Defnyddio delweddau yn ôl gymhwyth</string>
+    <string name="use_low_res_icon_desc">"\"Defnyddiwch eicon ap cydraniad isel i\'w ddangos ar RPC (trowch hyn ymlaen os yw\'r RPC yn chwalu). Bydd y gosodiad hwn hefyd yn berthnasol i apiau.\""</string>
+    <string name="delete_saved_icon_urls">"Dileu\'r dolenni icon wedi\'u harfio"</string>
+    <string name="delete_saved_icon_urls_desc">"\"Dileu URLau eiconau apiau wedi\'u cadw mewn ffeiliau lleol (Defnyddiwch hyn dim ond pan fo angen, gan y bydd yn anfon delweddau i weinyddion Discord eto, sy\'n defnyddio mwy o ddata)\""</string>
+    <string name="use_imgur_desc">Defnyddio Imgur fel dirprydwr delwedd amgen.</string>
+    <string name="set_imgur_client_id">Gosod ID Cleient Imgur</string>
+    <string name="set_imgur_client_id_desc">"\"Os nad yw delweddau\'n ymddangos gydag Imgur, gallwch geisio
+        gosod eich ID Cleient eich hun\""</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Rhagor o RPC</string>
+    <string name="config_name">"Enw\'r ffurfab"</string>
+    <string name="config_name_empty">"Ni allai enw\'r ffurfab fod yn wag"</string>
+    <string name="load_config">Llwytho o Ffeiliau</string>
+    <string name="save_config">"Cadw\'r ffurfab"</string>
+    <string name="delete_configs">"Dileu\'r ffurfab"</string>
+    <string name="share_config">"Rhannu\'r ffurfab"</string>
+    <string name="select_a_config">Dewiswch ffurfab</string>
+    <string name="configs_directory">Cyfeiriadau ffurfabiau</string>
+    <string name="custom_rpc_directory">Cyfeiriad i storio ffurfabiau Custom RPC</string>
+    <string name="select_directory">Dewiswch cyfeiriad</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; wedi\'i gadw\'n llwyddiannus</string>
+    <string name="error_saving_config_toast">"Gwall wrth gadw\'r ffurfab"</string>
+    <string name="delete_config_successfully_toast">Dilwyd %1$s yn llwyddiannus</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Gosod ffurfweddiad y rhediad blaenorol ym meysydd
+        y RPC personol</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">"\"Gosod meysydd yn yr RPC personol yn awtomatig
+        o\'r rhediad diwethaf\""</string>
+    <string name="copy_to_custom_rpc">Copïo i RPC personol</string>
+    <string name="copy_to_custom_rpc_desc">Copïwch y presenoldeb cyfryngau/â llaw presennol i olygydd RPC personol</string>
+    <string name="copied_to_custom_rpc">"\"Wedi\'i gopïo i ffurfweddiad RPC personol\""</string>
+    <string name="copy_to_custom_rpc_no_presence">"\"Dim presenoldeb i\'w gopïo\""</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Bwrdd RPC personol</string>
+    <string name="custom_rpc_board_open">Agor bwrdd RPC personol</string>
+    <string name="custom_rpc_board_open_desc">Rheoli ac actifadu byrddau presenoldeb personol</string>
+    <string name="custom_rpc_board_add">Ychwanegu bwrdd</string>
+    <string name="custom_rpc_board_edit">Golygu bwrdd</string>
+    <string name="custom_rpc_board_delete">Dileu bwrdd</string>
+    <string name="custom_rpc_board_activate">Gweithredu</string>
+    <string name="custom_rpc_board_deactivate">Dadactifadu</string>
+    <string name="custom_rpc_board_label">Label y bwrdd</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC personol</string>
+    <string name="rpc_tab_console_presets">RPC Consol</string>
+    <string name="rpc_tab_console_presets_desc">Dewiswch ragadlen i osod Console RPC yn gyflym. Gallwch cyfineu pob gwerth yn yr ap Custom RPC yn hwys.</string>
+    <string name="rpc_tab_back_to_settings">Yn ôl i gosodiadau Custom RPC</string>
+    <string name="console_options_title">Opsiynau RPC Consol</string>
+    <string name="console_presets_title">Rhagosodiadau</string>
+    <string name="console_games_title">Gemau</string>
+    <string name="console_preset_games">Gemau rhagos</string>
+    <string name="console_detected">Canfydwyd</string>
+    <string name="console_detected_in_game">Yn y gêm</string>
+    <string name="console_detected_games">Gemau a ganfuwyd</string>
+    <string name="console_detected_hint">"TAPio i ddefnyddio\'r gêm hon ar gyfer Console RPC"</string>
+    <string name="console_game_selected">"\"%1$s wedi\'i ddewis ar gyfer RPC Consol\""</string>
+    <string name="console_auto_detect">Auto-dodi DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Cynnwys adeiladau ffug</string>
+    <string name="console_preset_name">"\"Enw\'r rhagosodiad\""</string>
+    <string name="console_preset_new">Rhagosodiad newydd</string>
+    <string name="console_preset_edit">Golygu rhagosodiad</string>
+    <string name="console_preset_applied">"\"Rhagosodiad wedi\'i gymhwyso\""</string>
+    <string name="console_preset_delete_title">Dileu rhagosodiad?</string>
+    <string name="console_preset_delete_desc">"\"Bydd y rhagosodiad yn cael ei dynnu o\'r rhestr. Ni ellir dileu rhagosodiadau adeiledig.\""</string>
+    <string name="console_preset_embedded">"\"Wedi\'i mewnosod\""</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Dewis ap</string>
+    <string name="app_preferences">"Hoffiannau\'r ap"</string>
+    <string name="app_preferences_desc">"Dewiswch yr apiau i\'w cael eu galluogi ar gyfer Manual RPC"</string>
+    <string name="turn_on_all_apps">Troi pob ap ymlaen</string>
+    <string name="turn_on_all_apps_desc">Troi RPC cyfryngau ymlaen ar gyfer pob ap</string>
+    <string name="turn_off_all_apps">Diffodd pob ap</string>
+    <string name="turn_off_all_apps_desc">Diffodd RPC cyfryngau ar gyfer pob ap</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">"Troi\'r enw artist ymlaen"</string>
+    <string name="enable_album_name">"Troi\'r enw albwm ymlaen"</string>
+    <string name="show_app_icon">Dangos icon yr ap</string>
+    <string name="show_channel_icon">Dangos eicon y sianel</string>
+    <string name="show_channel_icon_desc">Dangos avatar y fideo/sianel fel y ddelwedd fach (ar gyfer fideo/cerddoriaeth un sianel yn unig)</string>
+    <string name="show_playback_state">Dangos statws chwarae</string>
+    <string name="show_song_as_title">Dangos y gân fel teitl</string>
+    <string name="show_app_name_in_details">"\"Dangos enw\'r ap yn y manylion\""</string>
+    <string name="show_app_name_in_details_desc">"\"Ychwanegu \\\" • enw\'r ap\\\" at y llinell fanylion (llinell 2) o bresenoldeb RPC cyfryngau\""</string>
+    <string name="media_rpc_use_apps_rpc">Dangos apiau a gemau</string>
+    <string name="media_rpc_use_apps_rpc_desc">"\"Pan nad oes cyfrwng yn cael ei chwarae, dangoswch yr ap neu\'r gêm sy\'n agored ar hyn o bryd fel eich gweithgaredd Discord\""</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Ychwanegu Botwm Cyfryngia</string>
+    <string name="use_youtube_button_desc">Ychwanegu botwm clicadwy yn awtomatig (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) wrth chwarae cyfryngau</string>
+    <string name="link_to_artist_channel">Dolen i ganal yr artist</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">"Caniatáu i Manual RPC ganfod apps sy\'n rhedeg"</string>
+    <string name="manual_rpc_detect_media">Caniatáu i Manual RPC ganfod cyfarthyddiaeth</string>
+    <string name="manual_rpc_detect_artist">"\"Caniatáu i RPC â Llaw ddangos enw\'r artist\""</string>
+    <string name="manual_rpc_detect_album">"\"Caniatáu i RPC â Llaw ddangos enw\'r albwm\""</string>
+    <string name="manual_rpc_title_toggle">Teitl</string>
+    <string name="manual_rpc_title_toggle_desc">"\"Dangos gwybodaeth y gân yn nheitl y gweithgaredd
+        yn hytrach nag enw\'r ap\""</string>
+    <string name="title_source_song">"Enw\'r gân"</string>
+    <string name="title_source_artist">Arlwystr</string>
+    <string name="rpc_settings_button_configs">Ffurfabio botwmau ar gyfer Media ac AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">"\"Enw\'r ap\""</string>
+    <string name="completion_app_name_detected">"Enw\'r ap a ganfydwyd"</string>
+    <string name="completion_media_title">Teitl y gân/fideo</string>
+    <string name="completion_media_artist">Prif artist</string>
+    <string name="completion_media_author">Prif awdur</string>
+    <string name="completion_media_album">Enw albwm</string>
+    <string name="completion_media_album_artist">Artist albwm</string>
+    <string name="completion_media_duration">Hyd y trac</string>
+    <string name="completion_media_writer">Awdur geiriau</string>
+    <string name="completion_media_composer">Cyfansoddwr</string>
+    <string name="completion_battery">Lefel batri</string>
+    <string name="completion_playback">Statws chwarae</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Mewngofnodi gyda Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Mewngofnodi gyda\'r app Discord lleol</string>
+    <string name="paste_account_token">Gludwch eich tocyn cyfrif â llaw</string>
+    <string name="logged_in">Wedi mewngofnodi</string>
+    <string name="logout">Allgofnodi</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ID yr ap</string>
+    <string name="custom_application_id">ID Dilysiad Discord ar gyfer</string>
+    <string name="custom_application_id_desc">"Dyma\'r ID Dilysiad Discord rhestol"</string>
+    <string name="application_id_invalid">Rhowch ID ap dilys</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">dull method cysylltu</string>
+    <string name="rpc_connection_method_desc">Dewiswch sut y mae Kizzy yn cysylltu â Discord</string>
+    <string name="currently_using">Yn defnyddio ar hyn o bryd: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (eich cyfrif Discord)</string>
+    <string name="rpc_connection_method_local">Ap Discord lleol (dim mewngofnodi)</string>
+    <string name="discord_oauth2_authorize">Cysylltu â Discord</string>
+    <string name="discord_oauth2_authorize_desc">"Canolwch i Kizzy ddangos eich gweithgaredd i\'ch profil Discord"</string>
+    <string name="discord_oauth2_client_id">ID Cleient OAuth Discord</string>
+    <string name="discord_oauth2_client_id_desc">ID Ap Discord dewisol (Client ID) o https://discord.com/developers/applications. Gadewch yn wag i ddefnyddio cysylltiad Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">Ap RPC %1$s</string>
+    <string name="tap_to_authorize_app">Tapiwch i ddilysu\'r ap %1$s</string>
+    <string name="authorized_app">Wedi\'i ddilysu • ap %1$s</string>
+    <string name="rpc_app_authorized_toast">Ap RPC %1$s wedi\'i ddilysu</string>
+    <string name="authorization_failed">Methwyd dilysu</string>
+    <string name="unexpected_error">Gwall annwysig: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Proffil Defnyddiwr</string>
+    <string name="go_to_profile">"Mynd i\'r proffil"</string>
+    <string name="user_profile_bio">AMDWY</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Dim bywgraffiad eto.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">"\"Nid yw\'r bywgraffiad ar gael trwy Discord OAuth2. Mewngofnodwch â thocyn cyfrif i\'w ddangos.\""</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Gweld bywgraffiad llawn</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Dangos llai</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Agor rhagolwg RPC</string>
+    <string name="user_profile_special_button">Botwm arbennig</string>
+    <string name="user_profile_error">"Methwyd diweddaru\'r proffil defnyddiwr:"</string>
+    <string name="no_internet_user_profile">Dim cyswllt rhyngrwyd. Rhowch ymlaen eto.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Them tywyll</string>
+    <string name="amoled_theme">Them AMOLED</string>
+    <string name="follow_system">Dilyn y system</string>
+    <string name="dynamic_color">Lliw dynamaidd</string>
+    <string name="dynamic_color_desc">"Gosod lliwiau o\'r walpapur"</string>
+    <string name="primary_color">Lliw sylfaenol</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Arddull y thema</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Dewiswch y system ddylunio a ddefnyddir ledled yr ap</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Sefydlu</string>
+    <string name="setup_desc">Cyn symud ymlaen, argymhellir gwneud y camau angenrheidiol
+        i sicrhau bod holl nodweddion yr ap yn gweithio.</string>
+    <string name="discord_setup_title">Cyn i ddechrau</string>
+    <string name="discord_setup_desc">"Gakwn yn siŵr bod Discord yn caniatáu i\'ch gweithrediad ddangosydd ar eich proffil."</string>
+    <string name="discord_step1_title">Cam 1: Agor Gosodiadau Preifatwydd</string>
+    <string name="discord_step1_content">Agorwch yr ap Discord → tapio eich icon Chi (llun proffil) → tapio Gosodiadau (⚙️) → llusgo i lawr a tapio Cynwys a Chymdeithas (neu Weli Preifatwydd Gweithrediad ar fersiynau hŷn).</string>
+    <string name="discord_step2_title">Cam 2: Trowch Rhannu Gweithrediad ymlaen</string>
+    <string name="discord_step2_content">"Dod o hyd i \"Rhannu fy ngweithrediad\" a\'i hwyluso YN. Dan \"Ble rwy\'n Rhannu Gweithrediad\", dewis \"Rhannu yn pob gweinydd\". Llusgo i \"Fy Ngweinyddion\" a hwyluso\'r gweinyddion lle rydwch chi eisiau gwneud eich statws yn welad."</string>
+    <string name="discord_step3_title">Cam 3: Gwirio eich statws ar-lein</string>
+    <string name="discord_step3_content">TAPio dy Statws (islaw y dy enw defnyddiwr) a dewis Ar-lein, Dim yn gwneud, neu Peidiwch â chanfyd. ⚠️ Peidiwch â chanfyd — Mae Discord yn cuddio gweithrediad Kizzy pan fyddwch yn anweledig.</string>
+    <string name="discord_tip_title">Methwch chi ddod o hyd i &quot;Rhannu fy ngweithrediad&quot;?</string>
+    <string name="discord_tip_content">"Mae rhai fersiynau symudol o Discord yn cuddio\'r newid hwn. Agorwch discord.com yn Chrome → galluogi\'r wefan ddesktop → mewngofio → Gosodiadau (⚙️) → Preifatwydd Gweithrediad → hwyluso \"Rhannu fy ngweithrediad\"."</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Mae anCaniatáu yn ofyn</string>
+    <string name="permission_granted">Caniatwyd</string>
+    <string name="permission_not_granted">Heb ei ganiatáu, cliciw i ganiatáu</string>
+    <string name="grant_permission">Caniatáu</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Mynediad storio</string>
+    <string name="request_for_storage_access">Mae angen caniatâd storio er mwyn i nodweddion ffurfweddio
+        weithio. Rhowch y caniatâd.</string>
+    <string name="text_after_permission_denied">"\"Mae mynediad storio yn bwysig i\'r ap hwn storio
+        ffurfweddiadau mewn cyfeiriaduron cyhoeddus. Rhowch y caniatâd.\""</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Caniatáu Hysbysu</string>
+    <string name="usage_access">Mae Mynediad Defnydd yn ofyn</string>
+    <string name="usage_access_desc">"Mae mynediad defnydd yn angen i\'r ap gael y presennol yn rhedeg"</string>
+    <string name="allow_usage_access">Caniatáu Mynediad Defnydd</string>
+    <string name="allow_usage_access_desc">Cam 2: Agor gosodiadau Mynediad Defnydd a throi Kizzy-Enhanced ymlaen.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Mae angen Mynediad Defnydd ar gyfer Canfod Apiau RPC. Rhowch ef yn y gosodiadau.</string>
+    <string name="post_notification">Postio hysbysu</string>
+    <string name="request_for_post_notification">Caniatáu i ddangos hysbysu</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">"\"Optimeiddio\'r batri\""</string>
+    <string name="battery_optimization_desc">Cadwch Kizzy yn rhedeg yn y cefndir fel nad yw Rich Presence Discord yn stopio ar ôl peth amser</string>
+    <string name="battery_optimization_unrestricted">Di-gyfyngiad</string>
+    <string name="battery_optimization_restricted">Cyfyngedig</string>
+    <string name="background_data_usage">Defnydd data cefndir</string>
+    <string name="background_data_usage_desc">Caniatáu i Kizzy ddefnyddio data symudol yn y cefndir fel bod Rich Presence yn parhau i weithio tra bod yr ap ar gau</string>
+    <string name="background_data_usage_allowed">Caniateir</string>
+    <string name="background_data_usage_restricted">Cyfyngedig</string>
+    <string name="background_data_open_settings">Agor gosodiadau data</string>
+    <string name="background_data_settings_error">Methu agor gosodiadau data cefndir ar y ddyfais hon</string>
+    <string name="background_data_fallback_hint">Os agorodd eich dyfais App info, chwiliwch am ddata Cefndir, Defnydd data, neu arbedwr batri Batri / App a chaniatáu gweithgaredd cefndir</string>
+    <string name="use_a_vpn_desc">Efallai na fydd mewngofnodi Discord yn gweithio yn eich gwlad heb VPN/DPI.
+        Defnyddiwch VPN/DPI i barhau.</string>
+    <string name="user_data_policy">"Nid yw\'r ap yn casg data defnyddwyr"</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Logiadau</string>
+    <string name="pause_logs">Oedi Logiadau</string>
+    <string name="resume_logs">Parhau â\'r Logiadau</string>
+    <string name="filter_logs">Hidlo Logiadau</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Neidio i\'r Brig</string>
+    <string name="jump_to_bottom">Neidio i\'r Gwaelod</string>
+    <string name="save_logs_to_file">Cadw logiau i ffeil</string>
+    <string name="logs_saved_toast">Cadwyd y logiau i %1$s</string>
+    <string name="logs_save_error">Methwyd cadw logiau</string>
+    <string name="tap_to_collapse">Tapiwch i gau</string>
+    <string name="app_crashed">"Mae\'r ap wedi torri"</string>
+    <string name="share_crash_logs">RHANNU LOGIADAU</string>
+    <string name="share_crash_logs_desc">"\"Anfonwch y logiau at sianel Discord gyda\'r
+        olrhain pentwr canlynol:\""</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Hanes newidiadau</string>
+    <string name="update_check_for_update">Yn gwirio am ddiweddariad…</string>
+    <string name="update_no_updates_available">Nid oes diweddariadau</string>
+    <string name="update_installing">Yn gosod…</string>
+    <string name="update_download_error">Methwyd lawrlennwyd. Ceisiw eto.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Yn lawrlwytho Delta</string>
+    <string name="ota_stage_applying_delta">Yn cymhwyso Delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Yn lawrlwytho Pecyn Entry</string>
+    <string name="ota_stage_applying_entry_delta">Yn cymhwyso Delta Entry</string>
+    <string name="ota_stage_rebuilding_apk">Yn ailadeiladu APK</string>
+    <string name="ota_stage_downloading_update">Yn lawrlwytho Diweddariad</string>
+    <string name="ota_stage_verifying_checksum">Yn gwirio checksum</string>
+    <string name="ota_update_ready">Diweddariad yn barod</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) yn barod i\'w osod.</string>
+    <string name="ota_reconstructed_delta">Wedi\'i ailadeiladu trwy patch delta ABI &amp; wedi\'i wirio.</string>
+    <string name="ota_full_apk_verified">APK llawn wedi\'i lawrlwytho &amp; wedi\'i wirio.</string>
+    <string name="ota_install">Gosod</string>
+    <string name="ota_update_error">Gwall Diweddaru</string>
+    <string name="update_status_ready">Barod</string>
+    <string name="update_status_preparing_delta">Paratoi patch entry-delta...</string>
+    <string name="update_status_downloading_full">Yn lawrlwytho APK rhyddhad llawn...</string>
+    <string name="update_status_patched_ready">APK wedi\'i newid yn barod i\'w osod</string>
+    <string name="update_status_full_ready">APK llawn yn barod i\'w osod</string>
+    <string name="update_status_update_ready">Diweddariad yn barod i\'w osod</string>
+    <string name="update_status_installing">Yn agor y gosodwr pecyn...</string>
+    <string name="update_status_failed">Methwyd diweddaru</string>
+    <string name="update_install_delta">Gosod Delta</string>
+    <string name="update_install_apk">Gosod APK</string>
+    <string name="update_unable_launch_installer">Methu agor y gosodwr</string>
+    <string name="update_prepare_failed">Methwyd paratoi\'r diweddariad</string>
+    <string name="update_enable_unknown_apps">Galluogwch \'Gosod apiau anhysbys\' ar gyfer Kizzy, yna ceisiw eto.</string>
+    <string name="update_entry_delta_fallback">Nid yw gosod entry-delta wedi cwblhau; yn lawrlwytho APK llawn.</string>
+    <string name="apk_missing_or_unreadable">Nid yw ffeil APK yn benn neu yn ddarllenadwy: %1$s</string>
+    <string name="apk_fileprovider_error">Gwall llwybr FileProvider: %1$s</string>
+    <string name="apk_no_installer">Nid oes gosodwr pecyn Android ar gael ar y ddyfais hon</string>
+    <string name="apk_permission_denied">Gwrthodwyd caniatâd wrth agor y gosodwr APK</string>
+    <string name="apk_installer_launch_failed">Methwyd agor y gosodwr APK</string>
+    <string name="apk_unknown_sources_error">Methu agor gosodiadau Apiau Anhysbys</string>
+    <string name="auto_check_update">Gwirio am ddiweddariad yn awtomatig</string>
+    <string name="auto_check_update_desc">Gwirio am fersiynau newydd o\'r ap yn awtomatig wrth gychwyn.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Edrych ar y rhestr storio GitHub</string>
+    <string name="github_latest_release">&amp;quot;Rhyddhad diweddaraf &amp;quot;</string>
+    <string name="github_latest_release_desc">Edrych am fersiwn newydd a hanes newidiadau</string>
+    <string name="github_discussions">Trafodaethau GitHub</string>
+    <string name="github_discussions_desc">Gofynnwch gwestiynau, adroddwch fugs, neu rannwch adborth</string>
+    <string name="github_issue">Issue GitHub</string>
+    <string name="github_issue_desc">"Cyflwyno issue ar gyfer adrodd bug neu geiriad o\'r system"</string>
+    <string name="privacy_policy">Polisi preifatydd</string>
+    <string name="privacy_policy_desc">Edrych y polisi preifatydd</string>
+    <string name="credits">Credo</string>
+    <string name="credits_desc">"Credo i\'r llyfrgelloedd a\'r cyfrannwyr a ddefnyddiwyd"</string>
+    <string name="design_credits">Credo dylunio</string>
+    <string name="contributors">Cyfrannwyr</string>
+    <string name="drawer_subtitle_help">CYFARWE</string>
+    <string name="drawer_faq">Cwestiynau Cyffredin</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Galluogi Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Enw defnyddiwr</string>
+    <string name="lastfm_password">Cyfrinair</string>
+    <string name="lastfm_login">Mewngofnodi</string>
+    <string name="lastfm_logout">Allgofnodi</string>
+    <string name="lastfm_get_token">Cael tocyn</string>
+    <string name="lastfm_get_session">Cael sesiwn</string>
+    <string name="lastfm_authenticated">"\"Wedi\'i ddilysu\""</string>
+    <string name="lastfm_not_authenticated">Heb ei ddilysu</string>
+    <string name="lastfm_show_password">Dangos cyfrinair</string>
+    <string name="lastfm_hide_password">Cuddio cyfrinair</string>
+    <string name="login_with_username_password">Mewngofnodi â Enw Defnyddiwr/Cyfrinair</string>
+    <string name="lastfm_authorize_toast">Dilyswch yn y porwr, yna cliciwch Cael sesiwn</string>
+    <string name="lastfm_enter_credentials">Rhowch enw defnyddiwr a chyfrinair yn gyntaf</string>
+    <string name="lastfm_get_session_failed">Methwyd cael sesiwn Last.fm: %1$s</string>
+    <string name="lastfm_login_failed">Methwyd mewngofnodi i Last.fm</string>
+    <string name="lastfm_login_failed_detail">Methwyd mewngofnodi i Last.fm: %1$s</string>
+    <string name="lastfm_logged_in">Wedi mewngofnodi i Last.fm</string>
+    <string name="lastfm_logged_in_as">Wedi mewngofnodi i Last.fm fel %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Galluogi Libre.fm</string>
+    <string name="librefm_api_key">Allwedd API Libre.fm</string>
+    <string name="librefm_secret">Cyfrinach API Libre.fm</string>
+    <string name="librefm_username">Enw defnyddiwr Libre.fm</string>
+    <string name="librefm_password">Cyfrinair Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Galluogi ListenBrainz</string>
+    <string name="listenbrainz_user_token">Tocyn defnyddiwr</string>
+    <string name="listenbrainz_user_token_desc">Cael eich tocyn o https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Tocyn Defnyddiwr ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Agorwch eich proffil ListenBrainz trwy AuthTabIntent, copïwch eich Tocyn Defnyddiwr, yna gludwch isod.</string>
+    <string name="open_listenbrainz_profile">Agor Proffil ListenBrainz</string>
+    <string name="connected_as">Wedi cysylltu fel %1$s</string>
+    <string name="verify_and_save">Gwirio &amp; Cadw</string>
+    <string name="listenbrainz_enter_token_first">Rhowch eich tocyn defnyddiwr ListenBrainz yn gyntaf</string>
+    <string name="listenbrainz_token_saved">Tocyn ListenBrainz wedi\'i gadw</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Dangos maint cyfredol y grŵp</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Bwrdd sgôr Discord</string>
+    <string name="discord_leaderboard_desc">Postio bwrdd sgôr i sianel Discord</string>
+    <string name="discord_leaderboard_enabled">Galluogi bwrdd sgôr Discord</string>
+    <string name="discord_leaderboard_bot_token">Tocyn y bot</string>
+    <string name="discord_leaderboard_bot_token_desc">Tocyn bot Discord gyda mynediad i sianel</string>
+    <string name="discord_leaderboard_channel_id">ID y sianel</string>
+    <string name="discord_leaderboard_channel_id_desc">ID sianel Discord ar gyfer postiadau bwrdd sgôr</string>
+    <string name="discord_leaderboard_interval">Cyfwng diweddaru (munudau)</string>
+    <string name="discord_leaderboard_interval_desc">Pa mor aml i bostio diweddariadau bwrdd sgôr</string>
+    <string name="discord_leaderboard_max_entries">Uchafswm cofnodion</string>
+    <string name="discord_leaderboard_max_entries_desc">Uchafswm nifer y cofnodion fesul post</string>
+    <string name="discord_leaderboard_title">Teitl bwrdd sgôr</string>
+    <string name="discord_leaderboard_title_desc">Teitl y mewnosodiad</string>
+    <string name="discord_leaderboard_description">Disgrifiad</string>
+    <string name="discord_leaderboard_description_desc">Disgrifiad y mewnosodiad</string>
+    <string name="discord_leaderboard_submit_score">Cyflwyno sgôr</string>
+    <string name="discord_leaderboard_submit_score_desc">"\"Cyflwyno sgôr i\'r bwrdd sgôr â llaw\""</string>
+    <string name="discord_leaderboard_connection">Cysylltiad</string>
+    <string name="discord_leaderboard_embed">Mewnosod</string>
+    <string name="discord_leaderboard_updates">Diweddariadau</string>
+    <string name="discord_leaderboard_top_entries">Cofnodion gorau</string>
+    <string name="discord_leaderboard_no_entries">"\"Dim sgôrau wedi\'u cyflwyno eto.\""</string>
+    <string name="discord_leaderboard_post_now">Postio Nawr</string>
+    <string name="discord_leaderboard_post_now_desc">"\"Anfonwch y bwrdd sgôr presennol i\'r sianel sy\'n cael ei ffurfweddu\""</string>
+    <string name="discord_leaderboard_post_success">"\"Bwrdd sgôr wedi\'i bostio\""</string>
+    <string name="discord_leaderboard_post_failed">"\"Methu postio\'r bwrdd sgôr. Gwiriwch docyn y bot, ID y sianel a\'r caniatadau.\""</string>
+    <string name="discord_leaderboard_no_scores">"\"Dim sgôrau i\'w postio eto.\""</string>
+    <string name="discord_leaderboard_config_missing">Ychwanegwch docyn bot ac ID sianel i ddechrau postio</string>
+    <string name="discord_leaderboard_invalid_value">Nodwch werth dilys</string>
+    <string name="discord_leaderboard_player_name">"\"Enw\'r chwaraewr\""</string>
+    <string name="discord_leaderboard_score">Sgôr</string>
+    <string name="discord_leaderboard_game_id_optional">ID gêm (dewisol)</string>
+    <string name="discord_leaderboard_score_saved">"\"Sgôr wedi\'i gyflwyno\""</string>
+    <string name="discord_leaderboard_entry_points">%1$d pwynt</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Ni allwyd darllen digevent Discord Gateway; ailgyfyngiad os yw'n bosib.</string>
+    <string name="api_key">Allwedd API</string>
+    <string name="api_secret">Cofyniad API</string>
+    <string name="activity_details">Manylion weithgaredd</string>
+    <string name="activity_large_image">Delwedd mawr weithgaredd</string>
+    <string name="activity_large_text">Testun mawr weithgaredd</string>
+    <string name="activity_name">Enw weithgaredd</string>
+    <string name="activity_state">Statws weithgaredd</string>
+    <string name="activity_type">Math o weithgaredd</string>
+    <string name="all_rpc_modes_off">Pob mode RPC wedi'i arddangos</string>
+    <string name="app_detection">Darganfod app</string>
+    <string name="apply_custom_presence">Defnyddio presenwch personaidd</string>
+    <string name="artist_album">Arlwydd · Albwm</string>
+    <string name="authorize">Awdrysu</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Awdryswch Music Presence yn eich porthwr, yna cliciwch 'Gorffen membran'.</string>
+    <string name="auto_detect">Darganfod awtomataidd</string>
+    <string name="bot_gateway_is_ready">Bot Gateway yn barod.</string>
+    <string name="bot_activity_updated">Weithgaredd y bot wedi'i ddiweddaru.</string>
+    <string name="bot_token">Token y bot</string>
+    <string name="browser_tabs">Tabiau porthwr</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Porthwr agored. Aros ar awdurdodiaeth Discord...</string>
+    <string name="canceling_browser_sign_in">Canslo membran porthwr...</string>
+    <string name="channel">Sianel</string>
+    <string name="connect">Cysylltu</string>
+    <string name="connected_to_discord_desktop">Cysylltwyd â phafrif Discord.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Cysylltu â Discord Gateway fel bot...</string>
+    <string name="connecting_to_discord_desktop">Cysylltu â phafrif Discord...</string>
+    <string name="connecting">Cysylltu…</string>
+    <string name="custom_rpc_applied">RPC personig wedi'i ddefnyddio.</string>
+    <string name="dark">Tywyll</string>
+    <string name="desktop_rpc">RPC pafrif</string>
+    <string name="desktop_activity_updated">Weithgaredd pafrif wedi'i ddiweddaru.</string>
+    <string name="detect_now">Darganfwch nawr</string>
+    <string name="detection">Darganfod</string>
+    <string name="detection_sources">Ffynhonnellau darganfod</string>
+    <string name="disconnect">Danysylltu</string>
+    <string name="disconnected">Wedi danysylltu.</string>
+    <string name="disconnecting">Yn danysylltu...</string>
+    <string name="disconnecting_1">Yn danysylltu…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway wedi cau'r cysylltiad; bydd y cwsmer yn ceisio aildysgu.</string>
+    <string name="discord_gateway_connection_ended">Y cysylltiad Discord Gateway wedi dod i ben.</string>
+    <string name="discord_login">Mewngofnodi i Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Y sesiwn Discord OAuth wedi hepgori; mewngofnewch eto.</string>
+    <string name="discord_oauth2_login_cancelled">Mewngofnodi Discord OAuth2 wedi'i gamwasgu.</string>
+    <string name="discord_oauth2_login_timed_out">Amserlen mewngofnodi Discord OAuth2 wedi dod i ben.</string>
+    <string name="discord_bot_token">Token bot Discord</string>
+    <string name="discord_dark">Discord tywyll</string>
+    <string name="discord_light">Discord golau</string>
+    <string name="discord_login_was_cancelled">Mewngofnodi Discord wedi'i gamwasgu.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Mae pob botwm RPC angen label ac URL.</string>
+    <string name="enable_app_detection">Galluogi dadannu apiau</string>
+    <string name="enter_a_discord_bot_token">Nodwch token bot Discord.</string>
+    <string name="enter_a_listenbrainz_user_token">Nodwch token defnyddiwr ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Nodwch manylion neu statws gorchymyn cyn cysylltu.</string>
+    <string name="enter_an_activity_name">Nodwch enw gorchymyn.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Nodwch ID rhifol App Discord yn gyntaf.</string>
+    <string name="field_urls">Maes URL</string>
+    <string name="finish_sign_in">Gwneud mewngofnodi</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Wnewch y awdurdodiad ar agor yn eich porthwr yn gyntaf.</string>
+    <string name="follow_system_language">Symud â'r iaith system</string>
+    <string name="idle_press_detect_now">Wedi anweidio — pwyswch Detect nawr</string>
+    <string name="last_fm_api_key">Allwedd API Last.fm</string>
+    <string name="last_fm_api_secret">Cysuriad API Last.fm</string>
+    <string name="libre_fm_api_key">Allwedd API Libre.fm</string>
+    <string name="libre_fm_api_secret">Cysuriad API Libre.fm</string>
+    <string name="light">Golau</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">Nid yw ListenBrainz yn defnyddio'r ffyrdd awdurdodiad hwn.</string>
+    <string name="listenbrainz_token_saved_1">Token ListenBrainz wedi'i achub.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">Mae ListenBrainz yn defnyddio token defnyddiwr yn lle awdurdodiad porthwr.</string>
+    <string name="listening_to_music">Ganatau cerddoriaeth</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Wedi mewngofnodi fel bot. Mae'r token wedi'i storio amharus yn y stôf cofnodion OS.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Wedi allgofnodi; wedi tynnu cofnodion bot a gynhaliwyd.</string>
+    <string name="logging_out">Allgofnodi…</string>
+    <string name="login">Mewngofnodi</string>
+    <string name="login_with_discord">Mewngofnodi gyda Discord</string>
+    <string name="media_players">Chwaraewyr Cyfryngau</string>
+    <string name="media_detection">Dadannu Cyfryngau</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Mae lâm amser y cyfryngau'n tynnu tua’r terfynau amser-stamp Discord.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — copi desktop o Kizzy Enhanced.</string>
+    <string name="native_now_playing">Chwarae natyw nawr</string>
+    <string name="no_about_me_text_is_set_on_this_account">Does dim testun amdanoch yn y cyfrif hon.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Does dim awtar neu baner profi personig wedi'i osod.</string>
+    <string name="no_media_detected_yet">Dim media wedi'i hadinio eto.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Dim media wedi'i hadinio. Chwarawch rhywbeth app neu porthwr yn cefnogi.</string>
+    <string name="not_connected">Wedi cysylltu</string>
+    <string name="not_connected_1">Wedi cysylltu.</string>
+    <string name="not_logged_in">Dim arwydddd</string>
+    <string name="not_signed_in">Dim sesiad arweini</string>
+    <string name="numeric_application_id">ID Rhifeddol y Cylch</string>
+    <string name="open">Agor</string>
+    <string name="open_sign_in_link">Agor ddolen arwydddd</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Wedi agor y dolen arwydddd Discord yn eich porthwr.</string>
+    <string name="opening_browser">Agoriad porthwr…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Ni all y lleoliad chwarae canghennu hyd at hirder y trac.</string>
+    <string name="profile">Profi</string>
+    <string name="profile_artwork_loaded_from_discord">Wedi llwytho o'r gwaith profi o Discord.</string>
+    <string name="rpc_settings">Gosodiadau RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">Rhaid i URL botwnau RPC ddefnyddio HTTP neu HTTPS.</string>
+    <string name="remember_bot_token">Cofio ton bot</string>
+    <string name="reset_to_english">Ailosod i'r Saesneg</string>
+    <string name="save_token">Cadw ton</string>
+    <string name="saving">Wedi cadw…</string>
+    <string name="scanning_for_media">Wedi sganio ar gyfer media…</string>
+    <string name="scrobbling">Scrobblio</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Mae scrobblio angn gofyn i'r enw trac ac yr arlwynt.</string>
+    <string name="show_album_name">Dangos enw albm</string>
+    <string name="show_artist_name">Dangos enw'r arlwynt</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Arwch chi'r ffurfweddi profi Discord.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Wedi gofrestru allan o Discord; y ton OAuth2 wedi'i ddinistrio.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Wedi gofrestru allan. Dim sesiwn OAuth2 wedi'i cadw.</string>
+    <string name="signing_out_of_discord">Wedi gofrestru allan o Discord...</string>
+    <string name="signing_out">Wedi gofrestru allan…</string>
+    <string name="starting_discord_oauth2_login">Wedi dechrau arlyniad OAuth2 Discord...</string>
+    <string name="system_default">Gwerth dyfarnwyd y system</string>
+    <string name="update_presence">Diweddaru presenoldeb</string>
+    <string name="user_token">Ton defnyddiwr</string>
+    <string name="asset_key_or_url">allwedd asset neu URL</string>
+    <string name="hover_text">testun hover</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings ton</string>
+</resources>

@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy жылдам</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Қош келдіңіз</string>
+    <string name="features">Мүмкіндіктер</string>
+    <string name="account">Есеп атауы</string>
+    <string name="display">Көрсету</string>
+    <string name="about">Туралы</string>
+    <string name="settings">Параметрлер</string>
+    <string name="advanced_settings">Қосымша параметрлер</string>
+    <string name="general_settings">Жалпы</string>
+    <string name="language">Тіл</string>
+    <string name="version">Нұсқа</string>
+    <string name="more">Көбірек</string>
+    <string name="coming_soon">Жақында</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Қосулы</string>
+    <string name="state_off">Өшірулі</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Иә</string>
+    <string name="cancel">Болдырмау</string>
+    <string name="confirm">Растау</string>
+    <string name="save">Сақтау</string>
+    <string name="delete">Жою</string>
+    <string name="clear">Тазарту</string>
+    <string name="clear_all_fields">Барлық өрістерді тазарту</string>
+    <string name="copy">Көшіру</string>
+    <string name="copied_to_clipboard">Буферге көшірілді</string>
+    <string name="paste">Кірістіру</string>
+    <string name="update">Жаңарту</string>
+    <string name="restart">Қайта іске қосу</string>
+    <string name="stop">Тоқтату</string>
+    <string name="exit">Шығу</string>
+    <string name="skip">Өткізіп жіберу</string>
+    <string name="search">Іздеу</string>
+    <string name="search_placeholder">Іздеу…</string>
+    <string name="selected">Таңдалды</string>
+    <string name="are_you_sure">Сіз бекіпсіз бе?</string>
+    <string name="retry">Қайта көріңіз</string>
+    <string name="learn_more">Көбірек білу</string>
+    <string name="mandatory">Міндетті</string>
+    <string name="optional">Міндетті емес</string>
+    <string name="auto_scroll">Автоматты айналдыру</string>
+    <string name="compact_mode">Ықшам режим</string>
+    <string name="developer_mode">Әзірлеуші режимі</string>
+    <string name="idling_notification">Ештеме істемейді…</string>
+    <string name="no_internet_connection">Интернет байланысы жоқ</string>
+    <string name="unknown_error">Күтпеген қате орын алды</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC қосу</string>
+    <string name="home_add_rpc_tooltip">Жаңа RPC экземплярын қосу (Медиа, Қолмен немесе Реттелген)</string>
+    <string name="add_rpc_select_type">RPC түрін таңдаңыз:</string>
+    <string name="choose_rpc">RPC таңдаңыз</string>
+    <string name="rich_presence_active">Rich Presence белсенді</string>
+    <string name="stop_rpc">RPC тоқтату</string>
+    <string name="stop_rpc_toast">Барлық қызметтер тоқтатылды</string>
+    <string name="service_enabled">Қызмет қосулы</string>
+    <string name="hide_on_pause">Күту кезінде RPC-ды жасыру</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Қолданбаларды анықтау RPC</string>
+    <string name="app_detection_rpc_details">Kizzy құрылғыңыздағы қолданбаны анықтау арқылы ағымдағы әрекетіңізді Discord-да Қолданбаларды анықтау RPC көмегімен бөлісуге мүмкіндік береді.</string>
+    <string name="enable_app_detection_rpc">Қолданбаларды анықтау RPC-ды қосу</string>
+    <string name="start_app_detection_rpc">Қолданбаны анықтау RPC-ды бастау</string>
+    <string name="start_app_detection_rpc_toast">Қолданбаны анықтау RPC басталды</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Медиа RPC</string>
+    <string name="media_rpc_details">Discord үшін ағымдағы медиа үйлесіміңізді Media RPC арқылы пайдаланады.</string>
+    <string name="enable_media_rpc">Media RPC қосу</string>
+    <string name="start_media_rpc">Media RPC бастау</string>
+    <string name="start_media_rpc_toast">Media RPC басталды</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Реттелген RPC</string>
+    <string name="custom_rpc_details">Реттелген Rich Presence жасауға Custom RPC арқылы мүмкіндік береді.</string>
+    <string name="enable_custom_rpc">Custom RPC қосу</string>
+    <string name="start_custom_rpc_toast">Custom RPC басталды</string>
+    <string name="custom_rpc_running">Custom RPC жұмыс істеуде</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Алдын ала анықталған пресеттермен Discord қатысуыңызды Console RPC арқылы орнатуға мүмкіндік береді.</string>
+    <string name="enable_console_rpc">Console RPC қосу</string>
+    <string name="start_console_rpc_toast">Console RPC басталды</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Қолмен RPC</string>
+    <string name="manual_rpc_details">Қолданбаларды анықтау RPC және Media RPC арасында ауысыңыз.</string>
+    <string name="enable_manual_rpc">Manual RPC қосу</string>
+    <string name="start_manual_rpc">Manual RPC бастау</string>
+    <string name="start_manual_rpc_toast">Manual RPC басталды</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Қолданбаны қазір бастау</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Атауы: Ойын немесе қолданба атауы</string>
+    <string name="activity_type_label">Түрі: Ойыншы не істеп жатыр (мысалы, “Ойнау”, “Көру”, “Тыңдау”)</string>
+    <string name="custom_activity_type_desc">Әдепкі әрекет түрін алмастырады. Тек медиа және
+        тәжірибелік RPC үшін жұмыс істейді</string>
+    <string name="activity_type_invalid">Жарамды әрекет түрін енгізіңіз (0-5, 4-тен басқа)</string>
+    <string name="activity_type_not_rich_presence">Реттелген күй (4) және Hang күйі (6) Rich Presence карталары ретінде көрсетілмейді</string>
+    <string name="activity_details_label">Мәліметтер: Негізгі сипаттама</string>
+    <string name="enter_details">Мәліметтерді енгізіңіз</string>
+    <string name="activity_state_label">Күй: Қосымша күй</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Ойын ойнап отыр</string>
+    <string name="activity_listening_title">%1$s тыңдап отыр</string>
+    <string name="activity_watching_title">%1$s-ті қарап отыр</string>
+    <string name="activity_competiting_title">%1$s-пен бәсекелесуде</string>
+    <string name="activity_competitive">Жарыстық</string>
+    <string name="activity_streaming_title">%1$s-ке таратып отыр</string>
+    <string name="activity_type_playing">Ойнап жатыр</string>
+    <string name="activity_type_streaming">Тарату</string>
+    <string name="activity_type_listening">Тыңдап жатыр</string>
+    <string name="activity_type_watching">Қарап жатыр</string>
+    <string name="activity_type_custom_status">Реттелген күй</string>
+    <string name="activity_type_competing">Жарыс</string>
+    <string name="activity_type_hang_status">Hang күйі</string>
+    <string name="activity_type_auto">Автоматты</string>
+    <string name="activity_fallback_music">музыка</string>
+    <string name="activity_fallback_video">бейне</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Автоматты · %1$s</string>
+    <string name="auto_detect_activity_type">Белсендік түрін автоматты анықтау</string>
+    <string name="auto_detect_activity_type_desc">Музыка қолданбалары музыка ретінде, бейне қолданбалары бейне ретінде анықталады, сондықтан YouTube Music енді ойын ретінде көрсетілмейді. Бір қолданба үшін таңдалған түр әрқашан басым болады.</string>
+    <string name="activity_type_fallback_desc">Танылмаған қолданбалар үшін, сондай-ақ автоматты анықтау өшірілген кезде әрбір қолданба үшін қолданылады.</string>
+    <string name="custom_activity_status">Арнаулы әрекет күйі</string>
+    <string name="custom_activity_status_desc">Әдефолтты әрекет күйін алмастырады</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Онлайн</string>
+    <string name="status_idle">Ештеме істемейді</string>
+    <string name="status_dnd">Бізді тыншыртпаңыз</string>
+    <string name="status_invisible_offline">Көрінбес және оффлайн ретінде көрінеді</string>
+    <string name="status_offline">Оффлайн</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Топ: Топтың өлшемі мен сыйымдылығын көрсетеді</string>
+    <string name="party_max">Тобының ең көп мөлшері</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">Тобының мөлшері бүтін сан болуы керек</string>
+    <string name="party_less_than_zero">Тобының мөлшері нөлден үлкен болуы керек</string>
+    <string name="party_greater_than_max">Тобының ағымдағы мөлшері ең көп мөлшерден аспауы керек</string>
+    <string name="party_max_cannot_be_empty">Тобының ең көп мөлшері бос болмауы керек</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Уақыт белгілерін қосу</string>
+    <string name="activity_start_timestamps">Бастау уақыттары</string>
+    <string name="activity_stop_timestamps">Аяқтау уақыттары</string>
+    <string name="start_timestamp_ms">Бастау уақыты (мс)</string>
+    <string name="end_timestamp_ms">Аяқтау уақыты (мс)</string>
+    <string name="timestamp_mode">Уақыт белгісі режимі</string>
+    <string name="timestamp_mode_default">Медиа / Қолданба (әдефолт)</string>
+    <string name="timestamp_mode_current">Күннің ағымдағы уақытымен бірдей</string>
+    <string name="timestamp_mode_custom">Арнаулы</string>
+    <string name="time_elapsed">%1$s өтті</string>
+    <string name="time_left">%1$s қалды</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Әрекет платформасы</string>
+    <string name="platform_none_desktop">Жоқ (компьютер)</string>
+    <string name="platform_desktop">Компьютер</string>
+    <string name="platform_web">Веб</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC батырмалары</string>
+    <string name="button1_label">1-батырма мәтіні</string>
+    <string name="button1_url">1-батырма URL</string>
+    <string name="button2_label">2-батырма мәтіні</string>
+    <string name="button2_url">2-батырма URL</string>
+    <string name="activity_button_max_character">Ең көп таңба белгісі — 31</string>
+    <string name="use_custom_buttons">Өз батырмаларыңызды қолданыңыз</string>
+    <string name="use_custom_buttons_desc">Медиа RPC және қолданбаны анықтау RPC-інде көрсету үшін алдын ала анықталған түймелерді пайдалану.</string>
+    <string name="stream_url">Стрим URL</string>
+    <string name="stream_url_info">Тек https://twitch.tv/ және https://youtube.com/ URL-дері жұмыс істейді.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">Мәліметтер URL-і</string>
+    <string name="rpc_state_url">Күй URL-і</string>
+    <string name="rpc_large_url">Үлкен сурет URL-і</string>
+    <string name="rpc_small_url">Кіші сурет URL-і</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Үлкен әрекет суреті</string>
+    <string name="small_image">Кіші әрекет суреті</string>
+    <string name="large_text">Үлкен әрекет мәтіні</string>
+    <string name="small_text">Кіші әрекет мәтіні</string>
+    <string name="browse_files">Файлдарды қарау</string>
+    <string name="upload_image">Сурет жүктеу</string>
+    <string name="show_cover_art">Мұқабаны көрсету</string>
+    <string name="show_cover_art_desc">Альбом мұқабасын үлкен сурет ретінде көрсету</string>
+    <string name="rpc_hide_cover_art">Мұқаба суреттерін жасыру</string>
+    <string name="rpc_hide_cover_art_desc">Барлық RPC түрлерінде (Медиа, Реттелген, Консоль, Тәжірибелік) тек мәтін көрсетіледі. Мұқабалар Discord-да көрінбейді.</string>
+    <string name="rpc_default_cover_art_large">Әдепкі үлкен мұқаба</string>
+    <string name="rpc_default_cover_art_large_desc">Хабарламада мұқаба болмаған кезде үлкен мұқаба ретінде пайдаланылатын сурет URL-і</string>
+    <string name="rpc_default_cover_art_small">Әдепкі кіші мұқаба</string>
+    <string name="rpc_default_cover_art_small_desc">Хабарламада мұқаба болмаған кезде кіші мұқаба ретінде пайдаланылатын сурет URL-і</string>
+    <string name="use_low_res_icon">Төмен ажыратымды суреттерді қолданыңыз</string>
+    <string name="use_low_res_icon_desc">RPC-де көрсету үшін төмен сапалы қолданба белгішесін пайдаланыңыз (RPC істен шықса,
+        қосыңыз). Бұл параметр қолданбаларға да қолданылады.</string>
+    <string name="delete_saved_icon_urls">Сақталған белгішелерді жою</string>
+    <string name="delete_saved_icon_urls_desc">Жергілікті файлдарда сақталған қолданба белгішелерінің URL-дерін жойыңыз (тек қажет болғанда пайдаланыңыз,
+        суреттер Discord серверлеріне қайта жіберіледі және көбірек деректерді пайдаланады).
+        </string>
+    <string name="use_imgur_desc">Imgur-ді баламалы сурет прокси ретінде қолданыңыз.</string>
+    <string name="set_imgur_client_id">Imgur клиент идентификаторыын орнатыңыз</string>
+    <string name="set_imgur_client_id_desc">Imgur арқылы суреттер көрінбесе, өзіңіздің
+        Client ID-ді орнатып көруге болады</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC көрінісі</string>
+    <string name="config_name">Конфигурация атауы</string>
+    <string name="config_name_empty">Конфигурация атауы бос болмауы керек</string>
+    <string name="load_config">Файлдардан жүктеу</string>
+    <string name="save_config">Конфигурацияны сақтау</string>
+    <string name="delete_configs">Конфигурацияны жою</string>
+    <string name="share_config">Конфигурациямен бөлісу</string>
+    <string name="select_a_config">Конфигурация таңдаңыз</string>
+    <string name="configs_directory">Конфигурациялар каталогы</string>
+    <string name="custom_rpc_directory">Custom RPC конфигурацияларын сақтау каталогы</string>
+    <string name="select_directory">Каталог таңдаңыз</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; сәтті сақталды</string>
+    <string name="error_saving_config_toast">Конфигурацияны сақтау қатесі</string>
+    <string name="delete_config_successfully_toast">%1$s сәтті жойылды</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Алдыңғы іске қосу параметрлерін реттелген RPC
+        өрістеріне орнату</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Реттелген RPC өрістерін соңғы іске қосудан
+        автоматты түрде орнату</string>
+    <string name="copy_to_custom_rpc">Реттелген RPC-ге көшіру</string>
+    <string name="copy_to_custom_rpc_desc">Ағымдағы медиа/қолмен қатысуды реттелген RPC редакторына көшіру</string>
+    <string name="copied_to_custom_rpc">Реттелген RPC параметріне көшірілді</string>
+    <string name="copy_to_custom_rpc_no_presence">Көшіретін қатысу жоқ</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Реттелген RPC тақтасы</string>
+    <string name="custom_rpc_board_open">Реттелген RPC тақтасын ашу</string>
+    <string name="custom_rpc_board_open_desc">Реттелген қатысу тақталарын басқару және іске қосу</string>
+    <string name="custom_rpc_board_add">Тақта қосу</string>
+    <string name="custom_rpc_board_edit">Тақтаны өңдеу</string>
+    <string name="custom_rpc_board_delete">Тақтаны жою</string>
+    <string name="custom_rpc_board_activate">Іске қосу</string>
+    <string name="custom_rpc_board_deactivate">Өшіру</string>
+    <string name="custom_rpc_board_label">Тақта белгісі</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Реттелген RPC</string>
+    <string name="rpc_tab_console_presets">Консоль RPC-і</string>
+    <string name="rpc_tab_console_presets_desc">Console RPC-ді жедел іске қосу үшін дайындықты таңдаңыз. Кейін әрбір мәнді Custom RPC қойыншасында өзгертуге болады.</string>
+    <string name="rpc_tab_back_to_settings">Custom RPC параметрлеріне оралу</string>
+    <string name="console_options_title">Консоль RPC-інің параметрлері</string>
+    <string name="console_presets_title">Пресеттер</string>
+    <string name="console_games_title">Ойындар</string>
+    <string name="console_preset_games">Алдын ала белгіленген ойындар</string>
+    <string name="console_detected">Анықталды</string>
+    <string name="console_detected_in_game">Ойын ішінде</string>
+    <string name="console_detected_games">Анықталған ойындар</string>
+    <string name="console_detected_hint">Осы ойынды Console RPC үшін қолдану үшін басыңыз</string>
+    <string name="console_game_selected">%1$s консоль RPC-і үшін таңдалды</string>
+    <string name="console_auto_detect">DroidDeck / Eden автоматты анықтау</string>
+    <string name="console_include_spoofed">Жалған құрастыруларды қосу</string>
+    <string name="console_preset_name">Пресет атауы</string>
+    <string name="console_preset_new">Жаңа пресет</string>
+    <string name="console_preset_edit">Пресетті өңдеу</string>
+    <string name="console_preset_applied">Пресет қолданылды</string>
+    <string name="console_preset_delete_title">Пресетті жоясыз ба?</string>
+    <string name="console_preset_delete_desc">Пресет тізімнен жойылады. Ішкі пресеттерді жою мүмкін емес.</string>
+    <string name="console_preset_embedded">Ендірілген</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Қолданба таңдауы</string>
+    <string name="app_preferences">Қолданба параметрлері</string>
+    <string name="app_preferences_desc">Manual RPC үшін қай қолданбалар қосулы болатынын таңдаңыз</string>
+    <string name="turn_on_all_apps">Барлық қолданбаларды қосу</string>
+    <string name="turn_on_all_apps_desc">Барлық қолданбалар үшін медиа RPC-ін қосу</string>
+    <string name="turn_off_all_apps">Барлық қолданбаларды өшіру</string>
+    <string name="turn_off_all_apps_desc">Барлық қолданбалар үшін медиа RPC-ін өшіру</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Орындаушы атауын қосу</string>
+    <string name="enable_album_name">Альбом атауын қосу</string>
+    <string name="show_app_icon">Қолданба белгісін көрсету</string>
+    <string name="show_channel_icon">Арна белгішесін көрсету</string>
+    <string name="show_channel_icon_desc">Бейне/арна аватарын кіші сурет ретінде көрсету (тек бір арналы бейне/музыка)</string>
+    <string name="show_playback_state">Ойнатқыш күйін көрсету</string>
+    <string name="show_song_as_title">Әнді тақырып ретінде көрсету</string>
+    <string name="show_app_name_in_details">Қолданба атауын мәліметтерде көрсету</string>
+    <string name="show_app_name_in_details_desc">Медиа RPC мәліметтер жолына (2-жол) \&quot; • қолданба аты\&quot; қосыңыз</string>
+    <string name="media_rpc_use_apps_rpc">Қолданбалар мен ойындарды көрсету</string>
+    <string name="media_rpc_use_apps_rpc_desc">Медиа ойнатылмаған кезде, ағымдағы ашық қолданбаны немесе ойынды Discord әрекетіңіз ретінде көрсетіңіз</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Медиа батырмасын қосыңыз</string>
+    <string name="use_youtube_button_desc">Медиа ойнатылғанда басылатын түймені автоматты түрде қосыңыз (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic)</string>
+    <string name="link_to_artist_channel">Орындаушы арнасына сілтеме</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Manual RPC жұмыс істейтін қолданбаларды анықтауға рұқсат беру</string>
+    <string name="manual_rpc_detect_media">Manual RPC медиа ойнауын анықтауға рұқсат беру</string>
+    <string name="manual_rpc_detect_artist">Қолмен RPC-ге орындаушы атын көрсетуге рұқсат беру</string>
+    <string name="manual_rpc_detect_album">Қолмен RPC-ге альбом атауын көрсетуге рұқсат беру</string>
+    <string name="manual_rpc_title_toggle">Тақырып</string>
+    <string name="manual_rpc_title_toggle_desc">Қолданба атының орнына ән ақпаратын
+        әрекет атауында көрсету</string>
+    <string name="title_source_song">Ән атауы</string>
+    <string name="title_source_artist">Орындаушы</string>
+    <string name="rpc_settings_button_configs">Media RPC және AppDetection RPC батырмаларының конфигурациясы</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Қолданба атауы</string>
+    <string name="completion_app_name_detected">Анықталған қолданба атауы</string>
+    <string name="completion_media_title">Ән/видео атауы</string>
+    <string name="completion_media_artist">Негізгі орындаушы</string>
+    <string name="completion_media_author">Негізгі автор</string>
+    <string name="completion_media_album">Альбом атауы</string>
+    <string name="completion_media_album_artist">Альбом орындаушысы</string>
+    <string name="completion_media_duration">Трек ұзақтығы</string>
+    <string name="completion_media_writer">Мәтін авторы</string>
+    <string name="completion_media_composer">Композитор</string>
+    <string name="completion_battery">Батарея деңгейі</string>
+    <string name="completion_playback">Ойнатқыш күйі</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Discord Gateway арқылы кіріңіз</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Орындақ Discord бағдарламасы арқылы кіріңіз</string>
+    <string name="paste_account_token">Оралу токеніңізді қолмен күшіріңіз</string>
+    <string name="logged_in">Кірген</string>
+    <string name="logout">Шығу</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Қолданба идентификаторы</string>
+    <string name="custom_application_id">Арнаулы Discord қолданба идентификаторы</string>
+    <string name="custom_application_id_desc">Әдефолтты Discord қолданба идентификаторын алмастырады</string>
+    <string name="application_id_invalid">Жарамды қолданба идентификаторын енгізіңіз</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Қосылу жолы</string>
+    <string name="rpc_connection_method_desc">Kizzy Discord-қа қалай қосылатынын таңдаңыз</string>
+    <string name="currently_using">Қазір қолданылуда: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (сіздің Discord аккаунтыңыз)</string>
+    <string name="rpc_connection_method_local">Жергілікті Discord қолданбасы (кіру жоқ)</string>
+    <string name="discord_oauth2_authorize">Discord-қа қосылу</string>
+    <string name="discord_oauth2_authorize_desc">Kizzy-ға Discord профиліңіздегі әрекетіңізді көрсетуге рұқсат беріңіз</string>
+    <string name="discord_oauth2_client_id">Discord OAuth клиент ID-сі</string>
+    <string name="discord_oauth2_client_id_desc">https://discord.com/developers/applications мекенжайынан қалыпты Discord қолданба идентификаторы (Client ID). Gateway қосылуын пайдалану үшін бос қалдырыңыз.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC қолданбасы %1$s</string>
+    <string name="tap_to_authorize_app">Қолданба %1$s-ке рұқсат беру үшін басыңыз</string>
+    <string name="authorized_app">Рұқсат берілді • қолданба %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC қолданбасы %1$s рұқсат берілді</string>
+    <string name="authorization_failed">Авторизация сәтсіз аяқталды</string>
+    <string name="unexpected_error">Күтпеген қате: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Пайдаланушы профилі</string>
+    <string name="go_to_profile">Профильге өту</string>
+    <string name="user_profile_bio">МЕН ТУРАЛЫ</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Өмірбаян әлі жоқ.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Өмірбаян Discord OAuth2 арқылы қолжетімді емес. Көрсету үшін тіркелгі токенімен кіріңіз.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Толық өмірбаянды көру</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Азырақ көрсету</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">RPC алдын ала қарауын ашу</string>
+    <string name="user_profile_special_button">Арнайы батырма</string>
+    <string name="user_profile_error">Пайдаланушы профилі жаңартылмады:</string>
+    <string name="no_internet_user_profile">Интернет байланысы жоқ. Кейін қайта көріңіз.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Күңгірт тақырып</string>
+    <string name="amoled_theme">AMOLED тақырып</string>
+    <string name="follow_system">Жүйеге сай сәйкесу</string>
+    <string name="dynamic_color">Динамикалық түс</string>
+    <string name="dynamic_color_desc">Тұсқабыр түстерін қолдану</string>
+    <string name="primary_color">Негізгі түс</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Тақырып стилі</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Қолданбаның барлық жерінде қолданылатын дизайн жүйесін таңдаңыз</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Баптау</string>
+    <string name="setup_desc">Алға қарай жалғастырмас бұрын, қолданбаның барлық мүмкіндіктері
+        жұмыс істеуі үшін қажетті әрекеттерді орындау ұсынылады.</string>
+    <string name="discord_setup_title">Бастамас бұрын</string>
+    <string name="discord_setup_desc">Discord профиліңізде белсендігіңізді көрсете алуына мүмкіндік бере отырғанына көз жеткізіңіз.</string>
+    <string name="discord_step1_title">1-қадам: Құпиялылық параметрлерін ашыңыз</string>
+    <string name="discord_step1_content">Discord қолданбасын ашыңыз → «Сіз» белгісін (профиль суреті) басыңыз → Параметрлер (⚙️) → төмен сырғытып, «Мазмұн және әлеуметтік желілер» (немесе ескі нұсқалардағы «Белсендік құпиялылығы») бөлімін басыңыз.</string>
+    <string name="discord_step2_title">2-қадам: Белсендікті бөлісуді қосыңыз</string>
+    <string name="discord_step2_content">«Менің белсендігімді бөлісіңіз» дегенді табыңыз және оны ҚОСУЛЫ етіңіз. «Белсендігімді қайда бөлісемін» астында «Барлық серверлерде бөлісу» таңдаңыз. «Менің серверлерім» дейін айналдырып, күйіңіз көрінуі керек серверлерді ҚОСУЛЫ етіңіз.</string>
+    <string name="discord_step3_title">3-қадам: Желідегі күйіңізді тексеріңіз</string>
+    <string name="discord_step3_content">Өз күйіңізді басыңыз (пайдаланушы атыңыздың астында) және Желіде, Бос немесе Машаламаңызды таңдаңыз. ⚠️ Жасырын қолданбаңыз — Жасырын болғанда Discord Kizzy белсендігін жасырады.</string>
+    <string name="discord_tip_title">«Менің белсендігімді бөлісіңіз» табылмайды ма?</string>
+    <string name="discord_tip_content">Discord-тың кейбір ұялы нұсқалары осы ауыстырғышты жасырады. Chrome-да discord.com ашыңыз → Desktop сайтты қосыңыз → кіріңіз → Параметрлер (⚙️) → Белсендік құпиялылығы → «Менің белсендігімді бөлісіңіз» қосыңыз.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Рұқсат қажет</string>
+    <string name="permission_granted">Рұқсат берілді</string>
+    <string name="permission_not_granted">Рұқсат берілмеген, рұқсат алу үшін басыңыз</string>
+    <string name="grant_permission">Рұқсат беру</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Сақтауға қолжетімділік</string>
+    <string name="request_for_storage_access">Параметрлер мүмкіндіктері жұмыс істеуі үшін сақтауыш рұқсаты қажет.
+        Рұқсат беріңіз.</string>
+    <string name="text_after_permission_denied">Қолданба параметрлерді жалпыға қолжетімді каталогтарда сақтауы үшін
+        сақтауышқа қол жеткізу маңызды. Рұқсат беріңіз.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Хабарландыруға рұқсат</string>
+    <string name="usage_access">Пайдалануға қолжетімділік қажет</string>
+    <string name="usage_access_desc">Ағымдағы жұмыс істейтін қолданбаны анықтау үшін пайдалануға қолжетімділік қажет</string>
+    <string name="allow_usage_access">Пайдалану қол жеткізуін рұқсат ету</string>
+    <string name="allow_usage_access_desc">2-қадам: Пайдалану қол жеткізуі параметрлерін ашып, Kizzy-Enhanced-ді қосыңыз.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Қолданбаны анықтау RPC үшін пайдалану қол жеткізуі қажет. Оны параметрлерде рұқсат етіңіз.</string>
+    <string name="post_notification">Хабарландыру жіберу</string>
+    <string name="request_for_post_notification">Хабарландыруды көрсетуге рұқсат беріңіз</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Батареяны оңтайландыру</string>
+    <string name="battery_optimization_desc">Discord Rich Presence біраз уақыттан кейін тоқтап қалмас үшін Kizzy-ді фонда жұмыс істетіңіз</string>
+    <string name="battery_optimization_unrestricted">Шектелмеген</string>
+    <string name="battery_optimization_restricted">Шектелген</string>
+    <string name="background_data_usage">Фондық деректерді пайдалану</string>
+    <string name="background_data_usage_desc">Kizzy қолданбасына мобильді деректерді фондық режимде пайдалануға рұқсат беріңіз, сондықтан Rich Presence қолданба жабылған кезде де жұмыс істей береді</string>
+    <string name="background_data_usage_allowed">Рұқсат етілген</string>
+    <string name="background_data_usage_restricted">Шектеулі</string>
+    <string name="background_data_open_settings">Деректер параметрлерін ашыңыз</string>
+    <string name="background_data_settings_error">Бұл құрылғыда фондық деректер параметрлерін ашу мүмкін емес</string>
+    <string name="background_data_fallback_hint">Құрылғыңыз «Қолданба туралы ақпарат» тармағын ашса, «Фондық деректер», «Деректерді пайдалану» немесе «Батареяны/қолданбаның батареяны үнемдеуін» іздеңіз және фондық әрекетке рұқсат беріңіз.</string>
+    <string name="use_a_vpn_desc">Сіздің еліңізде VPN/DPI болмаса Discord-ға кіру мүмкін емес.
+        Жалғастыру үшін VPN/DPI пайдаланыңыз.</string>
+    <string name="user_data_policy">Бұл қолданба пайдаланушы деректерін жинамайды</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Журналдар</string>
+    <string name="pause_logs">Журналдарды кідірту</string>
+    <string name="resume_logs">Журналдарды жалғастыру</string>
+    <string name="filter_logs">Журналдарды сүзгілеу</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Жоғарыға өту</string>
+    <string name="jump_to_bottom">Төменге өту</string>
+    <string name="save_logs_to_file">Журналдарды файлға сақтау</string>
+    <string name="logs_saved_toast">Журналдар %1$s ішіне сақталды</string>
+    <string name="logs_save_error">Журналдарды сақтау кезінде қате жіберілді</string>
+    <string name="tap_to_collapse">Жиыу үшін басыңыз</string>
+    <string name="app_crashed">Қолданба аварияға ұшырады</string>
+    <string name="share_crash_logs">ЖУРНАЛДАРДЫ БӨЛІСІҢІЗ</string>
+    <string name="share_crash_logs_desc">Журналдарды келесі қате ізімен Discord арнасына жіберіңіз:
+        </string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Өзгерістер журналы</string>
+    <string name="update_check_for_update">Жаңартулар тексерілуде…</string>
+    <string name="update_no_updates_available">Жаңарту жоқ</string>
+    <string name="update_installing">Орнатылуда…</string>
+    <string name="update_download_error">Жүктеу сәтсіз аяқталды. Қайта көріңіз.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Delta жүктеуде</string>
+    <string name="ota_stage_applying_delta">Delta қолдануда</string>
+    <string name="ota_stage_downloading_entry_bundle">Entry Bundle жүктеуде</string>
+    <string name="ota_stage_applying_entry_delta">Entry Delta қолдануда</string>
+    <string name="ota_stage_rebuilding_apk">APK қайта құрастыруда</string>
+    <string name="ota_stage_downloading_update">Жаңарту жүктеуде</string>
+    <string name="ota_stage_verifying_checksum">Чексумма тексеруде</string>
+    <string name="ota_update_ready">Жаңарту дайын</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) орнатуға дайын.</string>
+    <string name="ota_reconstructed_delta">ABI delta патчі арқылы қайта құрылды &amp; тексерілді.</string>
+    <string name="ota_full_apk_verified">Толық APK жүктелді &amp; тексерілді.</string>
+    <string name="ota_install">Орнату</string>
+    <string name="ota_update_error">Жаңарту қатесі</string>
+    <string name="update_status_ready">Дайын</string>
+    <string name="update_status_preparing_delta">Entry-delta патчін дайындауда...</string>
+    <string name="update_status_downloading_full">Толық релиз APK жүктеуде...</string>
+    <string name="update_status_patched_ready">Патчталған APK орнатуға дайын</string>
+    <string name="update_status_full_ready">Толық APK орнатуға дайын</string>
+    <string name="update_status_update_ready">Жаңарту орнатуға дайын</string>
+    <string name="update_status_installing">Орнатқышты ашуда...</string>
+    <string name="update_status_failed">Жаңарту сәтсіз аяқталды</string>
+    <string name="update_install_delta">Delta орнату</string>
+    <string name="update_install_apk">APK орнату</string>
+    <string name="update_unable_launch_installer">Орнатқышты іске қосу мүмкін емес</string>
+    <string name="update_prepare_failed">Жаңартуды дайындау мүмкін болмады</string>
+    <string name="update_enable_unknown_apps">Kizzy үшін \'Install unknown apps\' опциясын қосыңыз, содан кейін қайта көріңіз.</string>
+    <string name="update_entry_delta_fallback">Entry-delta орнату аяқталмады; толық APK жүктелуде.</string>
+    <string name="apk_missing_or_unreadable">APK файлы жоқ немесе оқу мүмкін емес: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider жолы қатесі: %1$s</string>
+    <string name="apk_no_installer">Бұл құрылғыда Android пакет орнатқышы жоқ</string>
+    <string name="apk_permission_denied">APK орнатқышын іске қосу кезінде рұқсат берілмеді</string>
+    <string name="apk_installer_launch_failed">APK орнатқышын іске қосу мүмкін болмады</string>
+    <string name="apk_unknown_sources_error">Белгісіз қолданбалар параметрлерін ашу мүмкін емес</string>
+    <string name="auto_check_update">Жаңартуды автоматты тексеру</string>
+    <string name="auto_check_update_desc">Қолданбаның жаңа нұсқаларын іске қосқанда автоматты тексеру.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">GitHub репозиторийін қараңыз</string>
+    <string name="github_latest_release">&quot;Соңғы шығарылым &quot;</string>
+    <string name="github_latest_release_desc">Жаңа нұсқа мен өзгерістер журналын іздеңіз</string>
+    <string name="github_discussions">GitHub талқылаулары</string>
+    <string name="github_discussions_desc">Сұрақ қойыңыз, қателерді хабарлаңыз немесе пікір бөлісіңіз</string>
+    <string name="github_issue">GitHub мәселесі</string>
+    <string name="github_issue_desc">Қате туралы есеп немесе функция сұрауы үшін мәселе жіберіңіз</string>
+    <string name="privacy_policy">Құпиялылық саясаты</string>
+    <string name="privacy_policy_desc">Құпиялылық саясатын тексеріңіз</string>
+    <string name="credits">Тағылымдау</string>
+    <string name="credits_desc">Пайдаланылған кітапханалар мен үлескілерге тағылымдау</string>
+    <string name="design_credits">Дизайн тағылымдауы</string>
+    <string name="contributors">Үлескілер</string>
+    <string name="drawer_subtitle_help">КӨМЕКЕЙ</string>
+    <string name="drawer_faq">Жиі қойылатын сұрақтар</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm-ді қосу</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Пайдаланушы аты</string>
+    <string name="lastfm_password">Құпиясөз</string>
+    <string name="lastfm_login">Кіру</string>
+    <string name="lastfm_logout">Шығу</string>
+    <string name="lastfm_get_token">Токенді алу</string>
+    <string name="lastfm_get_session">Сеансты алу</string>
+    <string name="lastfm_authenticated">Расталды</string>
+    <string name="lastfm_not_authenticated">Расталмады</string>
+    <string name="lastfm_show_password">Құпиясөзді көрсету</string>
+    <string name="lastfm_hide_password">Құпиясөзді жасыру</string>
+    <string name="login_with_username_password">Пайдаланушы аты/құпиясөзбен кіру</string>
+    <string name="lastfm_authorize_toast">Браузерде авторизация беріңіз, содан кейін «Сеансты алу» батырмасын басыңыз</string>
+    <string name="lastfm_enter_credentials">Алдымен пайдаланушы аты мен құпиясөзді енгізіңіз</string>
+    <string name="lastfm_get_session_failed">Last.fm сеансын алу сәтсіз аяқталды: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm кіру сәтсіз аяқталды</string>
+    <string name="lastfm_login_failed_detail">Last.fm кіру сәтсіз аяқталды: %1$s</string>
+    <string name="lastfm_logged_in">Last.fm-ге кірдіңіз</string>
+    <string name="lastfm_logged_in_as">Last.fm-ге %1$s ретінде кірдіңіз</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm-ді қосу</string>
+    <string name="librefm_api_key">Libre.fm API кілті</string>
+    <string name="librefm_secret">Libre.fm API құпиясы</string>
+    <string name="librefm_username">Libre.fm пайдаланушы аты</string>
+    <string name="librefm_password">Libre.fm құпиясөзі</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz-ді қосу</string>
+    <string name="listenbrainz_user_token">Пайдаланушы токені</string>
+    <string name="listenbrainz_user_token_desc">Токеніңізді https://listenbrainz.org/profile/ мекенжайынан алыңыз.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz пайдаланушы токені</string>
+    <string name="listenbrainz_setup_desc">ListenBrainz профиліңізді AuthTabIntent арқылы ашыңыз, Пайдаланушы токенін көшіріңіз, содан кейін оны төменге енгізіңіз.</string>
+    <string name="open_listenbrainz_profile">ListenBrainz профилін ашу</string>
+    <string name="connected_as">%1$s ретінде қосылды</string>
+    <string name="verify_and_save">Тексеру &amp; Сақтау</string>
+    <string name="listenbrainz_enter_token_first">Алдымен ListenBrainz пайдаланушы токенін енгізіңіз</string>
+    <string name="listenbrainz_token_saved">ListenBrainz токені сақталды</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Топтың ағымдағы өлшемін көрсету</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord көшбасшылар кестесі</string>
+    <string name="discord_leaderboard_desc">Көшбасшылар кестесін Discord арнасына жариялау</string>
+    <string name="discord_leaderboard_enabled">Discord көшбасшылар кестесін қосу</string>
+    <string name="discord_leaderboard_bot_token">Бот токені</string>
+    <string name="discord_leaderboard_bot_token_desc">Арнаға қол жеткізуі бар Discord бот токені</string>
+    <string name="discord_leaderboard_channel_id">Арна ID-сі</string>
+    <string name="discord_leaderboard_channel_id_desc">Көшбасшылар кестесі жазбалары үшін Discord арна ID-сі</string>
+    <string name="discord_leaderboard_interval">Жаңарту аралығы (минут)</string>
+    <string name="discord_leaderboard_interval_desc">Көшбасшылар кестесінің жаңартулары қаншалықты жиі жарияланады</string>
+    <string name="discord_leaderboard_max_entries">Ең көп жазба</string>
+    <string name="discord_leaderboard_max_entries_desc">Бір жазбадағы ең көп жазба саны</string>
+    <string name="discord_leaderboard_title">Көшбасшылар кестесінің атауы</string>
+    <string name="discord_leaderboard_title_desc">Ендірілген атау</string>
+    <string name="discord_leaderboard_description">Сипаттама</string>
+    <string name="discord_leaderboard_description_desc">Ендірілген сипаттама</string>
+    <string name="discord_leaderboard_submit_score">Ұпай жіберу</string>
+    <string name="discord_leaderboard_submit_score_desc">Көшбасшылар кестесінің ұпайын қолмен жіберу</string>
+    <string name="discord_leaderboard_connection">Қосылым</string>
+    <string name="discord_leaderboard_embed">Ендірілген</string>
+    <string name="discord_leaderboard_updates">Жаңартулар</string>
+    <string name="discord_leaderboard_top_entries">Үздік жазбалар</string>
+    <string name="discord_leaderboard_no_entries">Әлі ұпай жіберілмеді.</string>
+    <string name="discord_leaderboard_post_now">Қазір жариялау</string>
+    <string name="discord_leaderboard_post_now_desc">Ағымдағы көшбасшылар кестесін орнатылған арнаға жіберу</string>
+    <string name="discord_leaderboard_post_success">Көшбасшылар кестесі жарияланды</string>
+    <string name="discord_leaderboard_post_failed">Көшбасшылар кестесін жариялау мүмкін болмады. Бот токенін, арна ID-сі мен рұқсаттарды тексеріңіз.</string>
+    <string name="discord_leaderboard_no_scores">Жариялайтын ұпай әлі жоқ.</string>
+    <string name="discord_leaderboard_config_missing">Жариялауды бастау үшін бот токені мен арна ID-сін қосыңыз</string>
+    <string name="discord_leaderboard_invalid_value">Жарамды мән енгізіңіз</string>
+    <string name="discord_leaderboard_player_name">Ойыншы аты</string>
+    <string name="discord_leaderboard_score">Ұпай</string>
+    <string name="discord_leaderboard_game_id_optional">Ойын ID-сі (міндетті емес)</string>
+    <string name="discord_leaderboard_score_saved">Ұпай жіберілді</string>
+    <string name="discord_leaderboard_entry_points">%1$d ұпай</string>
+    <string name="no_about_me_text_is_set_on_this_account">Бұл аккаунтта «өзі туралы» мәтіні орнатылмаған.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Бұл аккаунтта сайланған avatar немесе профиль банері орнатылмаған.</string>
+    <string name="no_media_detected_yet">Медиа анықталуынан өтпеген.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Медиа анықталмаған. Қолдаулауға аまさң қосымшада немесе браузерде ойнатыңыз.</string>
+    <string name="not_connected">Қосылмады</string>
+    <string name="not_connected_1">Қосылмады.</string>
+    <string name="not_logged_in">Кіру жасалмады</string>
+    <string name="not_signed_in">Тіркелу жасалмады</string>
+    <string name="numeric_application_id">Саны Application ID</string>
+    <string name="open">Ашу</string>
+    <string name="open_sign_in_link">Кіру сілтемесін ашу</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord кіру сілтемесі сіздің браузеріңізде ашылды.</string>
+    <string name="opening_browser">Браузер ашылыyor…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Playback position cannot exceed track duration.</string>
+    <string name="profile">Профиль</string>
+    <string name="profile_artwork_loaded_from_discord">Профиль өрісінен</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC батырмаларының URL-дері HTTP немесе HTTPS-пен болу керек.</string>
+    <string name="remember_bot_token">Bot token-ді сақтау</string>
+    <string name="reset_to_english">Англис tiline баҫырту</string>
+    <string name="save_token">Token-ді сақтау</string>
+    <string name="saving">Saqlanıyor…</string>
+    <string name="scanning_for_media">Медианы skanerleу…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling-ке track атауы және artist қажет.</string>
+    <string name="show_album_name">Альбом атын көrsөtu</string>
+    <string name="show_artist_name">Artist атын көrsөtu</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Discord профиль yaziqsy alu үшін қайта кіріңіз.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Discord-тан сәкіру; OAuth2 token-ді кері алды.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">сәкіру. Сақталған OAuth2 сессия табылмады.</string>
+    <string name="signing_out_of_discord">Discord-тан сәкіру...</string>
+    <string name="signing_out">сәкіру…</string>
+    <string name="starting_discord_oauth2_login">Discord OAuth2 login басталу...</string>
+    <string name="system_default">Түбiндей параметрлер</string>
+    <string name="user_token">Пайдаланушы tokenі</string>
+    <string name="asset_key_or_url">active key or URL</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings tokenі</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway hodysasy o'qilmadı; ыngai bolsa, qaytabaı.</string>
+    <string name="api_key">API кілті</string>
+    <string name="api_secret">API сирегі</string>
+    <string name="activity_details">Kerpeneki tafsilleri</string>
+    <string name="activity_large_image">Ulken kerpeneki sureti</string>
+    <string name="activity_large_text">Ulken kerpeneki matni</string>
+    <string name="activity_name">Kerpeneki aty</string>
+    <string name="activity_state">Kerpeneki holı</string>
+    <string name="activity_type">Kerpeneki tızı</string>
+    <string name="all_rpc_modes_off">Barlıq RPC rejimi o'shırıldı</string>
+    <string name="app_detection">Prográmǵa anısyp tabu</string>
+    <string name="apply_custom_presence">Özel óziqiǵe újtıru</string>
+    <string name="artist_album">Sánatçı · Albom</string>
+    <string name="authorize">Rúxsat berú</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Music Presence-ni brauzerde rúxsat beríń, soñ ‘Finish sign-in’ túsines basiń.</string>
+    <string name="auto_detect">Avtomatik anısyp tabu</string>
+    <string name="bot_gateway_is_ready">Bot Gateway órtedi.</string>
+    <string name="bot_activity_updated">Bot óziqiǵe júyrıdy.</string>
+    <string name="bot_token">Bot tokeni</string>
+    <string name="browser_tabs">Brauzer kysqeýleri</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Brauzer áshy. Discord-men rúxsatını kúteýin...</string>
+    <string name="canceling_browser_sign_in">Brauzerdik kirişi bée...</string>
+    <string name="channel">Kanal</string>
+    <string name="connect">Qoşuń</string>
+    <string name="connected_to_discord_desktop">Discord desktop-ge qosıldı</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Bot орнына Discord Gateway-ge baǵylanıpty...</string>
+    <string name="connecting_to_discord_desktop">Discord desktop-ge baǵylanıpty...</string>
+    <string name="connecting">Baǵylanıpty…</string>
+    <string name="custom_rpc_applied">Özel RPC újtirildi.</string>
+    <string name="dark">Qaranğı</string>
+    <string name="desktop_activity_updated">Desktop óziqiǵe júyrıdy.</string>
+    <string name="detect_now">Ǵozha anısyp tabu</string>
+    <string name="detection">Anısyp tabu</string>
+    <string name="detection_sources">Anısyp tabu kórkeleri</string>
+    <string name="disconnect">Áyiru</string>
+    <string name="disconnected">Áyirildi</string>
+    <string name="disconnecting">Áyirilıpty...</string>
+    <string name="disconnecting_1">Áyirilıpty…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway қосылмасы жабылды; клиент қайта қосылуға басады.</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway қосылмасы аяктады.</string>
+    <string name="discord_login">Discord арқылы кіру</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth сессиясы аяктады; қайта кіріңіз.</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 кіру бекірге қойылды.</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 кіру уақытта аяктады.</string>
+    <string name="discord_bot_token">Discord бот токені</string>
+    <string name="discord_dark">Discord{qara}</string>
+    <string name="discord_light">Discord{aq}</string>
+    <string name="discord_login_was_cancelled">Discord кіруі бекірге қойылды.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Әр RPC түймесі үшін егнelik…</string>
+    <string name="enable_app_detection">Қолдануды анықтауды іске қосу</string>
+    <string name="enter_a_discord_bot_token">Discord бот токенін енгізіңіз.</string>
+    <string name="enter_a_listenbrainz_user_token">ListenBrainz пайдаланушы токенін енгізіңіз.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Қосылалғанға дейін іс-шара туралы ақпарат немесе файлpy…</string>
+    <string name="enter_an_activity_name">Іс-шара атауын енгізіңіз.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Әрдәнең Discords Application ID-ні енгізіңіз.</string>
+    <string name="field_urls">URL өлшемдері</string>
+    <string name="finish_sign_in">Кіріске аяқлаңыз</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Браузеріңізде ашық агреmt…</string>
+    <string name="follow_system_language">Система tilin izde</string>
+    <string name="idle_press_detect_now">Bɔs — Detect now басыңыз</string>
+    <string name="last_fm_api_key">Last.fm API аңұлы</string>
+    <string name="last_fm_api_secret">Last.fm API сыр</string>
+    <string name="libre_fm_api_key">Libre.fm API аңұлы</string>
+    <string name="libre_fm_api_secret">Libre.fm API сыр</string>
+    <string name="light">Ақ</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz осы рұқсат ақабын пайдаланмайды.</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz токені сақталды.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz браузер authorization орнына пайдаланушы токенін пайдаланыды.</string>
+    <string name="listening_to_music">Мүзикең сolate…</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Бот ретінде кірді. Токен ОС құжат еместан qalanlyq …</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Шықтыңыз; сақталған бот деректер ұナルды.</string>
+    <string name="logging_out">Шықтыңыз…</string>
+    <string name="login">Кіру</string>
+    <string name="login_with_discord">Discord арқылы кіру</string>
+    <string name="media_players">Медия оynaушылары</string>
+    <string name="media_detection">Медияны анықтау</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Медия хронологиясы Discord_time_stamp…</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktoppan Kizzy Enhanced.</string>
+    <string name="native_now_playing">Оynaalda</string>
+</resources>

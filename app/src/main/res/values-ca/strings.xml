@@ -1,0 +1,766 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Benvingut</string>
+    <string name="features">Característiques</string>
+    <string name="account">Compte</string>
+    <string name="display">Pantalla</string>
+    <string name="about">Sobre</string>
+    <string name="settings">Configuració</string>
+    <string name="advanced_settings">Configuració avançada</string>
+    <string name="general_settings">Configuració general</string>
+    <string name="language">Llengua</string>
+    <string name="version">Versió</string>
+    <string name="more">Més</string>
+    <string name="coming_soon">Molt aviat</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Activat</string>
+    <string name="state_off">Desactivat</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Sí</string>
+    <string name="cancel">Cancel·la</string>
+    <string name="confirm">Confirma</string>
+    <string name="save">Desa</string>
+    <string name="delete">Elimina</string>
+    <string name="clear">Neteja</string>
+    <string name="clear_all_fields">Neteja tots els camps</string>
+    <string name="copy">Copia</string>
+    <string name="copied_to_clipboard">Copiat al porta-retalls</string>
+    <string name="paste">Enganxa</string>
+    <string name="update">Actualitza</string>
+    <string name="restart">Reinicia</string>
+    <string name="stop">Atura</string>
+    <string name="exit">Surt</string>
+    <string name="skip">Omet</string>
+    <string name="search">Cerca</string>
+    <string name="search_placeholder">Cerca…</string>
+    <string name="selected">Seleccionat</string>
+    <string name="are_you_sure">Estàs segur?</string>
+    <string name="retry">Torna-ho a provar</string>
+    <string name="learn_more">Més informació</string>
+    <string name="mandatory">Obligatori</string>
+    <string name="optional">Opcional</string>
+    <string name="auto_scroll">Desplaçament automàtic</string>
+    <string name="compact_mode">Mode compacte</string>
+    <string name="developer_mode">Mode de desenvolupador</string>
+    <string name="idling_notification">Inactiu…</string>
+    <string name="no_internet_connection"> Sense connexió a Internet</string>
+    <string name="unknown_error">Sapos;ha produït un error inesperat</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Afegeix RPC</string>
+    <string name="home_add_rpc_tooltip">Afegeix una instància RPC nova (Multimèdia, Manual o Personalitzat)</string>
+    <string name="add_rpc_select_type">Selecciona el tipus de RPC:</string>
+    <string name="choose_rpc">Tria un RPC</string>
+    <string name="rich_presence_active">Rich Presence actiu</string>
+    <string name="stop_rpc">Atura el RPC</string>
+    <string name="stop_rpc_toast">"\"S\'han aturat tots els serveis\""</string>
+    <string name="service_enabled">Servei activat</string>
+    <string name="hide_on_pause">Amaga el RPC en pausa</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Detecció d\'aplicacions RPC</string>
+    <string name="app_detection_rpc_details">Kizzy et permet compartir la teva activitat actual a Discord amb el RPC de detecció d\'aplicacions detectant quina aplicació estàs fent servir al dispositiu.</string>
+    <string name="enable_app_detection_rpc">Activa la detecció d\'aplicacions RPC</string>
+    <string name="start_app_detection_rpc">Inicia la detecció d\'aplicacions RPC</string>
+    <string name="start_app_detection_rpc_toast">La detecció d\'aplicacions RPC s\'ha iniciat</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC de multimèdia</string>
+    <string name="media_rpc_details">Fes servir la combinació de multimèdia actual per a Discord amb el Media RPC.</string>
+    <string name="enable_media_rpc">Activa el RPC de multimèdia</string>
+    <string name="start_media_rpc">Inicia el RPC de multimèdia</string>
+    <string name="start_media_rpc_toast">El RPC de multimèdia s\'ha iniciat</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC personalitzat</string>
+    <string name="custom_rpc_details">Permet crear una Rich Presence personalitzada amb el Custom RPC.</string>
+    <string name="enable_custom_rpc">Activa el RPC personalitzat</string>
+    <string name="start_custom_rpc_toast">RPC personalitzat iniciat</string>
+    <string name="custom_rpc_running">El RPC personalitzat està en marxa</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Permet configurar la teva presència a Discord mitjançant preajustos predefinits amb el Console RPC.</string>
+    <string name="enable_console_rpc">Activa el RPC de consola</string>
+    <string name="start_console_rpc_toast">RPC de consola iniciat</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC manual</string>
+    <string name="manual_rpc_details">Alterna entre el RPC de detecció d\'aplicacions i el RPC de multimèdia.</string>
+    <string name="enable_manual_rpc">Activa el RPC manual</string>
+    <string name="start_manual_rpc">Inicia el RPC manual</string>
+    <string name="start_manual_rpc_toast">El RPC manual s\'ha iniciat</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">"\"Inicia l\'aplicació ara\""</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Nom: Nom del joc o de l\'aplicació</string>
+    <string name="activity_type_label">Tipus: Què fa el jugador (p. ex., “Jugant”, “Veient”, “Escoltant”)</string>
+    <string name="custom_activity_type_desc">"\"Substitueix el tipus d\'activitat predeterminat. Només funciona amb RPC de multimèdia i experimental.\""</string>
+    <string name="activity_type_invalid">"\"Introdueix un tipus d\'activitat vàlid (0-5, exclòs el 4)\""</string>
+    <string name="activity_type_not_rich_presence">Els estats personalitzat (4) i Hang (6) no es mostren com a targetes de Rich Presence</string>
+    <string name="activity_details_label">Detalls: Descripció principal</string>
+    <string name="enter_details">Introdueix els detalls</string>
+    <string name="activity_state_label">Estat: Estat secundari</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Jugant a un joc</string>
+    <string name="activity_listening_title">Escoltant %1$s</string>
+    <string name="activity_watching_title">Veient %1$s</string>
+    <string name="activity_competiting_title">Competint a %1$s</string>
+    <string name="activity_competitive">Competitiu</string>
+    <string name="activity_streaming_title">Emés a %1$s</string>
+    <string name="activity_type_playing">Jugant</string>
+    <string name="activity_type_streaming">En directe</string>
+    <string name="activity_type_listening">Escoltant</string>
+    <string name="activity_type_watching">Veient</string>
+    <string name="activity_type_custom_status">Estat personalitzat</string>
+    <string name="activity_type_competing">Competint</string>
+    <string name="activity_type_hang_status">Estat Hang</string>
+    <string name="activity_type_auto">Automàtic</string>
+    <string name="activity_fallback_music">música</string>
+    <string name="activity_fallback_video">vídeo</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Automàtic · %1$s</string>
+    <string name="auto_detect_activity_type">"Detecció automàtica del tipus d\'activitat"</string>
+    <string name="auto_detect_activity_type_desc">Les aplicacions de música es detecten com a música i les de vídeo com a vídeo, de manera que YouTube Music ja no es mostra com a joc. El tipus triat per a una aplicació sempre té prioritat.</string>
+    <string name="activity_type_fallback_desc">"S\'utilitza per a les aplicacions que no es reconeixen i per a qualsevol aplicació quan la detecció automàtica està desactivada."</string>
+    <string name="custom_activity_status">"\"Estat de l\'activitat personalitzada\""</string>
+    <string name="custom_activity_status_desc">"\"Substitueix l\'estat d\'activitat predeterminat\""</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Connectat</string>
+    <string name="status_idle">Inactiu</string>
+    <string name="status_dnd">No molestar</string>
+    <string name="status_invisible_offline">Invisible i mostrat com a desconnectat</string>
+    <string name="status_offline">Desconnectat</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Grup: Mostra la mida del grup i la capacitat</string>
+    <string name="party_max">Mida màxima del grup</string>
+    <string name="user_profile_party">(%1$d de %2$d)</string>
+    <string name="party_invalid_number">La mida del grup ha de ser un nombre enter</string>
+    <string name="party_less_than_zero">La mida del grup ha de ser superior a zero</string>
+    <string name="party_greater_than_max">La mida actual del grup no pot superar la mida màxima</string>
+    <string name="party_max_cannot_be_empty">La mida màxima del grup no pot estar buida</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Activa les marques de temps</string>
+    <string name="activity_start_timestamps">"\"Marques de temps d\'inici\""</string>
+    <string name="activity_stop_timestamps">Marques de temps finals</string>
+    <string name="start_timestamp_ms">"\"Marca de temps d\'inici (en mil·lisegons)\""</string>
+    <string name="end_timestamp_ms">Marca de temps final (en mil·lisegons)</string>
+    <string name="timestamp_mode">Mode de marca de temps</string>
+    <string name="timestamp_mode_default">Multimèdia / aplicació (predeterminat)</string>
+    <string name="timestamp_mode_current">"\"Igual que l\'hora actual del dia\""</string>
+    <string name="timestamp_mode_custom">Personalitzat</string>
+    <string name="time_elapsed">Han passat %1$s</string>
+    <string name="time_left">Queden %1$s</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">"\"Plataforma de l\'activitat\""</string>
+    <string name="platform_none_desktop">Cap (escriptori)</string>
+    <string name="platform_desktop">Escriptori</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Botons del RPC</string>
+    <string name="button1_label">"\"Text del botó 1 de l\'activitat\""</string>
+    <string name="button1_url">URL del botó 1</string>
+    <string name="button2_label">"\"Text del botó 2 de l\'activitat\""</string>
+    <string name="button2_url">URL del botó 2</string>
+    <string name="activity_button_max_character">El límit màxim de caràcters és 31</string>
+    <string name="use_custom_buttons">Fes servir botons personalitzats</string>
+    <string name="use_custom_buttons_desc">Fes servir botons predefinits al RPC de multimèdia i al RPC de detecció d\'aplicacions.</string>
+    <string name="stream_url">"\"URL de l\'emissió\""</string>
+    <string name="stream_url_info">Només funcionaran les URL de https://twitch.tv/ i https://youtube.com/.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL dels detalls</string>
+    <string name="rpc_state_url">"\"URL de l\'estat\""</string>
+    <string name="rpc_large_url">URL de la imatge gran</string>
+    <string name="rpc_small_url">URL de la imatge petita</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">"\"Imatge gran de l\'activitat\""</string>
+    <string name="small_image">"\"Imatge petita de l\'activitat\""</string>
+    <string name="large_text">"\"Text gran de l\'activitat\""</string>
+    <string name="small_text">"\"Text petit de l\'activitat\""</string>
+    <string name="browse_files">Explora fitxers</string>
+    <string name="upload_image">Puja una imatge</string>
+    <string name="show_cover_art">Mostra la portada</string>
+    <string name="show_cover_art_desc">"\"Mostra la portada de l\'àlbum com a imatge gran\""</string>
+    <string name="rpc_hide_cover_art">Amaga les imatges de portada</string>
+    <string name="rpc_hide_cover_art_desc">Mostra només text a tots els tipus de RPC (multimèdia, personalitzat, consola, RPC manual). Les portades no apareixeran a Discord.</string>
+    <string name="rpc_default_cover_art_large">Portada gran predeterminada</string>
+    <string name="rpc_default_cover_art_large_desc">"\"URL d\'imatge per utilitzar com a portada gran quan la notificació no té portada\""</string>
+    <string name="rpc_default_cover_art_small">Portada petita predeterminada</string>
+    <string name="rpc_default_cover_art_small_desc">"\"URL d\'imatge per utilitzar com a portada petita quan la notificació no té portada\""</string>
+    <string name="use_low_res_icon">Fes servir imatges de baixa resolució</string>
+    <string name="use_low_res_icon_desc">"\"Fes servir una icona d\'aplicació de resolució més baixa per mostrar-la al RPC (activa aquesta opció si el RPC es tanca). Aquesta configuració també s\'aplicarà a les aplicacions.\""</string>
+    <string name="delete_saved_icon_urls">"\"Elimina els enllaços d\'icones desats\""</string>
+    <string name="delete_saved_icon_urls_desc">"\"Elimina les URL d\'icones d\'aplicacions desades en fitxers locals (Fes-ho servir només quan calgui, perquè tornarà a enviar imatges als servidors de Discord i consumirà més dades)\""</string>
+    <string name="use_imgur_desc">"\"Fes servir Imgur com a proxy d\'imatges alternatiu.\""</string>
+    <string name="set_imgur_client_id">"\"Configura l\'ID de client d\'Imgur\""</string>
+    <string name="set_imgur_client_id_desc">Si les imatges no es mostren amb Imgur, pots provar
+        de configurar el teu propi ID de client</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Previsualitza RPC</string>
+    <string name="config_name">Nom de la configuració</string>
+    <string name="config_name_empty">El nom de la configuració no pot estar buit</string>
+    <string name="load_config">Carrega des de fitxers</string>
+    <string name="save_config">Desa la configuració</string>
+    <string name="delete_configs">Elimina la configuració</string>
+    <string name="share_config">Comparteix la configuració</string>
+    <string name="select_a_config">Selecciona una configuració</string>
+    <string name="configs_directory">Directori de configuracions</string>
+    <string name="custom_rpc_directory">Directori per desar configuracions de RPC personalitzat</string>
+    <string name="select_directory">Selecciona el directori</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; s\'ha desat correctament</string>
+    <string name="error_saving_config_toast">"\"S\'ha produït un error en desar la configuració\""</string>
+    <string name="delete_config_successfully_toast">"\"%1$s s\'ha eliminat correctament\""</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">"\"Posa la configuració de l\'última execució als camps
+        del RPC personalitzat\""</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">"\"Configura automàticament els camps del RPC personalitzat
+        a partir de l\'última execució\""</string>
+    <string name="copy_to_custom_rpc">Copia a RPC personalitzat</string>
+    <string name="copy_to_custom_rpc_desc">"\"Copia la presència actual de multimèdia/manual a l\'editor de RPC personalitzat\""</string>
+    <string name="copied_to_custom_rpc">Copiat a la configuració de RPC personalitzat</string>
+    <string name="copy_to_custom_rpc_no_presence">No hi ha cap presència per copiar</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Tauler de RPC personalitzat</string>
+    <string name="custom_rpc_board_open">Obre el tauler de RPC personalitzat</string>
+    <string name="custom_rpc_board_open_desc">Gestiona i activa taulers de presència personalitzada</string>
+    <string name="custom_rpc_board_add">Afegeix tauler</string>
+    <string name="custom_rpc_board_edit">Edita el tauler</string>
+    <string name="custom_rpc_board_delete">Elimina el tauler</string>
+    <string name="custom_rpc_board_activate">Activa</string>
+    <string name="custom_rpc_board_deactivate">Desactiva</string>
+    <string name="custom_rpc_board_label">Etiqueta del tauler</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC personalitzat</string>
+    <string name="rpc_tab_console_presets">RPC de consola</string>
+    <string name="rpc_tab_console_presets_desc">Tria un tipus predefinit per configurar ràpidament el Console RPC. Després podràs ajustar cada valor a la pestanya Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">Torna a la configuració de Custom RPC</string>
+    <string name="console_options_title">Opcions del RPC de consola</string>
+    <string name="console_presets_title">Preajustos</string>
+    <string name="console_games_title">Jocs</string>
+    <string name="console_preset_games">Jocs predefinits</string>
+    <string name="console_detected">Detectat</string>
+    <string name="console_detected_in_game">Al joc</string>
+    <string name="console_detected_games">Jocs detectats</string>
+    <string name="console_detected_hint">Toca per fer servir aquest joc per a Console RPC</string>
+    <string name="console_game_selected">%1$s seleccionat per a RPC de consola</string>
+    <string name="console_auto_detect">Detecció automàtica de DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Inclou les compilacions falsificades</string>
+    <string name="console_preset_name">Nom del preajust</string>
+    <string name="console_preset_new">Nou preajust</string>
+    <string name="console_preset_edit">Edita el preajust</string>
+    <string name="console_preset_applied">"S\'ha aplicat el preajust"</string>
+    <string name="console_preset_delete_title">Vols eliminar el preajust?</string>
+    <string name="console_preset_delete_desc">"\"El preajust s\'eliminarà de la llista. Els preajustos integrats no es poden eliminar.\""</string>
+    <string name="console_preset_embedded">Incrustat</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">"\"Selecció d\'aplicacions\""</string>
+    <string name="app_preferences">"\"Preferències de l\'aplicació\""</string>
+    <string name="app_preferences_desc">Selecciona quines aplicacions estan activades per al RPC manual</string>
+    <string name="turn_on_all_apps">Activa totes les aplicacions</string>
+    <string name="turn_on_all_apps_desc">Activa el RPC de multimèdia per a totes les aplicacions</string>
+    <string name="turn_off_all_apps">Desactiva totes les aplicacions</string>
+    <string name="turn_off_all_apps_desc">Desactiva el RPC de multimèdia per a totes les aplicacions</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">"\"Activa el nom de l\'artista\""</string>
+    <string name="enable_album_name">"\"Activa el nom de l\'àlbum\""</string>
+    <string name="show_app_icon">"\"Mostra la icona de l\'aplicació\""</string>
+    <string name="show_channel_icon">Mostra la icona del canal</string>
+    <string name="show_channel_icon_desc">"\"Mostra l\'avatar del vídeo/canal com a imatge petita (només per a vídeos/música d\'un sol canal)\""</string>
+    <string name="show_playback_state">"\"Mostra l\'estat de reproducció\""</string>
+    <string name="show_song_as_title">Mostra la cançó com a títol</string>
+    <string name="show_app_name_in_details">"\"Mostra el nom de l\'aplicació als detalls\""</string>
+    <string name="show_app_name_in_details_desc">"\"Afegeix \\\" • nom de l\'aplicació\\\" a la línia de detalls (línia 2) de la presència RPC de multimèdia\""</string>
+    <string name="media_rpc_use_apps_rpc">Mostra aplicacions i jocs</string>
+    <string name="media_rpc_use_apps_rpc_desc">"\"Quan no es reprodueix cap contingut, mostra l\'aplicació o el joc obert actualment com a activitat de Discord\""</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Afegeix botó de multimèdia</string>
+    <string name="use_youtube_button_desc">Afegeix automàticament un botó clicable (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) en reproduir multimèdia</string>
+    <string name="link_to_artist_channel">"\"Enllaç al canal de l\'artista\""</string>
+    <string name="link_to_artist_channel_desc">"\"Afegeix un segon botó que enllaça amb l\'artista del contingut que s\'està reproduint\""</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Permet que RPC manual detecti les aplicacions en execució</string>
+    <string name="manual_rpc_detect_media">Permet que RPC manual detecti la reproducció de multimèdia</string>
+    <string name="manual_rpc_detect_artist">"\"Permet que RPC manual mostri el nom de l\'artista\""</string>
+    <string name="manual_rpc_detect_album">"\"Permet que RPC manual mostri el nom de l\'àlbum\""</string>
+    <string name="manual_rpc_title_toggle">Títol</string>
+    <string name="manual_rpc_title_toggle_desc">"\"Mostra la informació de la cançó al títol de l\'activitat
+        en lloc del nom de l\'aplicació\""</string>
+    <string name="title_source_song">Nom de la cançó</string>
+    <string name="title_source_artist">Artista</string>
+    <string name="rpc_settings_button_configs">Configuració de botons per a RPC de multimèdia i RPC de detecció d\'aplicacions</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">"\"Nom de l\'aplicació\""</string>
+    <string name="completion_app_name_detected">"\"Nom de l\'aplicació detectada\""</string>
+    <string name="completion_media_title">Títol de la cançó/vídeo</string>
+    <string name="completion_media_artist">Artista principal</string>
+    <string name="completion_media_author">Autor principal</string>
+    <string name="completion_media_album">"\"Nom de l\'àlbum\""</string>
+    <string name="completion_media_album_artist">"\"Artista de l\'àlbum\""</string>
+    <string name="completion_media_duration">Durada de la pista</string>
+    <string name="completion_media_writer">Guionista</string>
+    <string name="completion_media_composer">Compositor</string>
+    <string name="completion_battery">Nivell de bateria</string>
+    <string name="completion_playback">Estat de reproducció</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Inicia sessió amb el Discòrdia Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Inicia sessió amb l\'aplicació local de Discòrdia</string>
+    <string name="paste_account_token">Enganxa manualment el teu testimoni de compte</string>
+    <string name="logged_in">Sessió iniciada</string>
+    <string name="logout">Tanca la sessió</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">"\"ID de l\'aplicació\""</string>
+    <string name="custom_application_id">"\"ID d\'aplicació de l\'activitat personalitzada\""</string>
+    <string name="custom_application_id_desc">"\"Substitueix l\'ID d\'aplicació predeterminat de Discord\""</string>
+    <string name="application_id_invalid">Introdueix una ID d\'aplicació vàlida</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Mètode de connexió</string>
+    <string name="rpc_connection_method_desc">Tria com es connecta Kizzy amb Discord</string>
+    <string name="currently_using">Ús actual: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (el teu compte de Discord)</string>
+    <string name="rpc_connection_method_local">Aplicació local de Discord (sense iniciar sessió)</string>
+    <string name="discord_oauth2_authorize">"Connecta\'t a Discord"</string>
+    <string name="discord_oauth2_authorize_desc">Permet que Kizzy mostri la teva activitat al teu perfil de Discord</string>
+    <string name="discord_oauth2_client_id">ID de client OAuth de Discord</string>
+    <string name="discord_oauth2_client_id_desc">ID d\'aplicació de Discord opcional (Client ID) de https://discord.com/developers/applications. Deixa-ho buit per a usar la connexió Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">Aplicació RPC %1$s</string>
+    <string name="tap_to_authorize_app">Toca per autoritzar l\'aplicació %1$s</string>
+    <string name="authorized_app">Autoritzat • aplicació %1$s</string>
+    <string name="rpc_app_authorized_toast">Aplicació RPC %1$s autoritzada</string>
+    <string name="authorization_failed">Ha fallat l\'autorització</string>
+    <string name="unexpected_error">Error inesperat: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">"\"Perfil d\'usuari\""</string>
+    <string name="go_to_profile">Vés al perfil</string>
+    <string name="user_profile_bio">Biografia</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Encara no hi ha biografia.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">La biografia no està disponible mitjançant Discord OAuth2. Inicia sessió amb un testimoni de compte per mostrar-la.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Mostra la biografia completa</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Mostra menys</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Obre la vista prèvia del RPC</string>
+    <string name="user_profile_special_button">Botó especial</string>
+    <string name="user_profile_error">"\"No s\'ha pogut actualitzar el perfil d\'usuari:\""</string>
+    <string name="no_internet_user_profile">No hi ha connexió a internet. Torna-ho a provar més tard.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Tema fosc</string>
+    <string name="amoled_theme">Tema AMOLED</string>
+    <string name="follow_system">Segueix el sistema</string>
+    <string name="dynamic_color">Color dinàmic</string>
+    <string name="dynamic_color_desc">Aplica els colors dels fons de pantalla</string>
+    <string name="primary_color">Color primari</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Estil del tema</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">"\"Tria el sistema de disseny usat a tota l\'aplicació\""</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Configuració inicial</string>
+    <string name="setup_desc">"\"Abans de continuar, es recomana fer les accions necessàries
+        per assegurar que totes les funcions de l\'aplicació funcionin.\""</string>
+    <string name="discord_setup_title">Abans de començar</string>
+    <string name="discord_setup_desc">"Assegura\'t que Discord permet mostrar la teva activitat al teu perfil."</string>
+    <string name="discord_step1_title">Pas 1: Obre la configuració de privadesa</string>
+    <string name="discord_step1_content">"Obre l\'aplicació Discord → toca la teva icona Tu (foto de perfil) → toca Configuració (⚙️) → desplaça\'t cap avall i toca Contingut i social (o Privadesa de l\'activitat en versions antigues de l\'app)."</string>
+    <string name="discord_step2_title">"Pas 2: Activa la compartició d\'activitat"</string>
+    <string name="discord_step2_content">"Troba \"Comparteix la meva activitat\" i activa\'l. A sota de \"On comparteixo l\'activitat\", tria \"Comparteix a tots els servidors\"; desplaça\'t fins a \"Els meus servidors\" i activa els servidors on vulguis veure el teu estat."</string>
+    <string name="discord_step3_title">Pas 3: Comprova el teu estat en línia</string>
+    <string name="discord_step3_content">"Toca el teu Estat (a sota del nom d\'usuari) i tria En línia, Ociós o No molestis. ⚠️ No facis servir Invisible — Discord amaga l\'activitat de Kizzy quan ets Invisible."</string>
+    <string name="discord_tip_title">No trobes &quot;Comparteix la meva activitat&quot;?</string>
+    <string name="discord_tip_content">"Algunes versions mòbils de Discord amaguen aquest commutador. Obre discord.com al Chrome → activa el lloc d\'escriptori → inicia la sessió → Configuració (⚙️) → Privadesa de l\'activitat → activa \"Comparteix la meva activitat\"."</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Permís requerit</string>
+    <string name="permission_granted">Concedit</string>
+    <string name="permission_not_granted">No concedit, fes clic per permetre-ho</string>
+    <string name="grant_permission">Concedeix permís</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">"\"Accés a l\'emmagatzematge\""</string>
+    <string name="request_for_storage_access">"\"Cal permís d\'emmagatzematge perquè les funcions de configuració
+        funcionin. Concedeix el permís.\""</string>
+    <string name="text_after_permission_denied">"\"L\'accés a l\'emmagatzematge és important perquè aquesta aplicació desi
+        les configuracions en directoris públics. Concedeix el permís.\""</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">"\"Permís d\'accés a les notificacions\""</string>
+    <string name="usage_access">"\"Cal accés a l\'ús\""</string>
+    <string name="usage_access_desc">"\"Pas 1: Obre la informació de l\'aplicació (⋮ → Permet configuracions restringides) i després, pas 2: activa l\'accés a l\'ús.\""</string>
+    <string name="allow_usage_access">"\"Permet l\'accés a l\'ús\""</string>
+    <string name="allow_usage_access_desc">"\"Pas 2: Obre la configuració d\'accés a l\'ús i activa Kizzy-Enhanced.\""</string>
+    <string name="usage_access_required_for_app_detection_rpc">Cal accés a l\'ús per al RPC de detecció d\'aplicacions. Concedeix-lo a la configuració.</string>
+    <string name="post_notification">Publicar notificació</string>
+    <string name="request_for_post_notification">Concedeix permís per mostrar notificacions</string>
+    <string name="request_for_notification_access">"\"L\'aplicació necessita accés a les notificacions per extreure informació multimèdia. A la llista de configuració que s\'obre, cerca i toca \\\"Kizzy-Enhanced\\\" i activa l\'interruptor.\""</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Optimització de la bateria</string>
+    <string name="battery_optimization_desc">"\"Mantén Kizzy en segon pla perquè la Rich Presence de Discord no s\'aturi al cap d\'una estona\""</string>
+    <string name="battery_optimization_unrestricted">Sense restriccions</string>
+    <string name="battery_optimization_restricted">Restringit</string>
+    <string name="background_data_usage">Ús de dades de fons</string>
+    <string name="background_data_usage_desc">Permet que Kizzy utilitzi dades mòbils en segon pla perquè Rich Presence continuï funcionant mentre l\'aplicació està tancada</string>
+    <string name="background_data_usage_allowed">Permès</string>
+    <string name="background_data_usage_restricted">Restringit</string>
+    <string name="background_data_open_settings">Obre la configuració de dades</string>
+    <string name="background_data_settings_error">No es pot obrir la configuració de dades en segon pla en aquest dispositiu</string>
+    <string name="background_data_fallback_hint">Si el vostre dispositiu ha obert la informació de l\'aplicació, cerqueu Dades de fons, Ús de dades o Estalvi de bateria/bateria de l\'aplicació i permeteu l\'activitat en segon pla</string>
+    <string name="use_a_vpn_desc">"\"És possible que l\'inici de sessió a Discord no funcioni al teu país sense VPN/DPI.
+        Fes servir una VPN/DPI per continuar.\""</string>
+    <string name="user_data_policy">"\"Aquesta aplicació no recull cap dada d\'usuari\""</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Registres (Logs)</string>
+    <string name="pause_logs">Pausa els registres</string>
+    <string name="resume_logs">Reprèn els registres</string>
+    <string name="filter_logs">Filtra els registres</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Ves a dalt</string>
+    <string name="jump_to_bottom">Ves a baix</string>
+    <string name="save_logs_to_file">Desa els registres en un fitxer</string>
+    <string name="logs_saved_toast">"Els registres s\'han desat a %1$s"</string>
+    <string name="logs_save_error">"No s\'han pogut desar els registres"</string>
+    <string name="tap_to_collapse">Toqueu per plegar</string>
+    <string name="app_crashed">"\"L\'aplicació s\'ha tancat inesperadament\""</string>
+    <string name="share_crash_logs">COMPARTEIX ELS REGISTRES</string>
+    <string name="share_crash_logs_desc">"\"Envieu els registres al canal de Discord amb el
+        seguiment d\'errors següent:\""</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Registre de canvis</string>
+    <string name="update_check_for_update">Comprovant actualitzacions…</string>
+    <string name="update_no_updates_available">No hi ha actualitzacions disponibles</string>
+    <string name="update_installing">"\"S\'està instal·lant…\""</string>
+    <string name="update_download_error">La descàrrega ha fallat. Torna-ho a provar.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Descarregant el delta</string>
+    <string name="ota_stage_applying_delta">Aplicant el delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Descarregant el paquet d\'entrada</string>
+    <string name="ota_stage_applying_entry_delta">Aplicant el delta d\'entrada</string>
+    <string name="ota_stage_rebuilding_apk">Reconstruint l\'APK</string>
+    <string name="ota_stage_downloading_update">Descarregant l\'actualització</string>
+    <string name="ota_stage_verifying_checksum">Verificant la suma de verificació</string>
+    <string name="ota_update_ready">Actualització preparada</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) està llest per instal·lar.</string>
+    <string name="ota_reconstructed_delta">Reconstruït mitjançant el pedaç delta ABI i verificat.</string>
+    <string name="ota_full_apk_verified">APK complet descarregat i verificat.</string>
+    <string name="ota_install">Instal·la</string>
+    <string name="ota_update_error">Error d\'actualització</string>
+    <string name="update_status_ready">Preparat</string>
+    <string name="update_status_preparing_delta">Preparant el pedaç delta d\'entrada...</string>
+    <string name="update_status_downloading_full">Descarregant l\'APK de la versió completa...</string>
+    <string name="update_status_patched_ready">APK parchejat llest per instal·lar</string>
+    <string name="update_status_full_ready">APK complet llest per instal·lar</string>
+    <string name="update_status_update_ready">Actualització llesta per instal·lar</string>
+    <string name="update_status_installing">S\'està obrint l\'instal·lador de paquets...</string>
+    <string name="update_status_failed">Ha fallat l\'actualització</string>
+    <string name="update_install_delta">Instal·la el delta</string>
+    <string name="update_install_apk">Instal·la l\'APK</string>
+    <string name="update_unable_launch_installer">No s\'ha pogut iniciar l\'instal·lador</string>
+    <string name="update_prepare_failed">No s\'ha pogut preparar l\'actualització</string>
+    <string name="update_enable_unknown_apps">Activa «Instal·lar aplicacions desconegudes» per a Kizzy i torna-ho a provar.</string>
+    <string name="update_entry_delta_fallback">La instal·lació del delta d\'entrada no s\'ha completat; s\'està descarregant l\'APK complet.</string>
+    <string name="apk_missing_or_unreadable">El fitxer APK no existeix o no es pot llegir: %1$s</string>
+    <string name="apk_fileprovider_error">Error de ruta de FileProvider: %1$s</string>
+    <string name="apk_no_installer">No hi ha cap instal·lador de paquets d\'Android disponible en aquest dispositiu</string>
+    <string name="apk_permission_denied">Permís denegat en iniciar l\'instal·lador d\'APK</string>
+    <string name="apk_installer_launch_failed">No s\'ha pogut iniciar l\'instal·lador d\'APK</string>
+    <string name="apk_unknown_sources_error">No es pot obrir la configuració d\'aplicacions d\'origen desconegut</string>
+    <string name="auto_check_update">Comprovació automàtica d\'actualitzacions</string>
+    <string name="auto_check_update_desc">Comprova automàticament noves versions de l\'aplicació en iniciar.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">LLEGEIX-ME (README)</string>
+    <string name="github_readme_desc">Consulta el repositori de GitHub</string>
+    <string name="github_latest_release">&amp;quot;Última versió &amp;quot;</string>
+    <string name="github_latest_release_desc">Cerca una nova versió i el registre de canvis</string>
+    <string name="github_discussions">Debats de GitHub</string>
+    <string name="github_discussions_desc">Fes preguntes, informa d\'errors o comparteix comentaris</string>
+    <string name="github_issue">Incidència de GitHub</string>
+    <string name="github_issue_desc">"\"Envia una incidència per informar d\'un error o demanar una funció\""</string>
+    <string name="privacy_policy">Política de privadesa</string>
+    <string name="privacy_policy_desc">Consulta la política de privadesa</string>
+    <string name="credits">Crèdits</string>
+    <string name="credits_desc">Crèdits a les biblioteques utilitzades i als col·laboradors</string>
+    <string name="design_credits">Crèdits de disseny</string>
+    <string name="contributors">Col·laboradors</string>
+    <string name="drawer_subtitle_help">AJUDA</string>
+    <string name="drawer_faq">Preguntes freqüents</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Activa Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">"\"Nom d\'usuari\""</string>
+    <string name="lastfm_password">Contrasenya</string>
+    <string name="lastfm_login">Inicia sessió</string>
+    <string name="lastfm_logout">Tanca la sessió</string>
+    <string name="lastfm_get_token">Obtén el testimoni</string>
+    <string name="lastfm_get_session">Obtén la sessió</string>
+    <string name="lastfm_authenticated">Autenticat</string>
+    <string name="lastfm_not_authenticated">No autenticat</string>
+    <string name="lastfm_show_password">Mostra la contrasenya</string>
+    <string name="lastfm_hide_password">Amaga la contrasenya</string>
+    <string name="login_with_username_password">Inicia sessió amb nom d\'usuari i contrasenya</string>
+    <string name="lastfm_authorize_toast">Autoritza-ho al navegador i després fes clic a Obtén la sessió</string>
+    <string name="lastfm_enter_credentials">Primer introdueix el nom d\'usuari i la contrasenya</string>
+    <string name="lastfm_get_session_failed">No s\'ha pogut obtenir la sessió de Last.fm: %1$s</string>
+    <string name="lastfm_login_failed">Ha fallat l\'inici de sessió de Last.fm</string>
+    <string name="lastfm_login_failed_detail">Ha fallat l\'inici de sessió de Last.fm: %1$s</string>
+    <string name="lastfm_logged_in">Sessió iniciada a Last.fm</string>
+    <string name="lastfm_logged_in_as">Sessió iniciada a Last.fm com a %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Activa Libre.fm</string>
+    <string name="librefm_api_key">"\"Clau d\'API de Libre.fm\""</string>
+    <string name="librefm_secret">"\"Secret d\'API de Libre.fm\""</string>
+    <string name="librefm_username">"\"Nom d\'usuari de Libre.fm\""</string>
+    <string name="librefm_password">Contrasenya de Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Activa ListenBrainz</string>
+    <string name="listenbrainz_user_token">"\"Testimoni d\'usuari\""</string>
+    <string name="listenbrainz_user_token_desc">Obtén el teu testimoni de https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Testimoni d\'usuari de ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Obre el teu perfil de ListenBrainz mitjançant AuthTabIntent, copia el testimoni d\'usuari i enganxa\'l a continuació.</string>
+    <string name="open_listenbrainz_profile">Obre el perfil de ListenBrainz</string>
+    <string name="connected_as">Connectat com a %1$s</string>
+    <string name="verify_and_save">Verifica &amp; Desa</string>
+    <string name="listenbrainz_enter_token_first">Primer introdueix el teu testimoni d\'usuari de ListenBrainz</string>
+    <string name="listenbrainz_token_saved">Testimoni de ListenBrainz desat</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Mostra la mida actual del grup</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Classificació de Discord</string>
+    <string name="discord_leaderboard_desc">Publica la classificació al canal de Discord</string>
+    <string name="discord_leaderboard_enabled">Activa la classificació de Discord</string>
+    <string name="discord_leaderboard_bot_token">Testimoni del bot</string>
+    <string name="discord_leaderboard_bot_token_desc">Testimoni de bot de Discord amb accés al canal</string>
+    <string name="discord_leaderboard_channel_id">ID del canal</string>
+    <string name="discord_leaderboard_channel_id_desc">ID del canal de Discord per a les publicacions de classificació</string>
+    <string name="discord_leaderboard_interval">"\"Interval d\'actualització (minuts)\""</string>
+    <string name="discord_leaderboard_interval_desc">Cada quant temps publicar actualitzacions de la classificació</string>
+    <string name="discord_leaderboard_max_entries">Entrades màximes</string>
+    <string name="discord_leaderboard_max_entries_desc">"\"Nombre màxim d\'entrades per publicació\""</string>
+    <string name="discord_leaderboard_title">Títol de la classificació</string>
+    <string name="discord_leaderboard_title_desc">Títol de la incrustació</string>
+    <string name="discord_leaderboard_description">Descripció</string>
+    <string name="discord_leaderboard_description_desc">Descripció de la incrustació</string>
+    <string name="discord_leaderboard_submit_score">Envia la puntuació</string>
+    <string name="discord_leaderboard_submit_score_desc">Envia manualment una puntuació a la classificació</string>
+    <string name="discord_leaderboard_connection">Connexió</string>
+    <string name="discord_leaderboard_embed">Incrustació</string>
+    <string name="discord_leaderboard_updates">Actualitzacions</string>
+    <string name="discord_leaderboard_top_entries">Millors entrades</string>
+    <string name="discord_leaderboard_no_entries">"\"Encara no s\'han enviat puntuacions.\""</string>
+    <string name="discord_leaderboard_post_now">Publica-ho ara</string>
+    <string name="discord_leaderboard_post_now_desc">Envia la classificació actual al canal configurat</string>
+    <string name="discord_leaderboard_post_success">Classificació publicada</string>
+    <string name="discord_leaderboard_post_failed">"\"No s\'ha pogut publicar la classificació. Comprova el testimoni del bot, l\'ID del canal i els permisos.\""</string>
+    <string name="discord_leaderboard_no_scores">Encara no hi ha puntuacions per publicar.</string>
+    <string name="discord_leaderboard_config_missing">Afegeix un testimoni de bot i un ID de canal per començar a publicar</string>
+    <string name="discord_leaderboard_invalid_value">Introdueix un valor vàlid</string>
+    <string name="discord_leaderboard_player_name">Nom del jugador</string>
+    <string name="discord_leaderboard_score">Puntuació</string>
+    <string name="discord_leaderboard_game_id_optional">ID del joc (opcional)</string>
+    <string name="discord_leaderboard_score_saved">Puntuació enviada</string>
+    <string name="discord_leaderboard_entry_points">%1$d punts</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">No s'ha pogut llegir l'esdeveniment del Discord Gateway; es reconecta si és possible.</string>
+    <string name="api_key">Clau API</string>
+    <string name="api_secret">Secret API</string>
+    <string name="activity_details">Detalls de l'activitat</string>
+    <string name="activity_large_image">Imatge gran de l'activitat</string>
+    <string name="activity_large_text">Text gran de l'activitat</string>
+    <string name="activity_name">Nom de l'activitat</string>
+    <string name="activity_state">Estat de l'activitat</string>
+    <string name="activity_type">Tipus d'activitat</string>
+    <string name="all_rpc_modes_off">Tots els modes RPC desactivats</string>
+    <string name="app_detection">Detecció d'aplicacions</string>
+    <string name="apply_custom_presence">Aplica presència personalitzada</string>
+    <string name="artist_album">Artista · Àlbum</string>
+    <string name="authorize">Autoritza</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autoritza Music Presence al navegador, després clica 'Finalitza sessió'.</string>
+    <string name="auto_detect">Auto-detecció</string>
+    <string name="bot_gateway_is_ready">Bot Gateway està llest.</string>
+    <string name="bot_activity_updated">Activitat del bot actualitzada.</string>
+    <string name="bot_token">Token del bot</string>
+    <string name="browser_tabs">Pestaneres del navegador</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Navegador obert. Esperant l'autorització de Discord...</string>
+    <string name="canceling_browser_sign_in">Cancel·lant l'inici de sessió del navegador...</string>
+    <string name="channel">Canal</string>
+    <string name="connect">Connecta't</string>
+    <string name="connected_to_discord_desktop">Connectat a l'escriptori de Discord.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Connectant al Discord Gateway com a bot...</string>
+    <string name="connecting_to_discord_desktop">Connectant a l'escriptori de Discord...</string>
+    <string name="connecting">Connectant…</string>
+    <string name="custom_rpc_applied">RPC personalitzat aplicat.</string>
+    <string name="dark">Fosc</string>
+    <string name="desktop_rpc">RPC d'escriptori</string>
+    <string name="desktop_activity_updated">Activitat de l'escriptori actualitzada.</string>
+    <string name="detect_now">Detecta ara</string>
+    <string name="detection">Detecció</string>
+    <string name="detection_sources">Fonts de detecció</string>
+    <string name="disconnect">Desconnecta't</string>
+    <string name="disconnected">Desconnectat.</string>
+    <string name="disconnecting">Desconnectant...</string>
+    <string name="disconnecting_1">Desconnectant…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway ha tancat la connexió; el client intentarà connectar-se de nou.</string>
+    <string name="discord_gateway_connection_ended">La connexió del Discord Gateway s'ha finalitzat.</string>
+    <string name="discord_login">Inici de sessió a Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">La sessió Discord OAuth ha expirat; torni a iniciar sessió.</string>
+    <string name="discord_oauth2_login_cancelled">Inici de sessió Discord OAuth2 cancel·lat.</string>
+    <string name="discord_oauth2_login_timed_out">L'inici de sessió Discord OAuth2 ha excedit el temps.</string>
+    <string name="discord_bot_token">Token del bot de Discord</string>
+    <string name="discord_dark">Discord fosc</string>
+    <string name="discord_light">Discord clar</string>
+    <string name="discord_login_was_cancelled">L'inici de sessió a Discord es va cancel·lar.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Cada botó RPC necessita una etiqueta i una URL.</string>
+    <string name="enable_app_detection">Activa la detecció d'aplicacions</string>
+    <string name="enter_a_discord_bot_token">Introduïu el token del bot de Discord.</string>
+    <string name="enter_a_listenbrainz_user_token">Introduïu el token d'usuari de ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Introduïu els detalls o l'estat de l'activitat abans de connectar-vos.</string>
+    <string name="enter_an_activity_name">Introduïu el nom de l'activitat.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Introduïu primer l'ID numèrica de l'aplicació de Discord.</string>
+    <string name="field_urls">Camps URL</string>
+    <string name="finish_sign_in">Finalitzeu l'inici de sessió</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Finalitzeu primer l'autorització oberta al vostre navegador.</string>
+    <string name="follow_system_language">Seguiu l'idioma del sistema</string>
+    <string name="idle_press_detect_now">Inactiu — premeu Detect ara</string>
+    <string name="last_fm_api_key">Clau API de Last.fm</string>
+    <string name="last_fm_api_secret">Secret API de Last.fm</string>
+    <string name="libre_fm_api_key">Clau API de Libre.fm</string>
+    <string name="libre_fm_api_secret">Secret API de Libre.fm</string>
+    <string name="light">Clar</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz no usa aquest flux d'autorització.</string>
+    <string name="listenbrainz_token_saved_1">El token de ListenBrainz s'ha desat.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz utilitza un token d'usuari en lloc d'autorització del navegador.</string>
+    <string name="listening_to_music">Escoltant música</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Sessió iniciada com a bot. El token s'emmagatzema cifrat al emmagatzematge de credencials del SO.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Sessió tancada; les credencials desades del bot s'han eliminat.</string>
+    <string name="logging_out">Tancant sessió…</string>
+    <string name="login">Inici de sessió</string>
+    <string name="login_with_discord">Inicia sessió amb Discord</string>
+    <string name="media_players">Reproductors de mitjans</string>
+    <string name="media_detection">Detecció de mitjans</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">La línia de temps de mitjans supera els límits de marques de temps de Discord.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — una reproducció d'escriptori de Kizzy Enhanced.</string>
+    <string name="native_now_playing">Reproducció nativa ara</string>
+    <string name="no_about_me_text_is_set_on_this_account">No s'ha configurat cap text sobre mí en aquest compte.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">No s'ha configurat cap avatar o baner de perfil personalitzat.</string>
+    <string name="no_media_detected_yet">Encara no s'ha detectat cap mitjans.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">No s'ha detectat cap mitjans. Reproduïu alguna cosa en una aplicació o navegador compatible.</string>
+    <string name="not_connected">No connectat</string>
+    <string name="not_connected_1">No connectat.</string>
+    <string name="not_logged_in">No hagut iniciat sessió</string>
+    <string name="not_signed_in">Sense sessió desada</string>
+    <string name="numeric_application_id">ID numèrica de l'aplicació</string>
+    <string name="open">Obre</string>
+    <string name="open_sign_in_link">Obre l'enllaç d'inici de sessió</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">S'ha obrir l'enllaç d'inici de sessió de Discord al vostre navegador.</string>
+    <string name="opening_browser">Obriu el navegador…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">La posició de reproducció no pot excedir la durada de la pista.</string>
+    <string name="profile">Perfil</string>
+    <string name="profile_artwork_loaded_from_discord">S'ha carregat la imatge de perfil de Discord.</string>
+    <string name="rpc_settings">Configuració de RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">Les URL dels botons de RPC han d'utilitzar HTTP o HTTPS.</string>
+    <string name="remember_bot_token">Recorda el token del bot</string>
+    <string name="reset_to_english">Reinicia a l'anglès</string>
+    <string name="save_token">Desa el token</string>
+    <string name="saving">Desant…</string>
+    <string name="scanning_for_media">Escanejant mitjans…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">El scrobbling requereix el títol i l'artista de la pista.</string>
+    <string name="show_album_name">Mostra el nom de l'àlbum</string>
+    <string name="show_artist_name">Mostra el nom de l'artista</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Torna a iniciar sessió per carregar els detalls del perfil de Discord.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Has tancat sessió a Discord; el token OAuth2 ha estat revocat.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Has tancat sessió. No s'ha trobat cap sessió OAuth2 desada.</string>
+    <string name="signing_out_of_discord">Tancant sessió de Discord...</string>
+    <string name="signing_out">Tancant sessió…</string>
+    <string name="starting_discord_oauth2_login">Iniciant el login OAuth2 de Discord...</string>
+    <string name="system_default">Valor predeterminat del sistema</string>
+    <string name="update_presence">Actualitza presència</string>
+    <string name="user_token">Token d'usuari</string>
+    <string name="asset_key_or_url">clau d'actiu o URL</string>
+    <string name="hover_text">text al passar</string>
+</resources>

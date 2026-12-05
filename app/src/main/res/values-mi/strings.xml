@@ -1,0 +1,721 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Tere</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Nau mai</string>
+    <string name="features">Ngā Āhuatanga</string>
+    <string name="account">Pūkete</string>
+    <string name="display">Whakaaturanga</string>
+    <string name="about">Mō</string>
+    <string name="settings">Tautuhinga</string>
+    <string name="advanced_settings">Ngā Tautuhinga Arā Atu Anō</string>
+    <string name="general_settings">Whānui</string>
+    <string name="language">Reo</string>
+    <string name="version">Putanga</string>
+    <string name="more">Ētahi Atu</string>
+    <string name="coming_soon">Ka Tae Wawe</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Kā</string>
+    <string name="state_off">Weto</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Āe</string>
+    <string name="cancel">Whakakore</string>
+    <string name="confirm">Whakaū</string>
+    <string name="save">Tiaki</string>
+    <string name="delete">Muku</string>
+    <string name="clear">Ūku</string>
+    <string name="clear_all_fields">Whakakorea ngā Mara Katoa</string>
+    <string name="copy">Tāhuatia</string>
+    <string name="copied_to_clipboard">Kua tāruatia ki te papatopenga</string>
+    <string name="paste">Whakapāngo</string>
+    <string name="update">Whakahou</string>
+    <string name="restart">Tīmata anō</string>
+    <string name="stop">Whakamutu</string>
+    <string name="exit">Whakaputa</string>
+    <string name="skip">Peke</string>
+    <string name="search">Rapu</string>
+    <string name="search_placeholder">Rapu…</string>
+    <string name="selected">Kua Kōwhiria</string>
+    <string name="are_you_sure">Kei te tino mohio koe?</string>
+    <string name="retry">Whakamātau anō</string>
+    <string name="learn_more">Ako atu</string>
+    <string name="mandatory">Me Whai</string>
+    <string name="optional">Kōwhiringa</string>
+    <string name="auto_scroll">Panuku Aunoa</string>
+    <string name="compact_mode">Aratau Kiato</string>
+    <string name="developer_mode">Takiwā Kaihanga</string>
+    <string name="idling_notification">E tatari ana…</string>
+    <string name="no_internet_connection">Kāore he hononga ipurangi</string>
+    <string name="unknown_error">I puta he hapa kāore i tumanakohia</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Tāpiri RPC</string>
+    <string name="home_add_rpc_tooltip">Tāpiri i tētahi RPC hou (Pāpāho, ā-Ringa, rānei Ritenga)</string>
+    <string name="add_rpc_select_type">Kōwhiria te momo RPC:</string>
+    <string name="choose_rpc">Kōwhiria he RPC</string>
+    <string name="rich_presence_active">Kua whakahere a Rich Presence</string>
+    <string name="stop_rpc">Whakamutua te RPC</string>
+    <string name="stop_rpc_toast">Kua mutu ngā Ratonga Katoa</string>
+    <string name="service_enabled">Kua Whakakā te Ratonga</string>
+    <string name="hide_on_pause">Huna i te RPC Ina Okioki</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Kimi Taupānga RPC</string>
+    <string name="app_detection_rpc_details">Ka taea e Kizzy te tiritiri i tō mahi o nāianei i runga Discord mā te kite i te taupānga e whakamahia ana e koe i tō taputapu mā te Kimi Taupānga RPC.</string>
+    <string name="enable_app_detection_rpc">Whakakā i te Kimi Taupānga RPC</string>
+    <string name="start_app_detection_rpc">Tīmata te Kimi Taupānga RPC</string>
+    <string name="start_app_detection_rpc_toast">Kua tīmata te Kimi Taupānga RPC</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC Pāpāho</string>
+    <string name="media_rpc_details">Ka whakamahi i tō huinga pāpāho o nāianei mō Discord mā te Media RPC.</string>
+    <string name="enable_media_rpc">Whakakā i te RPC Pāpāho</string>
+    <string name="start_media_rpc">Tīmata te RPC Pāpāho</string>
+    <string name="start_media_rpc_toast">Kua tīmata te RPC Pāpāho</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC whakaritea</string>
+    <string name="custom_rpc_details">Ka whakaae kia waihangahia he Aroaro Whai Rawa ritenga mā te Custom RPC.</string>
+    <string name="enable_custom_rpc">Whakakā i te RPC Ritenga</string>
+    <string name="start_custom_rpc_toast">Karere tīmatanga o te RPC whakaritea</string>
+    <string name="custom_rpc_running">Kei te rere te RPC ritenga</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Ka whakaae kia tautuhia tō aroaro Discord mā te whakamahi i ngā tatūnga kua tautuhia mā te Console RPC.</string>
+    <string name="enable_console_rpc">Whakakā i te RPC Papatākaro</string>
+    <string name="start_console_rpc_toast">Karere tīmatanga o te RPC tūhoko</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC ā-Ringa</string>
+    <string name="manual_rpc_details">Huri i waenga i te Kimi Taupānga RPC me te RPC Pāpāho.</string>
+    <string name="enable_manual_rpc">Whakakā i te RPC ā-Ringa</string>
+    <string name="start_manual_rpc">Tīmata te RPC ā-Ringa</string>
+    <string name="start_manual_rpc_toast">Kua tīmata te RPC ā-Ringa</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Tīmatahia te Taupānga Ināianei</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Ingoa: ingoa o te kēmu, te taupānga rānei</string>
+    <string name="activity_type_label">Momo: te mahi a te kaiwhakatere (hei tauira, “E takaro ana”, “E mātakitaki ana”, “E whakarongo ana”)</string>
+    <string name="custom_activity_type_desc">Ka whakakapi i te momo mahi taunoa. Ka mahi mō te pāpāho me te RPC whakamātau anake.</string>
+    <string name="activity_type_invalid">Whakauruhia he momo mahi whai mana (0-5, kaua ko te 4)</string>
+    <string name="activity_type_not_rich_presence">Kāore te Tūnga Ritenga (4) me te Tūnga Hang (6) e whakaaturia hei kāri Aroaro Whai Rawa</string>
+    <string name="activity_details_label">Taipitopito: whakaahu matua</string>
+    <string name="enter_details">Whakauruhia ngā Taipitopito</string>
+    <string name="activity_state_label">Tūnga: tūnga tuarua</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">E takaro ana i tētahi kēmu</string>
+    <string name="activity_listening_title">E whakarongo ana ki a %1$s</string>
+    <string name="activity_watching_title">E mātakitaki ana i a %1$s</string>
+    <string name="activity_competiting_title">E whakataetae ana i %1$s</string>
+    <string name="activity_competitive">Whakataetae</string>
+    <string name="activity_streaming_title">E rere ana i %1$s</string>
+    <string name="activity_type_playing">Tākaro</string>
+    <string name="activity_type_streaming">Pāoho</string>
+    <string name="activity_type_listening">Whakarongo</string>
+    <string name="activity_type_watching">Mātakitaki</string>
+    <string name="activity_type_custom_status">Tūnga Ritenga</string>
+    <string name="activity_type_competing">Whakataetae</string>
+    <string name="activity_type_hang_status">Tūnga Hang</string>
+    <string name="activity_type_auto">Aunoa</string>
+    <string name="activity_fallback_music">waiata</string>
+    <string name="activity_fallback_video">ataata</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Automatika · %1$s</string>
+    <string name="auto_detect_activity_type">A tautohu i te huinga o te mahi</string>
+    <string name="auto_detect_activity_type_desc">Ka tautohuhia ngā taiao puoro hei puoro, ngā taiao ataata hei ataata, nā reira YouTube Music kore ai e whakaaturua hei kēmu. Ko te huinga e kua whiriwhiri mō ngā taiao kotahi tonu e whai mana.</string>
+    <string name="activity_type_fallback_desc">Ka whakamahia mō ngā taiao kāore i tautohuhia, mō ia taiao katoa ina ritea te tautohu aunoa.</string>
+    <string name="custom_activity_status">Tūnga Mahi Ritenga</string>
+    <string name="custom_activity_status_desc">Ka whakakapi i te tūnga mahi taunoa</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Wātea</string>
+    <string name="status_idle">E tatari ana</string>
+    <string name="status_dnd">Kaua e Whakararuraru</string>
+    <string name="status_invisible_offline">Kāore e kitea, ka whakaaturia hei tuimotu</string>
+    <string name="status_offline">Kāore i runga ipurangi</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Rōpū: e whakaatu ana i te rahi o te rōpū me te āheinga</string>
+    <string name="party_max">Rahi Morahi o te Rōpū</string>
+    <string name="user_profile_party">(%1$d o %2$d)</string>
+    <string name="party_invalid_number">Ko te rahi o te rōpū me waiho hei tau tōpū</string>
+    <string name="party_less_than_zero">Me nui ake te rahi o te rōpū i te kore</string>
+    <string name="party_greater_than_max">Kaua te rahi o te rōpū o nāianei e neke ake i te rahi morahi</string>
+    <string name="party_max_cannot_be_empty">Kaua e waiho karekau te rahi morahi o te rōpū</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Whakakā i ngā Tohu Wā</string>
+    <string name="activity_start_timestamps">Tīmata ngā Tohu Wā</string>
+    <string name="activity_stop_timestamps">Whakamutua ngā Tohu Wā</string>
+    <string name="start_timestamp_ms">Tohu Wā Tīmatanga (i roto i te mirihēkona)</string>
+    <string name="end_timestamp_ms">Tohu Wā Mutunga (i roto i te mirihēkona)</string>
+    <string name="timestamp_mode">Aratau Tohu Wā</string>
+    <string name="timestamp_mode_default">Pāpāho / Taupānga (taunoa)</string>
+    <string name="timestamp_mode_current">He rite ki te wā o nāianei o te rā</string>
+    <string name="timestamp_mode_custom">Ritenga</string>
+    <string name="time_elapsed">%1$s kua pahemo</string>
+    <string name="time_left">%1$s e toe ana</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Paparanga Mahi</string>
+    <string name="platform_none_desktop">Kāore (Papa Mahi)</string>
+    <string name="platform_desktop">Papa Mahi</string>
+    <string name="platform_web">Tukutuku</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Ngā Pātene RPC</string>
+    <string name="button1_label">Tuhinga pātene1 mahi</string>
+    <string name="button1_url">URL Pātene 1</string>
+    <string name="button2_label">Tuhinga pātene2 mahi</string>
+    <string name="button2_url">URL Pātene 2</string>
+    <string name="activity_button_max_character">Kaua e neke ake i te 31 pū</string>
+    <string name="use_custom_buttons">Whakamahia ngā Pātene Ritenga</string>
+    <string name="use_custom_buttons_desc">Whakamahia ngā pātene kua tautuhia hei whakaatu i te RPC Pāpāho me te Kimi Taupānga RPC</string>
+    <string name="stream_url">URL Rere</string>
+    <string name="stream_url_info">Ko ngā URL https://twitch.tv/ me https://youtube.com/ anake e mahi.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL o ngā Taipitopito</string>
+    <string name="rpc_state_url">URL o te Tūnga</string>
+    <string name="rpc_large_url">URL o te Whakaahua Nui</string>
+    <string name="rpc_small_url">URL o te Whakaahua Iti</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Whakaahua Nui o te Mahi</string>
+    <string name="small_image">Whakaahua Iti o te Mahi</string>
+    <string name="large_text">Tuhinga Nui o te Mahi</string>
+    <string name="small_text">Tuhinga Iti o te Mahi</string>
+    <string name="browse_files">Tirohia ngā Kōnae</string>
+    <string name="upload_image">Tukuna te Whakaahua</string>
+    <string name="show_cover_art">Whakaatu i te Whakaahua Uhi</string>
+    <string name="show_cover_art_desc">Whakaatu i te whakaahua uhi pukapuka hei whakaahua nui</string>
+    <string name="rpc_hide_cover_art">Huna ngā Whakaahua Uhi</string>
+    <string name="rpc_hide_cover_art_desc">Whakaatu tuhinga anake puta noa i ngā momo RPC katoa (Pāpāho, Ritenga, Papatākaro, Whakamātau). Kāore ngā uhi e puta ki a Discord.</string>
+    <string name="rpc_default_cover_art_large">Whakaahua Uhi Nui Taunoa</string>
+    <string name="rpc_default_cover_art_large_desc">URL whakaahua hei whakamahi hei uhi nui inā kāore he whakaahua uhi te whakamōhiotanga</string>
+    <string name="rpc_default_cover_art_small">Whakaahua Uhi Iti Taunoa</string>
+    <string name="rpc_default_cover_art_small_desc">URL whakaahua hei whakamahi hei uhi iti inā kāore he whakaahua uhi te whakamōhiotanga</string>
+    <string name="use_low_res_icon">Whakamahia ngā Whakaahua Taumira Iti</string>
+    <string name="use_low_res_icon_desc">Whakamahia he tohu taupānga taumira iti hei whakaatu i te RPC (whakakāhia mēnā ka pakaru te RPC). Ka whakamahia hoki tēnei tautuhinga ki ngā Taupānga.</string>
+    <string name="delete_saved_icon_urls">Mukua ngā Hononga Tohu Kua Tiakina</string>
+    <string name="delete_saved_icon_urls_desc">Mukua ngā URL tohu taupānga kua tiakina ki ngā kōnae ā-rohe (Whakamahia anake ina hiahiatia, nā te mea ka tukuna anō ngā whakaahua ki ngā tūmau Discord, ka nui ake
+        ngā raraunga e whakamahia ana)</string>
+    <string name="use_imgur_desc">Whakamahia a Imgur hei takawaenga whakaahua kē.</string>
+    <string name="set_imgur_client_id">Tautuhia te ID Kiritaki Imgur</string>
+    <string name="set_imgur_client_id_desc">Mena kāore ngā whakaahua e puta mai me Imgur, ka taea e koe te tautuhi i tō ake ID Kiritaki</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Arokite RPC</string>
+    <string name="config_name">Ingoa Tautuhinga</string>
+    <string name="config_name_empty">Kaua e waiho karekau te ingoa tautuhinga</string>
+    <string name="load_config">Utaina Mai i Ngā Kōnae</string>
+    <string name="save_config">Tiaki Whirihoranga</string>
+    <string name="delete_configs">Muku Whirihoranga</string>
+    <string name="share_config">Tohaina te Tautuhinga</string>
+    <string name="select_a_config">Tīpakohia he whirihoranga</string>
+    <string name="configs_directory">Kōpaki Tautuhinga</string>
+    <string name="custom_rpc_directory">Kōpaki hei Tiaki i ngā Tautuhinga RPC Ritenga</string>
+    <string name="select_directory">Kōwhiria te Kōpaki</string>
+    <string name="saved_config_toast">Kua tiakina angitu te &quot;%1$s&quot;</string>
+    <string name="error_saving_config_toast">Hapa i te Tiakitanga o te Tautuhinga</string>
+    <string name="delete_config_successfully_toast">Kua mukua angitu a %1$s</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Tautuhia ngā tautuhinga o te oma o mua ki ngā mara RPC ritenga</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Tautuhia aunoatia ngā mara i te RPC ritenga mai i te RPC oma whakamutunga</string>
+    <string name="copy_to_custom_rpc">Tārua ki te RPC Ritenga</string>
+    <string name="copy_to_custom_rpc_desc">Tārua te aroaro pāpāho/ā-ringa o nāianei ki te ētita RPC ritenga</string>
+    <string name="copied_to_custom_rpc">Kua Tāruatia ki te Tautuhinga RPC Ritenga</string>
+    <string name="copy_to_custom_rpc_no_presence">Kāore he Aroaro hei Tārua</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Papa RPC Ritenga</string>
+    <string name="custom_rpc_board_open">Whakatuwheratia te Papa RPC Ritenga</string>
+    <string name="custom_rpc_board_open_desc">Whakahaerehia, whakakāhia hoki ngā papa aroaro ritenga</string>
+    <string name="custom_rpc_board_add">Tāpiri Papa</string>
+    <string name="custom_rpc_board_edit">Whakatika Papa</string>
+    <string name="custom_rpc_board_delete">Mukua Papa</string>
+    <string name="custom_rpc_board_activate">Whakakā</string>
+    <string name="custom_rpc_board_deactivate">Whakaweto</string>
+    <string name="custom_rpc_board_label">Tapanga Papa</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC whakaritea</string>
+    <string name="rpc_tab_console_presets">RPC tūhoko</string>
+    <string name="rpc_tab_console_presets_desc">Kōwhiri te taupū, kia tūtoa te Console RPC. Ka taea e koe te whakatau ia ia uara i te tab Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">Hoki mai ki te Custom RPC tautuhinga</string>
+    <string name="console_options_title">Ngā Kōwhiringa RPC Papatākaro</string>
+    <string name="console_presets_title">Ngā Tatūnga</string>
+    <string name="console_games_title">Ngā Kēmu</string>
+    <string name="console_preset_games">Kāorei raro whakatakaro</string>
+    <string name="console_detected">Kua tautohuhia</string>
+    <string name="console_detected_in_game">I roto i te kēmu</string>
+    <string name="console_detected_games">Ngā Kēmu Kua Kitea</string>
+    <string name="console_detected_hint">Pēhi ki te whakamahi i tēnei kēmu mō Console RPC</string>
+    <string name="console_game_selected">Kua Kōwhiria a %1$s mō te RPC Papatākaro</string>
+    <string name="console_auto_detect">Auto-tautohu DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Kei te hanga tauira hangahanga</string>
+    <string name="console_preset_name">Ingoa Tatūnga</string>
+    <string name="console_preset_new">Tatūnga Hōu</string>
+    <string name="console_preset_edit">Whakatika i te Tatūnga</string>
+    <string name="console_preset_applied">Kua Whakamahia te Tatūnga</string>
+    <string name="console_preset_delete_title">Mukua te Tatūnga?</string>
+    <string name="console_preset_delete_desc">Ka tangohia te tatūnga i te rārangi. Kāore e taea te muku i ngā tatūnga kua oti te hanga.</string>
+    <string name="console_preset_embedded">Kua Whakaurua</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Kōwhiringa Taupānga</string>
+    <string name="app_preferences">Ngā Manakohanga Taupānga</string>
+    <string name="app_preferences_desc">Kōwhiria ngā taupānga kua whakakā mō te RPC ā-ringa</string>
+    <string name="turn_on_all_apps">Whakakā i ngā Taupānga Katoa</string>
+    <string name="turn_on_all_apps_desc">Whakakā i te RPC Pāpāho mō ngā Taupānga Katoa</string>
+    <string name="turn_off_all_apps">Whakaweto i ngā Taupānga Katoa</string>
+    <string name="turn_off_all_apps_desc">Whakaweto i te RPC Pāpāho mō ngā Taupānga Katoa</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Whakakā i te Ingoa Kaitoi</string>
+    <string name="enable_album_name">Whakakā i te Ingoa Pukapuka</string>
+    <string name="show_app_icon">Whakaatu i te Tohu Taupānga</string>
+    <string name="show_channel_icon">Whakaatu i te Tohu Hongere</string>
+    <string name="show_channel_icon_desc">Whakaatu i te whakaahua o te ataata/hongere hei whakaahua iti (ataata/puoro hongere kotahi anake)</string>
+    <string name="show_playback_state">Whakaatu i te Tūnga Purei</string>
+    <string name="show_song_as_title">Whakaatu i te Waiata hei Taitara</string>
+    <string name="show_app_name_in_details">Whakaatu i te Ingoa Taupānga i ngā Taipitopito</string>
+    <string name="show_app_name_in_details_desc">Tāpirihia te \&quot; • ingoa taupānga\&quot; ki te rārangi taipitopito (rārangi 2) o te aroaro RPC pāpāho</string>
+    <string name="media_rpc_use_apps_rpc">Whakaatu i ngā Taupānga &amp; Kēmu</string>
+    <string name="media_rpc_use_apps_rpc_desc">Ina kāore he pāpāho e purei ana, whakaaturia te taupānga, te kēmu rānei e tuwhera ana i nāianei hei mahi Discord māu</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Tāpiri Pātene Pāpāho</string>
+    <string name="use_youtube_button_desc">Tāpirihia aunoatia he pātene ka taea te pāwhiri (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) i te purei pāpāho</string>
+    <string name="link_to_artist_channel">Hononga ki te Hongere o te Kaitoi</string>
+    <string name="link_to_artist_channel_desc">Ka tāpiri i te pātene tuarua e hono ana ki te kaitoi o te pāpāho e purei ana</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Whakaaetia te RPC ā-ringa kia kite i ngā taupānga e rere ana</string>
+    <string name="manual_rpc_detect_media">Whakaaetia te RPC ā-ringa kia kite i te purei pāpāho</string>
+    <string name="manual_rpc_detect_artist">Whakaaetia te RPC ā-ringa kia whakaatu i te ingoa kaitoi</string>
+    <string name="manual_rpc_detect_album">Whakaaetia te RPC ā-ringa kia whakaatu i te ingoa pukapuka</string>
+    <string name="manual_rpc_title_toggle">Taitara</string>
+    <string name="manual_rpc_title_toggle_desc">Whakaatu i ngā mōhiohio waiata i te taitara mahi,
+        kaua i te ingoa taupānga</string>
+    <string name="title_source_song">Ingoa Waiata</string>
+    <string name="title_source_artist">Kaitoi</string>
+    <string name="rpc_settings_button_configs">Tautuhinga pātene mō te RPC Pāpāho me te Kimi Taupānga RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Ingoa Taupānga</string>
+    <string name="completion_app_name_detected">Ingoa Taupānga Kua Kitea</string>
+    <string name="completion_media_title">Taitara Waiata/Ataata</string>
+    <string name="completion_media_artist">Kaitoi Matua</string>
+    <string name="completion_media_author">Kaituhi Matua</string>
+    <string name="completion_media_album">Ingoa Pukapuka</string>
+    <string name="completion_media_album_artist">Kaitoi Pukapuka</string>
+    <string name="completion_media_duration">Roanga o te Ara</string>
+    <string name="completion_media_writer">Kaituhi</string>
+    <string name="completion_media_composer">Kaiwaihanga</string>
+    <string name="completion_battery">Taumata Pūhiko</string>
+    <string name="completion_playback">Tūnga Purei</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Hono ki te Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Hono ki te app Discord ā-rohe</string>
+    <string name="paste_account_token">Whakapirihia tō tohu o te kaute ā-ringa</string>
+    <string name="logged_in">Kua takiuru</string>
+    <string name="logout">Takahi</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ID Tono</string>
+    <string name="custom_application_id">ID Tono Mahi Ritenga</string>
+    <string name="custom_application_id_desc">Ka whakakapi i te ID tono taunoa a Discord</string>
+    <string name="application_id_invalid">Tēnā koa, tāuruhia he ID Tono e tika ana</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Tikina huarahi</string>
+    <string name="rpc_connection_method_desc">Whiriwhiri te manner Kizzy e hono ki Discord</string>
+    <string name="currently_using">E whakamahia ana ināianei: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (tou kōtuitanga Discord)</string>
+    <string name="rpc_connection_method_local">Taupānga Discord rohe (kahore he takiuru)</string>
+    <string name="discord_oauth2_authorize">Hono ki Discord</string>
+    <string name="discord_oauth2_authorize_desc">Tuku Kizzy ki te whakaatu i tō mahi ki tō kōtuitanga Discord</string>
+    <string name="discord_oauth2_client_id">ID Kiritaki OAuth a Discord</string>
+    <string name="discord_oauth2_client_id_desc">ID Tono Discord (Client ID) kōwhiringa mai i https://discord.com/developers/applications. Waiho kia kore ki te whakamahi i te hononga Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">Taupānga RPC %1$s</string>
+    <string name="tap_to_authorize_app">Pāwhiritia kia whakaaetia te taupānga %1$s</string>
+    <string name="authorized_app">Kua whakaaetia • taupānga %1$s</string>
+    <string name="rpc_app_authorized_toast">Kua whakaaetia te taupānga RPC %1$s</string>
+    <string name="authorization_failed">Kua rahua te whakaaetanga</string>
+    <string name="unexpected_error">Hapa kāore i tumanakohia: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Kōtaha Kaiwhakamahi</string>
+    <string name="go_to_profile">Haere ki te Kōtaha</string>
+    <string name="user_profile_bio">Haurongo</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Kāore anō he haurongo.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Kāore te haurongo i te wātea mā Discord OAuth2. Takiuru me te tohu o te kaute kia whakaaturia.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Tirohia te Haurongo Katoa</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Whakaatu Iti Atu</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Whakatuwheratia te Arokite RPC</string>
+    <string name="user_profile_special_button">Pātene Motuhake</string>
+    <string name="user_profile_error">Kāore i taea te Whakahou i te Kōtaha Kaiwhakamahi:</string>
+    <string name="no_internet_user_profile">Kāore he hononga Ipurangi. Whakamātau anō ā muri ake.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Kaupapa Pōuri</string>
+    <string name="amoled_theme">Kaupapa AMOLED</string>
+    <string name="follow_system">Whai i te Pūnaha</string>
+    <string name="dynamic_color">Tae Hihiri</string>
+    <string name="dynamic_color_desc">Whakamahia ngā tae mai i ngā pepa taiepa</string>
+    <string name="primary_color">Tae Matua</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Kāhua Kaupapa</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Kōwhiria te pūnaha hoahoa e whakamahia ana puta noa i te taupānga</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Tatūnga</string>
+    <string name="setup_desc">I mua i te haere whakamua, e taunaki ana kia mahia ngā mahi e tika ana kia pai ai te mahi a ngā āhuatanga katoa o te taupānga.</string>
+    <string name="discord_setup_title">I mua i te timatanga</string>
+    <string name="discord_setup_desc">Whakapono kua whakaae a Discord kia whakaatu i to mahi ki runga i tō kaupapa.</string>
+    <string name="discord_step1_title">Hipanga 1: Whakatuwherahia ngā tītara mō te privateness</string>
+    <string name="discord_step1_content">Whakatuwherahia te taiao Discord → pēhi ki tō tohu "Koe" (whakaahua o tō kaupapa) → pēhi ki Tītara (⚙️) → rero ki raro ka pēhi ki te "Ihirangi me te Whatunga Pāpāho" (rānei te "Privateness o te mahi" i ngā putanga tawhito).</string>
+    <string name="discord_step2_title">Hipanga 2: Whakapuhi te tiritiri mahi</string>
+    <string name="discord_step2_content">Kimihanga te "Tiritiri i tō mahi" ka whakapuhi. I raro i te "Kei hea koe e tiritiri i tō mahi", whiriwhiri te "Tiritiri ki ngā server katoa". Rerero ki te "Ōku server" ka whakapuhi ngā server e hiahia ana kia kitea tō koutua.</string>
+    <string name="discord_step3_title">Hipanga 3: Tirohia tō koutua Pēwhārangi</string>
+    <string name="discord_step3_content">Pēhi i tō koutua (i raro i tō ingoa kaiwhakamahi) ka waiho i Pēwhārangi, Kaorei mahi rānei, kāore rānei e whakapono. ⚠️ Aua e whakamahi i Korehe — Discord ka huna i te mahi a Kizzy ina e huna koe.</string>
+    <string name="discord_tip_title">Kāore e kitea ana i te "Tiritiri i tō mahi"?</string>
+    <string name="discord_tip_content">He pata o ngā putanga pūkokore o Discord ka huna i tēnei hihere. Whakatuwherahia discord.com i Chrome → whakapuhi te "Pūrere tūranga" → tomohia → Tītara (⚙️) → Privateness o te mahi → whakapuhi te "Tiritiri i tō mahi".</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">E hiahiatia ana te Whakaaetanga</string>
+    <string name="permission_granted">Kua whakaaetia</string>
+    <string name="permission_not_granted">Kāore i whakaaetia, pāwhiritia kia whakaae</string>
+    <string name="grant_permission">Whakaaetia te Whakaaetanga</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Urunga Rokiroki</string>
+    <string name="request_for_storage_access">E hiahiatia ana te whakaaetanga rokiroki kia mahi ai ngā āhuatanga tautuhinga. Whakaaetia mai te whakaaetanga.</string>
+    <string name="text_after_permission_denied">He mea nui te urunga rokiroki kia taea ai e tēnei taupānga te tiaki i ngā tautuhinga ki ngā kōpaki tūmatanui. Whakaaetia mai te whakaaetanga.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Whakaaetanga Urunga Whakamōhiotanga</string>
+    <string name="usage_access">E Hiahiatia ana te Urunga Whakamahinga</string>
+    <string name="usage_access_desc">Hipanga 1: Whakatuwheratia te Pārongo Taupānga (⋮ → Whakaaetia ngā tautuhinga herea), kātahi te Hipanga 2: whakakā i te Urunga Whakamahinga.</string>
+    <string name="allow_usage_access">Whakaae ki te Urunga Whakamahinga</string>
+    <string name="allow_usage_access_desc">Hipanga 2: Whakatuwheratia ngā tautuhinga Urunga Whakamahinga ka whakakā i a Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">E hiahiatia ana te Urunga Whakamahinga mō te Kimi Taupānga RPC. Whakaaetia mai i ngā Tautuhinga.</string>
+    <string name="post_notification">Whakaatu Whakamōhiotanga</string>
+    <string name="request_for_post_notification">Whakaaetia kia Whakaatu Whakamōhiotanga</string>
+    <string name="request_for_notification_access">E hiahiatia ana te Urunga Whakamōhiotanga kia tangohia ai e te taupānga ngā mōhiohio pāpāho. I te rārangi tautuhinga ka tuwhera, kimihia ka pāwhiritia te \&quot;Kizzy-Enhanced\&quot;, kātahi ka whakakā i te pana.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Arotautanga Pūhiko</string>
+    <string name="battery_optimization_desc">Waiho a Kizzy kia rere i te papamuri kia kore ai te Aroaro Whai Rawa a Discord e mutu i muri i tētahi wā</string>
+    <string name="battery_optimization_unrestricted">Kāore i Herea</string>
+    <string name="battery_optimization_restricted">Kua Herea</string>
+    <string name="background_data_usage">Te whakamahinga raraunga papamuri</string>
+    <string name="background_data_usage_desc">Tukua a Kizzy ki te whakamahi raraunga pūkoro i te papamuri kia mahi tonu a Rich Presence i te wa e kati ana te taupānga</string>
+    <string name="background_data_usage_allowed">Whakaaetia</string>
+    <string name="background_data_usage_restricted">Kua herea</string>
+    <string name="background_data_open_settings">Whakatuwherahia nga tautuhinga raraunga</string>
+    <string name="background_data_settings_error">Kaore e taea te whakatuwhera i nga tautuhinga raraunga papamuri i runga i tenei taputapu</string>
+    <string name="background_data_fallback_hint">Mena ka whakatuwherahia e to taputapu te korero mo te tono, rapua nga raraunga papamuri, te whakamahi Raraunga, te Tiaki pākahiko / Taupānga ranei ka whakaaehia te mahi papamuri</string>
+    <string name="use_a_vpn_desc">Kāore pea e mahi te takiuru Discord i tō whenua me te kore VPN/DPI.
+        Whakamahia te VPN/DPI kia haere whakamua.</string>
+    <string name="user_data_policy">Kāore tēnei taupānga e kohikohi i ngā raraunga kaiwhakamahi</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Ngā Taki (Logs)</string>
+    <string name="pause_logs">Tātai ngā Taki</string>
+    <string name="resume_logs">Tīmata anō ngā Taki</string>
+    <string name="filter_logs">Tātari ngā Taki</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Peke ki te Runga</string>
+    <string name="jump_to_bottom">Peke ki te Raro</string>
+    <string name="save_logs_to_file">Tiaki ngā rauhere ki te kōpua</string>
+    <string name="logs_saved_toast">I tiakina ngā rauhere ki %1$s</string>
+    <string name="logs_save_error">Kāore i te tiaki ngā rauhere</string>
+    <string name="tap_to_collapse">Pāwhiritia kia Whakakutu</string>
+    <string name="app_crashed">Kua Pakaru te Taupānga</string>
+    <string name="share_crash_logs">TOHAINA NGĀ RĪKO</string>
+    <string name="share_crash_logs_desc">Tukuna mai ngā rīko ki te hongere Discord me te
+        ara taupū e whai ake nei:</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Rārangi Huringa</string>
+    <string name="update_check_for_update">Kei te tirohia mō te whakahou…</string>
+    <string name="update_no_updates_available">Kāore he whakahou e wātea ana</string>
+    <string name="update_installing">Kei te Whakauru…</string>
+    <string name="update_download_error">Kua rahua te Tango. Whakamātau Anō.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Kei te tango i te Delta</string>
+    <string name="ota_stage_applying_delta">Kei te whakamahia te Delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Kei te tango i te Kete Tīmatanga</string>
+    <string name="ota_stage_applying_entry_delta">Kei te whakamahia te Delta Tīmatanga</string>
+    <string name="ota_stage_rebuilding_apk">Kei te hanga anō i te APK</string>
+    <string name="ota_stage_downloading_update">Kei te tango i te whakahou</string>
+    <string name="ota_stage_verifying_checksum">Kei te tautuhi i te checksum</string>
+    <string name="ota_update_ready">Kua rite te whakahou</string>
+    <string name="ota_ready_to_install">Kua rite %1$s (%2$d) ki te tāuta.</string>
+    <string name="ota_reconstructed_delta">Kua hanga anō mā te paeti delta ABI &amp; kua tautuhia.</string>
+    <string name="ota_full_apk_verified">Kua tango i te APK katoa &amp; kua tautuhia.</string>
+    <string name="ota_install">Tāuta</string>
+    <string name="ota_update_error">Hapa Whakahou</string>
+    <string name="update_status_ready">Kua rite</string>
+    <string name="update_status_preparing_delta">Kei te whakarite i te paeti delta...</string>
+    <string name="update_status_downloading_full">Kei te tango i te APK katoa...</string>
+    <string name="update_status_patched_ready">Kua paeti te APK, kua rite ki te tāuta</string>
+    <string name="update_status_full_ready">Kua rite te APK katoa ki te tāuta</string>
+    <string name="update_status_update_ready">Kua rite te whakahou ki te tāuta</string>
+    <string name="update_status_installing">Kei te huaki te kaiwhakauru pakete...</string>
+    <string name="update_status_failed">Kua rahua te whakahou</string>
+    <string name="update_install_delta">Tāuta te Delta</string>
+    <string name="update_install_apk">Tāuta te APK</string>
+    <string name="update_unable_launch_installer">Kāore e taea te tīmatanga i te kaiwhakauru</string>
+    <string name="update_prepare_failed">Kua rahua te whakarite i te whakahou</string>
+    <string name="update_enable_unknown_apps">Tēnā koa, whakakāhia \'Install unknown apps\' mō a Kizzy, ka whakamātau anō.</string>
+    <string name="update_entry_delta_fallback">Kāore i oti te tāuta delta o te Kete Tīmatanga; kei te tango i te APK katoa.</string>
+    <string name="apk_missing_or_unreadable">Kāore he kōnae APK, kāore e taea te pānui: %1$s</string>
+    <string name="apk_fileprovider_error">Hapa ara FileProvider: %1$s</string>
+    <string name="apk_no_installer">Kāore he kaiwhakauru pakete Android kei tēnei wharekete</string>
+    <string name="apk_permission_denied">Kua whakakorea te whakaaetanga i te tīmatanga i te kaiwhakauru APK</string>
+    <string name="apk_installer_launch_failed">Kua rahua te tīmatanga i te kaiwhakauru APK</string>
+    <string name="apk_unknown_sources_error">Kāore e taea te huaki i ngā tautuhinga Taupānga Kore e Mōhiohia</string>
+    <string name="auto_check_update">Arotake Whakahou Aunoa</string>
+    <string name="auto_check_update_desc">Arotake aunoa mō ngā tukinga hou o te taupānga i te tīmatanga.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">PĀNUI (README)</string>
+    <string name="github_readme_desc">Tirohia te putunga GitHub</string>
+    <string name="github_latest_release">&quot;Tukunga hōu rawa atu &quot;</string>
+    <string name="github_latest_release_desc">Rapua he putanga hōu me te rārangi huringa</string>
+    <string name="github_discussions">Ngā Kōrero GitHub</string>
+    <string name="github_discussions_desc">Pātai atu, pūrongo pepeke, tohaina rānei he urupare</string>
+    <string name="github_issue">Take GitHub</string>
+    <string name="github_issue_desc">Tukuna he take mō te purongo pepeke, te tono āhuatanga rānei</string>
+    <string name="privacy_policy">Kaupapa Tūmataiti</string>
+    <string name="privacy_policy_desc">Tirohia te Kaupapa Here Tūmataiti</string>
+    <string name="credits">Ngā Mihi</string>
+    <string name="credits_desc">Whakawhetai ki ngā whare pukapuka i whakamahia me ngā kaitātai</string>
+    <string name="design_credits">Whakawhetai Hoahoa</string>
+    <string name="contributors">Ngā Kaitātai</string>
+    <string name="drawer_subtitle_help">ĀWHINA</string>
+    <string name="drawer_faq">Ngā Pātai e Puta Pinepine Ana</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Whakakā i a Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Ingoa Kaiwhakamahi</string>
+    <string name="lastfm_password">Kupuhipa</string>
+    <string name="lastfm_login">Takiuru</string>
+    <string name="lastfm_logout">Takiputa</string>
+    <string name="lastfm_get_token">Tikina te Tohu</string>
+    <string name="lastfm_get_session">Tikina te Wātū</string>
+    <string name="lastfm_authenticated">Kua Manatoko</string>
+    <string name="lastfm_not_authenticated">Kāore i Manatoko</string>
+    <string name="lastfm_show_password">Whakaatu i te Kupuhipa</string>
+    <string name="lastfm_hide_password">Huna i te Kupuhipa</string>
+    <string name="login_with_username_password">Takiuru ki te Ingoa Kaiwhakamahi me te Irirangi</string>
+    <string name="lastfm_authorize_toast">Whakaaetia i te pūtirotui, kātahi pāwhiritia te Tikina te Wātū</string>
+    <string name="lastfm_enter_credentials">Tāuruhia tuatahi te ingoa kaiwhakamahi me te irirangi</string>
+    <string name="lastfm_get_session_failed">Kua rahua te tikina i te Wātū Last.fm: %1$s</string>
+    <string name="lastfm_login_failed">Kua rahua te takiuru ki a Last.fm</string>
+    <string name="lastfm_login_failed_detail">Kua rahua te takiuru ki a Last.fm: %1$s</string>
+    <string name="lastfm_logged_in">Kua takiuru ki a Last.fm</string>
+    <string name="lastfm_logged_in_as">Kua takiuru ki a Last.fm hei %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Whakakā i a Libre.fm</string>
+    <string name="librefm_api_key">Kī API a Libre.fm</string>
+    <string name="librefm_secret">Mea Huna API a Libre.fm</string>
+    <string name="librefm_username">Ingoa Kaiwhakamahi Libre.fm</string>
+    <string name="librefm_password">Kupuhipa Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Whakakā i a ListenBrainz</string>
+    <string name="listenbrainz_user_token">Tohu Kaiwhakamahi</string>
+    <string name="listenbrainz_user_token_desc">Tikina tō tohu mai i https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Tohu Kaiwhakamahi ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Huakina tō profil ListenBrainz mā te AuthTabIntent, tāruatia tō Tohu Kaiwhakamahi, ka whakapāngo i raro nei.</string>
+    <string name="open_listenbrainz_profile">Huakina te Profil ListenBrainz</string>
+    <string name="connected_as">Kua hono hei %1$s</string>
+    <string name="verify_and_save">Tautuhi &amp; Tiaki</string>
+    <string name="listenbrainz_enter_token_first">Tāuruhia tuatahi tō Tohu Kaiwhakamahi ListenBrainz</string>
+    <string name="listenbrainz_token_saved">Kua tiakina te Tohu ListenBrainz</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Whakaatu i te Rahi o te Rōpū o Nāianei</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Rārangi Arahi Discord</string>
+    <string name="discord_leaderboard_desc">Tukuna te rārangi arahi ki te hongere Discord</string>
+    <string name="discord_leaderboard_enabled">Whakakā i te Rārangi Arahi Discord</string>
+    <string name="discord_leaderboard_bot_token">Tohu Kaitoro Aunoa</string>
+    <string name="discord_leaderboard_bot_token_desc">Tohu kaitoro aunoa Discord me te urunga hongere</string>
+    <string name="discord_leaderboard_channel_id">ID Hongere</string>
+    <string name="discord_leaderboard_channel_id_desc">ID hongere Discord mō ngā tukunga rārangi arahi</string>
+    <string name="discord_leaderboard_interval">Aputa Whakahou (meneti)</string>
+    <string name="discord_leaderboard_interval_desc">E hia ngā wā e tukuna ai ngā whakahoutanga rārangi arahi</string>
+    <string name="discord_leaderboard_max_entries">Te Mōrahi o ngā Urunga</string>
+    <string name="discord_leaderboard_max_entries_desc">Te mōrahi o ngā urunga mō ia tukunga</string>
+    <string name="discord_leaderboard_title">Taitara Rārangi Arahi</string>
+    <string name="discord_leaderboard_title_desc">Taitara Whakauru</string>
+    <string name="discord_leaderboard_description">Whakaahuatanga</string>
+    <string name="discord_leaderboard_description_desc">Whakaahuatanga Whakauru</string>
+    <string name="discord_leaderboard_submit_score">Tukuna te Tatau</string>
+    <string name="discord_leaderboard_submit_score_desc">Tukuna ā-ringa he tatau rārangi arahi</string>
+    <string name="discord_leaderboard_connection">Hononga</string>
+    <string name="discord_leaderboard_embed">Whakauru</string>
+    <string name="discord_leaderboard_updates">Ngā Whakahou</string>
+    <string name="discord_leaderboard_top_entries">Ngā Urunga Runga</string>
+    <string name="discord_leaderboard_no_entries">Kāore anō he tatau i tukuna.</string>
+    <string name="discord_leaderboard_post_now">Tukuna Ināianei</string>
+    <string name="discord_leaderboard_post_now_desc">Tukuna te rārangi arahi o nāianei ki te hongere kua whirihorahia</string>
+    <string name="discord_leaderboard_post_success">Kua Tukuna te Rārangi Arahi</string>
+    <string name="discord_leaderboard_post_failed">Kāore i taea te tuku i te rārangi arahi. Tirohia te tohu kaitoro aunoa, te ID hongere me ngā whakaaetanga.</string>
+    <string name="discord_leaderboard_no_scores">Kāore anō he tatau hei tuku.</string>
+    <string name="discord_leaderboard_config_missing">Tāpirihia he tohu kaitoro aunoa me te ID hongere kia tīmata ai te tuku</string>
+    <string name="discord_leaderboard_invalid_value">Whakauruhia he Uara Whai Mana</string>
+    <string name="discord_leaderboard_player_name">Ingoa Kaitākaro</string>
+    <string name="discord_leaderboard_score">Tatau</string>
+    <string name="discord_leaderboard_game_id_optional">ID Kēmu (kōwhiringa)</string>
+    <string name="discord_leaderboard_score_saved">Kua Tukuna te Tatau</string>
+    <string name="discord_leaderboard_entry_points">%1$d tohu</string>
+    <string name="no_about_me_text_is_set_on_this_account">Kāore i te whakatau i te kōrero mō tōku ake oti nei i tēnei kaute.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Kāore i te whakarite i te whakaahuatanga tangata tirohanga whānui hoki.</string>
+    <string name="no_media_detected_yet">Kāore i te tirotiro i ngā papaho i tēnei wā.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Kāore i te tirotiro i ngā papaho. Kare i te whakataetae i te pōrohi matatau.</string>
+    <string name="not_connected">Kāore i te hononga</string>
+    <string name="not_connected_1">Kāore i te hononga.</string>
+    <string name="not_logged_in">Kāore i te noho whakahaere</string>
+    <string name="not_signed_in">Kāore i te noho whakahaere</string>
+    <string name="numeric_application_id">Whiringa tau Application ID</string>
+    <string name="open">Takatakina</string>
+    <string name="open_sign_in_link">Takatakina te hononga whakahaere</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Takatakia te whakahaere Discord i tō whakaputanga i tāu pātai.</string>
+    <string name="opening_browser">Takatakia te pātai…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Te wāhanga waea noa iho e hāngai ana ki te tāone.</string>
+    <string name="profile">Pūtake</string>
+    <string name="profile_artwork_loaded_from_discord">Te whakaahua pūtake i te matenga o Discord.</string>
+    <string name="rpc_button_urls_must_use_http_or_https">Ngā pae rpc e whakarite ana te URL i te HTTP rānei i te HTTPS.</string>
+    <string name="remember_bot_token">Whakamahara ki te toke pīwaho</string>
+    <string name="save_token">Tēkau whakahoki</string>
+    <string name="saving">Tēkau whakahoki…</string>
+    <string name="scanning_for_media">Whakaahuatanga…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling e hiahia ana ki te whakaaturanga kaupapa puta noa i te tangata.</string>
+    <string name="show_album_name">Whakaatu igoa Album</string>
+    <string name="show_artist_name">Whakaatu igoa Artist</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Noho whakahaere ano ki te hoko i te whakamahara.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Tēna te tauwhiro i te hoko i te whakamahara i te tohutaka.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Tēna te tauwhiro i te hoko i te whakamahara.</string>
+    <string name="signing_out_of_discord">Tēna te tauwhiro i te hoko...</string>
+    <string name="signing_out">Tēna te tauwhiro…</string>
+    <string name="starting_discord_oauth2_login">Timata te whakahoki te whakahaere...</string>
+    <string name="system_default">Pūrongo i te hoko</string>
+    <string name="user_token">Tohu toka</string>
+    <string name="asset_key_or_url">key asset or URL</string>
+    <string name="hover_text">hanga text</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Ka mate te whakapānga o te wāhihanga Discord Gateway; me whakatika i te hononga nā te mea i taea.</string>
+    <string name="api_key">Koneki API</string>
+    <string name="api_secret">Kopaki API</string>
+    <string name="activity_details">Nga mahi whakatikatika</string>
+    <string name="activity_large_image">Pāpā hoahoa mahi</string>
+    <string name="activity_large_text">Tā hoahoa mahi</string>
+    <string name="activity_name">Ingoa mahi</string>
+    <string name="activity_state">Āhua mahi</string>
+    <string name="activity_type">Tūtohu mahi</string>
+    <string name="all_rpc_modes_off">Katoa ā-hangarau RPC e kore e mahi</string>
+    <string name="app_detection">Hapaetia App</string>
+    <string name="apply_custom_presence">Whakamahia custom presence</string>
+    <string name="artist_album">Toi · Puka Whakapakari</string>
+    <string name="authorize">Aromatawai</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Aromatawai Music Presence i tō waea-ata, kia tere kia tīkina Whakamūmūtia te ā-paepae.</string>
+    <string name="auto_detect">Te Mahi Auto-detect</string>
+    <string name="bot_gateway_is_ready">Ko te Bot Gateway e mahara ana.</string>
+    <string name="bot_activity_updated">Te hoko o te Bot i te nohoanga tino whakahou.</string>
+    <string name="bot_token">Tae ētahi o te Bot</string>
+    <string name="browser_tabs">Taputapu Pāpakairo</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Kua kawea te Pāpakairo. E noho ana e te whakaaetanga o te Discord...</string>
+    <string name="canceling_browser_sign_in">Te whakakapi ā-waea-ata i te hono...</string>
+    <string name="channel">Ara</string>
+    <string name="connect">Honoa</string>
+    <string name="connected_to_discord_desktop">Kua honohia ki te pae pāpāho o te Discord</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Te hono ki te Gateway o te Discord hei Bot...</string>
+    <string name="connecting_to_discord_desktop">Te hono ki te pae pāpāho o te Discord...</string>
+    <string name="connecting">Te hono…</string>
+    <string name="custom_rpc_applied">Kua tino whakamahia te RPC o te whakatairanga.</string>
+    <string name="dark">Pōuri</string>
+    <string name="desktop_activity_updated">Te hoko o te Desktop i te nohoanga tino whakahou.</string>
+    <string name="detect_now">Hapaetia i te waenga i te nei wā</string>
+    <string name="detection">Hapaetia</string>
+    <string name="detection_sources">Ngā puna hapaetia</string>
+    <string name="disconnect">Whakakore</string>
+    <string name="disconnected">Kua warewaretia</string>
+    <string name="disconnecting">Te whakakore...</string>
+    <string name="disconnecting_1">Te whakakore…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway i tau hono i te waea; te whakatika…</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway i tau hono i te waea i te waea.</string>
+    <string name="discord_dark">Discord poho</string>
+    <string name="discord_light">Discord mā</string>
+</resources>

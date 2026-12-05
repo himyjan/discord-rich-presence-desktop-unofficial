@@ -1,0 +1,774 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">ยินดีต้อนรับ</string>
+    <string name="features">ฟีเจอร์</string>
+    <string name="account">บัญชี</string>
+    <string name="display">การแสดงผล</string>
+    <string name="about">เกี่ยวกับ</string>
+    <string name="settings">การตั้งค่า</string>
+    <string name="advanced_settings">ตั้งค่าขั้นสูง</string>
+    <string name="general_settings">ตั้งค่าทั่วไป</string>
+    <string name="language">เปลี่ยนภาษา</string>
+    <string name="version">เวอร์ชั่น</string>
+    <string name="more">เพิ่มเติม</string>
+    <string name="coming_soon">อดใจไว้ก่อน ฟีเจอร์ใหม่ยังไม่มา</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">เปิด</string>
+    <string name="state_off">ปิด</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">ใช่</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="confirm">ตกลง</string>
+    <string name="save">ข้าม</string>
+    <string name="delete">ลบ</string>
+    <string name="clear">เคลียร์</string>
+    <string name="clear_all_fields">ลบข้อความที่กรอกไปทั้งหมด</string>
+    <string name="copy">คัดลอก</string>
+    <string name="copied_to_clipboard">ก็อปไปยังคลิปบอร์ดแล้ว</string>
+    <string name="paste">วาง</string>
+    <string name="update">อัปเดต</string>
+    <string name="restart">รีสตาร์ทใหม่</string>
+    <string name="stop">หยุด</string>
+    <string name="exit">ออก</string>
+    <string name="skip">ข้าม</string>
+    <string name="search">ค้นหา</string>
+    <string name="search_placeholder">ค้นหา…</string>
+    <string name="selected">เลือกแล้ว</string>
+    <string name="are_you_sure">คุณแน่ใจนะ?</string>
+    <string name="retry">ลองใหม่อีกครั้ง</string>
+    <string name="learn_more">เรียนรู้เพิ่มเติม</string>
+    <string name="mandatory">กฎข้อบังคับ</string>
+    <string name="optional">เลือกเพิ่มเติม</string>
+    <string name="auto_scroll">เลื่อนอัตโนมัติ</string>
+    <string name="compact_mode">โหมดกะทัดรัด</string>
+    <string name="developer_mode">โหมดนักพัฒนา</string>
+    <string name="idling_notification">กำลังว่าง…</string>
+    <string name="no_internet_connection">ไม่มีการเชื่อมต่ออินเตอร์เน็ต [ฮั่นแน่มีเน็ตรึยาง?]</string>
+    <string name="unknown_error">มีข้อผิดพลาดเกิดขึ้น</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">เพิ่ม RPC</string>
+    <string name="home_add_rpc_tooltip">เพิ่ม RPC ใหม่ (สื่อ, แมนนวล หรือแบบกำหนดเอง)</string>
+    <string name="add_rpc_select_type">เลือกประเภท RPC:</string>
+    <string name="choose_rpc">เลือก RPC</string>
+    <string name="rich_presence_active">Rich Presence ทำงานอยู่</string>
+    <string name="stop_rpc">หยุดการใช้ RPC แล้ว</string>
+    <string name="stop_rpc_toast">services ทั้งหมดหยุดการทำงานแล้ว</string>
+    <string name="service_enabled">Service เปิดใช้งานแล้ว</string>
+    <string name="hide_on_pause">ซ่อน RPC ระหว่างหยุดการใช้งาน</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">การตรวจจับแอป RPC</string>
+    <string name="app_detection_rpc_details">Kizzy ให้คุณแชร์กิจกรรมปัจจุบันบน Discord ด้วยการตรวจจับแอป RPC โดยตรวจจับว่าคุณใช้แอปใดบนอุปกรณ์ของคุณ</string>
+    <string name="enable_app_detection_rpc">เปิดใช้งาน App Detection RPC</string>
+    <string name="start_app_detection_rpc">เริ่มตรวจจับแอป RPC</string>
+    <string name="start_app_detection_rpc_toast">ข้อความเริ่มตรวจจับแอป RPC</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC สื่อ</string>
+    <string name="media_rpc_details">ใช้การรวมสื่อปัจจุบันของคุณสำหรับ Discord ด้วย Media RPC.</string>
+    <string name="enable_media_rpc">เปิดใช้งาน Media Rpc</string>
+    <string name="start_media_rpc">เริ่มการใช้ Media RPC แล้ว</string>
+    <string name="start_media_rpc_toast">Media RPC เริ่มใช้งานไปแล้ว</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC แบบกำหนดเอง</string>
+    <string name="custom_rpc_details">อนุญาตให้สร้าง Rich Presence แบบกำหนดเองด้วย Custom RPC.</string>
+    <string name="enable_custom_rpc">เปิดใช้งาน Custom Rpc</string>
+    <string name="start_custom_rpc_toast">Custom RPC เริ่มใช้งานไปแล้ว</string>
+    <string name="custom_rpc_running">Custom RPC กำลังใช้งานอยู่</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">อนุญาตให้ตั้งค่าการมีอยู่ของ Discord โดยใช้เทมเพลตที่กำหนดไว้ล่วงหน้าด้วย Console RPC.</string>
+    <string name="enable_console_rpc">เปิดใช้งาน Console Rpc</string>
+    <string name="start_console_rpc_toast">Console RPC เริ่มใช้งานไปแล้ว</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC แมนนวล</string>
+    <string name="manual_rpc_details">สลับไปมาระหว่างการตรวจจับแอป RPC และ Media RPC</string>
+    <string name="enable_manual_rpc">เปิดใช้งาน Manual RPC</string>
+    <string name="start_manual_rpc">เริ่มการใช้ Manual RPC แล้ว</string>
+    <string name="start_manual_rpc_toast">Manual RPC เริ่มใช้งานไปแล้ว</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">เริ่มใช้งานแอปเลย!</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">ชื่อ: ชื่อเกมหรือแอป</string>
+    <string name="activity_type_label">ประเภท: ผู้เล่นกำลังทำอะไร (เช่น “กำลังเล่น”, “กำลังดู”, “กำลังฟัง”)</string>
+    <string name="custom_activity_type_desc">เขียนทับประเภทกิจกรรมเริ่มต้น ใช้ได้กับสื่อ
+        และ RPC ทดลองเท่านั้น</string>
+    <string name="activity_type_invalid">ป้อนประเภทกิจกรรมที่ถูกต้อง (0-5 ยกเว้น 4)</string>
+    <string name="activity_type_not_rich_presence">สถานะกำหนดเอง (4) และ Hang Status (6) ไม่ถูกแสดงเป็นการ์ด Rich Presence</string>
+    <string name="activity_details_label">รายละเอียด: คำอธิบายหลัก</string>
+    <string name="enter_details">กรอกรายละเอียดเพิ่มเติม</string>
+    <string name="activity_state_label">สถานะ: สถานะรอง</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">กำลังเล่นเกม</string>
+    <string name="activity_listening_title">กำลังฟังเพลง %1$s</string>
+    <string name="activity_watching_title">กำลังดู %1$s</string>
+    <string name="activity_competiting_title">กำลังแข่งขัน %1$s</string>
+    <string name="activity_competitive">การแข่งขัน</string>
+    <string name="activity_streaming_title">กำลังถ่ายทอดสดที่ %1$s</string>
+    <string name="activity_type_playing">กำลังเล่น</string>
+    <string name="activity_type_streaming">ถ่ายทอดสด</string>
+    <string name="activity_type_listening">กำลังฟัง</string>
+    <string name="activity_type_watching">กำลังดู</string>
+    <string name="activity_type_custom_status">สถานะกำหนดเอง</string>
+    <string name="activity_type_competing">การแข่งขัน</string>
+    <string name="activity_type_hang_status">สถานะ Hang</string>
+    <string name="activity_type_auto">อัตโนมัติ</string>
+    <string name="activity_fallback_music">ดนตรี</string>
+    <string name="activity_fallback_video">วิดีโอ</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">อัตโนมัติ · %1$s</string>
+    <string name="auto_detect_activity_type">ตรวจจับประเภทกิจกรรมอัตโนมัติ</string>
+    <string name="auto_detect_activity_type_desc">แอปเพลงจะถูกตรวจจับเป็นเพลง และแอปวิดีโอจะถูกตรวจจับเป็นวิดีโอ ดังนั้น YouTube Music จะไม่แสดงเป็นเกมอีกต่อไป ประเภทที่เลือกสำหรับแอปเดียวจะมีความสำคัญเสมอ</string>
+    <string name="activity_type_fallback_desc">ใช้สำหรับแอปที่ไม่รู้จัก และสำหรับทุกแอปเมื่อปิดการตรวจจับอัตโนมัติ</string>
+    <string name="custom_activity_status">ตั้งค่าสถานะของกิจกรรม</string>
+    <string name="custom_activity_status_desc">เขียนทับสถานะดั้งเดิมของกิจกรรม</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">ออนไลน์</string>
+    <string name="status_idle">ไม่อยู่</string>
+    <string name="status_dnd">ห้ามรบกวน</string>
+    <string name="status_invisible_offline">ไม่ระบุ [บัญชีของคุณจะขึ้นว่าออฟไลน์แต่ไม่ได้ออฟไลน์จริงๆ]</string>
+    <string name="status_offline">ออฟไลน์</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">ปาร์ตี้: แสดงขนาดและความจุของปาร์ตี้</string>
+    <string name="party_max">ขนาดปาร์ตี้สูงสุด</string>
+    <string name="user_profile_party">(%1$d จาก %2$d)</string>
+    <string name="party_invalid_number">ขนาดปาร์ตี้ต้องเป็นจำนวนเต็ม</string>
+    <string name="party_less_than_zero">ขนาดปาร์ตี้ต้องมากกว่าศูนย์</string>
+    <string name="party_greater_than_max">ขนาดปาร์ตี้ปัจจุบันต้องไม่เกินขนาดสูงสุด</string>
+    <string name="party_max_cannot_be_empty">ขนาดปาร์ตี้สูงสุดต้องไม่ว่าง</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">เปิดใช้งานการประทับเวลา</string>
+    <string name="activity_start_timestamps">เริ่มนับเวลา</string>
+    <string name="activity_stop_timestamps">เวลาที่จะหยุด</string>
+    <string name="start_timestamp_ms">เวลาเริ่ม (มิลลิวินาที)</string>
+    <string name="end_timestamp_ms">เวลาสิ้นสุด (มิลลิวินาที)</string>
+    <string name="timestamp_mode">โหมดเวลา</string>
+    <string name="timestamp_mode_default">สื่อ / แอป (ค่าเริ่มต้น)</string>
+    <string name="timestamp_mode_current">เหมือนเวลาปัจจุบันของวัน</string>
+    <string name="timestamp_mode_custom">กำหนดเอง</string>
+    <string name="time_elapsed">เวลาผ่านไปแล้ว %1$s</string>
+    <string name="time_left">เหลือเวลาอีก %1$s</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">แพลตฟอร์มกิจกรรม</string>
+    <string name="platform_none_desktop">ไม่มี (เดสก์ท็อป)</string>
+    <string name="platform_desktop">เดสก์ท็อป</string>
+    <string name="platform_web">เว็บ</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">ปุ่ม RPC</string>
+    <string name="button1_label">กำหนดข้อความปุ่มของกิจกรรม อันที่ 1</string>
+    <string name="button1_url">ใส่ url อะไรก็ได้ในปุ่มที่ 1</string>
+    <string name="button2_label">กำหนดข้อความปุ่มของกิจกรรม อันที่ 2</string>
+    <string name="button2_url">ใส่ url อะไรก็ได้ในปุ่มที่ 2</string>
+    <string name="activity_button_max_character">จำกัดตัวอักษรแค่ 31 ตัว</string>
+    <string name="use_custom_buttons">ใช้งานการตั้งค่าปุ่มสุดแสนวิเศษ</string>
+    <string name="use_custom_buttons_desc">ใช้ปุ่มที่กำหนดไว้ล่วงหน้าเพื่อแสดงบน Media RPC และการตรวจจับแอป RPC.</string>
+    <string name="stream_url">ใส่ลิ้งค์ Stream Url นะ</string>
+    <string name="stream_url_info">ลิ้งค์ที่จะใส่ได้มีแค่พวกลิ้งค์ https://twitch.tv/ และ https://youtube.com/ ถึงจะทำงานได้ปกติ</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL รายละเอียด</string>
+    <string name="rpc_state_url">URL สถานะ</string>
+    <string name="rpc_large_url">URL ภาพขนาดใหญ่</string>
+    <string name="rpc_small_url">URL ภาพขนาดเล็ก</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">ใส่ภาพขนาดใหญ่สุดเฟี้ยวฟ๊าวของคุณ!</string>
+    <string name="small_image">ใส่ภาพขนาดเล็กสุดแสนน่ารักของคุณ!</string>
+    <string name="large_text">ใส่ข้อความสุขแสนวิเศษ ให้กับภาพขนาดใหญ่สุดเฟี้ยวฟ๊าวของคุณ!</string>
+    <string name="small_text">ใส่ข้อความแสนน่ารัก ให้กับภาพขนาดเล็กสุดแสนน่ารักของคุณ!</string>
+    <string name="browse_files">เลือกไฟล์</string>
+    <string name="upload_image">อัปโหลดรูปภาพ</string>
+    <string name="show_cover_art">แสดงภาพปกอัลบั้ม</string>
+    <string name="show_cover_art_desc">แสดงภาพปกอัลบั้มเป็นภาพขนาดใหญ่</string>
+    <string name="rpc_hide_cover_art">ซ่อนภาพหน้าปก</string>
+    <string name="rpc_hide_cover_art_desc">แสดงข้อความเท่านั้นในทุกประเภท RPC (สื่อ, กำหนดเอง, คอนโซล, ควบคุมด้วยตนเอง) หน้าปกจะไม่ปรากฏบน Discord</string>
+    <string name="rpc_default_cover_art_large">หน้าปกขนาดใหญ่เริ่มต้น</string>
+    <string name="rpc_default_cover_art_large_desc">URL ภาพที่ใช้เป็นหน้าปกขนาดใหญ่เมื่อการแจ้งเตือนไม่มีหน้าปก</string>
+    <string name="rpc_default_cover_art_small">หน้าปกขนาดเล็กเริ่มต้น</string>
+    <string name="rpc_default_cover_art_small_desc">URL ภาพที่ใช้เป็นหน้าปกขนาดเล็กเมื่อการแจ้งเตือนไม่มีหน้าปก</string>
+    <string name="use_low_res_icon">ลดคุณภาพของภาพลง</string>
+    <string name="use_low_res_icon_desc">ใช้ไอคอนแอปความละเอียดต่ำเพื่อแสดงบน RPC (เปิด
+        สิ่งนี้หาก RPC ขัดข้อง) การตั้งค่านี้จะถูกนำไปใช้กับแอปด้วย</string>
+    <string name="delete_saved_icon_urls">ลบลิงค์ไอคอนที่บันทึกไว้</string>
+    <string name="delete_saved_icon_urls_desc">ลบ URL ไอคอนแอปที่บันทึกไว้ในไฟล์ในเครื่อง (ใช้
+        เฉพาะเมื่อจำเป็นเท่านั้น เนื่องจากจะส่งภาพไปยังเซิร์ฟเวอร์ Discord อีกครั้ง ซึ่งจะใช้ข้อมูลมากขึ้น)</string>
+    <string name="use_imgur_desc">จะใช้ Imgur เป็นพร็อกซี่ของภาพที่จะใช้แทน</string>
+    <string name="set_imgur_client_id">ตั้งค่า Imgur Client ID</string>
+    <string name="set_imgur_client_id_desc">หากภาพไม่แสดงด้วย Imgur คุณสามารถลอง
+        ตั้งค่าไคลเอนต์ ID ของคุณเอง</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">ดูตัวอย่าง RPC สุดเท่ ที่ท่านกำหนดไป</string>
+    <string name="config_name">ชื่อไฟล์ Config</string>
+    <string name="config_name_empty">ชื่อ Config ไม่สามารถว่างเปล่าได้นะ</string>
+    <string name="load_config">โหลดการตั้งค่าจากไฟล์อื่น</string>
+    <string name="save_config">บันทึกการตั้งค่าอันนี้</string>
+    <string name="delete_configs">ลบการตั้งค่าอันนี้ทิ้ง</string>
+    <string name="share_config">แชร์ log</string>
+    <string name="select_a_config">กรุณาเลือกการตั้งค่าของท่าน</string>
+    <string name="configs_directory">ตั้งค่าไดเรกทอรี</string>
+    <string name="custom_rpc_directory">กำหนดไดเร็กทอรีสำหรับเก็บไฟล์ตั้งค่า RPC Custom</string>
+    <string name="select_directory">เลือกไดเรกทอรี</string>
+    <string name="saved_config_toast">บันทึก \"%1$s\" เสร็จเรียบร้อยแล้ว</string>
+    <string name="error_saving_config_toast">เกิดข้อผิดพลาดในระหว่างบันทึกไฟล์ Config</string>
+    <string name="delete_config_successfully_toast">%1$s ถูกลบเสร็จเรียบร้อยแล้ว</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">ตั้งค่าการกำหนดค่าการรันก่อนหน้าเป็นฟิลด์
+        RPC แบบกำหนดเอง</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">ตั้งค่าฟิลด์ใน RPC แบบกำหนดเอง
+        จากการรัน RPC ล่าสุดโดยอัตโนมัติ</string>
+    <string name="copy_to_custom_rpc">คัดลอกไปยัง RPC แบบกำหนดเอง</string>
+    <string name="copy_to_custom_rpc_desc">คัดลอกการมีอยู่ของสื่อ/แมนนวลปัจจุบันไปยังตัวแก้ไข RPC แบบกำหนดเอง</string>
+    <string name="copied_to_custom_rpc">คัดลอกไปยังค่ากำหนด RPC แบบกำหนดเองแล้ว</string>
+    <string name="copy_to_custom_rpc_no_presence">ไม่มีการมีอยู่ให้คัดลอก</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">บอร์ด RPC แบบกำหนดเอง</string>
+    <string name="custom_rpc_board_open">เปิดบอร์ด RPC แบบกำหนดเอง</string>
+    <string name="custom_rpc_board_open_desc">จัดการและเปิดใช้งานบอร์ดการมีอยู่แบบกำหนดเอง</string>
+    <string name="custom_rpc_board_add">เพิ่มบอร์ด</string>
+    <string name="custom_rpc_board_edit">แก้ไขบอร์ด</string>
+    <string name="custom_rpc_board_delete">ลบบอร์ด</string>
+    <string name="custom_rpc_board_activate">เปิดใช้งาน</string>
+    <string name="custom_rpc_board_deactivate">ปิดใช้งาน</string>
+    <string name="custom_rpc_board_label">ป้ายชื่อบอร์ด</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">กำหนดเอง RPC</string>
+    <string name="rpc_tab_console_presets">คอนโซล RPC</string>
+    <string name="rpc_tab_console_presets_desc">เลือกค่าตั้งล่วงหน้าเพื่อตั้งค่า Console RPC อย่างรวดเร็ว คุณปรับแต่ละค่าได้ภายหลังในแท็บ Custom RPC</string>
+    <string name="rpc_tab_back_to_settings">กลับไปที่การตั้งค่า Custom RPC</string>
+    <string name="console_options_title">ตัวเลือก Console RPC</string>
+    <string name="console_presets_title">พรีเซ็ต</string>
+    <string name="console_games_title">เกม</string>
+    <string name="console_preset_games">เกมที่ตั้งค่าไว้ล่วงหน้า</string>
+    <string name="console_detected">ตรวจพบ</string>
+    <string name="console_detected_in_game">อยู่ในเกม</string>
+    <string name="console_detected_games">เกมที่ตรวจพบ</string>
+    <string name="console_detected_hint">แตะเพื่อใช้เกมนี้กับ Console RPC</string>
+    <string name="console_game_selected">%1$s ถูกเลือกสำหรับ RPC คอนโซล</string>
+    <string name="console_auto_detect">ตรวจจับ DroidDeck / Eden อัตโนมัติ</string>
+    <string name="console_include_spoofed">รวมเวอร์ชันปลอม</string>
+    <string name="console_preset_name">ชื่อเทมเพลต</string>
+    <string name="console_preset_new">เทมเพลตใหม่</string>
+    <string name="console_preset_edit">แก้ไขเทมเพลต</string>
+    <string name="console_preset_applied">ใช้การตั้งค่าล่วงหน้าแล้ว</string>
+    <string name="console_preset_delete_title">ลบเทมเพลต?</string>
+    <string name="console_preset_delete_desc">เทมเพลตจะถูกลบออกจากรายการ เทมเพลตในตัวไม่สามารถลบได้</string>
+    <string name="console_preset_embedded">ฝังอยู่</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">เลือกแอป</string>
+    <string name="app_preferences">การตั้งค่าแอป</string>
+    <string name="app_preferences_desc">เลือกแอปที่จะเปิดใช้งาน Manual RPC</string>
+    <string name="turn_on_all_apps">เปิดแอปทั้งหมด</string>
+    <string name="turn_on_all_apps_desc">เปิด RPC สื่อสำหรับแอปทั้งหมด</string>
+    <string name="turn_off_all_apps">ปิดแอปทั้งหมด</string>
+    <string name="turn_off_all_apps_desc">ปิด RPC สื่อสำหรับแอปทั้งหมด</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">เปิดใช้งาน การแสดงชื่อของศิลปินสุดแสนวิเศษ</string>
+    <string name="enable_album_name">เปิดใช้งานชื่อศิลปิน</string>
+    <string name="show_app_icon">แสดงไอคอนของแอปสุดเฟี้ยว</string>
+    <string name="show_channel_icon">แสดงไอคอนช่อง</string>
+    <string name="show_channel_icon_desc">แสดงอวาตาร์วิดีโอ/ช่องเป็นภาพขนาดเล็ก (วิดีโอ/เพลงช่องเดียวเท่านั้น)</string>
+    <string name="show_playback_state">แสดงสถานะการเล่น</string>
+    <string name="show_song_as_title">แสดงชื่อเพลงเป็นชื่อหัวข้อ</string>
+    <string name="show_app_name_in_details">แสดงชื่อแอปในรายละเอียด</string>
+    <string name="show_app_name_in_details_desc">เพิ่ม &quot; • ชื่อแอป&quot; ในบรรทัดรายละเอียด (บรรทัด 2) ของการมีอยู่ RPC สื่อ</string>
+    <string name="media_rpc_use_apps_rpc">แสดงแอปและเกม</string>
+    <string name="media_rpc_use_apps_rpc_desc">เมื่อไม่มีสื่อกำลังเล่น แสดงแอปหรือเกมที่เปิดอยู่ในปัจจุบันเป็นกิจกรรม Discord ของคุณ</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">เพิ่มปุ่มสื่อ</string>
+    <string name="use_youtube_button_desc">เพิ่มปุ่มที่คลิกได้โดยอัตโนมัติ (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) เมื่อเล่นสื่อ</string>
+    <string name="link_to_artist_channel">ลิงก์ไปช่องศิลปิน</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">อนุญาตให้ Manual RPC ตรวจจับแอปที่กำลังทำงานอยู่</string>
+    <string name="manual_rpc_detect_media">อนุญาตให้ Manual RPC ตรวจจับสื่อที่กำลังเล่นอยู่</string>
+    <string name="manual_rpc_detect_artist">อนุญาตให้ RPC แมนนวลแสดงชื่อศิลปิน</string>
+    <string name="manual_rpc_detect_album">อนุญาตให้ RPC แมนนวลแสดงชื่ออัลบั้ม</string>
+    <string name="manual_rpc_title_toggle">ชื่อ</string>
+    <string name="manual_rpc_title_toggle_desc">แสดงข้อมูลเพลงในหัวข้อกิจกรรมแทน
+        ชื่อแอป</string>
+    <string name="title_source_song">ชื่อเพลง</string>
+    <string name="title_source_artist">ศิลปิน</string>
+    <string name="rpc_settings_button_configs">กำหนดค่าปุ่มสำหรับ Media RPC และ AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">ชื่อแอป</string>
+    <string name="completion_app_name_detected">ชื่อแอปที่ตรวจพบ</string>
+    <string name="completion_media_title">ชื่อเพลง/วิดีโอ</string>
+    <string name="completion_media_artist">ศิลปินหลัก</string>
+    <string name="completion_media_author">ผู้แต่งหลัก</string>
+    <string name="completion_media_album">ชื่ออัลบั้ม</string>
+    <string name="completion_media_album_artist">ศิลปินอัลบั้ม</string>
+    <string name="completion_media_duration">ความยาวเพลง</string>
+    <string name="completion_media_writer">ผู้เขียนเพลง</string>
+    <string name="completion_media_composer">ผู้แต่งเพลง</string>
+    <string name="completion_battery">ระดับแบตเตอรี่</string>
+    <string name="completion_playback">สถานะการเล่น</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">เข้าสู่ระบบผ่าน Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">เข้าสู่ระบบผ่านแอป Discord ในเครื่อง</string>
+    <string name="paste_account_token">วางโทเค็นบัญชีของคุณด้วยตนเอง</string>
+    <string name="logged_in">เข้าสู่ระบบแล้ว</string>
+    <string name="logout">ออกจากระบบ</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ไอดีแอปพลิเคชั่น</string>
+    <string name="custom_application_id">กำหนดสถานะกิจกรรมไอดีแอปพลิเคชั่น</string>
+    <string name="custom_application_id_desc">เขียนทับไอดีแอปพลิเคชั่นดั้งเดิมของ Discord</string>
+    <string name="application_id_invalid">โปรดป้อน ID แอปพลิเคชันที่ถูกต้อง</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">วิธีการเชื่อมต่อ</string>
+    <string name="rpc_connection_method_desc">เลือกว่า Kizzy จะเชื่อมต่อกับ Discord อย่างไร</string>
+    <string name="currently_using">กำลังใช้งาน: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (บัญชี Discord ของคุณ)</string>
+    <string name="rpc_connection_method_local">แอป Discord ในเครื่อง (ไม่ต้องเข้าสู่ระบบ)</string>
+    <string name="discord_oauth2_authorize">เชื่อมต่อกับ Discord</string>
+    <string name="discord_oauth2_authorize_desc">อนุญาตให้ Kizzy แสดงกิจกรรมของคุณบนโปรไฟล์ Discord</string>
+    <string name="discord_oauth2_client_id">ไคลเอนต์ ID OAuth Discord</string>
+    <string name="discord_oauth2_client_id_desc">ID แอปพลิเคชัน Discord (ID ไคลเอนต์) ไม่บังคับจาก https://discord.com/developers/applications เว้นว่างไว้เพื่อใช้การเชื่อมต่อ Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">แอป RPC %1$s</string>
+    <string name="tap_to_authorize_app">แตะเพื่ออนุญาตแอป %1$s</string>
+    <string name="authorized_app">อนุญาตแล้ว • แอป %1$s</string>
+    <string name="rpc_app_authorized_toast">อนุญาตแอป RPC %1$s แล้ว</string>
+    <string name="authorization_failed">การอนุญาตล้มเหลว</string>
+    <string name="unexpected_error">ข้อผิดพลาดที่ไม่คาดคิด: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">ปรับแต่งโปรไฟล์ผู้ใช้อยู่จ้า</string>
+    <string name="go_to_profile">ไปที่โปรไฟล์ของคุณ</string>
+    <string name="user_profile_bio">เกี่ยวกับฉัน</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">ยังไม่มีประวัติ</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">ประวัติไม่พร้อมใช้งานผ่าน Discord OAuth2 เข้าสู่ระบบด้วยโทเค็นบัญชีเพื่อแสดง</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">ดูประวัติเต็ม</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">แสดงน้อยลง</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">เปิดตัวอย่าง RPC</string>
+    <string name="user_profile_special_button">ปุ่มวิเศษกดแล้วจะถูกหวยรางวัลที่1</string>
+    <string name="user_profile_error">ไม่สามารถอัปเดตข้อมูลโปรไฟล์ผู้ใช้งานได้:</string>
+    <string name="no_internet_user_profile">ลืมเปิดเชื่อมต่ออินเตอร์เน็ตรึเปล่า? ลองเช็คดูก่อนนะ!</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">โหมดมืด</string>
+    <string name="amoled_theme">โหมดมืดแบบ Amoled</string>
+    <string name="follow_system">ตามตั้งค่าของระบบ</string>
+    <string name="dynamic_color">สีไดนามิก</string>
+    <string name="dynamic_color_desc">เปลี่ยนสีตาม wallpapers</string>
+    <string name="primary_color">สีหลัก</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">สไตล์ธีม</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">เลือกระบบที่ใช้ในแอปทั้งหมด</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">มาตั้งค่าสิทธิ์กันก่อน!</string>
+    <string name="setup_desc">ก่อนดำเนินการต่อ แนะนำให้ดำเนินการที่จำเป็น
+        เพื่อให้แน่ใจว่าฟีเจอร์ทั้งหมดของแอปทำงาน</string>
+    <string name="discord_setup_title">ก่อนเริ่มต้น</string>
+    <string name="discord_setup_desc">ตรวจสอบให้แน่ใจว่า Discord อนุญาตให้แสดงกิจกรรมของคุณบนโปรไฟล์ของคุณ</string>
+    <string name="discord_step1_title">ขั้นตอนที่ 1: เปิดการตั้งค่าความเป็นส่วนตัว</string>
+    <string name="discord_step1_content">เปิดแอป Discord → แตะไอคอน "คุณ" (รูปโปรไฟล์) → แตะ การตั้งค่า (⚙️) → เลื่อนลงแล้วแตะ "เนื้อหาและโซเชียล" (หรือ "Activity Privacy" ในแอปเวอร์ชันเก่า)</string>
+    <string name="discord_step2_title">ขั้นตอนที่ 2: เปิดการแชร์กิจกรรม</string>
+    <string name="discord_step2_content">ค้นหา "Share my activity" แล้วเปิดเป็น ON ภายใต้ "Where I Share Activity" เลือก "Share in all servers" เลื่อนลงไปที่ "My Servers" แล้วเปิดเซิร์ฟเวอร์ที่คุณต้องการให้เห็นสถานะของคุณ</string>
+    <string name="discord_step3_title">ขั้นตอนที่ 3: ตรวจสอบสถานะออนไลน์ของคุณ</string>
+    <string name="discord_step3_content">แตะสถานะของคุณ (ใต้ชื่อผู้ใช้ของคุณ) แล้วเลือก ออนไลน์, ไม่มีอะไรทำ หรือ อย่ารบกวน ⚠️ อย่าใช้ไม่มองเห็น — Discord จะซ่อนกิจกรรมของ Kizzy เมื่อคุณไม่มองเห็น</string>
+    <string name="discord_tip_title">หา "Share my activity" ไม่เจอ?</string>
+    <string name="discord_tip_content">บางเวอร์ชันมือถือของ Discord จะซ่อนสวิตช์นี้ไว้ เปิด discord.com ใน Chrome → เปิด Desktop site → เข้าสู่ระบบ → การตั้งค่า (⚙️) → Activity Privacy → เปิด "Share my activity"</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">ต้องการสิทธิ์ในการเข้าถึง</string>
+    <string name="permission_granted">อนุญาตการเข้าถึงแล้ว!</string>
+    <string name="permission_not_granted">ยังไม่ได้ให้การอนุญาตการเข้าถึง, กดตรงนี้เพื่ออนุญาตสิทธิ์</string>
+    <string name="grant_permission">อนุญาตการเข้าถึง</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">สิทธิ์อนุญาตในการเข้าถึงพื้นที่จัดเก็บ</string>
+    <string name="request_for_storage_access">ต้องใช้สิทธิ์ที่จัดเก็บเพื่อให้ฟีเจอร์ค่ากำหนด
+        ทำงาน โปรดให้สิทธิ์</string>
+    <string name="text_after_permission_denied">การเข้าถึงที่จัดเก็บเป็นสิ่งสำคัญสำหรับแอปนี้ในการเก็บ
+        ค่ากำหนดในไดเรกทอรีสาธารณะ โปรดให้สิทธิ์</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">การอนุญาตการเข้าถึงการแจ้งเตือน</string>
+    <string name="usage_access">จำเป็นต้องเข้าถึงการใช้งาน</string>
+    <string name="usage_access_desc">จำเป็นต้องมีการเข้าถึงการใช้งานสำหรับแอปเพื่อรับแอปที่กำลังทำงานอย่างขยันสุดความสามารถในตอนนี้</string>
+    <string name="allow_usage_access">อนุญาตให้เข้าถึงการใช้งาน</string>
+    <string name="allow_usage_access_desc">ขั้นตอนที่ 2: เปิดการตั้งค่าการเข้าถึงการใช้งานและเปิด Kizzy-Enhanced</string>
+    <string name="usage_access_required_for_app_detection_rpc">ต้องใช้การเข้าถึงการใช้งานสำหรับการตรวจจับแอป RPC โปรดให้สิทธิ์ในการตั้งค่า.</string>
+    <string name="post_notification">การแจ้งเตือนโพสต์</string>
+    <string name="request_for_post_notification">ให้อนุญาตแอปแสดงการแจ้งเตือน</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">การปรับปรุงแบตเตอรี่</string>
+    <string name="battery_optimization_desc">ให้ Kizzy ทำงานในพื้นหลังเพื่อไม่ให้ Discord Rich Presence หยุดหลังจากผ่านไปสักพัก</string>
+    <string name="battery_optimization_unrestricted">ไม่จำกัด</string>
+    <string name="battery_optimization_restricted">จำกัด</string>
+    <string name="background_data_usage">การใช้ข้อมูลพื้นหลัง</string>
+    <string name="background_data_usage_desc">อนุญาตให้ Kizzy ใช้ข้อมูลมือถือในพื้นหลังเพื่อให้ Rich Presence ทำงานต่อไปในขณะที่แอปปิดอยู่</string>
+    <string name="background_data_usage_allowed">ได้รับอนุญาต</string>
+    <string name="background_data_usage_restricted">ถูกจำกัด</string>
+    <string name="background_data_open_settings">เปิดการตั้งค่าข้อมูล</string>
+    <string name="background_data_settings_error">เปิดการตั้งค่าข้อมูลแบ็กกราวด์ในอุปกรณ์นี้ไม่ได้</string>
+    <string name="background_data_fallback_hint">หากอุปกรณ์ของคุณเปิดข้อมูลแอป ให้มองหาข้อมูลพื้นหลัง การใช้ข้อมูล หรือแบตเตอรี่ / ประหยัดแบตเตอรี่แอป และอนุญาตกิจกรรมในเบื้องหลัง</string>
+    <string name="use_a_vpn_desc">การเข้าสู่ระบบ Discord อาจไม่ทำงานในประเทศของคุณโดยไม่มี VPN/DPI
+        โปรดใช้ VPN/DPI เพื่อดำเนินการต่อ</string>
+    <string name="user_data_policy">แอปนี้จะไม่เก็บข้อมูลส่วนตัวของท่านหรือลักลอบเอาข้อมูลของท่านระหว่างมีปาร์ตี้เฮฮา ใดๆทั้งสิ้น!</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">บันทึกการทำงาน</string>
+    <string name="pause_logs">หยุดบันทึกการทำงานชั่วคราว</string>
+    <string name="resume_logs">ทำบันทึกการทำงานต่อ</string>
+    <string name="filter_logs">กรองบันทึกการทำงาน</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">ไปที่ด้านบนสุด</string>
+    <string name="jump_to_bottom">ไปที่ด้านล่างสุด</string>
+    <string name="save_logs_to_file">บันทึกล็อกลงไฟล์</string>
+    <string name="logs_saved_toast">บันทึกล็อกไปที่ %1$s แล้ว</string>
+    <string name="logs_save_error">บันทึกล็อกไม่สำเร็จ</string>
+    <string name="tap_to_collapse">แตะเพื่อยุบ</string>
+    <string name="app_crashed">แอปเกิดข้อผิดพลาด!</string>
+    <string name="share_crash_logs">แชร์ LOGS</string>
+    <string name="share_crash_logs_desc">โปรดส่งบันทึกลงในช่อง Discord พร้อม stacktrace
+        ต่อไปนี้ :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">บันทึกการเปลี่ยนแปลง</string>
+    <string name="update_check_for_update">กำลังตรวจสอบอัปเดต…</string>
+    <string name="update_no_updates_available">ไม่มีอัปเดต นี้คือเวอร์ชั่นปัจจุบันแล้ว</string>
+    <string name="update_installing">กำลังติดตั้ง…</string>
+    <string name="update_download_error">ดาวน์โหลดไม่สำเร็จ ลองใหม่</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">กำลังดาวน์โหลด Delta</string>
+    <string name="ota_stage_applying_delta">กำลังนำ Delta ไปใช้</string>
+    <string name="ota_stage_downloading_entry_bundle">กำลังดาวน์โหลด Entry Bundle</string>
+    <string name="ota_stage_applying_entry_delta">กำลังนำ Entry Delta ไปใช้</string>
+    <string name="ota_stage_rebuilding_apk">กำลังสร้าง APK ใหม่</string>
+    <string name="ota_stage_downloading_update">กำลังดาวน์โหลดการอัปเดต</string>
+    <string name="ota_stage_verifying_checksum">กำลังตรวจสอบ checksum</string>
+    <string name="ota_update_ready">พร้อมอัปเดต</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) พร้อมติดตั้งแล้ว.</string>
+    <string name="ota_reconstructed_delta">สร้างใหม่ผ่านแพตช์ delta ABI &amp; ตรวจสอบแล้ว.</string>
+    <string name="ota_full_apk_verified">ดาวน์โหลด APK เต็มแล้ว &amp; ตรวจสอบแล้ว.</string>
+    <string name="ota_install">ติดตั้ง</string>
+    <string name="ota_update_error">ข้อผิดพลาดในการอัปเดต</string>
+    <string name="update_status_ready">พร้อม</string>
+    <string name="update_status_preparing_delta">กำลังเตรียมแพตช์ entry-delta...</string>
+    <string name="update_status_downloading_full">กำลังดาวน์โหลด APK เวอร์ชันเต็ม...</string>
+    <string name="update_status_patched_ready">APK ที่แพตช์แล้วพร้อมติดตั้ง</string>
+    <string name="update_status_full_ready">APK เต็มพร้อมติดตั้ง</string>
+    <string name="update_status_update_ready">การอัปเดตพร้อมติดตั้ง</string>
+    <string name="update_status_installing">กำลังเปิดตัวติดตั้งแพ็กเกจ...</string>
+    <string name="update_status_failed">การอัปเดตล้มเหลว</string>
+    <string name="update_install_delta">ติดตั้ง Delta</string>
+    <string name="update_install_apk">ติดตั้ง APK</string>
+    <string name="update_unable_launch_installer">ไม่สามารถเปิดตัวติดตั้งได้</string>
+    <string name="update_prepare_failed">เตรียมการอัปเดตไม่สำเร็จ</string>
+    <string name="update_enable_unknown_apps">โปรดเปิดใช้งาน \'ติดตั้งแอปที่ไม่รู้จัก\' สำหรับ Kizzy แล้วลองใหม่อีกครั้ง.</string>
+    <string name="update_entry_delta_fallback">การติดตั้ง entry-delta ไม่เสร็จสมบูรณ์; กำลังดาวน์โหลด APK เต็ม.</string>
+    <string name="apk_missing_or_unreadable">ไม่พบไฟล์ APK หรือไม่สามารถอ่านได้: %1$s</string>
+    <string name="apk_fileprovider_error">ข้อผิดพลาดเส้นทาง FileProvider: %1$s</string>
+    <string name="apk_no_installer">ไม่มีตัวติดตั้งแพ็กเกจ Android บนอุปกรณ์นี้</string>
+    <string name="apk_permission_denied">ไม่ได้รับสิทธิ์ขณะเปิดตัวติดตั้ง APK</string>
+    <string name="apk_installer_launch_failed">เปิดตัวติดตั้ง APK ไม่สำเร็จ</string>
+    <string name="apk_unknown_sources_error">ไม่สามารถเปิดการตั้งค่าแหล่งที่ไม่รู้จักได้</string>
+    <string name="auto_check_update">ตรวจสอบอัปเดตอัตโนมัติ</string>
+    <string name="auto_check_update_desc">ตรวจสอบเวอร์ชันใหม่ของแอปโดยอัตโนมัติเมื่อเริ่มต้น</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">กดตรงนี้เพื่อเข้าดู GitHub repository ของเรา!</string>
+    <string name="github_latest_release">ดูเวอร์ชั่นล่าสุดที่ออกมาใหม่</string>
+    <string name="github_latest_release_desc">บางทีแอปนี้อาจจะอัปเดตอะไรใหม่ ลองกดไปดูที่ changelog ได้นะ</string>
+    <string name="github_discussions">การสนทนา GitHub</string>
+    <string name="github_discussions_desc">ถามคำถาม รายงานข้อบกพร่อง หรือแชร์ความคิดเห็น</string>
+    <string name="github_issue">รายงานพบปัญหาการใช้งาน</string>
+    <string name="github_issue_desc">รายงานปัญหาในการใช้งานเพื่อให้เราช่วยแก้ บัค ให้ท่าน หรือมีไอเดียฟีเจอร์สุดเจ๋งแจ๋วก็สามารถส่งคำขอให้พวกเราได้!</string>
+    <string name="privacy_policy">นโยบายความเป็นส่วนตัวของเรา</string>
+    <string name="privacy_policy_desc">อ่านนโยบายความเป็นส่วนตัว</string>
+    <string name="credits">เครดิต</string>
+    <string name="credits_desc">เครดิตแก่ libraries ที่ใช้และผู้ที่มีส่วนร่วมที่ทำให้แอปนี้เป็นแอปสุดเจ๋ง!</string>
+    <string name="design_credits">เครดิตการออกแบบ</string>
+    <string name="contributors">ผู้ที่มีส่วนร่วมสุดแสนวิเศษ!</string>
+    <string name="drawer_subtitle_help">ช่วยเหลือ</string>
+    <string name="drawer_faq">FAQ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">เปิดใช้งาน Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">ชื่อผู้ใช้</string>
+    <string name="lastfm_password">รหัสผ่าน</string>
+    <string name="lastfm_login">เข้าสู่ระบบ</string>
+    <string name="lastfm_logout">ออกจากระบบ</string>
+    <string name="lastfm_get_token">รับโทเค็น</string>
+    <string name="lastfm_get_session">รับเซสชัน</string>
+    <string name="lastfm_authenticated">ยืนยันตัวตนแล้ว</string>
+    <string name="lastfm_not_authenticated">ไม่ได้ยืนยันตัวตน</string>
+    <string name="lastfm_show_password">แสดงรหัสผ่าน</string>
+    <string name="lastfm_hide_password">ซ่อนรหัสผ่าน</string>
+    <string name="login_with_username_password">เข้าสู่ระบบด้วยชื่อผู้ใช้/รหัสผ่าน</string>
+    <string name="lastfm_authorize_toast">อนุญาตในเบราว์เซอร์ แล้วคลิก รับเซสชัน</string>
+    <string name="lastfm_enter_credentials">ป้อนชื่อผู้ใช้และรหัสผ่านก่อน</string>
+    <string name="lastfm_get_session_failed">รับเซสชัน Last.fm ไม่สำเร็จ: %1$s</string>
+    <string name="lastfm_login_failed">เข้าสู่ระบบ Last.fm ไม่สำเร็จ</string>
+    <string name="lastfm_login_failed_detail">เข้าสู่ระบบ Last.fm ไม่สำเร็จ: %1$s</string>
+    <string name="lastfm_logged_in">เข้าสู่ระบบ Last.fm แล้ว</string>
+    <string name="lastfm_logged_in_as">เข้าสู่ระบบ Last.fm ในชื่อ %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">เปิดใช้งาน Libre.fm</string>
+    <string name="librefm_api_key">คีย์ API Libre.fm</string>
+    <string name="librefm_secret">ความลับ API Libre.fm</string>
+    <string name="librefm_username">ชื่อผู้ใช้ Libre.fm</string>
+    <string name="librefm_password">รหัสผ่าน Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">เปิดใช้งาน ListenBrainz</string>
+    <string name="listenbrainz_user_token">โทเค็นผู้ใช้</string>
+    <string name="listenbrainz_user_token_desc">รับโทเค็นของคุณจาก https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">โทเค็นผู้ใช้ ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">เปิดโปรไฟล์ ListenBrainz ของคุณผ่าน AuthTabIntent คัดลอกโทเค็นผู้ใช้ของคุณ แล้ววางไว้ด้านล่างนี้.</string>
+    <string name="open_listenbrainz_profile">เปิดโปรไฟล์ ListenBrainz</string>
+    <string name="connected_as">เชื่อมต่อในชื่อ %1$s</string>
+    <string name="verify_and_save">ตรวจสอบ &amp; บันทึก</string>
+    <string name="listenbrainz_enter_token_first">ป้อนโทเค็นผู้ใช้ ListenBrainz ของคุณก่อน</string>
+    <string name="listenbrainz_token_saved">บันทึกโทเค็น ListenBrainz แล้ว</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">แสดงขนาดปาร์ตี้ปัจจุบัน</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">อันดับ Discord</string>
+    <string name="discord_leaderboard_desc">โพสต์อันดับไปยังช่อง Discord</string>
+    <string name="discord_leaderboard_enabled">เปิดใช้งานอันดับ Discord</string>
+    <string name="discord_leaderboard_bot_token">โทเค็นบอท</string>
+    <string name="discord_leaderboard_bot_token_desc">โทเค็นบอท Discord ที่มีสิทธิ์เข้าถึงช่อง</string>
+    <string name="discord_leaderboard_channel_id">ไคลเอนต์ ID ช่อง</string>
+    <string name="discord_leaderboard_channel_id_desc">ไคลเอนต์ ID ช่อง Discord สำหรับโพสต์อันดับ</string>
+    <string name="discord_leaderboard_interval">ช่วงเวลาอัปเดต (นาที)</string>
+    <string name="discord_leaderboard_interval_desc">บ่อยแค่ไหนที่จะโพสต์การอัปเดตอันดับ</string>
+    <string name="discord_leaderboard_max_entries">จำนวนรายการสูงสุด</string>
+    <string name="discord_leaderboard_max_entries_desc">จำนวนรายการสูงสุดต่อโพสต์</string>
+    <string name="discord_leaderboard_title">หัวข้ออันดับ</string>
+    <string name="discord_leaderboard_title_desc">หัวข้อฝัง</string>
+    <string name="discord_leaderboard_description">คำอธิบาย</string>
+    <string name="discord_leaderboard_description_desc">คำอธิบายฝัง</string>
+    <string name="discord_leaderboard_submit_score">ส่งคะแนน</string>
+    <string name="discord_leaderboard_submit_score_desc">ส่งคะแนนอันดับด้วยตนเอง</string>
+    <string name="discord_leaderboard_connection">การเชื่อมต่อ</string>
+    <string name="discord_leaderboard_embed">ฝัง</string>
+    <string name="discord_leaderboard_updates">การอัปเดต</string>
+    <string name="discord_leaderboard_top_entries">รายการอันดับต้น</string>
+    <string name="discord_leaderboard_no_entries">ยังไม่มีคะแนนที่ส่ง</string>
+    <string name="discord_leaderboard_post_now">โพสต์ตอนนี้</string>
+    <string name="discord_leaderboard_post_now_desc">ส่งอันดับปัจจุบันไปยังช่องที่กำหนดค่าไว้</string>
+    <string name="discord_leaderboard_post_success">โพสต์อันดับแล้ว</string>
+    <string name="discord_leaderboard_post_failed">ไม่สามารถโพสต์อันดับได้ ตรวจสอบโทเค็นบอท ไคลเอนต์ ID ช่อง และสิทธิ์</string>
+    <string name="discord_leaderboard_no_scores">ยังไม่มีคะแนนให้โพสต์</string>
+    <string name="discord_leaderboard_config_missing">เพิ่มโทเค็นบอทและไคลเอนต์ ID ช่องเพื่อเริ่มโพสต์</string>
+    <string name="discord_leaderboard_invalid_value">ป้อนค่าที่ถูกต้อง</string>
+    <string name="discord_leaderboard_player_name">ชื่อผู้เล่น</string>
+    <string name="discord_leaderboard_score">คะแนน</string>
+    <string name="discord_leaderboard_game_id_optional">ไคลเอนต์ ID เกม (ไม่บังคับ)</string>
+    <string name="discord_leaderboard_score_saved">ส่งคะแนนแล้ว</string>
+    <string name="discord_leaderboard_entry_points">%1$d คะแนน</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">อ่านอีเวนต์ของ Discord Gateway ไม่สำเร็จ; กำลังเชื่อมต่อใหม่ถ้าเป็นไปได้</string>
+    <string name="api_key">คีย์ API</string>
+    <string name="api_secret">รหัสลับ API</string>
+    <string name="activity_details">รายละเอียดกิจกรรม</string>
+    <string name="activity_large_image">รูปภาพขนาดใหญ่ของกิจกรรม</string>
+    <string name="activity_large_text">ข้อความขนาดใหญ่ของกิจกรรม</string>
+    <string name="activity_name">ชื่อกิจกรรม</string>
+    <string name="activity_state">สถานะกิจกรรม</string>
+    <string name="activity_type">ประเภทกิจกรรม</string>
+    <string name="all_rpc_modes_off">ปิดโหมด RPC ทั้งหมดแล้ว</string>
+    <string name="app_detection">ตรวจจับแอป</string>
+    <string name="apply_custom_presence">ใช้สถานะที่กำหนดเอง</string>
+    <string name="artist_album">ศิลปิน · อัลบั้ม</string>
+    <string name="authorize">อนุญาต</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">อนุญาต Music Presence ในเบราว์เซอร์ของคุณ จากนั้นคลิก Finish sign-in</string>
+    <string name="auto_detect">ตรวจจับอัตโนมัติ</string>
+    <string name="bot_gateway">บอทเกตเวย์</string>
+    <string name="bot_gateway_is_ready">บอทเกตเวย์พร้อมแล้ว</string>
+    <string name="bot_activity_updated">อัปเดตกิจกรรมของบอทแล้ว</string>
+    <string name="bot_token">โทเค็นบอท</string>
+    <string name="browser_tabs">แท็บเบราว์เซอร์</string>
+    <string name="browser_opened_waiting_for_discord_authorization">เปิดเบราว์เซอร์แล้ว กำลังรอการอนุญาตของ Discord...</string>
+    <string name="canceling_browser_sign_in">กำลังยกเลิกการเข้าสู่ระบบผ่านเบราว์เซอร์...</string>
+    <string name="channel">ช่อง</string>
+    <string name="connect">เชื่อมต่อ</string>
+    <string name="connected_to_discord_desktop">เชื่อมต่อกับ Discord เดสก์ท็อปแล้ว</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">กำลังเชื่อมต่อกับ Discord Gateway ในฐานะบอท...</string>
+    <string name="connecting_to_discord_desktop">กำลังเชื่อมต่อกับเดสก์ท็อป Discord...</string>
+    <string name="connecting">กำลังเชื่อมต่อ…</string>
+    <string name="custom_rpc_applied">ใช้ RPC แบบกำหนดเองแล้ว</string>
+    <string name="dark">มืด</string>
+    <string name="desktop_rpc">RPC เดสก์ท็อป</string>
+    <string name="desktop_activity_updated">อัปเดตกิจกรรมเดสก์ท็อปแล้ว</string>
+    <string name="detect_now">ตรวจจับเดี๋ยวนี้</string>
+    <string name="detection">การตรวจจับ</string>
+    <string name="detection_sources">แหล่งที่มาของการตรวจจับ</string>
+    <string name="disconnect">ยกเลิกการเชื่อมต่อ</string>
+    <string name="disconnected">ยกเลิกการเชื่อมต่อแล้ว</string>
+    <string name="disconnecting">กำลังยกเลิกการเชื่อมต่อ...</string>
+    <string name="disconnecting_1">กำลังยกเลิกการเชื่อมต่อ…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway ปิดการเชื่อมต่อ; ไคลเอ็นต์จะพยายามเชื่อมต่อใหม่</string>
+    <string name="discord_gateway_connection_ended">การเชื่อมต่อ Discord Gateway สิ้นสุดแล้ว</string>
+    <string name="discord_login">เข้าสู่ระบบด้วย Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">เซสชัน OAuth ของ Discord หมดอายุแล้ว; โปรดเข้าสู่ระบบอีกครั้ง</string>
+    <string name="discord_oauth2_login_cancelled">การเข้าสู่ระบบ OAuth2 ของ Discord ถูกยกเลิก</string>
+    <string name="discord_oauth2_login_timed_out">การเข้าสู่ระบบ OAuth2 ของ Discord หมดเวลา</string>
+    <string name="discord_bot_token">โทเค็นบอท Discord</string>
+    <string name="discord_dark">ธีมมืด Discord</string>
+    <string name="discord_light">ธีมสว่าง Discord</string>
+    <string name="discord_login_was_cancelled">การเข้าสู่ระบบ Discord ถูกยกเลิก</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">ปุ่ม RPC แต่ละปุ่มต้องมีทั้งป้ายชื่อและ URL</string>
+    <string name="enable_app_detection">เปิดใช้งานการตรวจจับแอป</string>
+    <string name="enter_a_discord_bot_token">กรอกโทเค็นบอท Discord</string>
+    <string name="enter_a_listenbrainz_user_token">กรอกโทเค็นผู้ใช้ ListenBrainz</string>
+    <string name="enter_activity_details_or_state_before_connecting">กรอกรายละเอียดหรือสถานะกิจกรรมก่อนเชื่อมต่อ</string>
+    <string name="enter_an_activity_name">กรอกชื่อกิจกรรม</string>
+    <string name="enter_the_numeric_discord_application_id_first">กรอก ID แอปพลิเคชัน Discord ตัวเลขก่อน</string>
+    <string name="field_urls">ฟิลด์ URL</string>
+    <string name="finish_sign_in">เสร็จสิ้นการเข้าสู่ระบบ</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">โปรดเสร็จสิ้นการให้สิทธิ์ที่เปิดอยู่ในเบราว์เซอร์ก่อน</string>
+    <string name="follow_system_language">ปฏิบัติตามภาษาของระบบ</string>
+    <string name="idle_press_detect_now">ว่าง — กด ตรวจจับเดี๋ยวนี้</string>
+    <string name="last_fm_api_key">คีย์ API Last.fm</string>
+    <string name="last_fm_api_secret">รหัสลับ API Last.fm</string>
+    <string name="libre_fm_api_key">คีย์ API Libre.fm</string>
+    <string name="libre_fm_api_secret">รหัสลับ API Libre.fm</string>
+    <string name="light">สว่าง</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz ไม่ใช้กระบวนการให้สิทธิ์นี้</string>
+    <string name="listenbrainz_token_saved_1">โทเค็น ListenBrainz บันทึกแล้ว</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz ใช้โทเค็นผู้ใช้แทนการให้สิทธิ์ผ่านเบราว์เซอร์</string>
+    <string name="listening_to_music">กำลังฟังเพลง</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">เข้าสู่ระบบในฐานะบอท โทเค็นถูกจัดเก็บเข้ารหัสในที่เก็บข้อมูลประจำตัวของระบบปฏิบัติการ</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">ออกจากระบบแล้ว; ข้อมูลประจำตัวบอทที่บันทึกไว้ถูกลบออก</string>
+    <string name="logging_out">กำลังออกจากระบบ…</string>
+    <string name="login">เข้าสู่ระบบ</string>
+    <string name="login_with_discord">เข้าสู่ระบบด้วย Discord</string>
+    <string name="media_players">เครื่องเล่นสื่อ</string>
+    <string name="media_detection">การตรวจจับสื่อ</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">เส้นเวลาสื่อเกินขีดจำกัดเวลาของ Discord</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — การจำลองเดสก์ท็อปของ Kizzy Enhanced</string>
+    <string name="native_now_playing">กำลังเล่นในตัว</string>
+    <string name="no_about_me_text_is_set_on_this_account">ไม่มีข้อความเกี่ยวกับตัวคุณที่ตั้งค่าบนบัญชีนี้</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">ไม่มีอวตารหรือแบนเนอร์โปรไฟล์ที่ปรับแต่ง</string>
+    <string name="no_media_detected_yet">ยังไม่พบสื่อ</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">ไม่พบสื่อ เล่นบางอย่างในแอปหรือเบราว์เซอร์ที่รองรับ</string>
+    <string name="not_connected">ไม่ได้เชื่อมต่อ</string>
+    <string name="not_connected_1">ไม่ได้เชื่อมต่อ.</string>
+    <string name="not_logged_in">ไม่ได้ล็อกอิน</string>
+    <string name="not_signed_in">ไม่ได้ลงชื่อเข้าใช้</string>
+    <string name="numeric_application_id">แอปพลิเคชัน ID ตัวเลข</string>
+    <string name="open">เปิด</string>
+    <string name="open_sign_in_link">เปิดลิงก์เข้าสู่ระบบ</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">เปิดลิงก์เข้าสู่ระบบ Discord ในเบราว์เซอร์ของคุณแล้ว</string>
+    <string name="opening_browser">กำลังเปิดเบราว์เซอร์…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">ตำแหน่งการเล่นจะต้องไม่เกินระยะเวลาเพลง</string>
+    <string name="profile">โปรไฟล์</string>
+    <string name="profile_artwork_loaded_from_discord">โหลดภาพโปรไฟล์จาก Discord แล้ว</string>
+    <string name="rpc_settings">การตั้งค่า RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL ปุ่ม RPC ต้องใช้ HTTP หรือ HTTPS</string>
+    <string name="remember_bot_token">จดจำโทเค็นบอท</string>
+    <string name="reset_to_english">รีเซ็ตเป็นภาษาอังกฤษ</string>
+    <string name="save_token">บันทึกโทเค็น</string>
+    <string name="saving">กำลังบันทึก…</string>
+    <string name="scanning_for_media">กำลังสแกนสื่อ…</string>
+    <string name="scrobbling">สครับบิ้ง</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">สครับบิ้งต้องมีทั้งชื่อเพลงและชื่อศิลปิน</string>
+    <string name="show_album_name">แสดงชื่ออัลบั้ม</string>
+    <string name="show_artist_name">แสดงชื่อศิลปิน</string>
+    <string name="sign_in_again_to_load_discord_profile_details">ลงชื่อเข้าใช้อีกครั้งเพื่อโหลดรายละเอียดโปรไฟล์ Discord</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">ออกจากระบบ Discord แล้ว โทเค็น OAuth2 ถูกเพิกถอน</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">ออกจากระบบแล้ว ไม่พบเซสชัน OAuth2 ที่บันทึกไว้</string>
+    <string name="signing_out_of_discord">กำลังออกจากระบบ Discord...</string>
+    <string name="signing_out">กำลังออกจากระบบ…</string>
+    <string name="starting_discord_oauth2_login">กำลังเริ่มเข้าสู่ระบบ OAuth2 ของ Discord...</string>
+    <string name="system_default">ค่าเริ่มต้นของระบบ</string>
+    <string name="update_presence">อัปเดตสถานะ</string>
+    <string name="user_token">โทเค็นผู้ใช้</string>
+    <string name="asset_key_or_url">คีย์แอสเซทหรือ URL</string>
+    <string name="hover_text">ข้อความเมื่อวางเมาส์</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings โทเค็น</string>
+</resources>

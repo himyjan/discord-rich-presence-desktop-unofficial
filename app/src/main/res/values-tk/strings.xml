@@ -1,0 +1,765 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Hoş geldiňiz</string>
+    <string name="features">Aýratynlyklar</string>
+    <string name="account">Hasap</string>
+    <string name="display">Ekran</string>
+    <string name="about">Hakynda</string>
+    <string name="settings">Sazlamalar</string>
+    <string name="advanced_settings">Gelişdirilen Aýarlamalar</string>
+    <string name="general_settings">Umumy</string>
+    <string name="language">Dil</string>
+    <string name="version">Wersiýa</string>
+    <string name="more">Goşmaça</string>
+    <string name="coming_soon">Gelýä</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Ýagtyly</string>
+    <string name="state_off">Gagaty</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Hawa</string>
+    <string name="cancel">Bes etmek</string>
+    <string name="confirm">Tassyklamak</string>
+    <string name="save">Ýatda saklamak</string>
+    <string name="delete">Pozmak</string>
+    <string name="clear">Arassalamak</string>
+    <string name="clear_all_fields">Ähli Alanlary Arassa Et</string>
+    <string name="copy">Göçür</string>
+    <string name="copied_to_clipboard">Wagtlaýyn ýatda saklanyldy</string>
+    <string name="paste">Goý</string>
+    <string name="update">Täzelemek</string>
+    <string name="restart">Täzeden başlamak</string>
+    <string name="stop">Bes etmek</string>
+    <string name="exit">Çykmak</string>
+    <string name="skip">Geçmek</string>
+    <string name="search">Gözleg</string>
+    <string name="search_placeholder">Gözle…</string>
+    <string name="selected">Saýlandy</string>
+    <string name="are_you_sure">Ynsaply my?</string>
+    <string name="retry">Täzeden synanyşmak</string>
+    <string name="learn_more">Çoňrok bil</string>
+    <string name="mandatory">Gorşyly</string>
+    <string name="optional">Saiyany</string>
+    <string name="auto_scroll">Awtomatik surguç</string>
+    <string name="compact_mode">Gyzyňjak Režim</string>
+    <string name="developer_mode">Gelişdiriji rejimi</string>
+    <string name="idling_notification">Işlemezlikde…</string>
+    <string name="no_internet_connection">Internet birikmesi ýok</string>
+    <string name="unknown_error">Garaşylmadyk ýalňyşlyk ýüze çykdy</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC goş</string>
+    <string name="home_add_rpc_tooltip">Täze RPC nusgasy goş (Mediýa, Eldeki ýa-da Şahsy)</string>
+    <string name="add_rpc_select_type">RPC görnüşini saýla:</string>
+    <string name="choose_rpc">RPC saýla</string>
+    <string name="rich_presence_active">Rich Presence işledilýär</string>
+    <string name="stop_rpc">RPC-i Durat</string>
+    <string name="stop_rpc_toast">Ähli görnüşler durdy</string>
+    <string name="service_enabled">Görnüş ýhala</string>
+    <string name="hide_on_pause">Duran-wagtda RPC-i gizle</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Programma Aňladýjysy RPC</string>
+    <string name="app_detection_rpc_details">Kizzy siziň cihazynyzda ulanýan programmany aňladyýan arkaly Discord-da häzirki faýlyýatynyňyzy Programma Aňladýjysy RPC bilen şerikleşmäge ýer berýär.</string>
+    <string name="enable_app_detection_rpc">Programma Aňladýjysy RPC-ýi Ýhala</string>
+    <string name="start_app_detection_rpc">Programma Aňladýjysy RPC-i Başlat</string>
+    <string name="start_app_detection_rpc_toast">Programma Aňladýjysy RPC-i başlandy</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Mediýa RPC</string>
+    <string name="media_rpc_details">Discord üçin häzirki mediýa birleşigini Mediýa RPC bilen ulanýar.</string>
+    <string name="enable_media_rpc">Mediýa RPC-i ýhala</string>
+    <string name="start_media_rpc">Mediýa RPC-i Başlat</string>
+    <string name="start_media_rpc_toast">Mediýa RPC-i başlandy</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Öz RPC</string>
+    <string name="custom_rpc_details">Şahsy Rich Presence ýasamaga Öz RPC bilen ýer berýär.</string>
+    <string name="enable_custom_rpc">Şahsy RPC-i ýhala</string>
+    <string name="start_custom_rpc_toast">Öz RPC Başlatma Habary</string>
+    <string name="custom_rpc_running">Şahsy RPC işleýär</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Öňeden belgilenmiş aýarlamalar bilen Discord holatyny Konsol RPC bilen saýlamaga ýer berýär.</string>
+    <string name="enable_console_rpc">Konsol RPC-i ýhala</string>
+    <string name="start_console_rpc_toast">Konsol RPC Başlatma Habary</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Eldeki RPC</string>
+    <string name="manual_rpc_details">Programma Aňladýjysy RPC we Mediýa RPC arasynda geziň.</string>
+    <string name="enable_manual_rpc">Eldeki RPC-i ýhala</string>
+    <string name="start_manual_rpc">Eldeki RPC-i Başlat</string>
+    <string name="start_manual_rpc_toast">Eldeki RPC-i başlandy</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Programmany Häzir Başlat</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Ad: Oýun ýa-da programa ady</string>
+    <string name="activity_type_label">Görnüş: Oýunçy näme işleýär (meselen “Oýnaýar”, “Göriýär”, “Diňleýär”)</string>
+    <string name="custom_activity_type_desc">Adaty faýlyýat görnüşini ýaýýar. Diňe mediýa
+        we tejribey RPC üçin işleýär</string>
+    <string name="activity_type_invalid">Görnüşli faýlyýat görnüşini giriz (0-5, 4-dan gysga)</string>
+    <string name="activity_type_not_rich_presence">Şahsy Holat (4) we Hang Status (6) Rich Presence kartlary hökmünde görnermez</string>
+    <string name="activity_details_label">Tafsyl: Esasy düşündiriş</string>
+    <string name="enter_details">Tafsyl giriz</string>
+    <string name="activity_state_label">Ýagdaý: Ikinji derejeli holat</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Oýun oýnaýar</string>
+    <string name="activity_listening_title">%1$s diňleýär</string>
+    <string name="activity_watching_title">%1$s göriýär</string>
+    <string name="activity_competiting_title">%1$s-de yarýşýar</string>
+    <string name="activity_competitive">Yarýşçylyk</string>
+    <string name="activity_streaming_title">%1$s-de reňklenýär</string>
+    <string name="activity_type_playing">Oýun</string>
+    <string name="activity_type_streaming">Reňklenme</string>
+    <string name="activity_type_listening">Diňlemek</string>
+    <string name="activity_type_watching">Görmek</string>
+    <string name="activity_type_custom_status">Şahsy Holat</string>
+    <string name="activity_type_competing">Yaryş</string>
+    <string name="activity_type_hang_status">Hang Holaty</string>
+    <string name="activity_type_auto">Awtomatik</string>
+    <string name="activity_fallback_music">musika</string>
+    <string name="activity_fallback_video">wideo</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Awtomatik · %1$s</string>
+    <string name="auto_detect_activity_type">Işjeňiň görnüşini awtomatik anykla</string>
+    <string name="auto_detect_activity_type_desc">Muzyk programmalary muzyk, video programmalary wideo hökmünde anyklanýar, şonuň üçin YouTube Music indi oýun hökmünde görkezilmeýär. Bir programma üçin saýlanan görnüş hemişe birinji orunda durýar.</string>
+    <string name="activity_type_fallback_desc">Anyklanylmadyk programmalar üçin we her programma üçin awtomatik anyklama öçürilen ýagdaýynda ulanylýar.</string>
+    <string name="custom_activity_status">Şahsy Faýlyýat holatı</string>
+    <string name="custom_activity_status_desc">Adaty faýlyýat holatyny ýaýýar</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Onlaýn</string>
+    <string name="status_idle">Bilmedek</string>
+    <string name="status_dnd">Galagalama</string>
+    <string name="status_invisible_offline">Görünmez we oflaýn hökmünde görner</string>
+    <string name="status_offline">Oflaýn</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Gürp: Gürpüň ululygyny we iň uly ululygyny görkezýär</string>
+    <string name="party_max">Gürpüň iň uly ululygy</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">Gürpüň ululygy tam san bolup bilmeli</string>
+    <string name="party_less_than_zero">Gürpüň ululygy nol-den uly bolup bilmeli</string>
+    <string name="party_greater_than_max">Şu wagtatyň gürpüň ululygy iň uly ululygy aşup bilmz</string>
+    <string name="party_max_cannot_be_empty">Iň uly gürpüň ululygy boş bolup bilmz</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Wagty iýala</string>
+    <string name="activity_start_timestamps">Başlama Wagty</string>
+    <string name="activity_stop_timestamps">Durman Wagty</string>
+    <string name="start_timestamp_ms">Başlama wagty (milli-sekundlarda)</string>
+    <string name="end_timestamp_ms">Tamamlama wagty (milli-sekundlarda)</string>
+    <string name="timestamp_mode">Wagty režim</string>
+    <string name="timestamp_mode_default">Mediýa / Programma (adaty)</string>
+    <string name="timestamp_mode_current">Şu wagtatyň waktyna barabar</string>
+    <string name="timestamp_mode_custom">Şahsy</string>
+    <string name="time_elapsed">%1$s geçdi</string>
+    <string name="time_left">%1$s galdy</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Faýlyýat plattformasy</string>
+    <string name="platform_none_desktop">Ýok (Kompyuter)</string>
+    <string name="platform_desktop">Kompyuter</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC düwmeleri</string>
+    <string name="button1_label">Faýlyýat 1-nji düwmeni teksti</string>
+    <string name="button1_url">1-nji düwmeni URL</string>
+    <string name="button2_label">Faýlyýat 2-nji düwmeni teksti</string>
+    <string name="button2_url">2-nji düwmeni URL</string>
+    <string name="activity_button_max_character">Iň gowşur herif görnüşi 31</string>
+    <string name="use_custom_buttons">Şahsy Düwmeleri Ulan</string>
+    <string name="use_custom_buttons_desc">Mediýa we Programma Aňladýjysy RPC-de gostermek üçin öňeden belgilenmiş düwmeleri ulan</string>
+    <string name="stream_url">Reňklenme URL</string>
+    <string name="stream_url_info">Diňe https://twitch.tv/ we https://youtube.com/ URL-lary işleýär.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">Tafsyl URL</string>
+    <string name="rpc_state_url">Holat URL</string>
+    <string name="rpc_large_url">Uly Surat URL</string>
+    <string name="rpc_small_url">Kiçi Surat URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Faýlyýat uly surat</string>
+    <string name="small_image">Faýlyýat kiçi surat</string>
+    <string name="large_text">Faýlyýat Uly Teksti</string>
+    <string name="small_text">Faýlyýat Kiçi Teksti</string>
+    <string name="browse_files">Faýllary gözle</string>
+    <string name="upload_image">Surat Üçýükle</string>
+    <string name="show_cover_art">Muqaawaly gör</string>
+    <string name="show_cover_art_desc">Albom muqaawalyny uly surat hökmünde gostermek</string>
+    <string name="rpc_hide_cover_art">Muqaawaly Gizle</string>
+    <string name="rpc_hide_cover_art_desc">Ähli RPC görnüşlerinde (Mediýa, Şahsy, Konsol, Tejribey) diňe tekst gör. Muqaawalar Discord-da görünmez.</string>
+    <string name="rpc_default_cover_art_large">Adaty Uly Muqaawaly</string>
+    <string name="rpc_default_cover_art_large_desc">Bildiriş muqaawaly ýokdagy wagtada uly muqaawaly hökmünde ulanmak üçin surat URL</string>
+    <string name="rpc_default_cover_art_small">Adaty Kiçi Muqaawaly</string>
+    <string name="rpc_default_cover_art_small_desc">Bildiriş muqaawaly ýokdagy wagtada kiçi muqaawaly hökmünde ulanmak üçin surat URL</string>
+    <string name="use_low_res_icon">Pasta çözüwli suratlar ulan</string>
+    <string name="use_low_res_icon_desc">RPC-de gostermek üçin pastara çözüwli programma ikonyny ulan (RPC çalyşyp gitsä, ony ýhala). Bu aýarlamaga Programmalar üçin hem goýular.</string>
+    <string name="delete_saved_icon_urls">Saklanan Ikon Baglamlaryny Acyzla</string>
+    <string name="delete_saved_icon_urls_desc">Ýerlikde saklanan programma ikonu URL-laryny acyzla (görnüş gerek bolsa çenli ulanyň, şuňa görä suratlar Discord serwerlerine iýiten giberiler we goýunçak-data sarp ediljer)</string>
+    <string name="use_imgur_desc">Imgur-i alternatyw surat proksisi hökmünde ulan.</string>
+    <string name="set_imgur_client_id">Imgur Mijiz ID-ni Saýla</string>
+    <string name="set_imgur_client_id_desc">Imgur bilen suratlar görünmese,
+        özüňiň Mijiz ID-ni saýlap synanyşyp bilersiň</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC öňünden görmek</string>
+    <string name="config_name">Saýlaw ady</string>
+    <string name="config_name_empty">Saýlaw ady boş bolup bilmz</string>
+    <string name="load_config">Faýllardan ýüklemek</string>
+    <string name="save_config">Sazlamany saklamak</string>
+    <string name="delete_configs">Sazlamany pozmak</string>
+    <string name="share_config">Saýlawy Şerikleş</string>
+    <string name="select_a_config">Sazlama saýlamak</string>
+    <string name="configs_directory">Saýlawlar Katalogy</string>
+    <string name="custom_rpc_directory">Şahsy RPC saýlawlaryny saklamak üçin katalog</string>
+    <string name="select_directory">Katalog saýla</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; başlangyç saklandy</string>
+    <string name="error_saving_config_toast">Saýlawy saklamakda xata</string>
+    <string name="delete_config_successfully_toast">%1$s başlangyç acyzlandy</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Öňki işleme saýlawyny Şahsy RPC
+        Alanlaryna goý</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Ýaňydan şahsy RPC alanlaryny
+        soňky işleýen RPC-den awtomatik goý</string>
+    <string name="copy_to_custom_rpc">Şahsy RPC-e Göçür</string>
+    <string name="copy_to_custom_rpc_desc">Häzirki mediýa/eldeki holaty şahsy RPC redaktoryna göçür</string>
+    <string name="copied_to_custom_rpc">Şahsy RPC saýlawyna göçürildi</string>
+    <string name="copy_to_custom_rpc_no_presence">Göçürmek üçin holat ýok</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Şahsy RPC Tablosy</string>
+    <string name="custom_rpc_board_open">Şahsy RPC Tablosyny Aç</string>
+    <string name="custom_rpc_board_open_desc">Şahsy holat tablolaryny saýla we ýhala</string>
+    <string name="custom_rpc_board_add">Tablosy Goş</string>
+    <string name="custom_rpc_board_edit">Tablosy Üýtget</string>
+    <string name="custom_rpc_board_delete">Tablosy Acyzla</string>
+    <string name="custom_rpc_board_activate">Ýhala</string>
+    <string name="custom_rpc_board_deactivate">Gagat</string>
+    <string name="custom_rpc_board_label">Tabela Belligi</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Öz RPC</string>
+    <string name="rpc_tab_console_presets">Konsol RPC</string>
+    <string name="rpc_tab_console_presets_desc">Console RPC-y çalt gurmak üçin öňünden kesgitlenen ýerini saýlaň. Soňra her bir bahasyny Custom RPC tabynda sazlap bilersiňiz.</string>
+    <string name="rpc_tab_back_to_settings">Custom RPC sazlamalaryna yzyna</string>
+    <string name="console_options_title">Konsol RPC saýlawlary</string>
+    <string name="console_presets_title">Aýarlamalar</string>
+    <string name="console_games_title">Oýunlar</string>
+    <string name="console_preset_games">Öňünden kesgitlenen oýunlar</string>
+    <string name="console_detected">Anyklanyldy</string>
+    <string name="console_detected_in_game">Oýun içinde</string>
+    <string name="console_detected_games">Aňlanan Oýunlar</string>
+    <string name="console_detected_hint">Bu oýuny Console RPC üçin ulanmak üçin basyň</string>
+    <string name="console_game_selected">%1$s Konsol RPC üçin saýlandy</string>
+    <string name="console_auto_detect">DroidDeck / Eden-i awtomatik tap</string>
+    <string name="console_include_spoofed">Saýlanan gurşullary goş</string>
+    <string name="console_preset_name">Aýarlama Ady</string>
+    <string name="console_preset_new">Täze Aýarlama</string>
+    <string name="console_preset_edit">Aýarlamagy Üýtget</string>
+    <string name="console_preset_applied">Aýarlamag goýuldy</string>
+    <string name="console_preset_delete_title">Aýarlamagy acyzla?</string>
+    <string name="console_preset_delete_desc">Aýarlamag listeden azyýar. Gomşy aýarlamalary acyzla bolmaz.</string>
+    <string name="console_preset_embedded">Gomşy</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Programma Saýlawy</string>
+    <string name="app_preferences">Programma Tercihleri</string>
+    <string name="app_preferences_desc">Eldeki RPC üçin haýsy programmalaryň ýhalaýanyn saýla</string>
+    <string name="turn_on_all_apps">Ähli programmalary ýhala</string>
+    <string name="turn_on_all_apps_desc">Ähli programmalaryň müň Mediýa RPC-i ýhala</string>
+    <string name="turn_off_all_apps">Ähli programmalary gagat</string>
+    <string name="turn_off_all_apps_desc">Ähli programmalaryň müň Mediýa RPC-i gagat</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Awtoryň adyny ýhala</string>
+    <string name="enable_album_name">Albom adyny ýhala</string>
+    <string name="show_app_icon">Programma ikonyny gör</string>
+    <string name="show_channel_icon">Kanal ikonyny gör</string>
+    <string name="show_channel_icon_desc">Wideo/kanal awataryny kiçi surat hökmünde gör (ýeke kanal wideo/awaz üçin)</string>
+    <string name="show_playback_state">Oýnatma Holatyny Gör</string>
+    <string name="show_song_as_title">Aýdymy Başlyk hökmünde gör</string>
+    <string name="show_app_name_in_details">Tafsylarda Programma Adyny Gör</string>
+    <string name="show_app_name_in_details_desc">Mediýa RPC holatyňyň tafsyl setirine (setir 2) &quot; • programma ady&quot; goş</string>
+    <string name="media_rpc_use_apps_rpc">Programmalar we Oýunlary Gör</string>
+    <string name="media_rpc_use_apps_rpc_desc">Hiç bir mediýa oýnatylmadykda, häzirki açyk programma ýa-da oýuny Discord faýlyýaty hökmünde gostermek</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Mediýa Düwmeni Goş</string>
+    <string name="use_youtube_button_desc">Mediýa oýnatylýan waktada bir çak (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) düwmenini awtomatik goş</string>
+    <string name="link_to_artist_channel">Awtor Kanalyna Baglanyşy</string>
+    <string name="link_to_artist_channel_desc">Oýnatylýan mediýaýň awtoryna baglanýan ikinji düwmen goşýar</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Eldeki RPC-i işleýen programmalary aňlamaga ijaýet ber</string>
+    <string name="manual_rpc_detect_media">Mediýa oýnatmayy aňlamaga ijaýet ber</string>
+    <string name="manual_rpc_detect_artist">Awtoryň adyny gostermek üçin Eldeki RPC-i ijaýet ber</string>
+    <string name="manual_rpc_detect_album">Albom adyny gostermek üçin Eldeki RPC-i ijaýet ber</string>
+    <string name="manual_rpc_title_toggle">Başlyk</string>
+    <string name="manual_rpc_title_toggle_desc">Programma ady ýerine aýdym maglumatyny
+        faýlyýat başlygynda gör</string>
+    <string name="title_source_song">Aýdym Ady</string>
+    <string name="title_source_artist">Awtor</string>
+    <string name="rpc_settings_button_configs">Mediýa we Programma Aňladýjysy RPC üçin düwmen saýlawy</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Programma Ady</string>
+    <string name="completion_app_name_detected">Aňlanan Programma Ady</string>
+    <string name="completion_media_title">Aýdym/Wideo Başlygy</string>
+    <string name="completion_media_artist">Esasy Awtor</string>
+    <string name="completion_media_author">Esasy Mualým</string>
+    <string name="completion_media_album">Albom Ady</string>
+    <string name="completion_media_album_artist">Albom Awtory</string>
+    <string name="completion_media_duration">Aýdym Gowylygy</string>
+    <string name="completion_media_writer">Ýazuwçy</string>
+    <string name="completion_media_composer">Bestäçi</string>
+    <string name="completion_battery">Batýa Düzgini</string>
+    <string name="completion_playback">Oýnatma Holatı</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Diskodiň Gateway арylança girip</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Ozgyň Diskodiň applikasyna girip</string>
+    <string name="paste_account_token">Hesap belgisini el bilen goýuň</string>
+    <string name="logged_in">Içeri girdi</string>
+    <string name="logout">Hasapdan çykmak</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Programma ID</string>
+    <string name="custom_application_id">Şahsy Faýlyýat Programma ID</string>
+    <string name="custom_application_id_desc">Adaty Discord Programma ID-ni ýaýýar</string>
+    <string name="application_id_invalid">Gecerli Program ID giriziň</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Birikdirme usuly</string>
+    <string name="rpc_connection_method_desc">Kizzy-niň Discord-y nähili birikdirýändigi saýlaň</string>
+    <string name="currently_using">Häzir ulanylyar: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (siziň Discord hasabyňyz)</string>
+    <string name="rpc_connection_method_local">Ýerli Discord programmasy (giriş ýok)</string>
+    <string name="discord_oauth2_authorize">Discord-a birik</string>
+    <string name="discord_oauth2_authorize_desc">Kizzy-niň siziň hereketiňizi Discord profiliňizde görkezmegine rugsat beriň</string>
+    <string name="discord_oauth2_client_id">Discord OAuth Mijiz ID</string>
+    <string name="discord_oauth2_client_id_desc">İtirili Discord Application ID (Client ID) https://discord.com/developers/applications. Gateway birikmesini ulanmak üçin boş goý.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC Programy %1$s</string>
+    <string name="tap_to_authorize_app">Programma %1$s üçin razylyk bermek üçin basyň</string>
+    <string name="authorized_app">Razylyk berildi • programma %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC Programy %1$s üçin razylyk berildi</string>
+    <string name="authorization_failed">Razylyk bermedi</string>
+    <string name="unexpected_error">Garaşylmadyk ýalňyşlyk: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Uljanyjy Profili</string>
+    <string name="go_to_profile">Profilé Git</string>
+    <string name="user_profile_bio">Biyografiya</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Henüz biyografiýa ýok.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Biyografiýa Discord OAuth2 arkaly elýeterli däl. Göstermek üçin hesap belgi bilen içeri giriň.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Doly Biyografiýany Gör</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Iň az Gör</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">RPC Önarlamasyny Aç</string>
+    <string name="user_profile_special_button">Aýratyn Düwmen</string>
+    <string name="user_profile_error">Uljanyjy Profilini Täzelemek Bolmady:</string>
+    <string name="no_internet_user_profile">Internet baglanyşygy ýok. Soňra täzeden synanyşyň.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Garaňky tema</string>
+    <string name="amoled_theme">AMOLED Motifi</string>
+    <string name="follow_system">Ulagy ýüze al</string>
+    <string name="dynamic_color">Dinamik reňkler</string>
+    <string name="dynamic_color_desc">Fon suratlaryndan reňkleri goý</string>
+    <string name="primary_color">Esasy reňk</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Motif görnüşi</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Programmada ulanylan dizaýn sistemäni saýla</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Gurluş</string>
+    <string name="setup_desc">Dowam etmeden öň, programmanyň ähli görnüşlerinin işleýini görmek üçin zerur ädemleri işleýi tavsiye edilýär.</string>
+    <string name="discord_setup_title">Başlamazdan öň</string>
+    <string name="discord_setup_desc">Discord-yň işjeňizi profilňizde görkezýändigine üpjün ediň.</string>
+    <string name="discord_step1_title">1-nji ädim: Gizligiň sazlamalaryny açyň</string>
+    <string name="discord_step1_content">Discord programmasyny açyň → "Sen" belgäniňizi (profil suraty) basyň → Sazlamalar (⚙️) basyň → aşak süýşüň we "Mazmun we jemagat" (ýa-da köne wersiýalarda "Işjeňiň gizligi") basyň.</string>
+    <string name="discord_step2_title">2-nji ädim: Işjeňi paýlaşmagy açyň</string>
+    <string name="discord_step2_content">"Öz işjeňi paýlaş" diýip tapyň we açyň. "Nirede işjeňi paýlaýaryn" diýen astynda "Ähli serverlerde paýlaş" diýip saýlaň. "Serverlerim" diýen ýere süýşüp, ýagdaýyňyzy görmek islendik serverleri açyň.</string>
+    <string name="discord_step3_title">3-nji ädim: Onlaýn ýagdaýyňyzy barlag</string>
+    <string name="discord_step3_content">Status-yňyza (ulanyjyň adyňyň aşagynda) basyň we Onlaýn, Işlemeýär ýa-da Päsmeşe diýip saýlaň. ⚠️ Görünmez ulanmaň — siz görünmez bolanyňyzda Discord Kizzy-etkinligini gizläýär.</string>
+    <string name="discord_tip_title">"Öz işjeňi paýlaş" tapylmýarmy?</string>
+    <string name="discord_tip_content">Discord-yň käbir mobil wersiýalary bu düwmesini gizläýär. Chrome-da discord.com açyň → Desktop saýtany işjeňliň → girip → Sazlamalar (⚙️) → Işjeňiň gizligi → "Öz işjeňi paýlaş" açyň.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Ijaýet Gerek</string>
+    <string name="permission_granted">Ijaýet berildi</string>
+    <string name="permission_not_granted">Ijaýet berilmedi, Ijaýet üçin basyň</string>
+    <string name="grant_permission">Ijaýet ber</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">"Ma'lumotlary ýerlikde saklamak Elýeterliligi"</string>
+    <string name="request_for_storage_access">"Ijaýet görnüşleri üçin ma'lumotlary ýerlikde saklamak elýeterliligi gerek. Ijaýet ber."</string>
+    <string name="text_after_permission_denied">"Şu programma üçin ma'lumotlary ýerlikde saklamak üçin daşlanma elýeterliligi gerek. Ijaýet ber."</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Bildiriş Elýeterliligi Ijaýeti</string>
+    <string name="usage_access">Işleme Elýeterliligi Gerek</string>
+    <string name="usage_access_desc">1-nji ädim: Programma Maglumatyny aç (⋮ → Gagalan ýaýlary ijaýet ediň), soňra 2-nji ädim: Işleme Elýeterliligini ýhala.</string>
+    <string name="allow_usage_access">Işleme Elýeterliligine Ijaýet Ber</string>
+    <string name="allow_usage_access_desc">2-nji ädim: Işleme Elýeterliligi aýarlaryny aç we Kizzy-Enhanced-i ýhala.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Programma aňladýjysy RPC üçin Işleme Elýeterliligi gerek. Aýarlarda ony ijaýet ediň.</string>
+    <string name="post_notification">Bildiriş Ýerleşdir</string>
+    <string name="request_for_post_notification">Bildiriş Gostermek üçin Ijaýet Ber</string>
+    <string name="request_for_notification_access">Programma mediýa maglumatlaryny çykarmak üçin bildiriş elýeterliligi gerek. Açıýan aýarlamalar listesinde &quot;Kizzy-Enhanced&quot; tapyň we basyň, soňra oýragy ýhala.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Batýa Ýagşylandyryşy</string>
+    <string name="battery_optimization_desc">Discord Rich Presence birazdan durup gelmese diýin, Kizzy-i fon arkaýynda işleýen tut</string>
+    <string name="battery_optimization_unrestricted">Gagalanmadyk</string>
+    <string name="battery_optimization_restricted">Gagalanýan</string>
+    <string name="background_data_usage">Maglumatlaryň ulanylyşy</string>
+    <string name="background_data_usage_desc">Kizzy, ykjam maglumatlary fonda ulanmagyna rugsat beriň, şonuň üçin programma ýapyk wagty baý barlygy işleýär</string>
+    <string name="background_data_usage_allowed">Rugsat</string>
+    <string name="background_data_usage_restricted">Çäklendirilen</string>
+    <string name="background_data_open_settings">Maglumat sazlamalaryny açyň</string>
+    <string name="background_data_settings_error">Bu enjamda fon maglumat sazlamalaryny açyp bolmaýar</string>
+    <string name="background_data_fallback_hint">Enjamyňyz Programma maglumatyny açan bolsa, Fon maglumatlary, Maglumatlaryň ulanylyşyny ýa-da Batareýa / Programma batareýasyny tygşytlaň we fon işjeňligine rugsat beriň</string>
+    <string name="use_a_vpn_desc">VPN/DPI ýokslygyňyzda Discord içeri girişi däl ýurtyňyzda işleýp bilmez.
+        Dowam etmek üçin VPN/DPI ulanyň.</string>
+    <string name="user_data_policy">Şu programma hiç bir ulanyjy maglumat toplamayar</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Žurnallar (Logs)</string>
+    <string name="pause_logs">Loglary Durat</string>
+    <string name="resume_logs">Loglary Dowam Et</string>
+    <string name="filter_logs">Loglary Süz</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Başynga Git</string>
+    <string name="jump_to_bottom">Aşakyna Git</string>
+    <string name="save_logs_to_file">Loglary faýda ýazyň</string>
+    <string name="logs_saved_toast">Loglar %1$s-da ýazyldy</string>
+    <string name="logs_save_error">Loglary ýazmak mümkün bolmady</string>
+    <string name="tap_to_collapse">Ýygmak üçin basyň</string>
+    <string name="app_crashed">Programma Çalyşyp Gitti</string>
+    <string name="share_crash_logs">LOGLARY ŞERIKLEŞ</string>
+    <string name="share_crash_logs_desc">Loglary Discord kanalynda şuňakdaky
+        ýygydyk bilen iberiň :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Äňes</string>
+    <string name="update_check_for_update">Täzelik barlanýar…</string>
+    <string name="update_no_updates_available">Täzelik ýok</string>
+    <string name="update_installing">Ornatylýar…</string>
+    <string name="update_download_error">Üçýükleme düşmedi. Täzeden synanyşyň.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Delta ýüklänilýär</string>
+    <string name="ota_stage_applying_delta">Delta ýerine ýetirilýär</string>
+    <string name="ota_stage_downloading_entry_bundle">Giriş paketi ýüklänilýär</string>
+    <string name="ota_stage_applying_entry_delta">Giriş deltasy ýerine ýetirilýär</string>
+    <string name="ota_stage_rebuilding_apk">APK täzeden ýasalýar</string>
+    <string name="ota_stage_downloading_update">Täzelik ýüklänilýär</string>
+    <string name="ota_stage_verifying_checksum">Checksum barlanýar</string>
+    <string name="ota_update_ready">Täzelik taýýar</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) ornatmak üçin taýýar.</string>
+    <string name="ota_reconstructed_delta">ABI delta paýty bilen täzeden göçürildi &amp; barlandy.</string>
+    <string name="ota_full_apk_verified">Tołyk APK ýüklendi &amp; barlandy.</string>
+    <string name="ota_install">Ornat</string>
+    <string name="ota_update_error">Täzelik ýalňyşlygy</string>
+    <string name="update_status_ready">Taýýar</string>
+    <string name="update_status_preparing_delta">Delta paýty taýýarlanýar...</string>
+    <string name="update_status_downloading_full">Çygaryşyň tolyk APK-sy ýüklänilýär...</string>
+    <string name="update_status_patched_ready">Paýlanan APK ornatmak üçin taýýar</string>
+    <string name="update_status_full_ready">Tołyk APK ornatmak üçin taýýar</string>
+    <string name="update_status_update_ready">Täzelik ornatmak üçin taýýar</string>
+    <string name="update_status_installing">Paket gurucusy açylýar...</string>
+    <string name="update_status_failed">Täzelik düşmedi</string>
+    <string name="update_install_delta">Delta ornat</string>
+    <string name="update_install_apk">APK ornat</string>
+    <string name="update_unable_launch_installer">Gurucy işe garyp bolmady</string>
+    <string name="update_prepare_failed">Täzelik taýýarlanmady</string>
+    <string name="update_enable_unknown_apps">Kizzy üçin \'Näbelli programlary ornatmak\' bölegini ýhala soň täzeden synanyşyň.</string>
+    <string name="update_entry_delta_fallback">Giriş deltasy ornatygy tamamlanmady; tolyk APK ýüklänilýär.</string>
+    <string name="apk_missing_or_unreadable">APK faýly ýok ýa-da okalmaýar: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider ýoly ýalňyşlygy: %1$s</string>
+    <string name="apk_no_installer">Bu cihazda Android paket gurucysy ýok</string>
+    <string name="apk_permission_denied">APK gurucusy işe garýan wagtta razylyk reddedildi</string>
+    <string name="apk_installer_launch_failed">APK gurucusy işe garyp bolmady</string>
+    <string name="apk_unknown_sources_error">Näbelli çeşmeler sozlamalaryny açmak hiç tutmady</string>
+    <string name="auto_check_update">Täzelik üçin awtomatik barla</string>
+    <string name="auto_check_update_desc">Programmanyň başlangyçda täze wersiyalaryny awtomatik barla.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">OKA (README)</string>
+    <string name="github_readme_desc">GitHub depoýyny barla</string>
+    <string name="github_latest_release">&quot;Iň soňky nesşir&quot;</string>
+    <string name="github_latest_release_desc">Täze wersiýa we äňes üçin goýuw barla</string>
+    <string name="github_discussions">GitHub Sühbetleri</string>
+    <string name="github_discussions_desc">Sorag ber, bugan habar ber ýa-da fikir paýlaş</string>
+    <string name="github_issue">GitHub meselesi</string>
+    <string name="github_issue_desc">Bugan habar ýa-da mümkinçilik sovrany üçin mesele ber</string>
+    <string name="privacy_policy">Gizlinlik syýasaty</string>
+    <string name="privacy_policy_desc">Gizlinlik Sýaýatyny Barla</string>
+    <string name="credits">Spaslar</string>
+    <string name="credits_desc">Işletilen kitaphanalar we gatnaşyjylar üçin agyr ber</string>
+    <string name="design_credits">Dizayn Agry Berenler</string>
+    <string name="contributors">Gatnaşyjylar</string>
+    <string name="drawer_subtitle_help">KÖMEK</string>
+    <string name="drawer_faq">AGZALARY</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm-i ýhala</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Ulanyjy ady</string>
+    <string name="lastfm_password">Gizlinlik sözi</string>
+    <string name="lastfm_login">İçeri gir</string>
+    <string name="lastfm_logout">Çykyş</string>
+    <string name="lastfm_get_token">Belgi al</string>
+    <string name="lastfm_get_session">Oturuş al</string>
+    <string name="lastfm_authenticated">Tassyklandy</string>
+    <string name="lastfm_not_authenticated">Tassyklanmadyk</string>
+    <string name="lastfm_show_password">Gizlinlik sözi gör</string>
+    <string name="lastfm_hide_password">Gizlinlik sözi gizle</string>
+    <string name="login_with_username_password">Ulanyjy ady/parol bilen içeri gir</string>
+    <string name="lastfm_authorize_toast">Brauzerde razylyk ber, soň \'Oturuş al\' düwmesine bas</string>
+    <string name="lastfm_enter_credentials">Öňen ulanyjy ady we parol giriziň</string>
+    <string name="lastfm_get_session_failed">Last.fm oturuş almak düşmedi: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm içeri girmek düşmedi</string>
+    <string name="lastfm_login_failed_detail">Last.fm içeri girmek düşmedi: %1$s</string>
+    <string name="lastfm_logged_in">Last.fm içeri girdi</string>
+    <string name="lastfm_logged_in_as">%1$s hökmünde Last.fm içeri girdi</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm-i ýhala</string>
+    <string name="librefm_api_key">Libre.fm API Açary</string>
+    <string name="librefm_secret">Libre.fm API Gizlinligi</string>
+    <string name="librefm_username">Libre.fm Ulanyjy ady</string>
+    <string name="librefm_password">Libre.fm Gizlinlik sözi</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz-i ýhala</string>
+    <string name="listenbrainz_user_token">Ulanyjy Belgisi</string>
+    <string name="listenbrainz_user_token_desc">Belgini bu salgadan al: https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz Ulanyjy Belgisi</string>
+    <string name="listenbrainz_setup_desc">ListenBrainz sahypaňy AuthTabIntent arkaly aç, Ulanyjy Belgisini göçür, soň aşakda goý.</string>
+    <string name="open_listenbrainz_profile">ListenBrainz Sahypaýy Aç</string>
+    <string name="connected_as">%1$s hökmünde baglandy</string>
+    <string name="verify_and_save">Barla &amp; Sakla</string>
+    <string name="listenbrainz_enter_token_first">Öňen ListenBrainz ulanyjy belgisini giriziň</string>
+    <string name="listenbrainz_token_saved">ListenBrainz belgisi ýatda saklandy</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Şu wagtatyň gürpüň ululygyny gör</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord Reýtingi</string>
+    <string name="discord_leaderboard_desc">Reýtingi Discord kanalyna ýerleşdir</string>
+    <string name="discord_leaderboard_enabled">Discord Reýtingini ýhala</string>
+    <string name="discord_leaderboard_bot_token">Bot Belgisi</string>
+    <string name="discord_leaderboard_bot_token_desc">Kanal elýeterliligi bar Discord bot belgisi</string>
+    <string name="discord_leaderboard_channel_id">Kanal ID</string>
+    <string name="discord_leaderboard_channel_id_desc">Reýting ýerleşdirmeleri üçin Discord kanal ID</string>
+    <string name="discord_leaderboard_interval">Täzelik Sany (minutlar)</string>
+    <string name="discord_leaderboard_interval_desc">Reýting täzelikleri näçe goýumda ýerleşdirilsin</string>
+    <string name="discord_leaderboard_max_entries">Iň Gowy Kirdiler</string>
+    <string name="discord_leaderboard_max_entries_desc">Her bir ýerleşdirme üçin iň gowy kirdiler sany</string>
+    <string name="discord_leaderboard_title">Reýting Başlygy</string>
+    <string name="discord_leaderboard_title_desc">Komyýt Başlygy</string>
+    <string name="discord_leaderboard_description">Tafsyl</string>
+    <string name="discord_leaderboard_description_desc">Komyýt Tafsyl</string>
+    <string name="discord_leaderboard_submit_score">Baly Ber</string>
+    <string name="discord_leaderboard_submit_score_desc">Reýting balyny elde ber</string>
+    <string name="discord_leaderboard_connection">Baglanyşygy</string>
+    <string name="discord_leaderboard_embed">Komyýt</string>
+    <string name="discord_leaderboard_updates">Täzelikler</string>
+    <string name="discord_leaderboard_top_entries">Iň Üst Kirdiler</string>
+    <string name="discord_leaderboard_no_entries">Henüz bal berilmedi.</string>
+    <string name="discord_leaderboard_post_now">Häzir Ýerleşdir</string>
+    <string name="discord_leaderboard_post_now_desc">Häzirki reýtingi saýlanan kanalyna iberiň</string>
+    <string name="discord_leaderboard_post_success">Reýting ýerleşdirildi</string>
+    <string name="discord_leaderboard_post_failed">Reýtingi ýerleşdirip bolmady. Bot belgisini, kanal ID-ni we ijaýetleri barla.</string>
+    <string name="discord_leaderboard_no_scores">Henüz ýerleşdirmek üçin bal ýok.</string>
+    <string name="discord_leaderboard_config_missing">Ýerleşdirmeye başlamak üçin bot belgisini we kanal ID-ni goş</string>
+    <string name="discord_leaderboard_invalid_value">Görnüşli bedeli giriz</string>
+    <string name="discord_leaderboard_player_name">Oýunçy Ady</string>
+    <string name="discord_leaderboard_score">Bal</string>
+    <string name="discord_leaderboard_game_id_optional">Oýun ID (saiyany)</string>
+    <string name="discord_leaderboard_score_saved">Bal berildi</string>
+    <string name="discord_leaderboard_entry_points">%1$d ball</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway hasasasy okapatlan däl; mümkin bolsa ulanyp şagalaýar.</string>
+    <string name="api_key">API açary</string>
+    <string name="api_secret">API gizli açary</string>
+    <string name="activity_details">Harekattyň izhasy</string>
+    <string name="activity_large_image">Harekat ulynyň uly wuramy</string>
+    <string name="activity_large_text">Harekat ulynyň uly müni</string>
+    <string name="activity_name">Harekattyň ady</string>
+    <string name="activity_state">Harekattyň holidy</string>
+    <string name="activity_type">Harekattyň täzi</string>
+    <string name="all_rpc_modes_off">Barlagy RPC rejimleri çykdy</string>
+    <string name="app_detection">Uygulama şygarýar</string>
+    <string name="apply_custom_presence">Özel bolsa işlegin</string>
+    <string name="artist_album">Sanatkar · Albom</string>
+    <string name="authorize">Rasylaň</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Web brauzerde Music Presence rasylaň, danny Finish sign-in-e basyň.</string>
+    <string name="auto_detect">Avtomatik şygarýar</string>
+    <string name="bot_gateway_is_ready">Bot Gateway reydi.</string>
+    <string name="bot_activity_updated">Bot harekaty üýtgedildi.</string>
+    <string name="bot_token">Bot toky</string>
+    <string name="browser_tabs">Brauzerli tablar</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Brauzer açyk. Discord rasylaýyşyny gözlegýär...</string>
+    <string name="canceling_browser_sign_in">Brauzerli sign-in beýany beýan...</string>
+    <string name="channel">Kanal</string>
+    <string name="connect">Ulaň</string>
+    <string name="connected_to_discord_desktop">Discord desktop bilen ulanylady</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Discord Gateway-ge bot olarak üseliş...</string>
+    <string name="connecting_to_discord_desktop">Discord desktop-ge üseliş...</string>
+    <string name="connecting">Üseleg…</string>
+    <string name="custom_rpc_applied">Special RPC ulanylady.</string>
+    <string name="dark">Gara</string>
+    <string name="desktop_activity_updated">Desktop harekaty üýtgedildi.</string>
+    <string name="detect_now">Häzir şygyryn</string>
+    <string name="detection">Şygyryş</string>
+    <string name="detection_sources">Şygyryş doralar</string>
+    <string name="disconnect">Gatlaň</string>
+    <string name="disconnected">Gatlandy</string>
+    <string name="disconnecting">Gatlaýar...</string>
+    <string name="disconnecting_1">Gatlaýar…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway enterişini ýop etdi; client ýazyşyp enterişe geçe çäkeýär.</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway enterişi tamamlandy.</string>
+    <string name="discord_login">Discord bellen gir</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth sesiýanyň müddeti geçdi; bellen giririň.</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 belleniň isenaty bozuldy.</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 belleniň müddeti geçdi.</string>
+    <string name="discord_bot_token">Discord bot tokeni</string>
+    <string name="discord_dark">Discord kara tema</string>
+    <string name="discord_light">Discord ak tema</string>
+    <string name="discord_login_was_cancelled">Discord belleniň isenaty bozuldy.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Har bir RPC düwmene hem belgi hem de URL bolsa gerek.</string>
+    <string name="enable_app_detection">Programlaryň tapşyrygyň edişini aç</string>
+    <string name="enter_a_discord_bot_token">Discord bot tokeni giriziň.</string>
+    <string name="enter_a_listenbrainz_user_token">ListenBrainz ulanylchy tokenini giriziň.</string>
+    <string name="enter_activity_details_or_state_before_connecting">GeşdirmeDen before activity aýtynyň hasylaty yada howpsuzlygy giriziň.</string>
+    <string name="enter_an_activity_name">Activityň adyny giriziň.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Birinji discorda numeric Application ID-n giriziň.</string>
+    <string name="field_urls">Meýdanlar URL</string>
+    <string name="finish_sign_in">Bellenegi tamamlaň</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Birindä buýruga browserde açylyp duran girizgu täzeden리라ň.</string>
+    <string name="follow_system_language">System diline teneň</string>
+    <string name="idle_press_detect_now">Boş — Işlegi gör başaknyň</string>
+    <string name="last_fm_api_key">Last.fm API açarı</string>
+    <string name="last_fm_api_secret">Last.fm API nämesi</string>
+    <string name="libre_fm_api_key">Libre.fm API açarı</string>
+    <string name="libre_fm_api_secret">Libre.fm API nämesi</string>
+    <string name="light">Ak</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz bu авторизация akamy görkezdimi.</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz tokeni saklady.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz ulanylchy tokenini owadan browser authorization-yna bileşýär.</string>
+    <string name="listening_to_music">Müzykanyň dinlenýän</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Bot görkezilişinde girildiňiz. Token OS credential store-ina şifrelenip saklaýar.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Chykyldyňyz; sakladyňyz bot credentiallaryňyň almandy.</string>
+    <string name="logging_out">Chykyp duran…</string>
+    <string name="login">Giriş</string>
+    <string name="login_with_discord">Discord bilen giriş</string>
+    <string name="media_players">Media eýýijkileri</string>
+    <string name="media_detection">Media tapşyrygy</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Media uzynyň Discord time limits-yny geçdi.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktop reproduction Kizzy Enhanced.</string>
+    <string name="no_about_me_text_is_set_on_this_account">Bu hesabyň şuzy barada söz sazlanmady.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Goşmaça avatar ýa-da profil banneri sazlanmady.</string>
+    <string name="no_media_detected_yet">Indiä-gi medianiň ýazyldy.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Indiä-gi medianiň ýazyldy. Reddog edilenden proýgramma ýaly broýzerde bir nerse işletiş.</string>
+    <string name="not_connected">Habarleshilmady</string>
+    <string name="not_connected_1">Habarleshilmady.</string>
+    <string name="not_logged_in">Girilmady</string>
+    <string name="not_signed_in">Girilmady</string>
+    <string name="numeric_application_id">Sany PROGRAM ID</string>
+    <string name="open">Aç</string>
+    <string name="open_sign_in_link">Giriş hasapyny aç</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord giriş hasapyňyz broýzerde açyldy.</string>
+    <string name="opening_browser">Broýzer açylýar…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Oýnap sekindiginiň sureti tregiň sureden geçmez.</string>
+    <string name="profile">Profil</string>
+    <string name="profile_artwork_loaded_from_discord">Profil süwreti Discorddan ýüklendi.</string>
+    <string name="rpc_settings">RPC Säzlemeler</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC düwmeleriniň URL-leri HTTP ýa-da HTTPS bolmalydyr.</string>
+    <string name="remember_bot_token">Bot tokenini eslen</string>
+    <string name="reset_to_english">Ingilizçä bagaş</string>
+    <string name="save_token">Tokeni saýla</string>
+    <string name="saving">Saýlanýar…</string>
+    <string name="scanning_for_media">Mediýani tarapyň…</string>
+    <string name="scrobbling">Skrobbling</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Skrobbling tregiň başlygy we sanaty giriýär.</string>
+    <string name="show_album_name">Albumannyň adyny görkez</string>
+    <string name="show_artist_name">Sanatçynyň adyny görkez</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Discord profiliniň düşünmesini ýüklämek üçin giris edip başlaň.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Discord dan cykdy; OAuth2 tokeni opten aldy.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Cykdy. Sazlanan OAuth2 session tapylmady.</string>
+    <string name="signing_out_of_discord">Discord dan cykyar...</string>
+    <string name="signing_out">Cykar…</string>
+    <string name="starting_discord_oauth2_login">Discord OAuth2 girishi baslanýar...</string>
+    <string name="system_default">System defaulty</string>
+    <string name="update_presence">Presentiony ýalyşdir</string>
+    <string name="user_token">Ulanyjy tokeni</string>
+    <string name="asset_key_or_url">asseciň açary ýa-da URL</string>
+    <string name="hover_text">üstüne geljek sözü</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings tokeni</string>
+</resources>

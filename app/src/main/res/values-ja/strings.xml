@@ -1,0 +1,762 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzyクイック</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">ようこそ</string>
+    <string name="features">機能</string>
+    <string name="account">アカウント</string>
+    <string name="display">表示</string>
+    <string name="about">について</string>
+    <string name="settings">設定</string>
+    <string name="advanced_settings">詳細設定</string>
+    <string name="general_settings">一般設定</string>
+    <string name="language">言語</string>
+    <string name="version">バージョン</string>
+    <string name="more">その他</string>
+    <string name="coming_soon">近日公開</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">オン</string>
+    <string name="state_off">オフ</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">はい</string>
+    <string name="cancel">キャンセル</string>
+    <string name="confirm">確認</string>
+    <string name="save">保存</string>
+    <string name="delete">削除</string>
+    <string name="clear">クリア</string>
+    <string name="clear_all_fields">すべてのフィールドをクリア</string>
+    <string name="copy">コピー</string>
+    <string name="copied_to_clipboard">クリップボードにコピーしました</string>
+    <string name="paste">貼り付け</string>
+    <string name="update">更新</string>
+    <string name="restart">再起動</string>
+    <string name="stop">停止</string>
+    <string name="exit">終了</string>
+    <string name="skip">スキップ</string>
+    <string name="search">検索</string>
+    <string name="search_placeholder">検索…</string>
+    <string name="selected">選択済み</string>
+    <string name="are_you_sure">本当に実行しますか？</string>
+    <string name="retry">もう一度お試しください</string>
+    <string name="learn_more">詳しく見る</string>
+    <string name="mandatory">必須</string>
+    <string name="optional">オプション</string>
+    <string name="auto_scroll">自動スクロール</string>
+    <string name="compact_mode">コンパクトモード</string>
+    <string name="developer_mode">開発者モード</string>
+    <string name="idling_notification">アイドル中…</string>
+    <string name="no_internet_connection">インターネットに接続できません</string>
+    <string name="unknown_error">予期しないエラーが発生しました</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPCを追加</string>
+    <string name="home_add_rpc_tooltip">新しい RPC インスタンスを追加（メディア、手動、カスタム）</string>
+    <string name="add_rpc_select_type">RPCの種類を選択：</string>
+    <string name="choose_rpc">RPC を選択</string>
+    <string name="rich_presence_active">Rich Presence 有効</string>
+    <string name="stop_rpc">RPC を停止</string>
+    <string name="stop_rpc_toast">すべてのサービスを停止しました</string>
+    <string name="service_enabled">サービスが有効になりました</string>
+    <string name="hide_on_pause">一時停止中は RPC を非表示にする</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">アプリ検出 RPC</string>
+    <string name="app_detection_rpc_details">Kizzy は、デバイスで現在使用しているアプリを検出することで、現在のアクティビティを Discord でアプリ検出 RPC を使って共有できるようにします。</string>
+    <string name="enable_app_detection_rpc">アプリ検出 RPC を有効化</string>
+    <string name="start_app_detection_rpc">アプリ検出 RPC を開始</string>
+    <string name="start_app_detection_rpc_toast">アプリ検出 RPC を開始しました</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">メディアRPC</string>
+    <string name="media_rpc_details">現在のメディア情報をMedia RPCでDiscordに使用します。</string>
+    <string name="enable_media_rpc">Media RPC を有効化</string>
+    <string name="start_media_rpc">メディア RPC を開始</string>
+    <string name="start_media_rpc_toast">Media RPC を開始しました</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">カスタムRPC</string>
+    <string name="custom_rpc_details">カスタムリッチプレゼンスをCustom RPCで作成できます。</string>
+    <string name="enable_custom_rpc">カスタム RPC を有効化</string>
+    <string name="start_custom_rpc_toast">Custom RPC を開始しました</string>
+    <string name="custom_rpc_running">カスタム RPC が実行中です</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">定義済みのプリセットを使ってConsole RPCでDiscordプレゼンスを設定できます。</string>
+    <string name="enable_console_rpc">コンソールRPCを有効にする</string>
+    <string name="start_console_rpc_toast">Console RPC を開始しました</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">手動RPC</string>
+    <string name="manual_rpc_details">アプリ検出 RPC と Media RPC を切り替えます。</string>
+    <string name="enable_manual_rpc">Manual RPC を有効化</string>
+    <string name="start_manual_rpc">Manual RPC を開始</string>
+    <string name="start_manual_rpc_toast">Manual RPC を開始しました</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">今すぐアプリを起動</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">名前：ゲームまたはアプリの名前</string>
+    <string name="activity_type_label">タイプ：プレイヤーがしていること（例：“プレイ中”、“視聴中”、“聴取中”）</string>
+    <string name="custom_activity_type_desc">デフォルトのアクティビティタイプをオーバーライドします。メディア RPC と Manual RPC のみで動作します</string>
+    <string name="activity_type_invalid">有効なアクティビティの種類を入力してください（0〜5、4を除く）</string>
+    <string name="activity_type_not_rich_presence">カスタムステータス（4）とハングステータス（6）はリッチプレゼンスカードとして表示されません</string>
+    <string name="activity_details_label">詳細：メインの説明</string>
+    <string name="enter_details">詳細を入力してください</string>
+    <string name="activity_state_label">状態：副次的なステータス</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">ゲームをプレイ中</string>
+    <string name="activity_listening_title">%1$sを再生中</string>
+    <string name="activity_watching_title">%1$sを視聴中</string>
+    <string name="activity_competiting_title">%1$sで対戦中</string>
+    <string name="activity_competitive">競技</string>
+    <string name="activity_streaming_title">%1$sで配信中</string>
+    <string name="activity_type_playing">プレイ中</string>
+    <string name="activity_type_streaming">配信中</string>
+    <string name="activity_type_listening">リスニング中</string>
+    <string name="activity_type_watching">視聴中</string>
+    <string name="activity_type_custom_status">カスタムステータス</string>
+    <string name="activity_type_competing">競技中</string>
+    <string name="activity_type_hang_status">ハングステータス</string>
+    <string name="activity_type_auto">自動</string>
+    <string name="activity_fallback_music">音楽</string>
+    <string name="activity_fallback_video">動画</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">自動 · %1$s</string>
+    <string name="auto_detect_activity_type">アクティビティの種類を自動検出</string>
+    <string name="auto_detect_activity_type_desc">音楽アプリは音楽として、動画アプリは動画として検出されるため、YouTube Music はもうゲームとして表示されません。特定のアプリに対して選択した種類は常に優先されます。</string>
+    <string name="activity_type_fallback_desc">認識されないアプリ、および自動検出が無効な場合のすべてのアプリで使用されます。</string>
+    <string name="custom_activity_status">カスタムアクティビティステータス</string>
+    <string name="custom_activity_status_desc">デフォルトのアクティビティ状態を上書きします</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">オンライン</string>
+    <string name="status_idle">アイドル中</string>
+    <string name="status_dnd">通知オフ</string>
+    <string name="status_invisible_offline">非表示として表示され、オフラインです</string>
+    <string name="status_offline">オフライン</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">パーティ：パーティの人数と上限を表示</string>
+    <string name="party_max">最大パーティ人数</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">パーティー人数は整数で入力してください</string>
+    <string name="party_less_than_zero">パーティー人数は1以上にしてください</string>
+    <string name="party_greater_than_max">現在のパーティー人数は最大人数を超えることはできません</string>
+    <string name="party_max_cannot_be_empty">最大パーティサイズは空にできません</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">タイムスタンプを有効化</string>
+    <string name="activity_start_timestamps">開始タイムスタンプ</string>
+    <string name="activity_stop_timestamps">停止タイムスタンプ</string>
+    <string name="start_timestamp_ms">開始タイムスタンプ (ミリ秒)</string>
+    <string name="end_timestamp_ms">終了タイムスタンプ (ミリ秒)</string>
+    <string name="timestamp_mode">タイムスタンプモード</string>
+    <string name="timestamp_mode_default">メディア / アプリ (デフォルト)</string>
+    <string name="timestamp_mode_current">現在時刻と同じ</string>
+    <string name="timestamp_mode_custom">カスタム</string>
+    <string name="time_elapsed">%1$s 経過</string>
+    <string name="time_left">%1$s 残り</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">アクティビティプラットフォーム</string>
+    <string name="platform_none_desktop">なし (デスクトップ)</string>
+    <string name="platform_desktop">デスクトップ</string>
+    <string name="platform_web">ウェブ</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC ボタン</string>
+    <string name="button1_label">アクティビティボタン1 テキスト</string>
+    <string name="button1_url">ボタン 1 URL</string>
+    <string name="button2_label">アクティビティボタン 2 テキスト</string>
+    <string name="button2_url">ボタン 2 URL</string>
+    <string name="activity_button_max_character">最大文字数は 31 文字です</string>
+    <string name="use_custom_buttons">カスタムボタンを使用</string>
+    <string name="use_custom_buttons_desc">Media RPC および AppDetection RPC にあらかじめ定義されたボタンを表示します。</string>
+    <string name="stream_url">ストリーム URL</string>
+    <string name="stream_url_info">https://twitch.tv/ と https://youtube.com/ の URL のみが動作します。</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">詳細URL</string>
+    <string name="rpc_state_url">ステータスURL</string>
+    <string name="rpc_large_url">大きな画像のURL</string>
+    <string name="rpc_small_url">小さな画像のURL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">アクティビティ大画像</string>
+    <string name="small_image">アクティビティ小画像</string>
+    <string name="large_text">アクティビティの大きなテキスト</string>
+    <string name="small_text">アクティビティの小さなテキスト</string>
+    <string name="browse_files">ファイルを閲覧する</string>
+    <string name="upload_image">画像をアップロードする</string>
+    <string name="show_cover_art">カバーアートを表示</string>
+    <string name="show_cover_art_desc">アルバムのカバーアートを大きな画像として表示</string>
+    <string name="rpc_hide_cover_art">カバーアート画像を非表示</string>
+    <string name="rpc_hide_cover_art_desc">すべてのRPCの種類（メディア、カスタム、コンソール、手動）でテキストのみを表示します。カバーはDiscordに表示されません。</string>
+    <string name="rpc_default_cover_art_large">デフォルトの大きなカバーアート</string>
+    <string name="rpc_default_cover_art_large_desc">通知にカバーアートがない場合に大きなカバーアートとして使用する画像URL</string>
+    <string name="rpc_default_cover_art_small">デフォルトの小さなカバーアート</string>
+    <string name="rpc_default_cover_art_small_desc">通知にカバーアートがない場合に小さなカバーアートとして使用する画像URL</string>
+    <string name="use_low_res_icon">低解像度の画像を使用</string>
+    <string name="use_low_res_icon_desc">RPC でアプリアイコンの低解像度を使用します (RPC がクラッシュした場合に有効にしてください)。この設定はアプリにも適用されます。</string>
+    <string name="delete_saved_icon_urls">保存済みのアイコン URL を削除</string>
+    <string name="delete_saved_icon_urls_desc">ローカルファイルに保存されたアプリケーションアイコン URL を削除します (必要な場合のみ使用してください。画像が再び Discord サーバーに送信され、データ消費量が増加するためです)</string>
+    <string name="use_imgur_desc">画像プロキシとしてImgurを使用します。</string>
+    <string name="set_imgur_client_id">Imgur クライアント ID を設定</string>
+    <string name="set_imgur_client_id_desc">Imgur で画像が表示されない場合は、独自のクライアント ID を設定してみてください</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPCプレビュー</string>
+    <string name="config_name">構成名</string>
+    <string name="config_name_empty">設定名は空にできません</string>
+    <string name="load_config">ファイルから読み込み</string>
+    <string name="save_config">設定を保存</string>
+    <string name="delete_configs">設定を削除</string>
+    <string name="share_config">設定を共有</string>
+    <string name="select_a_config">設定を選択</string>
+    <string name="configs_directory">設定ディレクトリ</string>
+    <string name="custom_rpc_directory">カスタムRPC設定の保存先ディレクトリ</string>
+    <string name="select_directory">ディレクトリを選択</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; が正常に保存されました</string>
+    <string name="error_saving_config_toast">設定の保存に失敗しました</string>
+    <string name="delete_config_successfully_toast">%1$sを削除しました</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">前回の実行設定をカスタムRPCの
+        フィールドに設定</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">以前の RPC 実行からカスタム RPC フィールドを自動的に設定します</string>
+    <string name="copy_to_custom_rpc">カスタムRPCにコピー</string>
+    <string name="copy_to_custom_rpc_desc">現在のメディア/マニュアルプレゼンスをカスタムRPCエディターにコピーします</string>
+    <string name="copied_to_custom_rpc">カスタムRPC設定にコピーしました</string>
+    <string name="copy_to_custom_rpc_no_presence">コピーするプレゼンスがありません</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">カスタムRPCボード</string>
+    <string name="custom_rpc_board_open">カスタムRPCボードを開く</string>
+    <string name="custom_rpc_board_open_desc">カスタムプレゼンスボードを管理・有効化</string>
+    <string name="custom_rpc_board_add">ボードを追加</string>
+    <string name="custom_rpc_board_edit">ボードを編集</string>
+    <string name="custom_rpc_board_delete">ボードを削除</string>
+    <string name="custom_rpc_board_activate">有効化</string>
+    <string name="custom_rpc_board_deactivate">無効化</string>
+    <string name="custom_rpc_board_label">ボードのラベル</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">カスタム RPC</string>
+    <string name="rpc_tab_console_presets">コンソール RPC</string>
+    <string name="rpc_tab_console_presets_desc">Console RPC をすぐに設定できるプリセットを選んでください。後の Custom RPC タブですべての値を調整できます。</string>
+    <string name="rpc_tab_back_to_settings">Custom RPC の設定に戻る</string>
+    <string name="console_options_title">Console RPC オプション</string>
+    <string name="console_presets_title">プリセット</string>
+    <string name="console_games_title">ゲーム</string>
+    <string name="console_preset_games">プリセットゲーム</string>
+    <string name="console_detected">検出されました</string>
+    <string name="console_detected_in_game">ゲーム中</string>
+    <string name="console_detected_games">検出されたゲーム</string>
+    <string name="console_detected_hint">タップしてこのゲームを Console RPC で使用します</string>
+    <string name="console_game_selected">コンソールRPC用に%1$sを選択しました</string>
+    <string name="console_auto_detect">DroidDeck / Eden を自動検出</string>
+    <string name="console_include_spoofed">偽ビルドを含める</string>
+    <string name="console_preset_name">プリセット名</string>
+    <string name="console_preset_new">新しいプリセット</string>
+    <string name="console_preset_edit">プリセットを編集</string>
+    <string name="console_preset_applied">プリセットが適用されました</string>
+    <string name="console_preset_delete_title">プリセットを削除しますか？</string>
+    <string name="console_preset_delete_desc">プリセットが一覧から削除されます。組み込みプリセットは削除できません。</string>
+    <string name="console_preset_embedded">組み込み</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">アプリ選択</string>
+    <string name="app_preferences">アプリ設定</string>
+    <string name="app_preferences_desc">Manual RPC で有効にするアプリを選択します</string>
+    <string name="turn_on_all_apps">すべてのアプリをオンにする</string>
+    <string name="turn_on_all_apps_desc">すべてのアプリでメディアRPCをオンにする</string>
+    <string name="turn_off_all_apps">すべてのアプリをオフにする</string>
+    <string name="turn_off_all_apps_desc">すべてのアプリでメディアRPCをオフにする</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">アーティスト名を有効化</string>
+    <string name="enable_album_name">アルバム名を有効化</string>
+    <string name="show_app_icon">アプリアイコンを表示</string>
+    <string name="show_channel_icon">チャンネルアイコンを表示</string>
+    <string name="show_channel_icon_desc">動画/チャンネルのアバターを小さな画像として表示します（単一チャンネルの動画/音楽のみ）</string>
+    <string name="show_playback_state">再生状態を表示</string>
+    <string name="show_song_as_title">曲名をタイトルとして表示</string>
+    <string name="show_app_name_in_details">詳細にアプリ名を表示</string>
+    <string name="show_app_name_in_details_desc">メディアRPCプレゼンスの詳細行（2行目）に\&quot; • アプリ名\&quot;を追加します</string>
+    <string name="media_rpc_use_apps_rpc">アプリとゲームを表示</string>
+    <string name="media_rpc_use_apps_rpc_desc">メディアが再生されていない場合、現在開いているアプリやゲームをDiscordアクティビティとして表示します</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">メディアボタンを追加</string>
+    <string name="use_youtube_button_desc">メディア再生時にクリック可能なボタン（YouTube、Spotify、
+        Apple Music、Deezer、SoundCloud、StreetVoice、YMusic）を自動的に追加します</string>
+    <string name="link_to_artist_channel">アーティストのチャンネルへのリンク</string>
+    <string name="link_to_artist_channel_desc">再生中のメディアのアーティストにリンクする2つ目のボタンを追加します</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Manual RPC で実行中のアプリを検出することを許可</string>
+    <string name="manual_rpc_detect_media">Manual RPC にメディア再生を検出させる</string>
+    <string name="manual_rpc_detect_artist">マニュアルRPCでアーティスト名を表示する</string>
+    <string name="manual_rpc_detect_album">マニュアルRPCでアルバム名を表示する</string>
+    <string name="manual_rpc_title_toggle">タイトル</string>
+    <string name="manual_rpc_title_toggle_desc">Discord でアプリ名の代わりに楽曲情報を表示</string>
+    <string name="title_source_song">曲名</string>
+    <string name="title_source_artist">アーティスト</string>
+    <string name="rpc_settings_button_configs">メディア RPC およびアプリケーション検出 RPC のボタン設定</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">検出されたアプリ名</string>
+    <string name="completion_app_name_detected">検出されたアプリ名</string>
+    <string name="completion_media_title">楽曲 / 動画タイトル</string>
+    <string name="completion_media_artist">メインアーティスト</string>
+    <string name="completion_media_author">主な著者</string>
+    <string name="completion_media_album">アルバム名</string>
+    <string name="completion_media_album_artist">アルバムアーティスト</string>
+    <string name="completion_media_duration">トラック長さ</string>
+    <string name="completion_media_writer">作詞者</string>
+    <string name="completion_media_composer">作曲家</string>
+    <string name="completion_battery">バッテリー残量</string>
+    <string name="completion_playback">再生状態</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Discord ゲートウェイでログイン</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">ローカル Discord アプリでログイン</string>
+    <string name="paste_account_token">アカウントトークンを手動で貼り付けてください</string>
+    <string name="logged_in">ログイン済み</string>
+    <string name="logout">ログアウト</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">アプリケーション ID</string>
+    <string name="custom_application_id">カスタムアプリケーション ID</string>
+    <string name="custom_application_id_desc">デフォルトの Discord アプリケーション ID をオーバーライドします</string>
+    <string name="application_id_invalid">有効なアプリケーションIDを入力してください</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">接続方法</string>
+    <string name="rpc_connection_method_desc">Kizzy が Discord に接続する方式を選択します</string>
+    <string name="currently_using">現在使用中: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth（Discord アカウント）</string>
+    <string name="rpc_connection_method_local">ローカル Discord アプリ（ログイン不要）</string>
+    <string name="discord_oauth2_authorize">Discord に接続</string>
+    <string name="discord_oauth2_authorize_desc">Kizzy が Discord プロフィールにアクティビティを表示できるように許可します</string>
+    <string name="discord_oauth2_client_id">Discord OAuthクライアントID</string>
+    <string name="discord_oauth2_client_id_desc">任意のDiscordアプリケーションID (Client ID)。https://discord.com/developers/applications から取得できます。Gateway接続を使う場合は空欄のままにしてください。</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPCアプリ %1$s</string>
+    <string name="tap_to_authorize_app">タップしてアプリ %1$s を許可</string>
+    <string name="authorized_app">許可済み • アプリ %1$s</string>
+    <string name="rpc_app_authorized_toast">RPCアプリ %1$s を許可しました</string>
+    <string name="authorization_failed">許可に失敗しました</string>
+    <string name="unexpected_error">予期しないエラー: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">ユーザープロフィール</string>
+    <string name="go_to_profile">プロフィールに移動</string>
+    <string name="user_profile_bio">自己紹介</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">自己紹介はまだありません。</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">自己紹介はDiscord OAuth2では利用できません。表示するにはアカウントトークンでログインしてください。</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">自己紹介をすべて表示</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">折りたたむ</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">RPCプレビューを開く</string>
+    <string name="user_profile_special_button">スペシャルボタン</string>
+    <string name="user_profile_error">ユーザープロファイルを更新できませんでした：</string>
+    <string name="no_internet_user_profile">インターネットに接続できません。しばらくしてからもう一度お試しください。</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">ダークテーマ</string>
+    <string name="amoled_theme">AMOLED テーマ</string>
+    <string name="follow_system">システムに従う</string>
+    <string name="dynamic_color">ダイナミックカラー</string>
+    <string name="dynamic_color_desc">壁紙から色を適用</string>
+    <string name="primary_color">プライマリカラー</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">テーマのスタイル</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">アプリ全体で使用するデザインシステムを選択</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">セットアップ</string>
+    <string name="setup_desc">続行する前に、すべての機能が正常に動作することを確認するために必要な手順を実行することをお勧めします。</string>
+    <string name="discord_setup_title">始める前に</string>
+    <string name="discord_setup_desc">Discord がプロフィールにアクティビティを表示できることを確認してください。</string>
+    <string name="discord_step1_title">ステップ 1: プライバシー設定を開く</string>
+    <string name="discord_step1_content">Discord アプリを開く → 「あなた」のアイコン（プロフィール画像）をタップ → 設定 (⚙️) をタップ → 下にスクロールして「コンテンツとソーシャル」（旧バージョンでは「アクティビティプライバシー」）をタップします。</string>
+    <string name="discord_step2_title">ステップ 2: アクティビティ共有を有効にする</string>
+    <string name="discord_step2_content">「アクティビティを共有」を見つけてオンにします。「アクティビティを共有する場所」で「すべてのサーバーで共有」を選択します。「マイサーバー」までスクロールし、ステータスを表示したいサーバーをオンにします。</string>
+    <string name="discord_step3_title">ステップ 3: オンライン状態を確認する</string>
+    <string name="discord_step3_content">ステータス（ユーザー名の下）をタップし、オンライン、アイドル、通知オフのいずれかを選択します。⚠️ 不可視は使用しないでください — 不可視のとき Discord は Kizzy のアクティビティを非表示にします。</string>
+    <string name="discord_tip_title">「アクティビティを共有」が見つかりませんか？</string>
+    <string name="discord_tip_content">一部の Discord モバイル版はこのトグルを非表示にします。Chrome で discord.com を開き → デスクトップサイトを有効化 → ログイン → 設定 (⚙️) → アクティビティプライバシー →「アクティビティを共有」をオンにします。</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">権限が必要です</string>
+    <string name="permission_granted">許可済み</string>
+    <string name="permission_not_granted">許可されていません。許可するにはクリックしてください。</string>
+    <string name="grant_permission">権限を許可</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">ストレージアクセス</string>
+    <string name="request_for_storage_access">ストレージアクセス権限は、構成機能が動作するために必要です。権限を許可してください。</string>
+    <string name="text_after_permission_denied">このアプリがパブリックディレクトリに構成を保存するためにストレージアクセスが必要です。許可を付与してください。</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">通知アクセス権限</string>
+    <string name="usage_access">使用状況へのアクセスが必要です</string>
+    <string name="usage_access_desc">アプリケーションが現在実行中のアプリを取得するために使用状況アクセス権限が必要です</string>
+    <string name="allow_usage_access">使用状況アクセスを許可</string>
+    <string name="allow_usage_access_desc">手順2：使用状況アクセスの設定を開き、Kizzy-Enhancedをオンに切り替えてください。</string>
+    <string name="usage_access_required_for_app_detection_rpc">アプリ検出 RPCには使用状況アクセスが必要です。設定で許可してください。</string>
+    <string name="post_notification">通知を投稿する</string>
+    <string name="request_for_post_notification">通知を表示する権限を許可</string>
+    <string name="request_for_notification_access">アプリがメディア情報を取得するには通知アクセスが必要です。表示される設定一覧で\&quot;Kizzy-Enhanced\&quot;を見つけてタップし、トグルを有効にしてください。</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">バッテリー最適化</string>
+    <string name="battery_optimization_desc">Discordリッチプレゼンスが途中で停止しないよう、Kizzyをバックグラウンドで実行し続けます。</string>
+    <string name="battery_optimization_unrestricted">無制限</string>
+    <string name="battery_optimization_restricted">制限あり</string>
+    <string name="background_data_usage">バックグラウンドデータ使用量</string>
+    <string name="background_data_usage_desc">Kizzy がバックグラウンドでモバイル データを使用できるようにすることで、アプリが閉じている間もリッチ プレゼンスが機能し続けるようにします</string>
+    <string name="background_data_usage_allowed">許可される</string>
+    <string name="background_data_usage_restricted">制限付き</string>
+    <string name="background_data_open_settings">オープンデータ設定</string>
+    <string name="background_data_settings_error">このデバイスではバックグラウンド データ設定を開けません</string>
+    <string name="background_data_fallback_hint">デバイスがアプリ情報を開いた場合は、バックグラウンド データ、データ使用量、またはバッテリー/アプリのバッテリー セーバーを探し、バックグラウンド アクティビティを許可します。</string>
+    <string name="use_a_vpn_desc">お住まいの地域ではVPN/DPIを使用しないとDiscordにログインできない場合があります。
+        続行するにはVPN/DPIを使用してください。</string>
+    <string name="user_data_policy">このアプリはユーザーデータを収集しません</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">ログ</string>
+    <string name="pause_logs">ログを一時停止</string>
+    <string name="resume_logs">ログを再開</string>
+    <string name="filter_logs">ログをフィルター</string>
+    <string name="log_level_verbose">詳細</string>
+    <string name="log_level_debug">デバッグ</string>
+    <string name="log_level_info">情報</string>
+    <string name="log_level_warn">警告</string>
+    <string name="log_level_error">エラー</string>
+    <string name="jump_to_top">先頭へ移動</string>
+    <string name="jump_to_bottom">末尾へ移動</string>
+    <string name="save_logs_to_file">ログをファイルに保存</string>
+    <string name="logs_saved_toast">ログを %1$s に保存しました</string>
+    <string name="logs_save_error">ログの保存に失敗しました</string>
+    <string name="tap_to_collapse">タップして折りたたむ</string>
+    <string name="app_crashed">アプリがクラッシュしました</string>
+    <string name="share_crash_logs">ログを共有</string>
+    <string name="share_crash_logs_desc">次のスタックトレースを添えてDiscordチャンネルにログを送信してください：
+        </string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">変更履歴</string>
+    <string name="update_check_for_update">更新を確認中…</string>
+    <string name="update_no_updates_available">更新はありません</string>
+    <string name="update_installing">インストール中…</string>
+    <string name="update_download_error">ダウンロードに失敗しました。もう一度お試しください。</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">差分をダウンロード中</string>
+    <string name="ota_stage_applying_delta">差分を適用中</string>
+    <string name="ota_stage_downloading_entry_bundle">エントリバンドルをダウンロード中</string>
+    <string name="ota_stage_applying_entry_delta">エントリ差分を適用中</string>
+    <string name="ota_stage_rebuilding_apk">APKを再構築中</string>
+    <string name="ota_stage_downloading_update">アップデートをダウンロード中</string>
+    <string name="ota_stage_verifying_checksum">チェックサムを検証中</string>
+    <string name="ota_update_ready">アップデート準備完了</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) のインストール準備ができました。</string>
+    <string name="ota_reconstructed_delta">ABI差分パッチで再構築 &amp; 検証しました。</string>
+    <string name="ota_full_apk_verified">完全なAPKをダウンロード &amp; 検証しました。</string>
+    <string name="ota_install">インストール</string>
+    <string name="ota_update_error">アップデートエラー</string>
+    <string name="update_status_ready">準備完了</string>
+    <string name="update_status_preparing_delta">エントリ差分パッチを準備中...</string>
+    <string name="update_status_downloading_full">フルリリースAPKをダウンロード中...</string>
+    <string name="update_status_patched_ready">パッチ適用済みAPKのインストール準備完了</string>
+    <string name="update_status_full_ready">完全なAPKのインストール準備完了</string>
+    <string name="update_status_update_ready">アップデートのインストール準備完了</string>
+    <string name="update_status_installing">パッケージインストーラーを開いています...</string>
+    <string name="update_status_failed">アップデートに失敗しました</string>
+    <string name="update_install_delta">差分をインストール</string>
+    <string name="update_install_apk">APKをインストール</string>
+    <string name="update_unable_launch_installer">インストーラーを起動できません</string>
+    <string name="update_prepare_failed">アップデートの準備に失敗しました</string>
+    <string name="update_enable_unknown_apps">Kizzy の「不明なアプリのインストール」を有効にしてから、もう一度お試しください。</string>
+    <string name="update_entry_delta_fallback">エントリ差分のインストールが完了しなかったため、完全なAPKをダウンロードしています。</string>
+    <string name="apk_missing_or_unreadable">APKファイルが見つからないか読み取れません: %1$s</string>
+    <string name="apk_fileprovider_error">FileProviderのパスエラー: %1$s</string>
+    <string name="apk_no_installer">このデバイスにAndroidパッケージインストーラーがありません</string>
+    <string name="apk_permission_denied">APKインストーラーの起動時に権限が拒否されました</string>
+    <string name="apk_installer_launch_failed">APKインストーラーを起動できませんでした</string>
+    <string name="apk_unknown_sources_error">不明なアプリのソース設定を開けません</string>
+    <string name="auto_check_update">アップデートを自動確認</string>
+    <string name="auto_check_update_desc">起動時にアプリの新しいバージョンを自動的に確認します。</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">GitHubリポジトリを閲覧</string>
+    <string name="github_latest_release">&amp;quot;最新バージョン &amp;quot;</string>
+    <string name="github_latest_release_desc">最新バージョンと変更履歴を探す</string>
+    <string name="github_discussions">GitHub ディスカッション</string>
+    <string name="github_discussions_desc">質問をしたり、バグを報告したり、フィードバックを共有したりできます</string>
+    <string name="github_issue">GitHubの問題</string>
+    <string name="github_issue_desc">不具合報告や機能リクエストを送信</string>
+    <string name="privacy_policy">プライバシーポリシー</string>
+    <string name="privacy_policy_desc">プライバシーポリシーを表示</string>
+    <string name="credits">クレジット</string>
+    <string name="credits_desc">使用されたライブラリと貢献者にクレジット</string>
+    <string name="design_credits">デザインクレジット</string>
+    <string name="contributors">コントリビューター</string>
+    <string name="drawer_subtitle_help">ヘルプ</string>
+    <string name="drawer_faq">よくある質問</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fmを有効にする</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">ユーザー名</string>
+    <string name="lastfm_password">パスワード</string>
+    <string name="lastfm_login">ログイン</string>
+    <string name="lastfm_logout">ログアウト</string>
+    <string name="lastfm_get_token">トークンを取得</string>
+    <string name="lastfm_get_session">セッションを取得</string>
+    <string name="lastfm_authenticated">認証済み</string>
+    <string name="lastfm_not_authenticated">未認証</string>
+    <string name="lastfm_show_password">パスワードを表示</string>
+    <string name="lastfm_hide_password">パスワードを非表示</string>
+    <string name="login_with_username_password">ユーザー名/パスワードでログイン</string>
+    <string name="lastfm_authorize_toast">ブラウザーで認証し、「セッションを取得」をクリックしてください</string>
+    <string name="lastfm_enter_credentials">まずユーザー名とパスワードを入力してください</string>
+    <string name="lastfm_get_session_failed">Last.fmのセッション取得に失敗しました: %1$s</string>
+    <string name="lastfm_login_failed">Last.fmのログインに失敗しました</string>
+    <string name="lastfm_login_failed_detail">Last.fmのログインに失敗しました: %1$s</string>
+    <string name="lastfm_logged_in">Last.fmにログインしました</string>
+    <string name="lastfm_logged_in_as">%1$s としてLast.fmにログインしました</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fmを有効にする</string>
+    <string name="librefm_api_key">Libre.fm APIキー</string>
+    <string name="librefm_secret">Libre.fm APIシークレット</string>
+    <string name="librefm_username">Libre.fmユーザー名</string>
+    <string name="librefm_password">Libre.fmパスワード</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainzを有効にする</string>
+    <string name="listenbrainz_user_token">ユーザートークン</string>
+    <string name="listenbrainz_user_token_desc">トークンは https://listenbrainz.org/profile/ から取得できます。</string>
+    <string name="listenbrainz_setup_title">ListenBrainzユーザートークン</string>
+    <string name="listenbrainz_setup_desc">AuthTabIntent経由でListenBrainzプロフィールを開き、ユーザートークンをコピーしてから、以下に貼り付けてください。</string>
+    <string name="open_listenbrainz_profile">ListenBrainzプロフィールを開く</string>
+    <string name="connected_as">%1$s として接続しました</string>
+    <string name="verify_and_save">検証 &amp; 保存</string>
+    <string name="listenbrainz_enter_token_first">まずListenBrainzユーザートークンを入力してください</string>
+    <string name="listenbrainz_token_saved">ListenBrainzトークンを保存しました</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">現在のパーティー人数を表示</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discordリーダーボード</string>
+    <string name="discord_leaderboard_desc">リーダーボードをDiscordチャンネルに投稿</string>
+    <string name="discord_leaderboard_enabled">Discordリーダーボードを有効にする</string>
+    <string name="discord_leaderboard_bot_token">ボットトークン</string>
+    <string name="discord_leaderboard_bot_token_desc">チャンネルへのアクセス権を持つDiscordボットのトークン</string>
+    <string name="discord_leaderboard_channel_id">チャンネルID</string>
+    <string name="discord_leaderboard_channel_id_desc">リーダーボード投稿用のDiscordチャンネルID</string>
+    <string name="discord_leaderboard_interval">更新間隔（分）</string>
+    <string name="discord_leaderboard_interval_desc">リーダーボードの更新を投稿する頻度</string>
+    <string name="discord_leaderboard_max_entries">最大エントリ数</string>
+    <string name="discord_leaderboard_max_entries_desc">1回の投稿の最大エントリ数</string>
+    <string name="discord_leaderboard_title">リーダーボードのタイトル</string>
+    <string name="discord_leaderboard_title_desc">埋め込みのタイトル</string>
+    <string name="discord_leaderboard_description">説明</string>
+    <string name="discord_leaderboard_description_desc">埋め込みの説明</string>
+    <string name="discord_leaderboard_submit_score">スコアを送信</string>
+    <string name="discord_leaderboard_submit_score_desc">リーダーボードのスコアを手動で送信</string>
+    <string name="discord_leaderboard_connection">接続</string>
+    <string name="discord_leaderboard_embed">埋め込み</string>
+    <string name="discord_leaderboard_updates">更新</string>
+    <string name="discord_leaderboard_top_entries">上位エントリ</string>
+    <string name="discord_leaderboard_no_entries">まだスコアが送信されていません。</string>
+    <string name="discord_leaderboard_post_now">今すぐ投稿</string>
+    <string name="discord_leaderboard_post_now_desc">現在のリーダーボードを設定したチャンネルに送信します</string>
+    <string name="discord_leaderboard_post_success">リーダーボードを投稿しました</string>
+    <string name="discord_leaderboard_post_failed">リーダーボードを投稿できませんでした。ボットトークン、チャンネルID、権限を確認してください。</string>
+    <string name="discord_leaderboard_no_scores">投稿するスコアがまだありません。</string>
+    <string name="discord_leaderboard_config_missing">投稿を開始するにはボットトークンとチャンネルIDを追加してください</string>
+    <string name="discord_leaderboard_invalid_value">有効な値を入力してください</string>
+    <string name="discord_leaderboard_player_name">プレイヤー名</string>
+    <string name="discord_leaderboard_score">スコア</string>
+    <string name="discord_leaderboard_game_id_optional">ゲームID（任意）</string>
+    <string name="discord_leaderboard_score_saved">スコアを送信しました</string>
+    <string name="discord_leaderboard_entry_points">%1$dポイント</string>
+    <string name="no_about_me_text_is_set_on_this_account">このアカウントには自己紹介テキストが設定されていません。</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">カスタムアバターまたはプロフィールバナーが設定されていません。</string>
+    <string name="no_media_detected_yet">メディアはまだ検出されていません。</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">メディアが検出されませんでした。対応アプリまたはブラウザで何か再生してください。</string>
+    <string name="not_connected">未接続</string>
+    <string name="not_connected_1">未接続。</string>
+    <string name="not_logged_in">ログインしていません</string>
+    <string name="not_signed_in">サインインしていません</string>
+    <string name="numeric_application_id">数値アプリケーション ID</string>
+    <string name="open">開く</string>
+    <string name="open_sign_in_link">サインインリンクを開く</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord サインインリンクをブラウザで開きました。</string>
+    <string name="opening_browser">ブラウザを開いています…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">再生位置はトラックの長さを超えることはできません。</string>
+    <string name="profile">プロフィール</string>
+    <string name="profile_artwork_loaded_from_discord">プロフィールアートワークが Discord から読み込まれました。</string>
+    <string name="rpc_settings">RPC 設定</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC ボタンの URL は HTTP または HTTPS を使用する必要があります。</string>
+    <string name="remember_bot_token">ボット トークンを記憶する</string>
+    <string name="reset_to_english">英語にリセット</string>
+    <string name="save_token">トークンを保存</string>
+    <string name="saving">保存中…</string>
+    <string name="scanning_for_media">メディアをスキャン中…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling にはトラック タイトルとアーティストの両方が必要です。</string>
+    <string name="show_album_name">アルバム名を表示</string>
+    <string name="show_artist_name">アーティスト名を表示</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Discord プロフィールの詳細を読み込むには、もう一度サインインしてください。</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Discord からサインアウトしました。OAuth2 トークンは取り消されました。</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">サインアウトしました。保存済みの OAuth2 セッションは見つかりませんでした。</string>
+    <string name="signing_out_of_discord">Discord からサインアウトしています...</string>
+    <string name="signing_out">サインアウト中…</string>
+    <string name="starting_discord_oauth2_login">Discord OAuth2 ログインを開始しています...</string>
+    <string name="system_default">システム既定</string>
+    <string name="update_presence">プレゼンスを更新</string>
+    <string name="user_token">ユーザー トークン</string>
+    <string name="asset_key_or_url">アセット キーまたは URL</string>
+    <string name="hover_text">ホバー テキスト</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings トークン</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway イベントを読み取れませんでした。再接続を試みます。</string>
+    <string name="api_key">API キー</string>
+    <string name="api_secret">API シークレット</string>
+    <string name="activity_details">アクティビティ詳細</string>
+    <string name="activity_large_image">アクティビティ ラージ画像</string>
+    <string name="activity_large_text">アクティビティ ラージテキスト</string>
+    <string name="activity_name">アクティビティ名</string>
+    <string name="activity_state">アクティビティ状態</string>
+    <string name="activity_type">アクティビティタイプ</string>
+    <string name="all_rpc_modes_off">すべての RPC モードがオフ</string>
+    <string name="app_detection">アプリ検出</string>
+    <string name="apply_custom_presence">カスタム プレゼンスを適用</string>
+    <string name="artist_album">アーティスト · アルバム</string>
+    <string name="authorize">承認</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">ブラウザで Music Presence を承認し、[サインインを完了] をクリックしてください。</string>
+    <string name="auto_detect">自動検出</string>
+    <string name="bot_gateway_is_ready">ボット ゲートウェイの準備ができました。</string>
+    <string name="bot_activity_updated">ボット アクティビティが更新されました。</string>
+    <string name="bot_token">ボット トークン</string>
+    <string name="browser_tabs">ブラウザ タブ</string>
+    <string name="browser_opened_waiting_for_discord_authorization">ブラウザが開かれました。Discord の承認を待っています...</string>
+    <string name="canceling_browser_sign_in">ブラウザ サインインをキャンセル中...</string>
+    <string name="channel">チャンネル</string>
+    <string name="connect">接続</string>
+    <string name="connected_to_discord_desktop">Discord デスクトップに接続されました</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">ボットとして Discord Gateway に接続中...</string>
+    <string name="connecting_to_discord_desktop">Discord デスクトップに接続中...</string>
+    <string name="connecting">接続中…</string>
+    <string name="custom_rpc_applied">カスタム RPC が適用されました。</string>
+    <string name="dark">ダーク</string>
+    <string name="desktop_rpc">デスクトップ RPC</string>
+    <string name="desktop_activity_updated">デスクトップ アクティビティが更新されました。</string>
+    <string name="detect_now">今すぐ検出</string>
+    <string name="detection">検出</string>
+    <string name="detection_sources">検出ソース</string>
+    <string name="disconnect">切断</string>
+    <string name="disconnected">切断されました</string>
+    <string name="disconnecting">切断中...</string>
+    <string name="disconnecting_1">切断中…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway が接続を閉じました。クライアントは再接続を試みます。</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway の接続が終了しました。</string>
+    <string name="discord_login">Discord でログイン</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth セッションは期限切れです。再度ログインしてください。</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 ログインがキャンセルされました。</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 ログインがタイムアウトしました。</string>
+    <string name="discord_bot_token">Discord ボットトークン</string>
+    <string name="discord_dark">Discord ダーク</string>
+    <string name="discord_light">Discord ライト</string>
+    <string name="discord_login_was_cancelled">Discord ログインがキャンセルされました。</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">各 RPC ボタンにはラベルと URL の両方が必要です。</string>
+    <string name="enable_app_detection">アプリ検出を有効にする</string>
+    <string name="enter_a_discord_bot_token">Discord ボットトークンを入力してください。</string>
+    <string name="enter_a_listenbrainz_user_token">ListenBrainz ユーザートークンを入力してください。</string>
+    <string name="enter_activity_details_or_state_before_connecting">接続する前にアクティビティの詳細またはステータスを入力してください。</string>
+    <string name="enter_an_activity_name">アクティビティ名を入力してください。</string>
+    <string name="enter_the_numeric_discord_application_id_first">まず数値の Discord アプリケーション ID を入力してください。</string>
+    <string name="field_urls">URL フィールド</string>
+    <string name="finish_sign_in">サインインを完了</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">ブラウザで開いている認証を先に完了してください。</string>
+    <string name="follow_system_language">システム言語を使用</string>
+    <string name="idle_press_detect_now">アイドル — 「Detect now」を押す</string>
+    <string name="last_fm_api_key">Last.fm API キー</string>
+    <string name="last_fm_api_secret">Last.fm API シークレット</string>
+    <string name="libre_fm_api_key">Libre.fm API キー</string>
+    <string name="libre_fm_api_secret">Libre.fm API シークレット</string>
+    <string name="light">ライト</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz はこの認証フローを使用しません。</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz トークンが保存されました。</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz はブラウザ認証の代わりにユーザートークンを使用します。</string>
+    <string name="listening_to_music">音楽を聴いています</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">ボットとしてログインしました。トークンは OS の認証情報ストアに暗号化されて保存されます。</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">ログアウトしました。保存済みのボット認証情報は削除されました。</string>
+    <string name="logging_out">ログアウト中…</string>
+    <string name="login">ログイン</string>
+    <string name="login_with_discord">Discord でログイン</string>
+    <string name="media_players">メディアプレーヤー</string>
+    <string name="media_detection">メディア検出</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">メディアのタイムラインが Discord のタイムスタンプ制限を超えています。</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced のデスクトップ版。</string>
+    <string name="native_now_playing">再生中</string>
+</resources>

@@ -1,0 +1,761 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">مرحبًا بك</string>
+    <string name="features">الميزات</string>
+    <string name="account">الحساب</string>
+    <string name="display">العرض</string>
+    <string name="about">حول</string>
+    <string name="settings">الإعدادات</string>
+    <string name="advanced_settings">الإعدادات المتقدمة</string>
+    <string name="general_settings">عام</string>
+    <string name="language">اللغة</string>
+    <string name="version">الإصدار</string>
+    <string name="more">المزيد</string>
+    <string name="coming_soon">قريبًا</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">تشغيل</string>
+    <string name="state_off">إيقاف</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">نعم</string>
+    <string name="cancel">إلغاء</string>
+    <string name="confirm">تأكيد</string>
+    <string name="save">احفظ</string>
+    <string name="delete">احذف</string>
+    <string name="clear">مسح</string>
+    <string name="clear_all_fields">مسح جميع الحقول</string>
+    <string name="copy">نسخ</string>
+    <string name="copied_to_clipboard">تم النسخ إلى الحافظة</string>
+    <string name="paste">لصق</string>
+    <string name="update">تحديث</string>
+    <string name="restart">إعادة تشغيل</string>
+    <string name="stop">توقف</string>
+    <string name="exit">خروج</string>
+    <string name="skip">تجاوز</string>
+    <string name="search">بحث</string>
+    <string name="search_placeholder">ابحث…</string>
+    <string name="selected">محدد</string>
+    <string name="are_you_sure">هل أنت متأكد؟</string>
+    <string name="retry">حاول مرة أخرى</string>
+    <string name="learn_more">اعرف المزيد</string>
+    <string name="mandatory">إجباري</string>
+    <string name="optional">اختياري</string>
+    <string name="auto_scroll">التمرير التلقائي</string>
+    <string name="compact_mode">الوضع المدمج</string>
+    <string name="developer_mode">وضع المطوّر</string>
+    <string name="idling_notification">غير نشط…</string>
+    <string name="no_internet_connection">لا يوجد اتصال بالإنترنت</string>
+    <string name="unknown_error">حدث خطأ غير متوقع</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">إضافة RPC</string>
+    <string name="home_add_rpc_tooltip">إضافة نسخة RPC جديدة (وسائط، يدوي أو مخصص)</string>
+    <string name="add_rpc_select_type">اختر نوع RPC:</string>
+    <string name="choose_rpc">اختر RPC</string>
+    <string name="rich_presence_active">Rich Presence نشط</string>
+    <string name="stop_rpc">توقف RPC</string>
+    <string name="stop_rpc_toast">تم إيقاف جميع الخدمات</string>
+    <string name="service_enabled">تم تمكين الخدمة</string>
+    <string name="hide_on_pause">إخفاء RPC عند الإيقاف المؤقت</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">اكتشاف التطبيقات RPC</string>
+    <string name="app_detection_rpc_details">يسمح لك Kizzy بمشاركة نشاطك الحالي على Discord من خلال اكتشاف التطبيق الذي تستخدمه على جهازك عبر اكتشاف التطبيقات RPC.</string>
+    <string name="enable_app_detection_rpc">تفعيل اكتشاف التطبيقات RPC</string>
+    <string name="start_app_detection_rpc">بدء اكتشاف التطبيقات RPC</string>
+    <string name="start_app_detection_rpc_toast">تم بدء اكتشاف التطبيقات RPC</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC الوسائط</string>
+    <string name="media_rpc_details">يستخدم مزيج الوسائط الحالي الخاص بك لـ Discord مع Media RPC.</string>
+    <string name="enable_media_rpc">تفعيل Media RPC</string>
+    <string name="start_media_rpc">ابدأ Media RPC</string>
+    <string name="start_media_rpc_toast">تم بدء Media RPC</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC مخصص</string>
+    <string name="custom_rpc_details">يسمح بإنشاء حضور غني مخصص مع Custom RPC.</string>
+    <string name="enable_custom_rpc">تفعيل Custom RPC</string>
+    <string name="start_custom_rpc_toast">تم بدء Custom RPC</string>
+    <string name="custom_rpc_running">Custom RPC يعمل</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">يسمح بتعيين حضورك على Discord باستخدام إعدادات مسبقة مع Console RPC.</string>
+    <string name="enable_console_rpc">تفعيل Console RPC</string>
+    <string name="start_console_rpc_toast">تم بدء Console RPC</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC اليدوي</string>
+    <string name="manual_rpc_details">التبديل بين اكتشاف التطبيقات RPC و Media RPC.</string>
+    <string name="enable_manual_rpc">تفعيل Manual RPC</string>
+    <string name="start_manual_rpc">ابدأ Manual RPC</string>
+    <string name="start_manual_rpc_toast">تم بدء Manual RPC</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">ابدأ التطبيق الآن</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">الاسم: اسم اللعبة أو التطبيق</string>
+    <string name="activity_type_label">النوع: ما يفعله اللاعب (مثلًا “يلعب”، “يشاهد”، “يستمع”)</string>
+    <string name="custom_activity_type_desc">يتجاوز نوع النشاط الافتراضي. يعمل لـ media و experimental RPC فقط</string>
+    <string name="activity_type_invalid">أدخل نوع نشاط صالحاً (0-5، باستثناء 4)</string>
+    <string name="activity_type_not_rich_presence">لا يتم عرض الحالة المخصصة (4) وحالة هانغ (6) كبطاقات حضور غني</string>
+    <string name="activity_details_label">التفاصيل: الوصف الرئيسي</string>
+    <string name="enter_details">أدخل التفاصيل</string>
+    <string name="activity_state_label">الحالة: الحالة الثانوية</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">يلعب لعبة</string>
+    <string name="activity_listening_title">يستمع إلى %1$s</string>
+    <string name="activity_watching_title">يشاهد %1$s</string>
+    <string name="activity_competiting_title">يتنافس في %1$s</string>
+    <string name="activity_competitive">تنافسي</string>
+    <string name="activity_streaming_title">يدير بثًا على %1$s</string>
+    <string name="activity_type_playing">اللعب</string>
+    <string name="activity_type_streaming">البث المباشر</string>
+    <string name="activity_type_listening">الاستماع</string>
+    <string name="activity_type_watching">المشاهدة</string>
+    <string name="activity_type_custom_status">الحالة المخصصة</string>
+    <string name="activity_type_competing">المنافسة</string>
+    <string name="activity_type_hang_status">حالة هانغ</string>
+    <string name="activity_type_auto">تلقائي</string>
+    <string name="activity_fallback_music">موسيقى</string>
+    <string name="activity_fallback_video">فيديو</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">تلقائي · %1$s</string>
+    <string name="auto_detect_activity_type">الكشف التلقائي عن نوع النشاط</string>
+    <string name="auto_detect_activity_type_desc">يُكتشف تطبيقات الموسيقى كموسيقى وتُكتشف تطبيقات الفيديو كفيديو، لذا لم يعد YouTube Music يظهر كلعبة. النوع المختار لتطبيق واحد له الأولوية دائمًا.</string>
+    <string name="activity_type_fallback_desc">يُستخدم للتطبيقات التي لم يتم التعرف عليها، ولكل تطبيق عند إيقاف الكشف التلقائي.</string>
+    <string name="custom_activity_status">حالة النشاط المخصصة</string>
+    <string name="custom_activity_status_desc">يتجاوز حالة النشاط الافتراضية</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">متصل</string>
+    <string name="status_idle">غير نشط</string>
+    <string name="status_dnd">لا تزعج</string>
+    <string name="status_invisible_offline">غير مرئي ومDisplayed كـ غير متصل</string>
+    <string name="status_offline">غير متصل</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">الحفلة: يعرض حجم الحفلة وسعتها</string>
+    <string name="party_max">الحد الأقصى لحجم الحفلة</string>
+    <string name="user_profile_party">(%1$d من %2$d)</string>
+    <string name="party_invalid_number">يجب أن يكون حجم الحفلة عددًا صحيحًا</string>
+    <string name="party_less_than_zero">يجب أن يكون حجم الحفلة أكبر من الصفر</string>
+    <string name="party_greater_than_max">لا يجب أن يتجاوز حجم الحفلة الحالي الحد الأقصى لحجم الحفلة</string>
+    <string name="party_max_cannot_be_empty">الحد الأقصى لحجم الحفلة لا يمكن أن يكون فارغًا</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">تفعيل الطوابع الزمنية</string>
+    <string name="activity_start_timestamps">الطوابع الزمنية للبدء</string>
+    <string name="activity_stop_timestamps">الطوابع الزمنية للتوقف</string>
+    <string name="start_timestamp_ms">الطابع الزمني للبدء (بالميلي ثانية)</string>
+    <string name="end_timestamp_ms">الطابع الزمني للانتهاء (بالميلي ثانية)</string>
+    <string name="timestamp_mode">وضع الطابع الزمني</string>
+    <string name="timestamp_mode_default">الوسائط / التطبيق (الافتراضي)</string>
+    <string name="timestamp_mode_current">نفس الوقت الحالي من اليوم</string>
+    <string name="timestamp_mode_custom">مخصص</string>
+    <string name="time_elapsed">مر %1$s</string>
+    <string name="time_left">بقي %1$s</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">منصة النشاط</string>
+    <string name="platform_none_desktop">لا شيء (سطح المكتب)</string>
+    <string name="platform_desktop">سطح المكتب</string>
+    <string name="platform_web">الويب</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">أزرار RPC</string>
+    <string name="button1_label">نص الزر 1 للنشاط</string>
+    <string name="button1_url">رابط الزر 1</string>
+    <string name="button2_label">نص الزر 2 للنشاط</string>
+    <string name="button2_url">رابط الزر 2</string>
+    <string name="activity_button_max_character">الحد الأقصى لعدد الأحرف هو 31</string>
+    <string name="use_custom_buttons">استخدام أزرار مخصصة</string>
+    <string name="use_custom_buttons_desc">استخدام أزرار محددة مسبقًا للعرض على Media و AppDetection RPC</string>
+    <string name="stream_url">رابط البث</string>
+    <string name="stream_url_info">لروابط https://twitch.tv/ و https://youtube.com/ فقط سيعمل.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">رابط التفاصيل</string>
+    <string name="rpc_state_url">رابط الحالة</string>
+    <string name="rpc_large_url">رابط الصورة الكبيرة</string>
+    <string name="rpc_small_url">رابط الصورة الصغيرة</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">صورة كبيرة للنشاط</string>
+    <string name="small_image">صورة صغيرة للنشاط</string>
+    <string name="large_text">نص كبير للنشاط</string>
+    <string name="small_text">نص صغير للنشاط</string>
+    <string name="browse_files">استعرض الملفات</string>
+    <string name="upload_image">تحميل صورة</string>
+    <string name="show_cover_art">إظهار غلاف الألبوم</string>
+    <string name="show_cover_art_desc">عرض غلاف الألبوم كصورة كبيرة</string>
+    <string name="rpc_hide_cover_art">إخفاء الصور الغلافية</string>
+    <string name="rpc_hide_cover_art_desc">إظهار النص فقط في جميع أنواع RPC (الوسائط، المخصص، الكونسول، التجريبي). لن تظهر الأغلفة على Discord.</string>
+    <string name="rpc_default_cover_art_large">الصورة الغلافية الكبيرة الافتراضية</string>
+    <string name="rpc_default_cover_art_large_desc">رابط الصورة الذي يُستخدم كغلاف كبير عندما لا يحتوي الإشعار على صورة غلافية</string>
+    <string name="rpc_default_cover_art_small">الصورة الغلافية الصغيرة الافتراضية</string>
+    <string name="rpc_default_cover_art_small_desc">رابط الصورة الذي يُستخدم كغلاف صغير عندما لا يحتوي الإشعار على صورة غلافية</string>
+    <string name="use_low_res_icon">استخدام صور بدقة منخفضة</string>
+    <string name="use_low_res_icon_desc">استخدام أيقونة تطبيق بدقة منخفضة للعرض في RPC (قم بتشغيل هذا إذا انهار RPC). سيُطبق هذا الإعداد أيضًا على التطبيقات.</string>
+    <string name="delete_saved_icon_urls">حذف روابط الأيقونات المحفوظة</string>
+    <string name="delete_saved_icon_urls_desc">حذف روابط أيقونات التطبيقات المحفوظة في الملفات المحلية (استخدم هذا فقط عند الحاجة لأنه سيرسل الصور إلى خوادم Discord مرة أخرى، مما يستهلك المزيد من البيانات)</string>
+    <string name="use_imgur_desc">استخدم Imgur كوكيل صورة بديل.</string>
+    <string name="set_imgur_client_id">تعيين معرف عميل Imgur</string>
+    <string name="set_imgur_client_id_desc">إذا لم تظهر الصور باستخدام Imgur، يمكنك محاولة تعيين معرف العميل الخاص بك</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">معاينة RPC</string>
+    <string name="config_name">اسم الإعدادات</string>
+    <string name="config_name_empty">اسم الإعدادات لا يمكن أن يكون فارغًا</string>
+    <string name="load_config">تحميل من الملفات</string>
+    <string name="save_config">حفظ الإعدادات</string>
+    <string name="delete_configs">حذف الإعدادات</string>
+    <string name="share_config">مشاركة الإعدادات</string>
+    <string name="select_a_config">اختر إعدادًا</string>
+    <string name="configs_directory">دليل الإعدادات</string>
+    <string name="custom_rpc_directory">دليل لتخزين إعدادات Custom RPC</string>
+    <string name="select_directory">اختر الدليل</string>
+    <string name="saved_config_toast">تم حفظ &quot;%1$s&quot; بنجاح</string>
+    <string name="error_saving_config_toast">خطأ في حفظ الإعدادات</string>
+    <string name="delete_config_successfully_toast">تم حذف %1$s بنجاح</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">تعيين الإعداد السابق في حقول Custom RPC</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">تعيين الحقول تلقائيًا في Custom RPC من آخر RPC تم تشغيله</string>
+    <string name="copy_to_custom_rpc">النسخ إلى RPC المخصص</string>
+    <string name="copy_to_custom_rpc_desc">نسخ الحضور الحالي للوسائط/اليدوي إلى محرر RPC المخصص</string>
+    <string name="copied_to_custom_rpc">تم النسخ إلى إعداد RPC المخصص</string>
+    <string name="copy_to_custom_rpc_no_presence">لا يوجد حضور لنسخه</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">لوحة RPC المخصص</string>
+    <string name="custom_rpc_board_open">فتح لوحة RPC المخصص</string>
+    <string name="custom_rpc_board_open_desc">إدارة وتفعيل لوحات الحضور المخصصة</string>
+    <string name="custom_rpc_board_add">إضافة لوحة</string>
+    <string name="custom_rpc_board_edit">تعديل اللوحة</string>
+    <string name="custom_rpc_board_delete">حذف اللوحة</string>
+    <string name="custom_rpc_board_activate">تفعيل</string>
+    <string name="custom_rpc_board_deactivate">إلغاء التفعيل</string>
+    <string name="custom_rpc_board_label">تسمية اللوحة</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC مخصص</string>
+    <string name="rpc_tab_console_presets">RPC وحدة التحكم</string>
+    <string name="rpc_tab_console_presets_desc">اختر إعدادًا مسبقًا لإعداد Console RPC بسرعة. يمكنك تعديل كل قيمة لاحقًا في تبويب Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">العودة إلى إعدادات Custom RPC</string>
+    <string name="console_options_title">خيارات Console RPC</string>
+    <string name="console_presets_title">الإعدادات المسبقة</string>
+    <string name="console_games_title">الألعاب</string>
+    <string name="console_preset_games">ألعاب مُعدَّة مسبقًا</string>
+    <string name="console_detected">تم الاكتشاف</string>
+    <string name="console_detected_in_game">في اللعبة</string>
+    <string name="console_detected_games">الألعاب المكتشفة</string>
+    <string name="console_detected_hint">اضغط لاستخدام هذه اللعبة مع Console RPC</string>
+    <string name="console_game_selected">تم تحديد %1$s لـ RPC الكونسول</string>
+    <string name="console_auto_detect">الكشف التلقائي عن DroidDeck / Eden</string>
+    <string name="console_include_spoofed">تضمين البناءات المزيفة</string>
+    <string name="console_preset_name">اسم الإعداد المسبق</string>
+    <string name="console_preset_new">إعداد مسبق جديد</string>
+    <string name="console_preset_edit">تعديل الإعداد المسبق</string>
+    <string name="console_preset_applied">تم تطبيق الضبط المسبق</string>
+    <string name="console_preset_delete_title">حذف الإعداد المسبق؟</string>
+    <string name="console_preset_delete_desc">ستتم إزالة الإعداد المسبق من القائمة. لا يمكن حذف الإعدادات المسبقة المدمجة.</string>
+    <string name="console_preset_embedded">مدمج</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">اختيار التطبيق</string>
+    <string name="app_preferences">تفضيلات التطبيق</string>
+    <string name="app_preferences_desc">اختر التطبيقات المفعلة لـ Manual RPC</string>
+    <string name="turn_on_all_apps">تشغيل جميع التطبيقات</string>
+    <string name="turn_on_all_apps_desc">تفعيل RPC للوسائط لجميع التطبيقات</string>
+    <string name="turn_off_all_apps">إيقاف جميع التطبيقات</string>
+    <string name="turn_off_all_apps_desc">إيقاف RPC للوسائط لجميع التطبيقات</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">تفعيل اسم الفنان</string>
+    <string name="enable_album_name">تفعيل اسم الألبوم</string>
+    <string name="show_app_icon">إظهار أيقونة التطبيق</string>
+    <string name="show_channel_icon">إظهار أيقونة القناة</string>
+    <string name="show_channel_icon_desc">إظهار صورة القناة/الفيديو الرمزية كصورة صغيرة (للفيديو/الموسيقى ذات القناة الواحدة فقط)</string>
+    <string name="show_playback_state">إظهار حالة التشغيل</string>
+    <string name="show_song_as_title">إظهار الأغنية كعنوان</string>
+    <string name="show_app_name_in_details">إظهار اسم التطبيق في التفاصيل</string>
+    <string name="show_app_name_in_details_desc">أضف \&quot; • اسم التطبيق\&quot; إلى سطر التفاصيل (السطر 2) في حضور RPC للوسائط</string>
+    <string name="media_rpc_use_apps_rpc">إظهار التطبيقات والألعاب</string>
+    <string name="media_rpc_use_apps_rpc_desc">عند عدم تشغيل أي وسائط، اعرض التطبيق أو اللعبة المفتوحة حالياً كنشاط Discord الخاص بك</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">إضافة زر وسائط</string>
+    <string name="use_youtube_button_desc">إضافة زر قابل للنقر تلقائيًا (YouTube، Spotify، Apple Music، Deezer، SoundCloud، StreetVoice، YMusic) عند تشغيل الوسائط</string>
+    <string name="link_to_artist_channel">رابط إلى قناة الفنان</string>
+    <string name="link_to_artist_channel_desc">يربط الزر بقناة الفنان بدلاً من المسار/الفيديو</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">السماح لـ Experimental باكتشاف التطبيقات قيد التشغيل</string>
+    <string name="manual_rpc_detect_media">السماح لـ Experimental باكتشاف تشغيل الوسائط</string>
+    <string name="manual_rpc_detect_artist">السماح لـ RPC اليدوي بعرض اسم الفنان</string>
+    <string name="manual_rpc_detect_album">السماح لـ RPC اليدوي بعرض اسم الألبوم</string>
+    <string name="manual_rpc_title_toggle">العنوان</string>
+    <string name="manual_rpc_title_toggle_desc">إظهار معلومات الأغنية في عنوان النشاط بدلاً من اسم التطبيق</string>
+    <string name="title_source_song">اسم الأغنية</string>
+    <string name="title_source_artist">الفنان</string>
+    <string name="rpc_settings_button_configs">إعدادات أزرار Media و AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">اسم التطبيق</string>
+    <string name="completion_app_name_detected">اسم التطبيق المكتشف</string>
+    <string name="completion_media_title">عنوان الأغنية/الفيديو</string>
+    <string name="completion_media_artist">الفنان الرئيسي</string>
+    <string name="completion_media_author">المؤلف الرئيسي</string>
+    <string name="completion_media_album">اسم الألبوم</string>
+    <string name="completion_media_album_artist">فنان الألبوم</string>
+    <string name="completion_media_duration">مدة المسار</string>
+    <string name="completion_media_writer">الكاتب</string>
+    <string name="completion_media_composer">المؤلف الموسيقي</string>
+    <string name="completion_battery">مستوى البطارية</string>
+    <string name="completion_playback">حالة التشغيل</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">تسجيل الدخول عبر بوابة Discord</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">تسجيل الدخول عبر تطبيق Discord المحلي</string>
+    <string name="paste_account_token">الصق رمز حسابك يدوياً</string>
+    <string name="logged_in">تم تسجيل الدخول</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">معرف التطبيق</string>
+    <string name="custom_application_id">معرف تطبيق النشاط المخصص</string>
+    <string name="custom_application_id_desc">يتجاوز معرف تطبيق Discord الافتراضي</string>
+    <string name="application_id_invalid">يرجى إدخال معرف تطبيق صالح</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">طريقة الاتصال</string>
+    <string name="rpc_connection_method_desc">اختر كيف يتصل Kizzy بـ Discord</string>
+    <string name="currently_using">يُستخدم حاليًا: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (حساب Discord الخاص بك)</string>
+    <string name="rpc_connection_method_local">تطبيق Discord المحلي (بدون تسجيل دخول)</string>
+    <string name="discord_oauth2_authorize">الاتصال بـ Discord</string>
+    <string name="discord_oauth2_authorize_desc">اسمح لـ Kizzy بعرض نشاطك على ملفك الشخصي على Discord</string>
+    <string name="discord_oauth2_client_id">معرّف عميل Discord OAuth</string>
+    <string name="discord_oauth2_client_id_desc">معرف تطبيق Discord الاختياري (Client ID) من https://discord.com/developers/applications. اتركه فارغًا لاستخدام اتصال Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">تطبيق RPC %1$s</string>
+    <string name="tap_to_authorize_app">اضغط لتوثيق التطبيق %1$s</string>
+    <string name="authorized_app">تم التوثيق • تطبيق %1$s</string>
+    <string name="rpc_app_authorized_toast">تم توثيق تطبيق RPC %1$s</string>
+    <string name="authorization_failed">فشلت المصادقة</string>
+    <string name="unexpected_error">خطأ غير متوقع: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">الملف الشخصي للمستخدم</string>
+    <string name="go_to_profile">انتقل إلى الملف الشخصي</string>
+    <string name="user_profile_bio">عني</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">لا توجد نبذة حتى الآن.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">النبذة غير متاحة عبر Discord OAuth2. سجّل الدخول برمز مميز للحساب لعرضها.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">عرض النبذة الكاملة</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">عرض أقل</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">فتح معاينة RPC</string>
+    <string name="user_profile_special_button">زر خاص</string>
+    <string name="user_profile_error">تعذر تحديث ملف تعريف المستخدم:</string>
+    <string name="no_internet_user_profile">لا يوجد اتصال بالإنترنت. حاول مرة أخرى لاحقًا.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">السمة الداكنة</string>
+    <string name="amoled_theme">السمة AMOLED</string>
+    <string name="follow_system">اتبع النظام</string>
+    <string name="dynamic_color">اللون الديناميكي</string>
+    <string name="dynamic_color_desc">تطبيق ألوان من خلفية الشاشة</string>
+    <string name="primary_color">اللون الأساسي</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">نمط السمة</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">اختر نظام التصميم المستخدم في التطبيق</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">الإعداد</string>
+    <string name="setup_desc">قبل المضي قدمًا، يوصى بإجراء الإجراءات اللازمة للتأكد من عمل جميع ميزات التطبيق.</string>
+    <string name="discord_setup_title">قبل أن تبدأ</string>
+    <string name="discord_setup_desc">تأكد من أن Discord يسمح بعرض نشاطك على ملفك الشخصي.</string>
+    <string name="discord_step1_title">الخطوة 1: افتح إعدادات الخصوصية</string>
+    <string name="discord_step1_content">افتح تطبيق Discord → اضغط على أيقونة «أنت» (صورة الملف الشخصي) → اضغط على «الإعدادات» (⚙️) → مرّر إلى الأسفل واضغط على «المحتوى والشبكات الاجتماعية» (أو «خصوصية النشاط» في الإصدارات الأقدم).</string>
+    <string name="discord_step2_title">الخطوة 2: فعّل مشاركة النشاط</string>
+    <string name="discord_step2_content">ابحث عن «مشاركة نشاطي» وفعّله. ضمن «أين أشارك نشاطي»، اختر «المشاركة في جميع الخوادم». مرّر إلى «خوادمي» وفعّل الخوادم التي تريد أن يظهر فيها حالتك.</string>
+    <string name="discord_step3_title">الخطوة 3: تحقق من حالة اتصالك</string>
+    <string name="discord_step3_content">اضغط على حالتك (أسفل اسم المستخدم) واختر متصل أو خامل أو لا تزعجني. ⚠️ لا تستخدم غير مرئي — يخفي Discord نشاط Kizzy عندما تكون غير مرئي.</string>
+    <string name="discord_tip_title">ألا تجد «مشاركة نشاطي»؟</string>
+    <string name="discord_tip_content">تخفي بعض إصدارات Discord للهواتف هذا المفتاح. افتح discord.com في Chrome → فعّل «موقع سطح المكتب» → سجّل الدخول → الإعدادات (⚙️) → خصوصية النشاط → فعّل «مشاركة نشاطي».</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">الإذن مطلوب</string>
+    <string name="permission_granted">ممنوح</string>
+    <string name="permission_not_granted">غير منحوح، انقر للموافقة</string>
+    <string name="grant_permission">منح الإذن</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">وصول التخزين</string>
+    <string name="request_for_storage_access">يتطلب إذن الوصول إلى التخزين ليعمل تكوين الإعدادات. يرجى منح الإذن.</string>
+    <string name="text_after_permission_denied">إن الوصول إلى التخزين مهم لتطبيق هذا لحفظ الإعدادات في الدلائل العامة. يرجى منح الإذن.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">إذن الوصول إلى الإشعارات</string>
+    <string name="usage_access">وصول الاستخدام مطلوب</string>
+    <string name="usage_access_desc">يتطلب وصول الاستخدام للتطبيق للحصول على التطبيق قيد التشغيل الحالي</string>
+    <string name="allow_usage_access">السماح بالوصول إلى الاستخدام</string>
+    <string name="allow_usage_access_desc">الخطوة 2: افتح إعدادات الوصول إلى الاستخدام وفعّل Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">الوصول إلى الاستخدام مطلوب لاكتشاف التطبيقات RPC. يرجى منحه من الإعدادات.</string>
+    <string name="post_notification">نشر إشعار</string>
+    <string name="request_for_post_notification">منح إذن عرض الإشعار</string>
+    <string name="request_for_notification_access">يتطلب وصول الإشعارات للتطبيق لاستخراج معلومات الوسائط.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">تحسين البطارية</string>
+    <string name="battery_optimization_desc">أبقِ Kizzy يعمل في الخلفية حتى لا يتوقف الحضور الغني في Discord بعد فترة</string>
+    <string name="battery_optimization_unrestricted">غير مقيد</string>
+    <string name="battery_optimization_restricted">مقيد</string>
+    <string name="background_data_usage">استخدام بيانات الخلفية</string>
+    <string name="background_data_usage_desc">اسمح لـ Kizzy باستخدام بيانات الهاتف المحمول في الخلفية حتى يستمر Rich Presence في العمل أثناء إغلاق التطبيق</string>
+    <string name="background_data_usage_allowed">مسموح</string>
+    <string name="background_data_usage_restricted">مقيد</string>
+    <string name="background_data_open_settings">افتح إعدادات البيانات</string>
+    <string name="background_data_settings_error">غير قادر على فتح إعدادات بيانات الخلفية على هذا الجهاز</string>
+    <string name="background_data_fallback_hint">إذا فتح جهازك معلومات التطبيق، فابحث عن بيانات الخلفية، أو استخدام البيانات، أو موفر طاقة البطارية / التطبيق واسمح بالنشاط في الخلفية</string>
+    <string name="use_a_vpn_desc">قد لا يعمل تسجيل الدخول إلى Discord في بلدك بدون VPN/DPI. يرجى استخدام VPN/DPI للمتابعة.</string>
+    <string name="user_data_policy">هذا التطبيق لا يجمع أي بيانات مستخدم</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">السجلات</string>
+    <string name="pause_logs">إيقاف السجلات مؤقتًا</string>
+    <string name="resume_logs">استئناف السجلات</string>
+    <string name="filter_logs">تصفية السجلات</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">الانتقال إلى الأعلى</string>
+    <string name="jump_to_bottom">الانتقال إلى الأسفل</string>
+    <string name="save_logs_to_file">حفظ السجلات في ملف</string>
+    <string name="logs_saved_toast">تم حفظ السجلات في %1$s</string>
+    <string name="logs_save_error">فشل حفظ السجلات</string>
+    <string name="tap_to_collapse">اضغط للطي</string>
+    <string name="app_crashed">انهار التطبيق</string>
+    <string name="share_crash_logs">مشاركة السجلات</string>
+    <string name="share_crash_logs_desc">الرجاء إرسال السجلات إلى قناة Discord مع التتبع التالي:</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">سجل التغييرات</string>
+    <string name="update_check_for_update">جاري التحقق من التحديث…</string>
+    <string name="update_no_updates_available">لا توجد تحديثات متاحة</string>
+    <string name="update_installing">جاري التثبيت…</string>
+    <string name="update_download_error">فشل التحميل. حاول مرة أخرى.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">جارٍ تنزيل التحديث التفاضلي</string>
+    <string name="ota_stage_applying_delta">جارٍ تطبيق التحديث التفاضلي</string>
+    <string name="ota_stage_downloading_entry_bundle">جارٍ تنزيل الحزمة الأساسية</string>
+    <string name="ota_stage_applying_entry_delta">جارٍ تطبيق التحديث التفاضلي الأساسي</string>
+    <string name="ota_stage_rebuilding_apk">جارٍ إعادة بناء APK</string>
+    <string name="ota_stage_downloading_update">جارٍ تنزيل التحديث</string>
+    <string name="ota_stage_verifying_checksum">جارٍ التحقق من مجموع التجزئة</string>
+    <string name="ota_update_ready">التحديث جاهز</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) جاهز للتثبيت.</string>
+    <string name="ota_reconstructed_delta">أُعيد الإنشاء عبر رقعة ABI التفاضلية &amp; تم التحقق منها.</string>
+    <string name="ota_full_apk_verified">تم تنزيل APK بالكامل &amp; التحقق منه.</string>
+    <string name="ota_install">تثبيت</string>
+    <string name="ota_update_error">خطأ في التحديث</string>
+    <string name="update_status_ready">جاهز</string>
+    <string name="update_status_preparing_delta">جارٍ تجهيز الرقعة التفاضلية...</string>
+    <string name="update_status_downloading_full">جارٍ تنزيل APK الكامل...</string>
+    <string name="update_status_patched_ready">APK المُرقَّع جاهز للتثبيت</string>
+    <string name="update_status_full_ready">APK الكامل جاهز للتثبيت</string>
+    <string name="update_status_update_ready">التحديث جاهز للتثبيت</string>
+    <string name="update_status_installing">جارٍ فتح مثبّت الحزم...</string>
+    <string name="update_status_failed">فشل التحديث</string>
+    <string name="update_install_delta">تثبيت التحديث التفاضلي</string>
+    <string name="update_install_apk">تثبيت APK</string>
+    <string name="update_unable_launch_installer">تعذّر تشغيل المثبّت</string>
+    <string name="update_prepare_failed">فشل تجهيز التحديث</string>
+    <string name="update_enable_unknown_apps">يرجى تفعيل \'تثبيت التطبيقات غير المعروفة\' لـ Kizzy، ثم أعد المحاولة.</string>
+    <string name="update_entry_delta_fallback">لم يكتمل تثبيت الرقعة التفاضلية الأساسية؛ جارٍ تنزيل APK الكامل.</string>
+    <string name="apk_missing_or_unreadable">ملف APK مفقود أو غير قابل للقراءة: %1$s</string>
+    <string name="apk_fileprovider_error">خطأ في مسار FileProvider: %1$s</string>
+    <string name="apk_no_installer">لا يوجد مثبّت حزم Android متاح على هذا الجهاز</string>
+    <string name="apk_permission_denied">رُفض الإذن عند تشغيل مثبّت APK</string>
+    <string name="apk_installer_launch_failed">فشل تشغيل مثبّت APK</string>
+    <string name="apk_unknown_sources_error">تعذّر فتح إعدادات التطبيقات غير المعروفة</string>
+    <string name="auto_check_update">التحقق التلقائي من التحديثات</string>
+    <string name="auto_check_update_desc">التحقق تلقائيًا من إصدارات التطبيق الجديدة عند بدء التشغيل.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">عرض مستودع GitHub</string>
+    <string name="github_latest_release">&quot;آخر إصدار &quot;</string>
+    <string name="github_latest_release_desc">البحث عن إصدار جديد وسجل التغييرات</string>
+    <string name="github_discussions">مناقشات GitHub</string>
+    <string name="github_discussions_desc">اطرح أسئلة، أو أبلغ عن أخطاء، أو شارك ملاحظاتك</string>
+    <string name="github_issue">مشكلة على GitHub</string>
+    <string name="github_issue_desc">إرسال بلاغ خطأ أو طلب ميزة</string>
+    <string name="privacy_policy">سياسة الخصوصية</string>
+    <string name="privacy_policy_desc">عرض سياسة الخصوصية</string>
+    <string name="credits">الشكر والتقدير</string>
+    <string name="credits_desc">الشكر للمكتبات المستخدمة والمساهمين</string>
+    <string name="design_credits">شكر على التصميم</string>
+    <string name="contributors">المساهمون</string>
+    <string name="drawer_subtitle_help">مساعدة</string>
+    <string name="drawer_faq">الأسئلة الشائعة</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">تفعيل Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">اسم المستخدم</string>
+    <string name="lastfm_password">كلمة المرور</string>
+    <string name="lastfm_login">تسجيل الدخول</string>
+    <string name="lastfm_logout">تسجيل الخروج</string>
+    <string name="lastfm_get_token">الحصول على الرمز</string>
+    <string name="lastfm_get_session">الحصول على الجلسة</string>
+    <string name="lastfm_authenticated">تمت المصادقة</string>
+    <string name="lastfm_not_authenticated">لم تتم المصادقة</string>
+    <string name="lastfm_show_password">إظهار كلمة المرور</string>
+    <string name="lastfm_hide_password">إخفاء كلمة المرور</string>
+    <string name="login_with_username_password">تسجيل الدخول باسم المستخدم وكلمة المرور</string>
+    <string name="lastfm_authorize_toast">قم بالمصادقة في المتصفح، ثم اضغط على الحصول على الجلسة</string>
+    <string name="lastfm_enter_credentials">أدخل اسم المستخدم وكلمة المرور أولاً</string>
+    <string name="lastfm_get_session_failed">فشل الحصول على جلسة Last.fm: %1$s</string>
+    <string name="lastfm_login_failed">فشل تسجيل الدخول إلى Last.fm</string>
+    <string name="lastfm_login_failed_detail">فشل تسجيل الدخول إلى Last.fm: %1$s</string>
+    <string name="lastfm_logged_in">تم تسجيل الدخول إلى Last.fm</string>
+    <string name="lastfm_logged_in_as">تم تسجيل الدخول إلى Last.fm باسم %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">تفعيل Libre.fm</string>
+    <string name="librefm_api_key">مفتاح API الخاص بـ Libre.fm</string>
+    <string name="librefm_secret">سر API الخاص بـ Libre.fm</string>
+    <string name="librefm_username">اسم مستخدم Libre.fm</string>
+    <string name="librefm_password">كلمة مرور Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">تفعيل ListenBrainz</string>
+    <string name="listenbrainz_user_token">رمز المستخدم</string>
+    <string name="listenbrainz_user_token_desc">احصل على رمزك من https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">رمز مستخدم ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">افتح ملفك الشخصي في ListenBrainz عبر AuthTabIntent، وانسخ رمز المستخدم، ثم الصقه أدناه.</string>
+    <string name="open_listenbrainz_profile">فتح الملف الشخصي في ListenBrainz</string>
+    <string name="connected_as">متصل باسم %1$s</string>
+    <string name="verify_and_save">تحقق &amp; احفظ</string>
+    <string name="listenbrainz_enter_token_first">أدخل رمز مستخدم ListenBrainz أولاً</string>
+    <string name="listenbrainz_token_saved">تم حفظ رمز ListenBrainz</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">إظهار الحجم الحالي للمجموعة</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">لوحة صدارة Discord</string>
+    <string name="discord_leaderboard_desc">نشر لوحة الصدارة على قناة Discord</string>
+    <string name="discord_leaderboard_enabled">تفعيل لوحة صدارة Discord</string>
+    <string name="discord_leaderboard_bot_token">رمز البوت</string>
+    <string name="discord_leaderboard_bot_token_desc">رمز بوت Discord مع صلاحية الوصول إلى القناة</string>
+    <string name="discord_leaderboard_channel_id">معرّف القناة</string>
+    <string name="discord_leaderboard_channel_id_desc">معرّف قناة Discord لنشر لوحة الصدارة</string>
+    <string name="discord_leaderboard_interval">فترة التحديث (بالدقائق)</string>
+    <string name="discord_leaderboard_interval_desc">عدد مرات نشر تحديثات لوحة الصدارة</string>
+    <string name="discord_leaderboard_max_entries">الحد الأقصى للإدخالات</string>
+    <string name="discord_leaderboard_max_entries_desc">الحد الأقصى لعدد الإدخالات في كل منشور</string>
+    <string name="discord_leaderboard_title">عنوان لوحة الصدارة</string>
+    <string name="discord_leaderboard_title_desc">عنوان التضمين</string>
+    <string name="discord_leaderboard_description">الوصف</string>
+    <string name="discord_leaderboard_description_desc">وصف التضمين</string>
+    <string name="discord_leaderboard_submit_score">إرسال النتيجة</string>
+    <string name="discord_leaderboard_submit_score_desc">إرسال نتيجة لوحة صدارة يدوياً</string>
+    <string name="discord_leaderboard_connection">الاتصال</string>
+    <string name="discord_leaderboard_embed">تضمين</string>
+    <string name="discord_leaderboard_updates">التحديثات</string>
+    <string name="discord_leaderboard_top_entries">أفضل الإدخالات</string>
+    <string name="discord_leaderboard_no_entries">لم يتم إرسال أي نتائج بعد.</string>
+    <string name="discord_leaderboard_post_now">نشر الآن</string>
+    <string name="discord_leaderboard_post_now_desc">إرسال لوحة الصدارة الحالية إلى القناة المُعدّة</string>
+    <string name="discord_leaderboard_post_success">تم نشر لوحة الصدارة</string>
+    <string name="discord_leaderboard_post_failed">تعذّر نشر لوحة الصدارة. تحقق من رمز البوت ومعرّف القناة والصلاحيات.</string>
+    <string name="discord_leaderboard_no_scores">لا توجد نتائج للنشر بعد.</string>
+    <string name="discord_leaderboard_config_missing">أضف رمز بوت ومعرّف قناة لبدء النشر</string>
+    <string name="discord_leaderboard_invalid_value">أدخل قيمة صالحة</string>
+    <string name="discord_leaderboard_player_name">اسم اللاعب</string>
+    <string name="discord_leaderboard_score">النتيجة</string>
+    <string name="discord_leaderboard_game_id_optional">معرّف اللعبة (اختياري)</string>
+    <string name="discord_leaderboard_score_saved">تم إرسال النتيجة</string>
+    <string name="discord_leaderboard_entry_points">%1$d نقطة</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">حدث تعذر قراءة حدث بوابة Discord؛ يتم إعادة الاتصال إن أمكن.</string>
+    <string name="api_key">مفتاح API</string>
+    <string name="api_secret">سري API</string>
+    <string name="activity_details">تفاصيل النشاط</string>
+    <string name="activity_large_image">صورة النشاط الكبيرة</string>
+    <string name="activity_large_text">نص النشاط الكبير</string>
+    <string name="activity_name">اسم النشاط</string>
+    <string name="activity_state">حالة النشاط</string>
+    <string name="activity_type">نوع النشاط</string>
+    <string name="all_rpc_modes_off">جميع أوضاع RPC معطلة</string>
+    <string name="app_detection">كشف التطبيق</string>
+    <string name="apply_custom_presence">تطبيق الحضور المخصص</string>
+    <string name="artist_album">الفنان · الألبوم</string>
+    <string name="authorize">تفويض</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">قم بتفويض Music Presence في متصفحك، ثم انقر على إنهاء تسجيل الدخول.</string>
+    <string name="auto_detect">كشف تلقائي</string>
+    <string name="bio">نبذة</string>
+    <string name="bot_gateway">بوابة البوت</string>
+    <string name="bot_gateway_is_ready">بوابة البوت جاهزة.</string>
+    <string name="bot_activity_updated">تم تحديث نشاط البوت.</string>
+    <string name="bot_token">رمز البوت</string>
+    <string name="browser_tabs">علامات تبويب المتصفح</string>
+    <string name="browser_opened_waiting_for_discord_authorization">تم فتح المتصفح. في انتظار تفويض Discord...</string>
+    <string name="canceling_browser_sign_in">إلغاء تسجيل دخول المتصفح...</string>
+    <string name="channel">القناة</string>
+    <string name="connect">اتصال</string>
+    <string name="connected_to_discord_desktop">متصل بسطح مكتب Discord.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">جاري الاتصال ببوابة Discord كبرنامج آلي...</string>
+    <string name="connecting_to_discord_desktop">جاري الاتصال بسطح مكتب Discord...</string>
+    <string name="connecting">يتم الاتصال…</string>
+    <string name="custom_rpc_applied">تم تطبيق RPC مخصص.</string>
+    <string name="dark">داكن</string>
+    <string name="desktop_rpc">RPC سطح المكتب</string>
+    <string name="desktop_activity_updated">تم تحديث نشاط سطح المكتب.</string>
+    <string name="detect_now">كشف الآن</string>
+    <string name="detection">الكشف</string>
+    <string name="detection_sources">مصادر الكشف</string>
+    <string name="disconnect">فصل الاتصال</string>
+    <string name="disconnected">تم قطع الاتصال.</string>
+    <string name="disconnecting">يتم قطع الاتصال...</string>
+    <string name="disconnecting_1">يتم قطع الاتصال…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">أغلق Discord Gateway الاتصال؛ سيحاول العميل إعادة الاتصال.</string>
+    <string name="discord_gateway_connection_ended">انقطع اتصال Discord Gateway.</string>
+    <string name="discord_login">تسجيل دخول Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">انتهت صلاحية جلسة Discord OAuth؛ تسجيل الدخول مرة أخرى.</string>
+    <string name="discord_oauth2_login_cancelled">تم إلغاء تسجيل الدخول عبر Discord OAuth2.</string>
+    <string name="discord_oauth2_login_timed_out">انتهت مهلة تسجيل الدخول عبر Discord OAuth2.</string>
+    <string name="discord_bot_token">رمز بوت Discord</string>
+    <string name="discord_dark">Discord الداكن</string>
+    <string name="discord_light">Discord الفاتح</string>
+    <string name="discord_login_was_cancelled">تم إلغاء تسجيل دخول Discord.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">يحتاج كل زر RPC إلى تسمية ورابط URL.</string>
+    <string name="enable_app_detection">تمكين اكتشاف التطبيق</string>
+    <string name="enter_a_discord_bot_token">أدخل رمز بوت Discord.</string>
+    <string name="enter_a_listenbrainz_user_token">أدخل رمز مستخدم ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">أدخل تفاصيل النشاط أو حالته قبل الاتصال.</string>
+    <string name="enter_an_activity_name">أدخل اسم النشاط.</string>
+    <string name="enter_the_numeric_discord_application_id_first">أدخل معرف تطبيق Discord الرقمي أولاً.</string>
+    <string name="field_urls">عناوين URL</string>
+    <string name="finish_sign_in">إنهاء تسجيل الدخول</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">أكمل التفويض المفتوح حاليًا في متصفحك أولاً.</string>
+    <string name="follow_system_language">اتباع لغة النظام</string>
+    <string name="idle_press_detect_now">خامل — انقر فوق كشف الآن</string>
+    <string name="last_fm_api_key">مفتاح Last.fm API</string>
+    <string name="last_fm_api_secret">سر Last.fm API</string>
+    <string name="libre_fm_api_key">مفتاح Libre.fm API</string>
+    <string name="libre_fm_api_secret">سر Libre.fm API</string>
+    <string name="light">فاتح</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz لا يستخدم هذا تدفق التفويض.</string>
+    <string name="listenbrainz_token_saved_1">تم حفظ رمز ListenBrainz.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">يستخدم ListenBrainz رمز مستخدم بدلاً من تفويض المتصفح.</string>
+    <string name="listening_to_music">استماع إلى الموسيقى</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">تم تسجيل الدخول كبوت. يتم تخزين الرمز مشفرًا في مخزن بيانات OS.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">تم تسجيل الخروج؛ تم إزالة بيانات البوت المحفوظة.</string>
+    <string name="logging_out">جاري تسجيل الخروج…</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="login_with_discord">تسجيل الدخول باستخدام Discord</string>
+    <string name="media_players">مشغلات الوسائط</string>
+    <string name="media_detection">كشف الوسائط</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">يتجاوز جدول الوسائط حدود الطابع الزمني لـ Discord.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — نسخة سطح مكتب من Kizzy Enhanced.</string>
+    <string name="native_now_playing">التشغيل الأصلي الآن</string>
+    <string name="no_about_me_text_is_set_on_this_account">لا يوجد نص حولي مضبوط على هذا الحساب.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">لا يوجد صورة شخصية مخصصة أو بنر ملف شخصي مضبوط.</string>
+    <string name="no_media_detected_yet">لم يتم اكتشاف أي وسائط بعد.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">لم يتم اكتشاف أي وسائط. شغل شيئًا في تطبيق أو مستعرض مدعوم.</string>
+    <string name="not_connected">غير متصل</string>
+    <string name="not_connected_1">غير متصل.</string>
+    <string name="not_logged_in">غير مسجل الدخول</string>
+    <string name="not_signed_in">لم تقم بتسجيل الدخول</string>
+    <string name="numeric_application_id">المعرّف الرقمي للتطبيق</string>
+    <string name="open">فتح</string>
+    <string name="open_sign_in_link">فتح رابط تسجيل الدخول</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">تم فتح رابط تسجيل الدخول إلى Discord في متصفحك.</string>
+    <string name="opening_browser">جاري فتح المتصفح…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">لا يمكن تجاوز موضع التشغيل مدة المسار.</string>
+    <string name="profile">الملف الشخصي</string>
+    <string name="profile_artwork_loaded_from_discord">تم تحميل أعمال الملف الشخصي من Discord.</string>
+    <string name="rpc_settings">إعدادات RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">عناوين URL أزرار RPC يجب أن تستخدم HTTP أو HTTPS.</string>
+    <string name="remember_bot_token">تذكر رمز البوت</string>
+    <string name="reset_to_english">إعادة الضبط إلى الإنجليزية</string>
+    <string name="save_token">حفظ الرمز</string>
+    <string name="saving">جاري الحفظ…</string>
+    <string name="scanning_for_media">جاري البحث عن الوسائط…</string>
+    <string name="scrobbling">سكربلينغ</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">يحتاج السكربلينغ إلى عنوان المسار والفنان معًا.</string>
+    <string name="show_album_name">إظهار اسم الألبوم</string>
+    <string name="show_artist_name">إظهار اسم الفنان</string>
+    <string name="sign_in_again_to_load_discord_profile_details">سجل دخول مرة أخرى لتحميل تفاصيل ملف Discord الشخصي.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">تم تسجيل الخروج من Discord؛ تم إلغاء رمز OAuth2.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">تم تسجيل الخروج. لم يتم العثور على جلسة OAuth2 محفوظة.</string>
+    <string name="signing_out_of_discord">جارٍ تسجيل الخروج من Discord...</string>
+    <string name="signing_out">جارٍ تسجيل الخروج…</string>
+    <string name="starting_discord_oauth2_login">جارٍ بدء تسجيل دخول OAuth2 لـ Discord...</string>
+    <string name="system_default">الافتراضي للنظام</string>
+    <string name="update_presence">تحديث الحضور</string>
+    <string name="user_token">رمز المستخدم</string>
+    <string name="asset_key_or_url">مفتاح العنصر أو URL</string>
+    <string name="hover_text">نص التلميح</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings الرمز</string>
+</resources>

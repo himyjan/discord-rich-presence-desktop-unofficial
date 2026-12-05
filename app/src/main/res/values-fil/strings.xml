@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Mabilis</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Maligayang pagdating</string>
+    <string name="features">Mga tampok</string>
+    <string name="account">Akawnt</string>
+    <string name="display">Ipakita</string>
+    <string name="about">Tungkol</string>
+    <string name="settings">Mga setting</string>
+    <string name="advanced_settings">Mga Advanced na Setting</string>
+    <string name="general_settings">Pangkalahatan</string>
+    <string name="language">Wika</string>
+    <string name="version">Bersyon</string>
+    <string name="more">Higit pa</string>
+    <string name="coming_soon">Malapit</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Naka-on</string>
+    <string name="state_off">Naka-off</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Oo</string>
+    <string name="cancel">Kanselahin</string>
+    <string name="confirm">Kumpirmahin</string>
+    <string name="save">I-save</string>
+    <string name="delete">Burahin</string>
+    <string name="clear">Burahin</string>
+    <string name="clear_all_fields">Burahin ang lahat ng field</string>
+    <string name="copy">Kopyahin</string>
+    <string name="copied_to_clipboard">Nakopya sa clipboard</string>
+    <string name="paste">I-paste</string>
+    <string name="update">Pag-update</string>
+    <string name="restart">I-restart</string>
+    <string name="stop">Itigil</string>
+    <string name="exit">Paglabas</string>
+    <string name="skip">Laktaw</string>
+    <string name="search">Maghanap</string>
+    <string name="search_placeholder">Maghanap…</string>
+    <string name="selected">Napili</string>
+    <string name="are_you_sure">Sigurado ka ba?</string>
+    <string name="retry">Subukan muli</string>
+    <string name="learn_more">Alamin pa</string>
+    <string name="mandatory">Kinakailangan</string>
+    <string name="optional">Opsyonal</string>
+    <string name="auto_scroll">Awtomatikong pag-scroll</string>
+    <string name="compact_mode">Compact na mode</string>
+    <string name="developer_mode">Mode ng Developer</string>
+    <string name="idling_notification">Walang ginagawa…</string>
+    <string name="no_internet_connection">Walang koneksyon sa internet</string>
+    <string name="unknown_error">May naganap na hindi inaasahang error</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Magdagdag ng RPC</string>
+    <string name="home_add_rpc_tooltip">Magdagdag ng bagong RPC instance (Media, Manual, o Pasadya)</string>
+    <string name="add_rpc_select_type">Piliin ang uri ng RPC:</string>
+    <string name="choose_rpc">Pumili ng RPC</string>
+    <string name="rich_presence_active">Aktibo ang Rich Presence</string>
+    <string name="stop_rpc">Itigil ang RPC</string>
+    <string name="stop_rpc_toast">Itinigil ang lahat ng serbisyo</string>
+    <string name="service_enabled">Naka-enable ang serbisyo</string>
+    <string name="hide_on_pause">Itago ang RPC kapag naka-pause</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Pagtukoy ng App RPC</string>
+    <string name="app_detection_rpc_details">Pinapayagan ka ng Kizzy na ibahagi ang iyong kasalukuyang aktibidad sa Discord na may App Detection RPC sa pamamagitan ng pagtukoy kung anong aplikasyon ang ginagamit mo sa iyong aparato.</string>
+    <string name="enable_app_detection_rpc">I-enable ang App Detection RPC</string>
+    <string name="start_app_detection_rpc">Simulan ang Pagtukoy ng Aplikasyon RPC</string>
+    <string name="start_app_detection_rpc_toast">Nagsimula ang Pagtukoy ng Aplikasyon RPC</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Midya RPC</string>
+    <string name="media_rpc_details">Ginagamit ang iyong kasalukuyang midya para sa Discord gamit ang Media RPC.</string>
+    <string name="enable_media_rpc">Paganahin ang Media RPC</string>
+    <string name="start_media_rpc">Simulan ang Media RPC</string>
+    <string name="start_media_rpc_toast">Nagsimula ang Media RPC</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Pasadyang RPC</string>
+    <string name="custom_rpc_details">Nagpapahintulot sa paggawa ng pasadyang Rich Presence gamit ang Custom RPC.</string>
+    <string name="enable_custom_rpc">Paganahin ang Pasadyang RPC</string>
+    <string name="start_custom_rpc_toast">Nagsimula ang Custom RPC</string>
+    <string name="custom_rpc_running">Nagsisimula ang Custom RPC</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Nagpapahintulot sa pagtatakda ng iyong presensya sa Discord gamit ang mga paunang pagsasaayos at ang Console RPC.</string>
+    <string name="enable_console_rpc">Paganahin ang Console RPC</string>
+    <string name="start_console_rpc_toast">Nagsimula ang Console RPC</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Manwal RPC</string>
+    <string name="manual_rpc_details">Umiikot sa pagitan ng App Detection RPC at Media RPC.</string>
+    <string name="enable_manual_rpc">I-enable ang Manual RPC</string>
+    <string name="start_manual_rpc">Simulan ang Manual RPC</string>
+    <string name="start_manual_rpc_toast">Nagsimula ang Manual RPC</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Simulan ang App Ngayon</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Pangalan: Pangalan ng laro o app</string>
+    <string name="activity_type_label">Uri: Ang ginagawa ng manlalaro (hal. “Naglalaro”, “Nanonood”, “Nakikinig”)</string>
+    <string name="custom_activity_type_desc">Pinapalitan ang paunang uri ng aktibidad. Para lamang sa midya
+        at eksperimental na RPC.</string>
+    <string name="activity_type_invalid">Maglagay ng wastong uri ng aktibidad (0-5, maliban sa 4)</string>
+    <string name="activity_type_not_rich_presence">Ang pasadyang kalagayan (4) at kalagayang Hang (6) ay hindi ipinapakita bilang mga kard ng Rich Presence</string>
+    <string name="activity_details_label">Mga Detalye: Pangunahing paglalarawan</string>
+    <string name="enter_details">Ilagay ang mga detalye</string>
+    <string name="activity_state_label">Kalagayan: Pangalawang kalagayan</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Naglalaro ng laro</string>
+    <string name="activity_listening_title">Nakinig ng %1$s</string>
+    <string name="activity_watching_title">Panoood ng %1$s</string>
+    <string name="activity_competiting_title">Nakikipag compete sa %1$s</string>
+    <string name="activity_competitive">Mapagkompetensya</string>
+    <string name="activity_streaming_title">Nag-i-stream sa %1$s</string>
+    <string name="activity_type_playing">Naglalaro</string>
+    <string name="activity_type_streaming">Nag-i-stream</string>
+    <string name="activity_type_listening">Nakikinig</string>
+    <string name="activity_type_watching">Nanonood</string>
+    <string name="activity_type_custom_status">Pasadyang status</string>
+    <string name="activity_type_competing">Nakikipagkompetensya</string>
+    <string name="activity_type_hang_status">Kalagayang Hang</string>
+    <string name="activity_type_auto">Awtomatiko</string>
+    <string name="activity_fallback_music">musika</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Awtomatiko · %1$s</string>
+    <string name="auto_detect_activity_type">Awtomatikong deteksyon ng uri ng aktibidad</string>
+    <string name="auto_detect_activity_type_desc">Ang mga music app ay natutukoy bilang musika at ang mga video app bilang video, kaya ang YouTube Music ay hindi na ipinapakita bilang laro. Ang uri na pinili para sa isang app ay laging nanalo.</string>
+    <string name="activity_type_fallback_desc">Ginagamit para sa mga app na hindi natutukoy, at para sa bawat app kapag naka-off ang automatic detection.</string>
+    <string name="custom_activity_status">Custom na activity status</string>
+    <string name="custom_activity_status_desc">Inaoverride ang default na activity status</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Nakakonekta</string>
+    <string name="status_idle">Walang ginagawa</string>
+    <string name="status_dnd">Huwag Mag-abala</string>
+    <string name="status_invisible_offline">Nakikita bilang offline</string>
+    <string name="status_offline">Hindi Nakakonekta</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Party: Nagpapakita ng laki at kapasidad ng party</string>
+    <string name="party_max">Maximum na laki ng party</string>
+    <string name="user_profile_party">(%1$d ng %2$d)</string>
+    <string name="party_invalid_number">Ang laki ng party ay dapat integer</string>
+    <string name="party_less_than_zero">Ang laki ng party ay dapat mas malaki sa zero</string>
+    <string name="party_greater_than_max">Ang kasalukuyang laki ng party ay hindi dapat lumampas sa maximum</string>
+    <string name="party_max_cannot_be_empty">Hindi maaaring walang laman ang maximum na laki ng party</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Paganahin ang mga Timestamp</string>
+    <string name="activity_start_timestamps">Simulan ang mga Timestamp</string>
+    <string name="activity_stop_timestamps">Itigil ang mga Timestamp</string>
+    <string name="start_timestamp_ms">Timestamp ng simula (sa milisegundo)</string>
+    <string name="end_timestamp_ms">Timestamp ng pagtatapos (sa milisegundo)</string>
+    <string name="timestamp_mode">Paraan ng Timestamp</string>
+    <string name="timestamp_mode_default">Media / App (karaniwan)</string>
+    <string name="timestamp_mode_current">Pareho sa kasalukuyang oras ng araw</string>
+    <string name="timestamp_mode_custom">Pasadya</string>
+    <string name="time_elapsed">%1$s ang naganap</string>
+    <string name="time_left">%1$s ang natitira</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Platform ng aktibidad</string>
+    <string name="platform_none_desktop">Wala (Desktop)</string>
+    <string name="platform_desktop">Kompyuter</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Mga button ng RPC</string>
+    <string name="button1_label">Text ng button1</string>
+    <string name="button1_url">URL ng Pindutan 1</string>
+    <string name="button2_label">Text ng button2</string>
+    <string name="button2_url">URL ng Pindutan 2</string>
+    <string name="activity_button_max_character">Ang maximum na limitasyon ng character ay 31</string>
+    <string name="use_custom_buttons">Gumamit ng Mga Custom na Pindutan</string>
+    <string name="use_custom_buttons_desc">Gumamit ng mga paunang pindutan na ipapakita sa RPC ng Midya at sa RPC ng Pagtukoy ng Aplikasyon.</string>
+    <string name="stream_url">URL ng Stream</string>
+    <string name="stream_url_info">Tanging https://twitch.tv/ at https://youtube.com/ url ang gagana.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL ng mga Detalye</string>
+    <string name="rpc_state_url">URL ng Kalagayan</string>
+    <string name="rpc_large_url">URL ng Malaking Larawan</string>
+    <string name="rpc_small_url">URL ng Maliit na Larawan</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Aktibidad Malaking na Larawan</string>
+    <string name="small_image">Aktibidad Maliit na Larawan</string>
+    <string name="large_text">Aktibidad Malaking Teksto</string>
+    <string name="small_text">Aktibidad Maliit Teksto</string>
+    <string name="browse_files">Tingnan ang mga file</string>
+    <string name="upload_image">Mag-upload ng Larawan</string>
+    <string name="show_cover_art">Ipakita ang cover art</string>
+    <string name="show_cover_art_desc">Ipakita ang cover art ng album bilang malaking larawan</string>
+    <string name="rpc_hide_cover_art">Itago ang mga Larawan ng Kover</string>
+    <string name="rpc_hide_cover_art_desc">Ipakita lamang ang teksto sa lahat ng uri ng RPC (Midya, Pasadya, Console, Manwal). Hindi lalabas ang mga kover sa Discord.</string>
+    <string name="rpc_default_cover_art_large">Paunang Malaking Kover</string>
+    <string name="rpc_default_cover_art_large_desc">URL ng larawan na gagamitin bilang malaking kover kapag walang kover ang abiso</string>
+    <string name="rpc_default_cover_art_small">Paunang Maliit na Kover</string>
+    <string name="rpc_default_cover_art_small_desc">URL ng larawan na gagamitin bilang maliit na kover kapag walang kover ang abiso</string>
+    <string name="use_low_res_icon">Gumamit ng Low Resolution Images</string>
+    <string name="use_low_res_icon_desc">Gumamit ng ikon ng aplikasyon na mas mababa ang resolusyon para sa RPC (paganahin
+        ito kung nagkakabigo ang RPC). Ang pagsasaayos na ito ay ilalapat din sa mga aplikasyon.</string>
+    <string name="delete_saved_icon_urls">Tanggalin ang Naka-save na Mga Link ng Icon</string>
+    <string name="delete_saved_icon_urls_desc">Tanggalin ang mga URL ng ikon ng aplikasyon na nakaimbak sa mga lokal na dokumento (Gamitin lamang
+        kung kinakailangan, dahil muling ipapadala ang mga larawan sa mga server ng Discord, na
+        mas gumagamit ng maraming datos)</string>
+    <string name="use_imgur_desc">Gumamit ng Imgur bilang alternatibong image proxy.</string>
+    <string name="set_imgur_client_id">Itakda ang Imgur Client ID</string>
+    <string name="set_imgur_client_id_desc">Kung hindi lumalabas ang mga larawan gamit ang Imgur, maaari mong subukan
+        ang pagtatakda ng sarili mong ID ng kliyente</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">I-preview ang RPC</string>
+    <string name="config_name">Pangalan ng config</string>
+    <string name="config_name_empty">Hindi maaaring walang laman ang pangalan ng config</string>
+    <string name="load_config">Mag-load mula sa mga file</string>
+    <string name="save_config">I-save ang Config</string>
+    <string name="delete_configs">I-delete ang Config</string>
+    <string name="share_config">Ibahagi ang config</string>
+    <string name="select_a_config">Pumili ng config</string>
+    <string name="configs_directory">Direktoryo ng config</string>
+    <string name="custom_rpc_directory">Direktoryo para sa mga Custom RPC config</string>
+    <string name="select_directory">Pumili ng direktoryo</string>
+    <string name="saved_config_toast">Saved \"%1$s\" successfully</string>
+    <string name="error_saving_config_toast">Error sa pag-save ng config</string>
+    <string name="delete_config_successfully_toast">Matagumpay na nabura ang %1$s</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Itakda ang pagsasaayos ng nakaraang pagpapatakbo sa mga
+        patlang ng pasadyang RPC</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Awtomatikong itakda ang mga patlang sa pasadyang RPC
+        mula sa huling pagpapatakbo ng RPC</string>
+    <string name="copy_to_custom_rpc">Kopyahin sa Pasadyang RPC</string>
+    <string name="copy_to_custom_rpc_desc">Kopyahin ang kasalukuyang presensya ng midya/manwal sa pasadyang RPC</string>
+    <string name="copied_to_custom_rpc">Nakopya sa pagsasaayos ng pasadyang RPC</string>
+    <string name="copy_to_custom_rpc_no_presence">Walang presensyang makokopya</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Lupon ng Pasadyang RPC</string>
+    <string name="custom_rpc_board_open">Buksan ang Lupon ng Pasadyang RPC</string>
+    <string name="custom_rpc_board_open_desc">Pamahalaan at iaktibo ang mga lupon ng pasadyang presensya</string>
+    <string name="custom_rpc_board_add">Magdagdag ng Lupon</string>
+    <string name="custom_rpc_board_edit">Baguhin ang Lupon</string>
+    <string name="custom_rpc_board_delete">Tanggalin ang Lupon</string>
+    <string name="custom_rpc_board_activate">I-aktibo</string>
+    <string name="custom_rpc_board_deactivate">Alisin sa paggamit</string>
+    <string name="custom_rpc_board_label">Pamagat ng Lupon</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Pasadyang RPC</string>
+    <string name="rpc_tab_console_presets">RPC ng Console</string>
+    <string name="rpc_tab_console_presets_desc">Pumili ng preset para mabilis na i-set up ang Console RPC. Maaari mong i-tune ang bawat halaga sa Custom RPC tab sa ibabaw.</string>
+    <string name="rpc_tab_back_to_settings">Bumalik sa mga setting ng Custom RPC</string>
+    <string name="console_options_title">Mga pagpipilian sa RPC ng Console</string>
+    <string name="console_presets_title">Mga Paunang Pagsasaayos</string>
+    <string name="console_games_title">Mga Laro</string>
+    <string name="console_preset_games">Mga laro na nakatakda</string>
+    <string name="console_detected">Natukoy</string>
+    <string name="console_detected_in_game">Nasa laro</string>
+    <string name="console_detected_games">Mga Natukoy na Laro</string>
+    <string name="console_detected_hint">Pindutin para gamitin ang laro na ito para sa Console RPC</string>
+    <string name="console_game_selected">%1$s ang napili para sa RPC ng Console</string>
+    <string name="console_auto_detect">Awtomatikong deteksyon ng DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Isama ang mga naghudyang build</string>
+    <string name="console_preset_name">Pangalan ng paunang pagsasaayos</string>
+    <string name="console_preset_new">Bagong paunang pagsasaayos</string>
+    <string name="console_preset_edit">Baguhin ang paunang pagsasaayos</string>
+    <string name="console_preset_applied">Naisakatuparan ang paunang pagsasaayos</string>
+    <string name="console_preset_delete_title">Tanggalin ba ang paunang pagsasaayos?</string>
+    <string name="console_preset_delete_desc">Aalisin ang paunang pagsasaayos sa listahan. Hindi maaaring tanggalin ang mga paunang pagsasaayos na kasama na sa aplikasyon.</string>
+    <string name="console_preset_embedded">Nakadugtong</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Pagpili ng app</string>
+    <string name="app_preferences">Mga kagustuhan ng app</string>
+    <string name="app_preferences_desc">Piliin kung aling mga app ang pinapagana para sa Manual RPC</string>
+    <string name="turn_on_all_apps">Buksan ang lahat ng aplikasyon</string>
+    <string name="turn_on_all_apps_desc">Buksan ang RPC ng midya para sa lahat ng aplikasyon</string>
+    <string name="turn_off_all_apps">Patayin ang lahat ng aplikasyon</string>
+    <string name="turn_off_all_apps_desc">Patayin ang RPC ng midya para sa lahat ng aplikasyon</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Paganahin ang Pangalan ng Artist</string>
+    <string name="enable_album_name">I-enable ang pangalan ng album</string>
+    <string name="show_app_icon">Ipakita ang Icon ng App</string>
+    <string name="show_channel_icon">Ipakita ang Ikon ng Tsanel</string>
+    <string name="show_channel_icon_desc">Ipakita ang avatar ng bidyo/tsanel bilang maliit na larawan (para lamang sa bidyo/musika ng iisang tsanel)</string>
+    <string name="show_playback_state">Ipakita ang estado ng playback</string>
+    <string name="show_song_as_title">Ipakita ang awit bilang pamagat</string>
+    <string name="show_app_name_in_details">Ipakita ang Pangalan ng Aplikasyon sa Mga Detalye</string>
+    <string name="show_app_name_in_details_desc">Idagdag ang \&quot; • pangalan ng aplikasyon\&quot; sa linya ng mga detalye (linya 2) ng presensyang RPC ng midya</string>
+    <string name="media_rpc_use_apps_rpc">Ipakita ang Mga Aplikasyon at Laro</string>
+    <string name="media_rpc_use_apps_rpc_desc">Kapag walang tinutugtog na midya, ipakita ang kasalukuyang bukas na aplikasyon o laro bilang iyong aktibidad sa Discord</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Magdagdag ng Media Button</string>
+    <string name="use_youtube_button_desc">Awtomatikong magdagdag ng pindutang maaaring pindutin (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) kapag may tinutugtog na midya</string>
+    <string name="link_to_artist_channel">Link sa channel ng tagapambayan</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Payagan ang Manual RPC na makita ang mga tumatakbong app</string>
+    <string name="manual_rpc_detect_media">Payagan ang Manual RPC na makita ang media playback</string>
+    <string name="manual_rpc_detect_artist">Payagan ang manwal na RPC na ipakita ang pangalan ng artista</string>
+    <string name="manual_rpc_detect_album">Payagan ang manwal na RPC na ipakita ang pangalan ng album</string>
+    <string name="manual_rpc_title_toggle">Pamagat</string>
+    <string name="manual_rpc_title_toggle_desc">Ipakita ang impormasyon ng kanta sa pamagat ng aktibidad
+        sa halip na pangalan ng aplikasyon</string>
+    <string name="title_source_song">Pangalan ng awit</string>
+    <string name="title_source_artist">Tagapambayan</string>
+    <string name="rpc_settings_button_configs">Configuration ng button para sa Media RPC at AppDetection Rpc</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Pangalan ng Aplikasyon</string>
+    <string name="completion_app_name_detected">Pangalan ng natukoy na app</string>
+    <string name="completion_media_title">Pamagat ng awit/video</string>
+    <string name="completion_media_artist">Pangunahing tagapambayan</string>
+    <string name="completion_media_author">Pangunahing manunulat</string>
+    <string name="completion_media_album">Pangalan ng album</string>
+    <string name="completion_media_album_artist">Tagapambayan ng album</string>
+    <string name="completion_media_duration">Haba ng track</string>
+    <string name="completion_media_writer">Manunulat</string>
+    <string name="completion_media_composer">Kompositor</string>
+    <string name="completion_battery">Antas ng baterya</string>
+    <string name="completion_playback">Kalagayan ng playback</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Mag-log in sa pamamagitan ng Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Mag-log in sa pamamagitan ng lokal na Discord app</string>
+    <string name="paste_account_token">I-paste nang manwal ang token ng account mo</string>
+    <string name="logged_in">Nakapasok</string>
+    <string name="logout">Mag-logout</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ID ng Application</string>
+    <string name="custom_application_id">Custom na Discord Application ID</string>
+    <string name="custom_application_id_desc">Inaoverride ang default na Discord Application ID</string>
+    <string name="application_id_invalid">Maglagay ng wastong Application ID</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Paraan ng pagkonekta</string>
+    <string name="rpc_connection_method_desc">Piliin kung paano nakokonekta ang Kizzy sa Discord</string>
+    <string name="currently_using">Kasalukuyang ginagamit: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (iyong Discord account mo)</string>
+    <string name="rpc_connection_method_local">Lokal na Discord app (walang pag-login)</string>
+    <string name="discord_oauth2_authorize">Kumonekta sa Discord</string>
+    <string name="discord_oauth2_authorize_desc">Payagan ang Kizzy na ipakita ang iyong aktibidad sa iyong Discord profile</string>
+    <string name="discord_oauth2_client_id">ID ng Kliyente ng Discord OAuth</string>
+    <string name="discord_oauth2_client_id_desc">Opsyonal na Discord Application ID (Client ID) mula sa https://discord.com/developers/applications. Iwanang blangko upang gamitin ang Gateway connection.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC app %1$s</string>
+    <string name="tap_to_authorize_app">Pindutin upang ma-authorize ang app %1$s</string>
+    <string name="authorized_app">Awtorisado • app %1$s</string>
+    <string name="rpc_app_authorized_toast">Na-awtorisado ang RPC app %1$s</string>
+    <string name="authorization_failed">Nabigo ang awtorisasyon</string>
+    <string name="unexpected_error">Hindi inaasahang error: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Profile ng user</string>
+    <string name="go_to_profile">Pumunta sa profile</string>
+    <string name="user_profile_bio">TUNGKO KO</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Wala pang talambuhay.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Ang talambuhay ay hindi makukuha sa pamamagitan ng Discord OAuth2. Pumasok gamit ang susi ng account upang ipakita ito.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Tingnan ang Buong Talambuhay</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Ipakita nang Mas Kaunti</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Buksan ang Paunang Tanaw ng RPC</string>
+    <string name="user_profile_special_button">Espesyal na Button</string>
+    <string name="user_profile_error">Hindi na-update ang profile ng user:</string>
+    <string name="no_internet_user_profile">Walang internet connection. Subukan muli sa bandang huli.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Madilim na Tema</string>
+    <string name="amoled_theme">Amoled na Tema</string>
+    <string name="follow_system">Sundin ang System</string>
+    <string name="dynamic_color">Dynamic na kulay</string>
+    <string name="dynamic_color_desc">Ilapat ang mga kulay mula sa mga wallpaper</string>
+    <string name="primary_color">Pangunahing kulay</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Estilo ng Tema</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Piliin ang disenyong ginagamit sa buong aplikasyon</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Pagsasaayos</string>
+    <string name="setup_desc">Bago magpatuloy, inirerekomendang gawin ang mga kinakailangang aksyon
+        upang matiyak na gumagana ang lahat ng tampok ng aplikasyon.</string>
+    <string name="discord_setup_title">Bago ka magsimula</string>
+    <string name="discord_setup_desc">Tiyaking pinapayagan ng Discord na ipakita ang iyong aktibidad sa iyong profile.</string>
+    <string name="discord_step1_title">Hakbang 1: Buksan ang Privacy Settings</string>
+    <string name="discord_step1_content">Buksan ang Discord app → pindutin ang iyong You (profile picture) icon → pindutin ang Settings (⚙️) → mag-scroll pababa at pindutin ang Content &amp; Social (o Activity Privacy sa mga lumang bersyon ng app).</string>
+    <string name="discord_step2_title">Hakbang 2: I-on ang Activity Sharing</string>
+    <string name="discord_step2_content">Hanapin ang Share my activity at i-ON ito. Sa ilalim ng Where I Share Activity, piliin ang Share in all servers. Mag-scroll sa My Servers at i-ON ang mga server kung saan mo gustong makita ang iyong status.</string>
+    <string name="discord_step3_title">Hakbang 3: Suriin ang iyong online status</string>
+    <string name="discord_step3_content">Pindutin ang iyong Status (sa ibaba ng iyong username) at piliin ang Online, Walang ginagawa, o Huwag Mag-abala. ⚠️ Huwag gamitin ang Invisible — nahahide ng Discord ang aktibidad ng Kizzy kapag Invisible ka.</string>
+    <string name="discord_tip_title">Hindi mo mahanap ang "Share my activity"?</string>
+    <string name="discord_tip_content">May ilang mobile na bersyon ng Discord na nahahide ang toggle na ito. Buksan ang discord.com sa Chrome → i-enable ang Desktop site → mag-log in → Settings (⚙️) → Activity Privacy → i-on ang Share my activity.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Kinakailangan ang Pahintulot</string>
+    <string name="permission_granted">ipinagkaloob</string>
+    <string name="permission_not_granted">Hindi ipinagkaloob, I-click upang Payagan</string>
+    <string name="grant_permission">Pinayagang pahintulot</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Access sa storage</string>
+    <string name="request_for_storage_access">Kailangan ang pahintulot sa imbakan upang gumana ang mga
+        tampok na pagsasaayos. Pakiibigay ang pahintulot.</string>
+    <string name="text_after_permission_denied">Mahalaga ang pag-access sa imbakan upang maiimbak ng aplikasyon ang mga
+        pagsasaayos sa mga pampublikong direktoryo. Pakiibigay ang pahintulot.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Pahintulot sa notification</string>
+    <string name="usage_access">Kinakailangan ang Access sa Paggamit</string>
+    <string name="usage_access_desc">Kailangan ang Access sa Paggamit para makuha ng app ang kasalukuyang tumatakbong app</string>
+    <string name="allow_usage_access">Payagan ang Pag-access sa Paggamit</string>
+    <string name="allow_usage_access_desc">Hakbang 2: Buksan ang mga pagsasaayos ng pag-access sa paggamit at paganahin ang Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Kailangan ang pag-access sa paggamit para sa pagtukoy ng aplikasyon RPC. Pakiibigay ito sa mga pagsasaayos.</string>
+    <string name="post_notification">Mag-post ng notification</string>
+    <string name="request_for_post_notification">Magbigay ng pahintulot para magpakita ng notification</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Pag-optimize ng Baterya</string>
+    <string name="battery_optimization_desc">Panatilihing tumatakbo ang Kizzy sa likuran upang hindi huminto ang Discord Rich Presence pagkatapos ng ilang panahon</string>
+    <string name="battery_optimization_unrestricted">Walang Pagpigil</string>
+    <string name="battery_optimization_restricted">Pinigilan</string>
+    <string name="background_data_usage">Paggamit ng data sa background</string>
+    <string name="background_data_usage_desc">Payagan si Kizzy na gumamit ng mobile data sa background upang patuloy na gumana ang Rich Presence habang nakasara ang app</string>
+    <string name="background_data_usage_allowed">Pinayagan</string>
+    <string name="background_data_usage_restricted">Pinaghihigpitan</string>
+    <string name="background_data_open_settings">Buksan ang mga setting ng data</string>
+    <string name="background_data_settings_error">Hindi mabuksan ang mga setting ng data sa background sa device na ito</string>
+    <string name="background_data_fallback_hint">Kung binuksan ng iyong device ang Impormasyon ng app, hanapin ang Data sa background, Paggamit ng data, o Pangtipid ng baterya ng Baterya / App at payagan ang aktibidad sa background</string>
+    <string name="use_a_vpn_desc">Maaaring hindi gumana ang pagpasok sa Discord sa iyong bansa nang walang VPN/DPI.
+        Gumamit ng VPN/DPI upang magpatuloy.</string>
+    <string name="user_data_policy">Ang app na ito ay hindi nangongolekta ng anumang data ng user</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Mga log</string>
+    <string name="pause_logs">I-pause ang mga log</string>
+    <string name="resume_logs">I-resume ang mga log</string>
+    <string name="filter_logs">I-filter ang mga log</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Pumunta sa itaas</string>
+    <string name="jump_to_bottom">Pumunta sa ibaba</string>
+    <string name="save_logs_to_file">I-save ang mga log sa file</string>
+    <string name="logs_saved_toast">Na-save ang mga log sa %1$s</string>
+    <string name="logs_save_error">Nabigo ang pag-save ng mga log</string>
+    <string name="tap_to_collapse">Pindutin para tiklopin</string>
+    <string name="app_crashed">Nag-crash ang App</string>
+    <string name="share_crash_logs">IBAHAGI ANG MGA LOG</string>
+    <string name="share_crash_logs_desc">Ipadala ang mga tala sa tsanel ng Discord na may ganitong
+        bakas ng kamalian:</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Changelog</string>
+    <string name="update_check_for_update">Sinusuri ang update…</string>
+    <string name="update_no_updates_available">Walang available na update</string>
+    <string name="update_installing">I-install…</string>
+    <string name="update_download_error">Nabigo ang download. Subukan muli.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Dina-download ang Delta</string>
+    <string name="ota_stage_applying_delta">Ina-apply ang Delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Dina-download ang Entry Bundle</string>
+    <string name="ota_stage_applying_entry_delta">Ina-apply ang Entry Delta</string>
+    <string name="ota_stage_rebuilding_apk">Binubuo muli ang APK</string>
+    <string name="ota_stage_downloading_update">Dina-download ang update</string>
+    <string name="ota_stage_verifying_checksum">Vinberipika ang checksum</string>
+    <string name="ota_update_ready">Handa na ang Update</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) ay handa nang i-install.</string>
+    <string name="ota_reconstructed_delta">Muling binuo gamit ang ABI delta patch &amp; naberipika.</string>
+    <string name="ota_full_apk_verified">Na-download &amp; naberipika ang buong APK.</string>
+    <string name="ota_install">I-install</string>
+    <string name="ota_update_error">Error sa Pag-update</string>
+    <string name="update_status_ready">Handa</string>
+    <string name="update_status_preparing_delta">Inihahanda ang entry-delta patch...</string>
+    <string name="update_status_downloading_full">Dina-download ang buong release APK...</string>
+    <string name="update_status_patched_ready">Handa nang i-install ang patched na APK</string>
+    <string name="update_status_full_ready">Handa nang i-install ang buong APK</string>
+    <string name="update_status_update_ready">Handa nang i-install ang update</string>
+    <string name="update_status_installing">Binubuksan ang package installer...</string>
+    <string name="update_status_failed">Nabigo ang pag-update</string>
+    <string name="update_install_delta">I-install ang Delta</string>
+    <string name="update_install_apk">I-install ang APK</string>
+    <string name="update_unable_launch_installer">Hindi ma-launch ang installer</string>
+    <string name="update_prepare_failed">Nabigo ang paghahanda ng update</string>
+    <string name="update_enable_unknown_apps">Paganahin ang \'Mag-install ng mga hindi kilalang app\' para sa Kizzy, pagkatapos ay subukan muli.</string>
+    <string name="update_entry_delta_fallback">Hindi natapos ang entry-delta install; dina-download ang buong APK.</string>
+    <string name="apk_missing_or_unreadable">Wala o hindi mabasa ang APK file: %1$s</string>
+    <string name="apk_fileprovider_error">Error sa landas ng FileProvider: %1$s</string>
+    <string name="apk_no_installer">Walang available na package installer ng Android sa device na ito</string>
+    <string name="apk_permission_denied">Tinanggihan ang pahintulot habang nila-launch ang APK installer</string>
+    <string name="apk_installer_launch_failed">Nabigo ang pag-launch ng APK installer</string>
+    <string name="apk_unknown_sources_error">Hindi mabuksan ang mga setting ng Unknown App Sources</string>
+    <string name="auto_check_update">Awtomatikong suriin ang update</string>
+    <string name="auto_check_update_desc">Awtomatikong suriin ang mga bagong bersyon ng app sa pag-start.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">Basahin mo Ako</string>
+    <string name="github_readme_desc">Suriin ang GitHub repository</string>
+    <string name="github_latest_release">"Pinakabagong release "</string>
+    <string name="github_latest_release_desc">Maghanap ng bagong bersyon at changelog</string>
+    <string name="github_discussions">Mga Diskusyon sa GitHub</string>
+    <string name="github_discussions_desc">Magtanong, mag-ulat ng bug, o magbahagi ng feedback</string>
+    <string name="github_issue">Isyu sa GitHub</string>
+    <string name="github_issue_desc">Magsumite ng isyu para sa ulat ng bug o kahilingan sa tampok"</string>
+    <string name="privacy_policy">Patakaran sa Privacy</string>
+    <string name="privacy_policy_desc">Suriin ang Patakaran sa Privacy</string>
+    <string name="credits">Mga kredito</string>
+    <string name="credits_desc">Mga kredito sa mga ginamit na aklatan at mga nag-aambag</string>
+    <string name="design_credits">Mga Kredito sa Disenyo</string>
+    <string name="contributors">Mga kontribyutor</string>
+    <string name="drawer_subtitle_help">TULONG</string>
+    <string name="drawer_faq">Mga Madalas Itanong</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Paganahin ang Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Pangalan ng Gumagamit</string>
+    <string name="lastfm_password">Lihim na Susi</string>
+    <string name="lastfm_login">Pumasok</string>
+    <string name="lastfm_logout">Umalis</string>
+    <string name="lastfm_get_token">Kumuha ng Susi</string>
+    <string name="lastfm_get_session">Kumuha ng Sesiya</string>
+    <string name="lastfm_authenticated">Napatunayan</string>
+    <string name="lastfm_not_authenticated">Hindi napatunayan</string>
+    <string name="lastfm_show_password">Ipakita ang lihim na susi</string>
+    <string name="lastfm_hide_password">Itago ang lihim na susi</string>
+    <string name="login_with_username_password">Mag-login gamit ang Username/Password</string>
+    <string name="lastfm_authorize_toast">Awtorisahan sa browser, pagkatapos i-click ang Kumuha ng Sesiya</string>
+    <string name="lastfm_enter_credentials">Ilagay muna ang username at password</string>
+    <string name="lastfm_get_session_failed">Nabigo ang pagkuha ng sesiya sa Last.fm: %1$s</string>
+    <string name="lastfm_login_failed">Nabigo ang pag-login sa Last.fm</string>
+    <string name="lastfm_login_failed_detail">Nabigo ang pag-login sa Last.fm: %1$s</string>
+    <string name="lastfm_logged_in">Nakapasok sa Last.fm</string>
+    <string name="lastfm_logged_in_as">Nakapasok sa Last.fm bilang %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Paganahin ang Libre.fm</string>
+    <string name="librefm_api_key">Susi ng API ng Libre.fm</string>
+    <string name="librefm_secret">Lihim ng API ng Libre.fm</string>
+    <string name="librefm_username">Pangalan ng Gumagamit ng Libre.fm</string>
+    <string name="librefm_password">Lihim na Susi ng Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Paganahin ang ListenBrainz</string>
+    <string name="listenbrainz_user_token">Susi ng Gumagamit</string>
+    <string name="listenbrainz_user_token_desc">Kunin ang iyong token mula sa https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Susi ng Gumagamit ng ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Buksan ang iyong ListenBrainz profile sa pamamagitan ng AuthTabIntent, kopyahin ang iyong Susi ng Gumagamit, pagkatapos i-paste ito sa ibaba.</string>
+    <string name="open_listenbrainz_profile">Buksan ang ListenBrainz Profile</string>
+    <string name="connected_as">Nakakonekta bilang %1$s</string>
+    <string name="verify_and_save">I-verify &amp; I-save</string>
+    <string name="listenbrainz_enter_token_first">Ilagay muna ang iyong ListenBrainz user token</string>
+    <string name="listenbrainz_token_saved">Na-save ang ListenBrainz token</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Ipakita ang Kasalukuyang Laki ng Grupo</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Talaan ng Ranggo sa Discord</string>
+    <string name="discord_leaderboard_desc">Ipaskil ang talaan ng ranggo sa tsanel ng Discord</string>
+    <string name="discord_leaderboard_enabled">Paganahin ang talaan ng ranggo sa Discord</string>
+    <string name="discord_leaderboard_bot_token">Susi ng Robot</string>
+    <string name="discord_leaderboard_bot_token_desc">Susi ng robot sa Discord na may pahintulot sa tsanel</string>
+    <string name="discord_leaderboard_channel_id">ID ng Tsanel</string>
+    <string name="discord_leaderboard_channel_id_desc">ID ng tsanel sa Discord para sa mga paskil ng talaan ng ranggo</string>
+    <string name="discord_leaderboard_interval">Pagitan ng Pagbabago (minuto)</string>
+    <string name="discord_leaderboard_interval_desc">Gaano kadalas ipapaskil ang mga pagbabago sa talaan ng ranggo</string>
+    <string name="discord_leaderboard_max_entries">Pinakamaraming Entrada</string>
+    <string name="discord_leaderboard_max_entries_desc">Pinakamataas na bilang ng mga entrada bawat paskil</string>
+    <string name="discord_leaderboard_title">Pamagat ng Talaan ng Ranggo</string>
+    <string name="discord_leaderboard_title_desc">Pamagat ng nakadugtong na mensahe</string>
+    <string name="discord_leaderboard_description">Paglalarawan</string>
+    <string name="discord_leaderboard_description_desc">Paglalarawan ng nakadugtong na mensahe</string>
+    <string name="discord_leaderboard_submit_score">Isumite ang Puntos</string>
+    <string name="discord_leaderboard_submit_score_desc">Isumite nang mano-mano ang iskor sa talaan ng ranggo</string>
+    <string name="discord_leaderboard_connection">Koneksyon</string>
+    <string name="discord_leaderboard_embed">Nakadugtong na Mensahe</string>
+    <string name="discord_leaderboard_updates">Mga Pagbabago</string>
+    <string name="discord_leaderboard_top_entries">Mga Nangungunang Entrada</string>
+    <string name="discord_leaderboard_no_entries">Wala pang naisumiteng puntos.</string>
+    <string name="discord_leaderboard_post_now">Ipaskil Ngayon</string>
+    <string name="discord_leaderboard_post_now_desc">Ipadala ang kasalukuyang talaan ng ranggo sa nakatakdang tsanel</string>
+    <string name="discord_leaderboard_post_success">Naipaskil ang talaan ng ranggo</string>
+    <string name="discord_leaderboard_post_failed">Hindi maipaskil ang talaan ng ranggo. Suriin ang susi ng robot, ID ng tsanel, at mga pahintulot.</string>
+    <string name="discord_leaderboard_no_scores">Wala pang puntos na ipapaskil.</string>
+    <string name="discord_leaderboard_config_missing">Magdagdag ng susi ng robot at ID ng tsanel upang magsimulang magpaskil</string>
+    <string name="discord_leaderboard_invalid_value">Maglagay ng wastong halaga</string>
+    <string name="discord_leaderboard_player_name">Pangalan ng Manlalaro</string>
+    <string name="discord_leaderboard_score">Puntos</string>
+    <string name="discord_leaderboard_game_id_optional">ID ng Laro (opsiyonal)</string>
+    <string name="discord_leaderboard_score_saved">Naisumite ang puntos</string>
+    <string name="discord_leaderboard_entry_points">%1$d puntos</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Ang isang Discord Gateway na insidente ay hindi mabasa; muling konektahan kung posible.</string>
+    <string name="api_key">Sangguni ng API</string>
+    <string name="api_secret">Lihim ng API</string>
+    <string name="activity_details">Mga Detalye ng Aktibidad</string>
+    <string name="activity_large_image">Malaking Larawan ng Aktibidad</string>
+    <string name="activity_large_text">Malaking Teksto ng Aktibidad</string>
+    <string name="activity_name">Pangalan ng Aktibidad</string>
+    <string name="activity_state">Katayuan ng Aktibidad</string>
+    <string name="activity_type">Uri ng Aktibidad</string>
+    <string name="all_rpc_modes_off">Lahat ng Modo RPC ay Off</string>
+    <string name="app_detection">Pagdetekta ng App</string>
+    <string name="apply_custom_presence">Ipagpatupad ang Custom na Status</string>
+    <string name="artist_album">Manunulat · Album</string>
+    <string name="authorize">Pahintulutan</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Pahintulutan ang Music Presence sa iyong browser, pagkatapos i-click ang 'Tapusin ang sign-in'.</string>
+    <string name="auto_detect">Awto-detekt</string>
+    <string name="bot_gateway_is_ready">Handa na ang Bot Gateway.</string>
+    <string name="bot_activity_updated">Nabago ang aktibidad ng bot.</string>
+    <string name="bot_token">Token ng bot</string>
+    <string name="browser_tabs">Mga Tab ng Browser</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Bukas ang browser. Hinihintay ang pahintulutan ng Discord...</string>
+    <string name="canceling_browser_sign_in">Kanselahan ang sign-in ng browser...</string>
+    <string name="channel">Kanal</string>
+    <string name="connect">Kumonekta</string>
+    <string name="connected_to_discord_desktop">Konekta sa Discord desktop.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Kumonekta sa Discord Gateway bilang bot...</string>
+    <string name="connecting_to_discord_desktop">Kumonekta sa Discord desktop...</string>
+    <string name="connecting">Kumakonekta…</string>
+    <string name="custom_rpc_applied">Natrabaho ang Custom RPC.</string>
+    <string name="dark">Madilim</string>
+    <string name="desktop_activity_updated">Nabago ang aktibidad ng desktop.</string>
+    <string name="detect_now">Detektahan ngayon</string>
+    <string name="detection">Pagdetekta</string>
+    <string name="detection_sources">Mga Pinagmulan ng Pagdetekta</string>
+    <string name="disconnect">Pautagin ang koneksyon</string>
+    <string name="disconnected">Koneksyon ay putol na.</string>
+    <string name="disconnecting">Pinaaalis ang koneksyon...</string>
+    <string name="disconnecting_1">Pinaaalis ang koneksyon…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Na-close ng Discord Gateway ang koneksyon; susubukang magreconnect ang kliyente.</string>
+    <string name="discord_gateway_connection_ended">Natapos ang koneksyon ng Discord Gateway.</string>
+    <string name="discord_login">Mag-log in sa Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Nag-expire ang Discord OAuth session; mag-log in muli.</string>
+    <string name="discord_oauth2_login_cancelled">Cancelado ang Discord OAuth2 login.</string>
+    <string name="discord_oauth2_login_timed_out">Nag-expire ang oras ng Discord OAuth2 login.</string>
+    <string name="discord_bot_token">Token ng Discord bot</string>
+    <string name="discord_dark">Dark na Discord</string>
+    <string name="discord_light">Light na Discord</string>
+    <string name="discord_login_was_cancelled">Cancelado ang Discord login.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Kailangan ng bawat RPC button ng label at URL.</string>
+    <string name="enable_app_detection">Pagpalain ang deteksyon ng app</string>
+    <string name="enter_a_discord_bot_token">I-enter ang token ng Discord bot.</string>
+    <string name="enter_a_listenbrainz_user_token">I-enter ang user token ng ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">I-enter ang detalye o estado ng aktibidad bago magkonekta.</string>
+    <string name="enter_an_activity_name">I-enter ang pangalan ng aktibidad.</string>
+    <string name="enter_the_numeric_discord_application_id_first">I-enter muna ang numeric ID ng Discord Application.</string>
+    <string name="field_urls">URL ng mga field</string>
+    <string name="finish_sign_in">Tapusin ang sign-in</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Tapusin muna ang authorization na bukas sa iyong browser.</string>
+    <string name="follow_system_language">Sundan ang wika ng sistema</string>
+    <string name="idle_press_detect_now">Idle — pindutin ang Detect ngayon</string>
+    <string name="last_fm_api_key">API key ng Last.fm</string>
+    <string name="last_fm_api_secret">API secret ng Last.fm</string>
+    <string name="libre_fm_api_key">API key ng Libre.fm</string>
+    <string name="libre_fm_api_secret">API secret ng Libre.fm</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">Hindi ginagamit ng ListenBrainz itong flow ng authorization.</string>
+    <string name="listenbrainz_token_saved_1">Nai-save ang token ng ListenBrainz.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">Gagamit ng ListenBrainz ng user token sa halip ng browser authorization.</string>
+    <string name="listening_to_music">Narinig ang musika</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Naka-log in bilang bot. Nakaka-encrypt ang token sa OS credential store.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Naka-log out; alisin ang save na bot credentials.</string>
+    <string name="logging_out">Nag-i-log out…</string>
+    <string name="login">Log in</string>
+    <string name="login_with_discord">Mag-log in sa Discord</string>
+    <string name="media_players">Mga pleyer ng media</string>
+    <string name="media_detection">Deteksyon ng media</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Naglabay ng timeline ng media ang timestamp limits ng Discord.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktop reproduction ng Kizzy Enhanced.</string>
+    <string name="native_now_playing">Natib ngayon</string>
+    <string name="no_about_me_text_is_set_on_this_account">Wala itong nakalagay na teks tungkol sa sarili sa account na ito.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Wala itong nakalagay na custom na avatar o profile banner.</string>
+    <string name="no_media_detected_yet">Wala pang natuklasang media.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Wala itong natuklasang media. Maglaro ng isang bagay sa supported na app o browser.</string>
+    <string name="not_connected">Hindi nakakonekta</string>
+    <string name="not_connected_1">Hindi nakakonekta.</string>
+    <string name="not_logged_in">Hindi naka-login</string>
+    <string name="not_signed_in">Walang nakong session</string>
+    <string name="numeric_application_id">Numerikong ID ng app</string>
+    <string name="open">Buksan</string>
+    <string name="open_sign_in_link">Buksan ang link para mag-log-in</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Nabukas ang link para mag-log-in ng Discord sa iyong browser.</string>
+    <string name="opening_browser">Binubuksan ang browser…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Ang posisyon ng playback ay hindi makakalma sa haba ng track.</string>
+    <string name="profile_artwork_loaded_from_discord">Na-load ang profile artwork mula sa Discord.</string>
+    <string name="rpc_settings">Mga setting ng RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">Ang mga URL ng button sa RPC ay dapat gamitin ang HTTP o HTTPS.</string>
+    <string name="remember_bot_token">Alalahanin ang token ng bot</string>
+    <string name="reset_to_english">I-reset sa English</string>
+    <string name="saving">Sinse-save…</string>
+    <string name="scanning_for_media">Nin naka-scan para sa media…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Kinakailangan ng scrobbling ang parehong titulo ng track at artist.</string>
+    <string name="show_album_name">Ipakita ang pangalan ng album</string>
+    <string name="show_artist_name">Ipakita ang pangalan ng artist</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Mag-sign in muli para ma-load ang profile details ng Discord.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Naka-sign out ka sa Discord; ang OAuth2 token ay in-revoke.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Naka-sign out ka. Walang natagwang na-saved na session ng OAuth2.</string>
+    <string name="signing_out_of_discord">Naka-sign out sa Discord...</string>
+    <string name="signing_out">Naka-sign out…</string>
+    <string name="starting_discord_oauth2_login">Nagsisimula ang Discord OAuth2 log-in...</string>
+</resources>

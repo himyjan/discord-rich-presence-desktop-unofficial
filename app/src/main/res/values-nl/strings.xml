@@ -1,0 +1,761 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Welkom</string>
+    <string name="features">Functies</string>
+    <string name="account">Account</string>
+    <string name="display">Weergave</string>
+    <string name="about">Over</string>
+    <string name="settings">Instellingen</string>
+    <string name="advanced_settings">Geavanceerde instellingen</string>
+    <string name="general_settings">Algemeen</string>
+    <string name="language">Taal</string>
+    <string name="version">Versie</string>
+    <string name="more">Meer</string>
+    <string name="coming_soon">Binnenkort</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Aan</string>
+    <string name="state_off">Uit</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Ja</string>
+    <string name="cancel">Annuleren</string>
+    <string name="confirm">Bevestigen</string>
+    <string name="save">Opslaan</string>
+    <string name="delete">Verwijderen</string>
+    <string name="clear">Wissen</string>
+    <string name="clear_all_fields">Alle velden wissen</string>
+    <string name="copy">Kopiëren</string>
+    <string name="copied_to_clipboard">Gekopieerd naar klembord</string>
+    <string name="paste">Plakken</string>
+    <string name="update">Bijwerken</string>
+    <string name="restart">Opnieuw opstarten</string>
+    <string name="stop">Stoppen</string>
+    <string name="exit">Afsluiten</string>
+    <string name="skip">Overslaan</string>
+    <string name="search">Zoeken</string>
+    <string name="search_placeholder">Zoeken…</string>
+    <string name="selected">Geselecteerd</string>
+    <string name="are_you_sure">Bent u zeker?</string>
+    <string name="retry">Opnieuw proberen</string>
+    <string name="learn_more">Meer weten</string>
+    <string name="mandatory">Verplicht</string>
+    <string name="optional">Optioneel</string>
+    <string name="auto_scroll">Automatisch scrollen</string>
+    <string name="compact_mode">Compacte modus</string>
+    <string name="developer_mode">Ontwikkelaarsmodus</string>
+    <string name="idling_notification">Inactief…</string>
+    <string name="no_internet_connection">Geen internetverbinding</string>
+    <string name="unknown_error">Er is een onverwachte fout opgetreden</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC toevoegen</string>
+    <string name="home_add_rpc_tooltip">Nieuwe RPC-instantie toevoegen (Media, Handmatig of Aangepast)</string>
+    <string name="add_rpc_select_type">RPC-type selecteren:</string>
+    <string name="choose_rpc">Kies een RPC</string>
+    <string name="rich_presence_active">Rich Presence actief</string>
+    <string name="stop_rpc">RPC stoppen</string>
+    <string name="stop_rpc_toast">Alle diensten gestopt</string>
+    <string name="service_enabled">Service ingeschakeld</string>
+    <string name="hide_on_pause">RPC verbergen bij pauzeren</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">App-detectie RPC</string>
+    <string name="app_detection_rpc_details">Met Kizzy kun je je huidige activiteit op Discord delen door te detecteren welke app je op je apparaat gebruikt, met App-detectie RPC.</string>
+    <string name="enable_app_detection_rpc">App-detectie RPC inschakelen</string>
+    <string name="start_app_detection_rpc">Appdetectie RPC starten</string>
+    <string name="start_app_detection_rpc_toast">Appdetectie RPC gestart</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Media-RPC</string>
+    <string name="media_rpc_details">Gebruikt je huidige media voor Discord met Media RPC.</string>
+    <string name="enable_media_rpc">Media RPC inschakelen</string>
+    <string name="start_media_rpc">Media RPC starten</string>
+    <string name="start_media_rpc_toast">Media RPC gestart</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Aangepaste RPC</string>
+    <string name="custom_rpc_details">Hiermee kun je aangepaste rich presence maken met Custom RPC.</string>
+    <string name="enable_custom_rpc">Custom RPC inschakelen</string>
+    <string name="start_custom_rpc_toast">Custom RPC gestart</string>
+    <string name="custom_rpc_running">Aangepaste RPC draait</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Hiermee kun je je Discord-aanwezigheid instellen met vooraf gedefinieerde voorinstellingen en Console RPC.</string>
+    <string name="enable_console_rpc">Console-RPC inschakelen</string>
+    <string name="start_console_rpc_toast">Console RPC gestart</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Handmatige RPC</string>
+    <string name="manual_rpc_details">Schakel tussen App-detectie RPC en Media RPC.</string>
+    <string name="enable_manual_rpc">Experimentele RPC inschakelen</string>
+    <string name="start_manual_rpc">Manual RPC starten</string>
+    <string name="start_manual_rpc_toast">Manual RPC gestart</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">App nu starten</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Naam: naam van game of app</string>
+    <string name="activity_type_label">Type: wat de speler doet (bijv. “Spelen”, “Kijken”, “Luisteren”)</string>
+    <string name="custom_activity_type_desc">Overschrijft het standaardactiviteitstype. Werkt alleen voor media en experimentele RPC</string>
+    <string name="activity_type_invalid">Voer een geldig activiteitstype in (0-5, met uitzondering van 4)</string>
+    <string name="activity_type_not_rich_presence">Aangepaste status (4) en Hang-status (6) worden niet weergegeven als rich presence-kaarten</string>
+    <string name="activity_details_label">Details: hoofdbeschrijving</string>
+    <string name="enter_details">Details invoeren</string>
+    <string name="activity_state_label">Toestand: secundaire status</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Een spel spelen</string>
+    <string name="activity_listening_title">Luisteren naar %1$s</string>
+    <string name="activity_watching_title">Kijken naar %1$s</string>
+    <string name="activity_competiting_title">Deelnemen aan %1$s</string>
+    <string name="activity_competitive">Competitief</string>
+    <string name="activity_streaming_title">Streamen op %1$s</string>
+    <string name="activity_type_playing">Spelen</string>
+    <string name="activity_type_streaming">Streamen</string>
+    <string name="activity_type_listening">Luisteren</string>
+    <string name="activity_type_watching">Kijken</string>
+    <string name="activity_type_custom_status">Aangepaste status</string>
+    <string name="activity_type_competing">Competitie</string>
+    <string name="activity_type_hang_status">Hang-status</string>
+    <string name="activity_type_auto">Automatisch</string>
+    <string name="activity_fallback_music">muziek</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Automatisch · %1$s</string>
+    <string name="auto_detect_activity_type">Activiteitstype automatisch detecteren</string>
+    <string name="auto_detect_activity_type_desc">Muziekapps worden herkend als muziek en videoapps als video, waardoor YouTube Music niet langer als spel wordt weergegeven. Het type dat voor één app is gekozen, heeft altijd voorrang.</string>
+    <string name="activity_type_fallback_desc">Wordt gebruikt voor apps die niet worden herkend en voor elke app wanneer automatische detectie is uitgeschakeld.</string>
+    <string name="custom_activity_status">Aangepaste activiteitstoestand</string>
+    <string name="custom_activity_status_desc">Overschrijft de standaardactiviteitstoestand</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Online</string>
+    <string name="status_idle">Inactief</string>
+    <string name="status_dnd">Niet storen</string>
+    <string name="status_invisible_offline">Onzichtbaar en weergeven als offline</string>
+    <string name="status_offline">Offline</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Groep: toont groepsgrootte en capaciteit</string>
+    <string name="party_max">Maximale groepgrootte</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">Groepsgrootte moet een geheel getal zijn</string>
+    <string name="party_less_than_zero">Groepsgrootte moet groter zijn dan nul</string>
+    <string name="party_greater_than_max">Huidige groepsgrootte mag de maximale groepsgrootte niet overschrijden</string>
+    <string name="party_max_cannot_be_empty">Maximale groepsgrootte mag niet leeg zijn</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Tijdstempels inschakelen</string>
+    <string name="activity_start_timestamps">Starttijdstempels</string>
+    <string name="activity_stop_timestamps">Stoppetijdstempels</string>
+    <string name="start_timestamp_ms">Begintijdstempel (milliseconden)</string>
+    <string name="end_timestamp_ms">Eindtijdstempel (milliseconden)</string>
+    <string name="timestamp_mode">Tijdstempelmodus</string>
+    <string name="timestamp_mode_default">Media / App (standaard)</string>
+    <string name="timestamp_mode_current">Gelijk aan de huidige tijd</string>
+    <string name="timestamp_mode_custom">Aangepast</string>
+    <string name="time_elapsed">%1$s verstreken</string>
+    <string name="time_left">%1$s over</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Activiteitplatform</string>
+    <string name="platform_none_desktop">Geen (desktop)</string>
+    <string name="platform_desktop">Bureaublad</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC-knoppen</string>
+    <string name="button1_label">Activiteitsknop 1 tekst</string>
+    <string name="button1_url">URL van knop 1</string>
+    <string name="button2_label">Activiteitsknop 2 tekst</string>
+    <string name="button2_url">URL van knop 2</string>
+    <string name="activity_button_max_character">Maximaal 31 tekens</string>
+    <string name="use_custom_buttons">Aangepaste knoppen gebruiken</string>
+    <string name="use_custom_buttons_desc">Gebruik vooraf gedefinieerde knoppen om weer te geven in Media en AppDetection RPC</string>
+    <string name="stream_url">Stream-URL</string>
+    <string name="stream_url_info">"\"Alleen https://twitch.tv/ en https://youtube.com/ URL's werken.\""</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">Details-URL</string>
+    <string name="rpc_state_url">Status-URL</string>
+    <string name="rpc_large_url">URL van grote afbeelding</string>
+    <string name="rpc_small_url">URL van kleine afbeelding</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Grote activiteitsafbeelding</string>
+    <string name="small_image">Kleine activiteitsafbeelding</string>
+    <string name="large_text">Grote tekst van activiteit</string>
+    <string name="small_text">Kleine tekst van activiteit</string>
+    <string name="browse_files">Blader door bestanden</string>
+    <string name="upload_image">Afbeelding uploaden</string>
+    <string name="show_cover_art">Omslagafbeelding tonen</string>
+    <string name="show_cover_art_desc">Toon de albumomslag als grote afbeelding</string>
+    <string name="rpc_hide_cover_art">Omslagafbeeldingen verbergen</string>
+    <string name="rpc_hide_cover_art_desc">Toon alleen tekst voor alle RPC-typen (media, aangepast, console, Handmatige). Omslagen verschijnen niet op Discord.</string>
+    <string name="rpc_default_cover_art_large">Standaard grote omslagafbeelding</string>
+    <string name="rpc_default_cover_art_large_desc">Afbeeldings-URL om als grote omslagafbeelding te gebruiken wanneer de melding geen omslagafbeelding heeft</string>
+    <string name="rpc_default_cover_art_small">Standaard kleine omslagafbeelding</string>
+    <string name="rpc_default_cover_art_small_desc">Afbeeldings-URL om als kleine omslagafbeelding te gebruiken wanneer de melding geen omslagafbeelding heeft</string>
+    <string name="use_low_res_icon">Gebruik afbeeldingen met lage resolutie</string>
+    <string name="use_low_res_icon_desc">Gebruik een app-pictogram met lage resolutie om weer te geven in RPC (schakel in als RPC crasht). Deze instelling geldt ook voor apps.</string>
+    <string name="delete_saved_icon_urls">Opgeslagen pictogram-URLapos;s verwijderen</string>
+    <string name="delete_saved_icon_urls_desc">Verwijder opgeslagen app-pictogram-URLapos;s in lokale bestanden (gebruik alleen indien nodig, omdat dit afbeeldingen opnieuw naar Discord-servers stuurt, wat meer gegevens verbruikt)</string>
+    <string name="use_imgur_desc">Gebruik Imgur als alternatieve tussenlaag voor afbeeldingen.</string>
+    <string name="set_imgur_client_id">Imgur-client-ID instellen</string>
+    <string name="set_imgur_client_id_desc">Als afbeeldingen niet worden weergegeven met Imgur, kunt u proberen uw eigen client-ID in te stellen</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC-preview</string>
+    <string name="config_name">Configuratienaam</string>
+    <string name="config_name_empty">Configuratienaam mag niet leeg zijn</string>
+    <string name="load_config">Laden uit bestanden</string>
+    <string name="save_config">Configuratie opslaan</string>
+    <string name="delete_configs">Configuratie verwijderen</string>
+    <string name="share_config">Configuratie delen</string>
+    <string name="select_a_config">Selecteer een configuratie</string>
+    <string name="configs_directory">Configuratiedirectory</string>
+    <string name="custom_rpc_directory">Map voor het opslaan van aangepaste RPC-configuraties</string>
+    <string name="select_directory">Map selecteren</string>
+    <string name="saved_config_toast">&amp;amp;quot;%1$s&amp;amp;quot; succesvol opgeslagen</string>
+    <string name="error_saving_config_toast">Fout bij opslaan van configuratie</string>
+    <string name="delete_config_successfully_toast">%1$s is verwijderd</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Zet de configuratie van de vorige run in de velden
+        voor aangepaste RPC</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Vul de velden van aangepaste RPC automatisch
+        met de vorige RPC-run</string>
+    <string name="copy_to_custom_rpc">Kopiëren naar aangepaste RPC</string>
+    <string name="copy_to_custom_rpc_desc">Kopieer de huidige media-/handmatige aanwezigheid naar de bewerker voor aangepaste RPC</string>
+    <string name="copied_to_custom_rpc">Gekopieerd naar aangepaste RPC-configuratie</string>
+    <string name="copy_to_custom_rpc_no_presence">Geen aanwezigheid om te kopiëren</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Bord voor aangepaste RPC</string>
+    <string name="custom_rpc_board_open">Bord voor aangepaste RPC openen</string>
+    <string name="custom_rpc_board_open_desc">Beheer en activeer aangepaste aanwezigheidsborden</string>
+    <string name="custom_rpc_board_add">Bord toevoegen</string>
+    <string name="custom_rpc_board_edit">Bord bewerken</string>
+    <string name="custom_rpc_board_delete">Bord verwijderen</string>
+    <string name="custom_rpc_board_activate">Activeren</string>
+    <string name="custom_rpc_board_deactivate">Deactiveren</string>
+    <string name="custom_rpc_board_label">Bordlabel</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Aangepaste RPC</string>
+    <string name="rpc_tab_console_presets">Console-RPC</string>
+    <string name="rpc_tab_console_presets_desc">Kies een voorinstelling om Console RPC snel in te stellen. Daarna kunt u elke waarde in het tabblad Custom RPC nog aanpassen.</string>
+    <string name="rpc_tab_back_to_settings">Terug naar Custom RPC-instellingen</string>
+    <string name="console_options_title">Console RPC-opties</string>
+    <string name="console_presets_title">Voorinstellingen</string>
+    <string name="console_games_title">Spellen</string>
+    <string name="console_preset_games">Vooraf ingestelde spellen</string>
+    <string name="console_detected">Herkend</string>
+    <string name="console_detected_in_game">In het spel</string>
+    <string name="console_detected_games">Gedetecteerde games</string>
+    <string name="console_detected_hint">Tik om dit spel te gebruiken voor Console RPC</string>
+    <string name="console_game_selected">%1$s geselecteerd voor console-RPC</string>
+    <string name="console_auto_detect">DroidDeck / Eden automatisch detecteren</string>
+    <string name="console_include_spoofed">Vervalste builds toevoegen</string>
+    <string name="console_preset_name">Naam van de voorinstelling</string>
+    <string name="console_preset_new">Nieuwe voorinstelling</string>
+    <string name="console_preset_edit">Voorinstelling bewerken</string>
+    <string name="console_preset_applied">Voorinstelling toegepast</string>
+    <string name="console_preset_delete_title">Voorinstelling verwijderen?</string>
+    <string name="console_preset_delete_desc">De voorinstelling wordt uit de lijst verwijderd. Ingebouwde voorinstellingen kunnen niet worden verwijderd.</string>
+    <string name="console_preset_embedded">Ingebed</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">App-selectie</string>
+    <string name="app_preferences">App-voorkeuren</string>
+    <string name="app_preferences_desc">Selecteer welke apps zijn ingeschakeld voor experimentele RPC</string>
+    <string name="turn_on_all_apps">Alle apps inschakelen</string>
+    <string name="turn_on_all_apps_desc">Media-RPC voor alle apps inschakelen</string>
+    <string name="turn_off_all_apps">Alle apps uitschakelen</string>
+    <string name="turn_off_all_apps_desc">Media-RPC voor alle apps uitschakelen</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Artiestennaam inschakelen</string>
+    <string name="enable_album_name">Albumnaam inschakelen</string>
+    <string name="show_app_icon">App-pictogram tonen</string>
+    <string name="show_channel_icon">Kanaalicoon tonen</string>
+    <string name="show_channel_icon_desc">Toon de avatar van de video/het kanaal als kleine afbeelding (alleen video/muziek van één kanaal)</string>
+    <string name="show_playback_state">Afspeelstatus tonen</string>
+    <string name="show_song_as_title">Lied als titel tonen</string>
+    <string name="show_app_name_in_details">Appnaam in details tonen</string>
+    <string name="show_app_name_in_details_desc">Voeg \&amp;quot; • appnaam\&amp;quot; toe aan de detailregel (regel 2) van de media-RPC-aanwezigheid</string>
+    <string name="media_rpc_use_apps_rpc">Apps &amp;amp; games tonen</string>
+    <string name="media_rpc_use_apps_rpc_desc">Toon de momenteel geopende app of game als je Discord-activiteit wanneer er geen media wordt afgespeeld</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Mediaknop toevoegen</string>
+    <string name="use_youtube_button_desc">Voeg automatisch een klikbare knop toe (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) bij het afspelen van media</string>
+    <string name="link_to_artist_channel">Link naar kanaal van artiest</string>
+    <string name="link_to_artist_channel_desc">Voegt een tweede knop toe die naar de artiest van de afgespeelde media linkt</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Experimentele RPC toestaan actieve apps te detecteren</string>
+    <string name="manual_rpc_detect_media">Experimentele RPC toestaan media-afspeling te detecteren</string>
+    <string name="manual_rpc_detect_artist">Handmatige RPC toestaan om artiestennaam te tonen</string>
+    <string name="manual_rpc_detect_album">Handmatige RPC toestaan om albumnaam te tonen</string>
+    <string name="manual_rpc_title_toggle">Titel</string>
+    <string name="manual_rpc_title_toggle_desc">Liedinformatie in activiteitstitel weergeven in plaats van app-naam</string>
+    <string name="title_source_song">Liedtitel</string>
+    <string name="title_source_artist">Artiest</string>
+    <string name="rpc_settings_button_configs">Knopconfiguratie voor Media en AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Gedetecteerde app-naam</string>
+    <string name="completion_app_name_detected">Gedetecteerde appnaam</string>
+    <string name="completion_media_title">Liedtitel/videotitel</string>
+    <string name="completion_media_artist">Hoofdartiest</string>
+    <string name="completion_media_author">Hoofdauteur</string>
+    <string name="completion_media_album">Albumnaam</string>
+    <string name="completion_media_album_artist">Albumartiest</string>
+    <string name="completion_media_duration">Nummerduur</string>
+    <string name="completion_media_writer">Schrijver</string>
+    <string name="completion_media_composer">Componist</string>
+    <string name="completion_battery">Batterijniveau</string>
+    <string name="completion_playback">Afspeelstatus</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Log in met Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Log in met lokale Discord-app</string>
+    <string name="paste_account_token">Plak je accounttoken handmatig</string>
+    <string name="logged_in">Ingelogd</string>
+    <string name="logout">Uitloggen</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Applicatie-ID</string>
+    <string name="custom_application_id">Aangepast activiteitstoepassings-ID</string>
+    <string name="custom_application_id_desc">Standaard Discord-applicatie-ID overschrijven</string>
+    <string name="application_id_invalid">Voer een geldige applicatie-ID in</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Verbindingsmethode</string>
+    <string name="rpc_connection_method_desc">Kies hoe Kizzy met Discord verbindt</string>
+    <string name="currently_using">Huidig gebruikt: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (je Discord-account)</string>
+    <string name="rpc_connection_method_local">Lokale Discord-app (geen aanmelding)</string>
+    <string name="discord_oauth2_authorize">Verbinden met Discord</string>
+    <string name="discord_oauth2_authorize_desc">Sta Kizzy toe je activiteit op je Discord-profiel te tonen</string>
+    <string name="discord_oauth2_client_id">Discord OAuth-client-ID</string>
+    <string name="discord_oauth2_client_id_desc">Optionele Discord Application ID (Client ID) van https://discord.com/developers/applications. Laat leeg om de Gateway-verbinding te gebruiken.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC-app %1$s</string>
+    <string name="tap_to_authorize_app">Tik om app %1$s te autoriseren</string>
+    <string name="authorized_app">Geautoriseerd • app %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC-app %1$s geautoriseerd</string>
+    <string name="authorization_failed">Autorisatie mislukt</string>
+    <string name="unexpected_error">Onverwachte fout: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Gebruikersprofiel</string>
+    <string name="go_to_profile">Naar profiel gaan</string>
+    <string name="user_profile_bio">OVER MIJ</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Nog geen bio.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Bio is niet beschikbaar via Discord OAuth2. Log in met een accounttoken om deze te tonen.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Volledige bio bekijken</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Minder tonen</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">RPC-voorbeeld openen</string>
+    <string name="user_profile_special_button">Speciale knop</string>
+    <string name="user_profile_error">Kan gebruikersprofiel niet bijwerken:</string>
+    <string name="no_internet_user_profile">Geen internetverbinding. Probeer het later opnieuw.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Donker thema</string>
+    <string name="amoled_theme">AMOLED-thema</string>
+    <string name="follow_system">Volg systeem</string>
+    <string name="dynamic_color">Dynamische kleur</string>
+    <string name="dynamic_color_desc">Pas kleuren van het behang aan</string>
+    <string name="primary_color">Primaire kleur</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Themastijl</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Kies het ontwerpsysteem dat in de hele app wordt gebruikt</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Instellen</string>
+    <string name="setup_desc">Voordat je verdergaat is het aanbevolen om de nodige stappen uit te voeren
+        zodat alle functies van de app goed werken.</string>
+    <string name="discord_setup_title">Voordat je begint</string>
+    <string name="discord_setup_desc">Zorg dat Discord toestaat dat je activiteit op je profiel wordt weergegeven.</string>
+    <string name="discord_step1_title">Stap 1: Privacy-instellingen openen</string>
+    <string name="discord_step1_content">"\"Open de Discord-app → tik op je \'Jij\'-pictogram (profielafbeelding) → tik op Instellingen (⚙️) → scrol omlaag en tik op \\"Inhoud en sociaal\\" (of \\"Activiteitsprivacy\\" bij oudere appversies).\""</string>
+    <string name="discord_step2_title">Stap 2: Delen van activiteit inschakelen</string>
+    <string name="discord_step2_content">Zoek &amp;quot;Mijn activiteit delen&amp;quot; en zet het aan. Kies onder &amp;quot;Waar ik mijn activiteit deel&amp;quot; voor &amp;quot;Delen op alle servers&amp;quot;. Scroll naar &amp;quot;Mijn servers&amp;quot; en zet de servers aan waar je je status zichtbaar wilt hebben.</string>
+    <string name="discord_step3_title">Stap 3: Controleer je online status</string>
+    <string name="discord_step3_content">Tik op je Status (onder je gebruikersnaam) en kies Online, Inactief of Niet storen. ⚠️ Gebruik niet Onzichtbaar — Discord verbergt Kizzy-activiteit wanneer je Onzichtbaar bent.</string>
+    <string name="discord_tip_title">Vind je &amp;quot;Mijn activiteit delen&amp;quot; niet?</string>
+    <string name="discord_tip_content">Sommige mobiele versies van Discord verbergen deze schakelaar. Open discord.com in Chrome → schakel de Desktop-site in → log in → Instellingen (⚙️) → Activiteitsprivacy → zet &amp;quot;Mijn activiteit delen&amp;quot; aan.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Toestemming vereist</string>
+    <string name="permission_granted">Toegestaan</string>
+    <string name="permission_not_granted">Niet toegestaan, klik om toe te staan</string>
+    <string name="grant_permission">Verleen toestemming</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Opslagtoegang</string>
+    <string name="request_for_storage_access">Opslagtoegang is vereist om configuratiefuncties te laten werken. Verleen alstublieft toestemming.</string>
+    <string name="text_after_permission_denied">Opslagtoegang is belangrijk voor deze app om configuraties in openbare mappen op te slaan. Verleen alstublieft toestemming.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Meldingentoegang</string>
+    <string name="usage_access">Gebruikstoegang vereist</string>
+    <string name="usage_access_desc">Gebruikstoegang is vereist voor de app om de actief lopende app te verkrijgen</string>
+    <string name="allow_usage_access">Gebruikstoegang toestaan</string>
+    <string name="allow_usage_access_desc">Stap 2: Open de instellingen voor gebruikstoegang en zet Kizzy-Enhanced AAN.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Gebruikstoegang is vereist voor appdetectie RPC. Geef deze toe in de instellingen.</string>
+    <string name="post_notification">Melding plaatsen</string>
+    <string name="request_for_post_notification">Toestemming geven om meldingen te tonen</string>
+    <string name="request_for_notification_access">Toegang tot meldingen is nodig om media-informatie op te halen. Zoek in de lijst met instellingen die opent naar \&amp;quot;Kizzy-Enhanced\&amp;quot; en tik erop, en zet daarna de schakelaar aan.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Batterijoptimalisatie</string>
+    <string name="battery_optimization_desc">Houd Kizzy op de achtergrond draaien zodat Discord Rich Presence niet na een tijdje stopt</string>
+    <string name="battery_optimization_unrestricted">Onbeperkt</string>
+    <string name="battery_optimization_restricted">Beperkt</string>
+    <string name="background_data_usage">Achtergrondgegevensgebruik</string>
+    <string name="background_data_usage_desc">Sta toe dat Kizzy mobiele data op de achtergrond gebruikt, zodat Rich Presence blijft werken terwijl de app gesloten is</string>
+    <string name="background_data_usage_allowed">Toegestaan</string>
+    <string name="background_data_usage_restricted">Beperkt</string>
+    <string name="background_data_open_settings">Gegevensinstellingen openen</string>
+    <string name="background_data_settings_error">Kan instellingen voor achtergrondgegevens niet openen op dit apparaat</string>
+    <string name="background_data_fallback_hint">Als uw apparaat App-info heeft geopend, zoekt u naar Achtergrondgegevens, Gegevensgebruik of Batterij-/app-batterijbesparing en staat achtergrondactiviteit toe</string>
+    <string name="use_a_vpn_desc">Discord-aanmelding werkt mogelijk niet in jouw land zonder een VPN/DPI.
+        Gebruik een VPN/DPI om door te gaan.</string>
+    <string name="user_data_policy">Deze app verzamelt geen gebruikersgegevens</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Logboeken</string>
+    <string name="pause_logs">Logboeken pauzeren</string>
+    <string name="resume_logs">Logboeken hervatten</string>
+    <string name="filter_logs">Logboeken filteren</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Naar boven springen</string>
+    <string name="jump_to_bottom">Naar beneden springen</string>
+    <string name="save_logs_to_file">Logboeken opslaan in bestand</string>
+    <string name="logs_saved_toast">Logboeken opgeslagen in %1$s</string>
+    <string name="logs_save_error">Kan logboeken niet opslaan</string>
+    <string name="tap_to_collapse">Tik om samen te vouwen</string>
+    <string name="app_crashed">App crasht</string>
+    <string name="share_crash_logs">Logboeken delen</string>
+    <string name="share_crash_logs_desc">Stuur de logs naar het Discord-kanaal met de volgende
+        foutenoverzicht:</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Wijzigingslogboek</string>
+    <string name="update_check_for_update">Controleren op updates…</string>
+    <string name="update_no_updates_available">Geen updates beschikbaar</string>
+    <string name="update_installing">Aan het installeren…</string>
+    <string name="update_download_error">Download mislukt. Probeer opnieuw.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Delta downloaden</string>
+    <string name="ota_stage_applying_delta">Delta toepassen</string>
+    <string name="ota_stage_downloading_entry_bundle">Entry-bundel downloaden</string>
+    <string name="ota_stage_applying_entry_delta">Entry-delta toepassen</string>
+    <string name="ota_stage_rebuilding_apk">APK opnieuw opbouwen</string>
+    <string name="ota_stage_downloading_update">Update downloaden</string>
+    <string name="ota_stage_verifying_checksum">Checksum verifiëren</string>
+    <string name="ota_update_ready">Update klaar</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) is klaar om te installeren.</string>
+    <string name="ota_reconstructed_delta">Gereconstrueerd via ABI-delta-patch &amp; geverifieerd.</string>
+    <string name="ota_full_apk_verified">Volledige APK gedownload &amp; geverifieerd.</string>
+    <string name="ota_install">Installeren</string>
+    <string name="ota_update_error">Updatefout</string>
+    <string name="update_status_ready">Klaar</string>
+    <string name="update_status_preparing_delta">Entry-delta-patch voorbereiden...</string>
+    <string name="update_status_downloading_full">Volledige release-APK downloaden...</string>
+    <string name="update_status_patched_ready">Gepatchte APK klaar om te installeren</string>
+    <string name="update_status_full_ready">Volledige APK klaar om te installeren</string>
+    <string name="update_status_update_ready">Update klaar om te installeren</string>
+    <string name="update_status_installing">Pakketinstaller openen...</string>
+    <string name="update_status_failed">Update mislukt</string>
+    <string name="update_install_delta">Delta installeren</string>
+    <string name="update_install_apk">APK installeren</string>
+    <string name="update_unable_launch_installer">Kan installer niet starten</string>
+    <string name="update_prepare_failed">Kan update niet voorbereiden</string>
+    <string name="update_enable_unknown_apps">Schakel \'Onbekende apps installeren\' in voor Kizzy en probeer daarna opnieuw.</string>
+    <string name="update_entry_delta_fallback">Entry-delta-installatie niet voltooid; volledige APK downloaden.</string>
+    <string name="apk_missing_or_unreadable">APK-bestand ontbreekt of is onleesbaar: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider-padfout: %1$s</string>
+    <string name="apk_no_installer">Geen Android-pakketinstaller beschikbaar op dit apparaat</string>
+    <string name="apk_permission_denied">Toestemming geweigerd bij het starten van de APK-installer</string>
+    <string name="apk_installer_launch_failed">Kan de APK-installer niet starten</string>
+    <string name="apk_unknown_sources_error">Kan de instellingen voor onbekende apps niet openen</string>
+    <string name="auto_check_update">Automatisch controleren op updates</string>
+    <string name="auto_check_update_desc">Controleer automatisch op nieuwe appversies bij het opstarten.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Bekijk de GitHub-repository</string>
+    <string name="github_latest_release">&amp;amp;quot;Laatste versie &amp;amp;quot;</string>
+    <string name="github_latest_release_desc">Zoek naar nieuwe versie en changelog</string>
+    <string name="github_discussions">GitHub-discussies</string>
+    <string name="github_discussions_desc">Stel vragen, meld bugs of deel feedback</string>
+    <string name="github_issue">GitHub-probleem</string>
+    <string name="github_issue_desc">Dien een issue in voor een bugmelding of functieverzoek</string>
+    <string name="privacy_policy">Privacybeleid</string>
+    <string name="privacy_policy_desc">Bekijk het privacybeleid</string>
+    <string name="credits">Met dank aan</string>
+    <string name="credits_desc">Met dank aan gebruikte bibliotheken en bijdragers</string>
+    <string name="design_credits">Ontwerpcredits</string>
+    <string name="contributors">Bijdragers</string>
+    <string name="drawer_subtitle_help">HULP</string>
+    <string name="drawer_faq">Veelgestelde vragen</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm inschakelen</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Gebruikersnaam</string>
+    <string name="lastfm_password">Wachtwoord</string>
+    <string name="lastfm_login">Inloggen</string>
+    <string name="lastfm_logout">Uitloggen</string>
+    <string name="lastfm_get_token">Token ophalen</string>
+    <string name="lastfm_get_session">Sessie ophalen</string>
+    <string name="lastfm_authenticated">Geverifieerd</string>
+    <string name="lastfm_not_authenticated">Niet geverifieerd</string>
+    <string name="lastfm_show_password">Wachtwoord tonen</string>
+    <string name="lastfm_hide_password">Wachtwoord verbergen</string>
+    <string name="login_with_username_password">Inloggen met gebruikersnaam/wachtwoord</string>
+    <string name="lastfm_authorize_toast">Authoriseer in de browser en klik vervolgens op Sessie ophalen</string>
+    <string name="lastfm_enter_credentials">Voer eerst je gebruikersnaam en wachtwoord in</string>
+    <string name="lastfm_get_session_failed">Last.fm sessie ophalen mislukt: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm inloggen mislukt</string>
+    <string name="lastfm_login_failed_detail">Last.fm inloggen mislukt: %1$s</string>
+    <string name="lastfm_logged_in">Ingelogd bij Last.fm</string>
+    <string name="lastfm_logged_in_as">Ingelogd bij Last.fm als %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm inschakelen</string>
+    <string name="librefm_api_key">Libre.fm API-sleutel</string>
+    <string name="librefm_secret">Libre.fm API-geheim</string>
+    <string name="librefm_username">Libre.fm-gebruikersnaam</string>
+    <string name="librefm_password">Libre.fm-wachtwoord</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz inschakelen</string>
+    <string name="listenbrainz_user_token">Gebruikerstoken</string>
+    <string name="listenbrainz_user_token_desc">Haal je token op via https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz-gebruikerstoken</string>
+    <string name="listenbrainz_setup_desc">Open je ListenBrainz-profiel via AuthTabIntent, kopieer je gebruikerstoken en plak het hieronder.</string>
+    <string name="open_listenbrainz_profile">ListenBrainz-profiel openen</string>
+    <string name="connected_as">Verbonden als %1$s</string>
+    <string name="verify_and_save">Controleren &amp; Opslaan</string>
+    <string name="listenbrainz_enter_token_first">Voer eerst je ListenBrainz-gebruikerstoken in</string>
+    <string name="listenbrainz_token_saved">ListenBrainz-token opgeslagen</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Huidige groepsgrootte tonen</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord-ranglijst</string>
+    <string name="discord_leaderboard_desc">Ranglijst naar Discord-kanaal posten</string>
+    <string name="discord_leaderboard_enabled">Discord-ranglijst inschakelen</string>
+    <string name="discord_leaderboard_bot_token">Bot-token</string>
+    <string name="discord_leaderboard_bot_token_desc">Discord-bottoken met toegang tot het kanaal</string>
+    <string name="discord_leaderboard_channel_id">Kanaal-ID</string>
+    <string name="discord_leaderboard_channel_id_desc">Discord-kanaal-ID voor ranglijstberichten</string>
+    <string name="discord_leaderboard_interval">Update-interval (minuten)</string>
+    <string name="discord_leaderboard_interval_desc">Hoe vaak de ranglijst wordt gepost</string>
+    <string name="discord_leaderboard_max_entries">Maximaal aantal vermeldingen</string>
+    <string name="discord_leaderboard_max_entries_desc">Maximaal aantal vermeldingen per bericht</string>
+    <string name="discord_leaderboard_title">Titel van de ranglijst</string>
+    <string name="discord_leaderboard_title_desc">Titel van het ingebedde bericht</string>
+    <string name="discord_leaderboard_description">Beschrijving</string>
+    <string name="discord_leaderboard_description_desc">Beschrijving van het ingebedde bericht</string>
+    <string name="discord_leaderboard_submit_score">Score indienen</string>
+    <string name="discord_leaderboard_submit_score_desc">Handmatig een ranglijstscore indienen</string>
+    <string name="discord_leaderboard_connection">Verbinding</string>
+    <string name="discord_leaderboard_embed">Ingebed bericht</string>
+    <string name="discord_leaderboard_updates">Updates</string>
+    <string name="discord_leaderboard_top_entries">Topvermeldingen</string>
+    <string name="discord_leaderboard_no_entries">Nog geen scores ingediend.</string>
+    <string name="discord_leaderboard_post_now">Nu posten</string>
+    <string name="discord_leaderboard_post_now_desc">Stuur de huidige ranglijst naar het ingestelde kanaal</string>
+    <string name="discord_leaderboard_post_success">Ranglijst gepost</string>
+    <string name="discord_leaderboard_post_failed">Kan de ranglijst niet posten. Controleer het bottoken, de kanaal-ID en de rechten.</string>
+    <string name="discord_leaderboard_no_scores">Nog geen scores om te posten.</string>
+    <string name="discord_leaderboard_config_missing">Voeg een bottoken en kanaal-ID toe om te beginnen met posten</string>
+    <string name="discord_leaderboard_invalid_value">Voer een geldige waarde in</string>
+    <string name="discord_leaderboard_player_name">Spelersnaam</string>
+    <string name="discord_leaderboard_score">Score</string>
+    <string name="discord_leaderboard_game_id_optional">Game-ID (optioneel)</string>
+    <string name="discord_leaderboard_score_saved">Score ingediend</string>
+    <string name="discord_leaderboard_entry_points">%1$d punten</string>
+    <string name="no_about_me_text_is_set_on_this_account">Er is geen over-mij tekst ingesteld voor dit account.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Er is geen aangepaste avatar of profielbanner ingesteld.</string>
+    <string name="no_media_detected_yet">Er is nog geen media gedetecteerd.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Er is geen media gedetecteerd. Speel iets af in een ondersteunde app of browser.</string>
+    <string name="not_connected">Niet verbonden</string>
+    <string name="not_connected_1">Niet verbonden.</string>
+    <string name="not_logged_in">Niet ingelogd</string>
+    <string name="not_signed_in">Niet aangemeld</string>
+    <string name="numeric_application_id">Numerieke Application ID</string>
+    <string name="open">Openen</string>
+    <string name="open_sign_in_link">Open de aanmeldlink</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">De aanmeldlink van Discord is geopend in uw browser.</string>
+    <string name="opening_browser">Browser openen…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">De afspeelpositie kan de duur van het nummer niet overschrijden.</string>
+    <string name="profile">Profiel</string>
+    <string name="profile_artwork_loaded_from_discord">Het profielkunstwerk is geladen van Discord.</string>
+    <string name="rpc_settings">RPC-instellingen</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL's van RPC-knoppen moeten HTTP of HTTPS gebruiken.</string>
+    <string name="remember_bot_token">Onthoud bot-token</string>
+    <string name="reset_to_english">Terugzetten naar Engels</string>
+    <string name="save_token">Token opslaan</string>
+    <string name="saving">Opslaan…</string>
+    <string name="scanning_for_media">Media scannen…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling vereist zowel de tracktitel als de artiest.</string>
+    <string name="show_album_name">Albumnaam tonen</string>
+    <string name="show_artist_name">Artiestnaam tonen</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Log opnieuw in om de Discord-profielgegevens te laden.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Uitgelogd van Discord; het OAuth2-token is ingetrokken.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Uitgelogd. Er is geen opgeslagen OAuth2-sessie gevonden.</string>
+    <string name="signing_out_of_discord">Uitloggen van Discord...</string>
+    <string name="signing_out">Uitloggen…</string>
+    <string name="starting_discord_oauth2_login">Discord OAuth2-aanmelding starten...</string>
+    <string name="system_default">Systeemstandaard</string>
+    <string name="user_token">Gebruikerstoken</string>
+    <string name="asset_key_or_url">activosleutel of URL</string>
+    <string name="hover_text">hover-tekst</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Een Discord Gateway-gebeurtenis kan niet worden gelezen; indien mogelijk opnieuw verbinden.</string>
+    <string name="api_key">API-sleutel</string>
+    <string name="api_secret">API-geheim</string>
+    <string name="activity_details">Activiteitsdetails</string>
+    <string name="activity_large_image">Grote activiteitsafbeelding</string>
+    <string name="activity_large_text">Grote activiteitstekst</string>
+    <string name="activity_name">Activiteitsnaam</string>
+    <string name="activity_state">Activiteitsstatus</string>
+    <string name="activity_type">Activiteitstype</string>
+    <string name="all_rpc_modes_off">Alle RPC-modi uit</string>
+    <string name="app_detection">App-detectie</string>
+    <string name="apply_custom_presence">Aangepaste aanwezigheid toepassen</string>
+    <string name="artist_album">Artiest · Album</string>
+    <string name="authorize">Autoriseer</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autoriseer Music Presence in je browser, klik vervolgens op Aanmelding voltooien.</string>
+    <string name="auto_detect">Automatisch detecteren</string>
+    <string name="bot_gateway_is_ready">Bot Gateway is gereed.</string>
+    <string name="bot_activity_updated">Bot-activiteit bijgewerkt.</string>
+    <string name="bot_token">Bot-token</string>
+    <string name="browser_tabs">Browser-tabs</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Browser geopend. Wachten op Discord-autorisatie...</string>
+    <string name="canceling_browser_sign_in">Browseraanmelding annuleren...</string>
+    <string name="channel">Kanaal</string>
+    <string name="connect">Verbind</string>
+    <string name="connected_to_discord_desktop">Verbonden met Discord desktop</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Verbinden met Discord Gateway als bot...</string>
+    <string name="connecting_to_discord_desktop">Verbinden met Discord desktop...</string>
+    <string name="connecting">Verbinden…</string>
+    <string name="custom_rpc_applied">Aangepaste RPC toegepast.</string>
+    <string name="dark">Donker</string>
+    <string name="desktop_activity_updated">Desktop-activiteit bijgewerkt.</string>
+    <string name="detect_now">Nu detecteren</string>
+    <string name="detection">Detectie</string>
+    <string name="detection_sources">Detectiebronnen</string>
+    <string name="disconnect">Ontkoppel</string>
+    <string name="disconnected">Ontkoppeld</string>
+    <string name="disconnecting">Ontkoppelen...</string>
+    <string name="disconnecting_1">Ontkoppelen…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway sloot de verbinding; de client probeert opnieuw te verbinden.</string>
+    <string name="discord_gateway_connection_ended">De verbinding met Discord Gateway is beëindigd.</string>
+    <string name="discord_login">Inloggen met Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth-sessie verlopen; log opnieuw in.</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 inloggen geannuleerd.</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 inloggen verlopen.</string>
+    <string name="discord_bot_token">Discord bot-token</string>
+    <string name="discord_dark">Discord donker</string>
+    <string name="discord_light">Discord licht</string>
+    <string name="discord_login_was_cancelled">Discord inloggen geannuleerd.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Elke RPC-knop heeft zowel een label als een URL nodig.</string>
+    <string name="enable_app_detection">App-detectie inschakelen</string>
+    <string name="enter_a_discord_bot_token">Voer een Discord bot-token in.</string>
+    <string name="enter_a_listenbrainz_user_token">Voer een ListenBrainz gebruikers-token in.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Voer activiteitsdetails of -status in voordat u verbindt.</string>
+    <string name="enter_an_activity_name">Voer een activiteitnaam in.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Voer eerst de numerieke Discord Application ID in.</string>
+    <string name="field_urls">URL-velden</string>
+    <string name="finish_sign_in">Voltooi inloggen</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Voltooi eerst de autorisatie die open staat in uw browser.</string>
+    <string name="follow_system_language">Volg systeemtaal</string>
+    <string name="idle_press_detect_now">Inactief — druk op Detecteer nu</string>
+    <string name="last_fm_api_key">Last.fm API-sleutel</string>
+    <string name="last_fm_api_secret">Last.fm API-geheim</string>
+    <string name="libre_fm_api_key">Libre.fm API-sleutel</string>
+    <string name="libre_fm_api_secret">Libre.fm API-geheim</string>
+    <string name="light">Licht</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz gebruikt deze autorisatiestroom niet.</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz-token opgeslagen.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz gebruikt een gebruikers-token in plaats van browserautorisatie.</string>
+    <string name="listening_to_music">Luistert naar muziek</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Ingelogd als bot. Het token is versleuteld opgeslagen in de OS-credentialstore.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Uitgelogd; opgeslagen bot-gegevens verwijderd.</string>
+    <string name="logging_out">Uitloggen…</string>
+    <string name="login">Inloggen</string>
+    <string name="login_with_discord">Inloggen met Discord</string>
+    <string name="media_players">Media-spelers</string>
+    <string name="media_detection">Mediadetectie</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Mediatijdlijn overschrijdt de tijdstempelgrenzen van Discord.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — een desktopweergave van Kizzy Enhanced.</string>
+    <string name="native_now_playing">Speelt nu</string>
+</resources>

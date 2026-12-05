@@ -1,0 +1,774 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Добре дошли</string>
+    <string name="features">Функции</string>
+    <string name="account">Профил</string>
+    <string name="display">Показване</string>
+    <string name="about">Относно</string>
+    <string name="settings">Настройки</string>
+    <string name="advanced_settings">Разширени настройки</string>
+    <string name="general_settings">Общи</string>
+    <string name="language">Език</string>
+    <string name="version">Версия</string>
+    <string name="more">Още</string>
+    <string name="coming_soon">Очаквайте скоро</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Включено</string>
+    <string name="state_off">Изключено</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Да</string>
+    <string name="cancel">Отказ</string>
+    <string name="confirm">Потвърди</string>
+    <string name="save">Запази</string>
+    <string name="delete">Изтрий</string>
+    <string name="clear">Изчисти</string>
+    <string name="clear_all_fields">Изчисти всички полета</string>
+    <string name="copy">Копиране</string>
+    <string name="copied_to_clipboard">Копирано в клипборда</string>
+    <string name="paste">Постави</string>
+    <string name="update">Обновяване</string>
+    <string name="restart">Рестартиране</string>
+    <string name="stop">Спри</string>
+    <string name="exit">Изход</string>
+    <string name="skip">Пропускни</string>
+    <string name="search">Търсене</string>
+    <string name="search_placeholder">Търсене…</string>
+    <string name="selected">Избрано</string>
+    <string name="are_you_sure">Сигурни ли сте?</string>
+    <string name="retry">Опитайте отново</string>
+    <string name="learn_more">Научете повече</string>
+    <string name="mandatory">Задължително</string>
+    <string name="optional">Незадължително</string>
+    <string name="auto_scroll">Автоматично превъртане</string>
+    <string name="compact_mode">Компактен режим</string>
+    <string name="developer_mode">Режим за разработчици</string>
+    <string name="idling_notification">Нищо не се прави…</string>
+    <string name="no_internet_connection">Няма интернет връзка</string>
+    <string name="unknown_error">Възникна неочаквана грешка</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Добавяне на RPC</string>
+    <string name="home_add_rpc_tooltip">Добавяне на нов RPC екземпляр (Media, Manual или Custom)</string>
+    <string name="add_rpc_select_type">Изберете тип RPC:</string>
+    <string name="choose_rpc">Изберете RPC</string>
+    <string name="rich_presence_active">Rich Presence е активен</string>
+    <string name="stop_rpc">Спри RPC</string>
+    <string name="stop_rpc_toast">Всички услуги са спрени</string>
+    <string name="service_enabled">Услугата е включена</string>
+    <string name="hide_on_pause">Скрий RPC при пауза</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Откриване на приложения RPC</string>
+    <string name="app_detection_rpc_details">Kizzy ви позволява да споделяте текущата си активност в Discord, като открива кое приложение използвате на устройството си\' чрез откриване на приложения RPC.</string>
+    <string name="enable_app_detection_rpc">Включи откриването на приложения RPC</string>
+    <string name="start_app_detection_rpc">Стартиране на откриване на приложения RPC</string>
+    <string name="start_app_detection_rpc_toast">Откриването на приложения RPC започна</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Медиен RPC</string>
+    <string name="media_rpc_details">Използва текущата ви медийна комбинация за Discord с Media RPC.</string>
+    <string name="enable_media_rpc">Включи Media RPC</string>
+    <string name="start_media_rpc">Стартирай Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC започна</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Персонализиран RPC</string>
+    <string name="custom_rpc_details">Позволява създаването на потребителски Rich Presence с Custom RPC.</string>
+    <string name="enable_custom_rpc">Включи Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC стартира</string>
+    <string name="custom_rpc_running">Custom RPC работи</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Позволява задаване на вашето присъствие в Discord чрез предварително зададени шаблони с Console RPC.</string>
+    <string name="enable_console_rpc">Включи Console RPC</string>
+    <string name="start_console_rpc_toast">Console RPC стартира</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Ръчен RPC</string>
+    <string name="manual_rpc_details">Превключване между откриване на приложения RPC и Media RPC.</string>
+    <string name="enable_manual_rpc">Включи Manual RPC</string>
+    <string name="start_manual_rpc">Стартирай Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC започна</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Стартирай приложението сега</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Име: Име на играта или приложението</string>
+    <string name="activity_type_label">Тип: Какво прави играчът (напр. “Играе”, “Гледа”, “Слуша”)</string>
+    <string name="custom_activity_type_desc">Презаписва типа активност по подразбиране. Работи само за media
+        и experimental RPC</string>
+    <string name="activity_type_invalid">Въведете валиден тип активност (0-5, без 4)</string>
+    <string name="activity_type_not_rich_presence">Custom Status (4) и Hang Status (6) не се показват като карти на Rich Presence</string>
+    <string name="activity_details_label">Подробности: Основно описание</string>
+    <string name="enter_details">Въведете подробности</string>
+    <string name="activity_state_label">Състояние: Вторичен статус</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Играе игра</string>
+    <string name="activity_listening_title">Слуша %1$s</string>
+    <string name="activity_watching_title">Гледа %1$s</string>
+    <string name="activity_competiting_title">Състезава с %1$s</string>
+    <string name="activity_competitive">Състезателно</string>
+    <string name="activity_streaming_title">Предава на %1$s</string>
+    <string name="activity_type_playing">Играе</string>
+    <string name="activity_type_streaming">Предаване на живо</string>
+    <string name="activity_type_listening">Слуша</string>
+    <string name="activity_type_watching">Гледа</string>
+    <string name="activity_type_custom_status">Персонализиран статус</string>
+    <string name="activity_type_competing">Състезание</string>
+    <string name="activity_type_hang_status">Hang статус</string>
+    <string name="activity_type_auto">Автоматично</string>
+    <string name="activity_fallback_music">музика</string>
+    <string name="activity_fallback_video">видео</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Автоматично · %1$s</string>
+    <string name="auto_detect_activity_type">Автоматично откриване на типа активност</string>
+    <string name="auto_detect_activity_type_desc">Музикалните приложения се откриват като музика, а видео приложенията — като видео, затова YouTube Music вече не се показва като игра. Тип, избран за едно приложение, винаги има предимство.</string>
+    <string name="activity_type_fallback_desc">Използва се за приложенията, които не са разпознати, и за всяко приложение, когато автоматичното откриване е изключено.</string>
+    <string name="custom_activity_status">Персонализирано състояние на дейността</string>
+    <string name="custom_activity_status_desc">Презаписва стандартното състояние на дейността</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Онлайн</string>
+    <string name="status_idle">Нищо не се прави</string>
+    <string name="status_dnd">Не безпокойствайте</string>
+    <string name="status_invisible_offline">Невидим и се показва като офлайн</string>
+    <string name="status_offline">Офлайн</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Група: Показва размера и капацитета на групата</string>
+    <string name="party_max">Максимален размер на групата</string>
+    <string name="user_profile_party">(%1$d от %2$d)</string>
+    <string name="party_invalid_number">Размерът на групата трябва да е цяло число</string>
+    <string name="party_less_than_zero">Размерът на групата трябва да е по-голям от нула</string>
+    <string name="party_greater_than_max">Текущият размер на групата не трябва да надвишава максималния</string>
+    <string name="party_max_cannot_be_empty">Максималният размер на групата не може да е празен</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Включи отметките на времето</string>
+    <string name="activity_start_timestamps">Начални отметки на времето</string>
+    <string name="activity_stop_timestamps">Крайни отметки на времето</string>
+    <string name="start_timestamp_ms">Начална отметка на времето (в милисекунди)</string>
+    <string name="end_timestamp_ms">Крайна отметка на времето (в милисекунди)</string>
+    <string name="timestamp_mode">Режим на отметките на времето</string>
+    <string name="timestamp_mode_default">Медия / Приложение (по подразбиране)</string>
+    <string name="timestamp_mode_current">Същото като текущия час от денонощието</string>
+    <string name="timestamp_mode_custom">Персонализиран</string>
+    <string name="time_elapsed">Изминати %1$s</string>
+    <string name="time_left">Остават %1$s</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Платформа на дейността</string>
+    <string name="platform_none_desktop">Няма (настолен компютър)</string>
+    <string name="platform_desktop">Настолен компютър</string>
+    <string name="platform_web">Уеб</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC бутони</string>
+    <string name="button1_label">Текст на бутон 1 за дейност</string>
+    <string name="button1_url">URL на бутон 1</string>
+    <string name="button2_label">Текст на бутон 2 за дейност</string>
+    <string name="button2_url">URL на бутон 2</string>
+    <string name="activity_button_max_character">Максималният лимит на знаците е 31</string>
+    <string name="use_custom_buttons">Използвай собствени бутони</string>
+    <string name="use_custom_buttons_desc">Използване на предварително зададени бутони за Media и AppDetection RPC</string>
+    <string name="stream_url">URL на потока</string>
+    <string name="stream_url_info">Само URL-и от https://twitch.tv/ и https://youtube.com/ ще работят.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL на подробностите</string>
+    <string name="rpc_state_url">URL на състоянието</string>
+    <string name="rpc_large_url">URL на голямото изображение</string>
+    <string name="rpc_small_url">URL на малката снимка</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Голямо изображение на дейността</string>
+    <string name="small_image">Малко изображение на дейността</string>
+    <string name="large_text">Голям текст на дейността</string>
+    <string name="small_text">Малък текст на дейността</string>
+    <string name="browse_files">Преглед на файлове</string>
+    <string name="upload_image">Качи изображение</string>
+    <string name="show_cover_art">Показвай обложката</string>
+    <string name="show_cover_art_desc">Показвай обложката на албума като голямо изображение</string>
+    <string name="rpc_hide_cover_art">Скриване на изображенията на обложки</string>
+    <string name="rpc_hide_cover_art_desc">Показване само на текст във всички типове RPC (Media, Custom, Console, Manual). Обложките няма да се появят в Discord.</string>
+    <string name="rpc_default_cover_art_large">Голяма обложка по подразбиране</string>
+    <string name="rpc_default_cover_art_large_desc">URL на изображение за голяма обложка, когато известието няма обложка</string>
+    <string name="rpc_default_cover_art_small">Малка обложка по подразбиране</string>
+    <string name="rpc_default_cover_art_small_desc">URL на изображение за малка обложка, когато известието няма обложка</string>
+    <string name="use_low_res_icon">Използвай изображения с ниска резолюция</string>
+    <string name="use_low_res_icon_desc">Използване на икона на приложението с по-ниска разделителна способност за показване в RPC (включете,
+        ако RPC се срива). Тази настройка ще се приложи и към приложенията.</string>
+    <string name="delete_saved_icon_urls">Изтрий запазените връзки към икони</string>
+    <string name="delete_saved_icon_urls_desc">Изтриване на URL адреси на икони на приложения, запазени в локални файлове (Използвайте само при необходимост,
+        тъй като изображенията ще бъдат изпратени отново до сървърите на Discord, което ще консумира повече
+        данни)</string>
+    <string name="use_imgur_desc">Използвай Imgur като алтернативен прокси за изображения.</string>
+    <string name="set_imgur_client_id">Задайте Imgur Client ID</string>
+    <string name="set_imgur_client_id_desc">"Ако изображенията не се показват\' при използване на Imgur, можете да опитате
+        да зададете собствен Client ID"</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Преглед на RPC</string>
+    <string name="config_name">Име на конфигурацията</string>
+    <string name="config_name_empty">Името на конфигурацията не може да е празно</string>
+    <string name="load_config">Зареди от файлове</string>
+    <string name="save_config">Запази конфигурацията</string>
+    <string name="delete_configs">Изтрий конфигурация</string>
+    <string name="share_config">Споделете конфигурацията</string>
+    <string name="select_a_config">Изберете конфигурация</string>
+    <string name="configs_directory">Директория с конфигурации</string>
+    <string name="custom_rpc_directory">Директория за съхранение на Custom RPC конфигурации</string>
+    <string name="select_directory">Изберете директория</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; е запазен успешно</string>
+    <string name="error_saving_config_toast">Грешка при запазване на конфигурацията</string>
+    <string name="delete_config_successfully_toast">%1$s е изтрит успешно</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Задаване на конфигурация от предишното стартиране в полетата на
+        Custom RPC</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Автоматично задаване на полета в custom RPC
+        от последното стартиране на RPC</string>
+    <string name="copy_to_custom_rpc">Копиране в Custom RPC</string>
+    <string name="copy_to_custom_rpc_desc">Копиране на текущото присъствие media/manual в редактора на Custom RPC</string>
+    <string name="copied_to_custom_rpc">Копирано в конфигурацията на Custom RPC</string>
+    <string name="copy_to_custom_rpc_no_presence">Няма присъствие за копиране</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Табло на Custom RPC</string>
+    <string name="custom_rpc_board_open">Отваряне на таблото на Custom RPC</string>
+    <string name="custom_rpc_board_open_desc">Управление и активиране на табла за потребителско присъствие</string>
+    <string name="custom_rpc_board_add">Добавяне на табло</string>
+    <string name="custom_rpc_board_edit">Редактиране на табло</string>
+    <string name="custom_rpc_board_delete">Изтриване на табло</string>
+    <string name="custom_rpc_board_activate">Активиране</string>
+    <string name="custom_rpc_board_deactivate">Деактивиране</string>
+    <string name="custom_rpc_board_label">Етикет на таблото</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Custom RPC</string>
+    <string name="rpc_tab_console_presets">Console RPC</string>
+    <string name="rpc_tab_console_presets_desc">Изберете предварителна настройка, за да настроите Console RPC бързо. Всяка стойност може да промените по-късно в раздела Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">Обратно към настройките на Custom RPC</string>
+    <string name="console_options_title">Настройки на Console RPC</string>
+    <string name="console_presets_title">Предварителни настройки</string>
+    <string name="console_games_title">Игри</string>
+    <string name="console_preset_games">Предварително зададени игри</string>
+    <string name="console_detected">Открито</string>
+    <string name="console_detected_in_game">В игра</string>
+    <string name="console_detected_games">Открити игри</string>
+    <string name="console_detected_hint">Докоснете, за да използвате тази игра за Console RPC</string>
+    <string name="console_game_selected">%1$s е избран за Console RPC</string>
+    <string name="console_auto_detect">Автоматично откриване на DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Включване на подправени сборки</string>
+    <string name="console_preset_name">Име на шаблона</string>
+    <string name="console_preset_new">Нов шаблон</string>
+    <string name="console_preset_edit">Редактиране на шаблон</string>
+    <string name="console_preset_applied">Предустановката е приложена</string>
+    <string name="console_preset_delete_title">Изтриване на шаблон?</string>
+    <string name="console_preset_delete_desc">Шаблонът ще бъде премахнат от списъка. Вградените шаблони не могат да се изтрият.</string>
+    <string name="console_preset_embedded">Вграден</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Избор на приложение</string>
+    <string name="app_preferences">Настройки на приложението</string>
+    <string name="app_preferences_desc">Изберете кои приложения да са активни за Manual RPC</string>
+    <string name="turn_on_all_apps">Включване на всички приложения</string>
+    <string name="turn_on_all_apps_desc">Включване на Media RPC за всички приложения</string>
+    <string name="turn_off_all_apps">Изключване на всички приложения</string>
+    <string name="turn_off_all_apps_desc">Изключване на Media RPC за всички приложения</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Включи името на изпълнителя</string>
+    <string name="enable_album_name">Включи името на албума</string>
+    <string name="show_app_icon">Показвай иконата на приложението</string>
+    <string name="show_channel_icon">Показване на иконата на канала</string>
+    <string name="show_channel_icon_desc">Показване на аватара на видеото/канала като малка снимка (само видео/музика от един канал)</string>
+    <string name="show_playback_state">Показвай състоянието на възпроизвеждане</string>
+    <string name="show_song_as_title">Показвай песента като заглавие</string>
+    <string name="show_app_name_in_details">Показване на името на приложението в подробностите</string>
+    <string name="show_app_name_in_details_desc">Добавяне на \&quot; • име на приложението\&quot; към реда с подробности (ред 2) на присъствието media RPC</string>
+    <string name="media_rpc_use_apps_rpc">Показване на приложения и игри</string>
+    <string name="media_rpc_use_apps_rpc_desc">Когато няма възпроизвеждана медия, показвайте текущо отвореното приложение или игра като ваша активност в Discord</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Добави бутон за медия</string>
+    <string name="use_youtube_button_desc">Автоматично добавяне на кликаем бутон (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) при възпроизвеждане на медия</string>
+    <string name="link_to_artist_channel">Връзка към канала на изпълнителя</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Разреши на Manual RPC да открива работещи приложения</string>
+    <string name="manual_rpc_detect_media">Разреши на Manual RPC да открива възпроизвеждане на медия</string>
+    <string name="manual_rpc_detect_artist">Разрешаване на Manual RPC да показва името на изпълнителя</string>
+    <string name="manual_rpc_detect_album">Разрешаване на Manual RPC да показва името на албума</string>
+    <string name="manual_rpc_title_toggle">Заглавие</string>
+    <string name="manual_rpc_title_toggle_desc">Показване на информация за песента в заглавието на активността вместо
+        името на приложението</string>
+    <string name="title_source_song">Име на песента</string>
+    <string name="title_source_artist">Изпълнител</string>
+    <string name="rpc_settings_button_configs">Конфигурация на бутони за Media и AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Име на приложението</string>
+    <string name="completion_app_name_detected">Име на откритото приложение</string>
+    <string name="completion_media_title">Заглавие на песента/видеото</string>
+    <string name="completion_media_artist">Основен изпълнител</string>
+    <string name="completion_media_author">Основен автор</string>
+    <string name="completion_media_album">Име на албума</string>
+    <string name="completion_media_album_artist">Изпълнител на албума</string>
+    <string name="completion_media_duration">Продължителност на трака</string>
+    <string name="completion_media_writer">Автор на текста</string>
+    <string name="completion_media_composer">Композитор</string>
+    <string name="completion_battery">Ниво на батерията</string>
+    <string name="completion_playback">Състояние на възпроизвеждането</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Влизане чрез Discord шлюз</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Влизане чрез локално Discord приложение</string>
+    <string name="paste_account_token">Поставете токена на акаунта си ръчно</string>
+    <string name="logged_in">Влязъл</string>
+    <string name="logout">Изход</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ID на приложението</string>
+    <string name="custom_application_id">Персонализиран ID на Discord приложение</string>
+    <string name="custom_application_id_desc">Презаписва стандартния ID на Discord приложение</string>
+    <string name="application_id_invalid">Моля, въведете валиден ID на приложение</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Метод на свързване</string>
+    <string name="rpc_connection_method_desc">Изберете как Kizzy се свързва с Discord</string>
+    <string name="currently_using">В момента се използва: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (Вашият Discord акаунт)</string>
+    <string name="rpc_connection_method_local">Локално приложение Discord (без вход)</string>
+    <string name="discord_oauth2_authorize">Свържи се с Discord</string>
+    <string name="discord_oauth2_authorize_desc">Разрешете на Kizzy да показва активността ви в профила ви в Discord</string>
+    <string name="discord_oauth2_client_id">ID на клиента Discord OAuth</string>
+    <string name="discord_oauth2_client_id_desc">Незадължителен ID на приложението в Discord (Client ID) от https://discord.com/developers/applications. Оставете празно, за да се използва Gateway връзката.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC приложение %1$s</string>
+    <string name="tap_to_authorize_app">Докоснете, за да разрешите приложението %1$s</string>
+    <string name="authorized_app">Разрешено • приложение %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC приложението %1$s е разрешено</string>
+    <string name="authorization_failed">Авторизацията е неуспешна</string>
+    <string name="unexpected_error">Неочаквана грешка: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Профил на потребителя</string>
+    <string name="go_to_profile">Към профила</string>
+    <string name="user_profile_bio">ЗА МЕН</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Все още няма биография.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Биографията не е налична чрез Discord OAuth2. Влезте с токен на акаунт, за да я видите.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Вижте цялата биография</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Показване по-малко</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Отваряне на преглед на RPC</string>
+    <string name="user_profile_special_button">Специален бутон</string>
+    <string name="user_profile_error">Неуспешно обновяване на профила на потребителя:</string>
+    <string name="no_internet_user_profile">Няма интернет връзка. Опитайте по-късно.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Тъмна тема</string>
+    <string name="amoled_theme">Тема AMOLED</string>
+    <string name="follow_system">Следвай системата</string>
+    <string name="dynamic_color">Динамичен цвят</string>
+    <string name="dynamic_color_desc">Приложи цветовете от тапета</string>
+    <string name="primary_color">Основен цвят</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Стил на темата</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Изберете дизайн системата, използвана в приложението</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Настройка</string>
+    <string name="setup_desc">Преди да продължите, се препоръчва да извършите необходимите действия,
+        за да сте сигурни, че всички функции на приложението работят.</string>
+    <string name="discord_setup_title">Преди да започнете</string>
+    <string name="discord_setup_desc">Уверете се, че Discord позволява активността ви да се показва в профила ви.</string>
+    <string name="discord_step1_title">Стъпка 1: Отворете настройките за поверителност</string>
+    <string name="discord_step1_content">Отворете приложението Discord → докоснете иконата „Вие“ (снимка на профила) → докоснете „Настройки“ (⚙️) → превъртете надолу и докоснете „Съдържание и социални мрежи“ (или „Поверителност на активността“ при по-стари версии).</string>
+    <string name="discord_step2_title">Стъпка 2: Включете споделянето на активност</string>
+    <string name="discord_step2_content">Намерете „Споделяне на моята активност“ и го включете. В раздел „Къде споделям активност“ изберете „Споделяне всички сървъри“. Превъртете до „Моите сървъри“ и включете сървърите, където искате статусът да е видим.</string>
+    <string name="discord_step3_title">Стъпка 3: Проверете онлайн състоянието си</string>
+    <string name="discord_step3_content">Докоснете вашия статус (под потребителското име) и изберете Онлайн, Нищо не се прави или Не безпокойствайте. ⚠️ Не използвайте Невидим — Discord скрива активността на Kizzy, когато сте невидими.</string>
+    <string name="discord_tip_title">Не можете да намерите „Споделяне на моята активност“?</string>
+    <string name="discord_tip_content">Някои мобилни версии на Discord скриват този превключвател. Отворете discord.com в Chrome → включете „Настолен сайт“ → влезте → Настройки (⚙️) → Поверителност на активността → включете „Споделяне на моята активност“.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Изисква се разрешение</string>
+    <string name="permission_granted">Разрешено</string>
+    <string name="permission_not_granted">Не е разрешено, докоснете за разрешаване</string>
+    <string name="grant_permission">Разреши</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Достъп до паметта</string>
+    <string name="request_for_storage_access">Необходимо е разрешение за хранилището, за да работят функциите за
+        конфигурация. Моля, дайте разрешение.</string>
+    <string name="text_after_permission_denied">Достъпът до хранилището е важен за това приложение, за да съхранява
+        конфигурации в публични папки. Моля, дайте разрешение.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Разрешение за известия</string>
+    <string name="usage_access">Изисква се достъп до използване</string>
+    <string name="usage_access_desc">Достъпът до използване е необходим, за да разбере приложението коя програма е текуща</string>
+    <string name="allow_usage_access">Разрешаване на достъп до използването</string>
+    <string name="allow_usage_access_desc">Стъпка 2: Отворете настройките за достъп до използването и включете Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Достъпът до използването е необходим за откриване на приложения RPC. Моля, го дайте в настройките.</string>
+    <string name="post_notification">Публикувай известие</string>
+    <string name="request_for_post_notification">Разрешете показването на известия</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Оптимизация на батерията</string>
+    <string name="battery_optimization_desc">"Дръжте Kizzy стартиран във фонов режим, за да не спира Discord Rich Presence\' след известно време"</string>
+    <string name="battery_optimization_unrestricted">Без ограничения</string>
+    <string name="battery_optimization_restricted">Ограничен</string>
+    <string name="background_data_usage">Използване на данни на заден план</string>
+    <string name="background_data_usage_desc">Позволете на Kizzy да използва мобилни данни във фонов режим, така че Rich Presence да продължи да работи, докато приложението е затворено</string>
+    <string name="background_data_usage_allowed">Разрешено</string>
+    <string name="background_data_usage_restricted">Ограничен</string>
+    <string name="background_data_open_settings">Отворете настройките за данни</string>
+    <string name="background_data_settings_error">Не могат да се отворят настройките за фонови данни на това устройство</string>
+    <string name="background_data_fallback_hint">Ако устройството ви е отворило информация за приложението, потърсете Фонови данни, Използване на данни или Батерия / Пестене на батерията на приложението и разрешете фонова активност</string>
+    <string name="use_a_vpn_desc">Входът в Discord може да не работи във вашата страна без VPN/DPI.
+        Моля, използвайте VPN/DPI, за да продължите.</string>
+    <string name="user_data_policy">Това приложение не събира потребителски данни</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Логове</string>
+    <string name="pause_logs">Пауза на логовете</string>
+    <string name="resume_logs">Възобновяване на логовете</string>
+    <string name="filter_logs">Филтриране на логовете</string>
+    <string name="log_level_verbose">Подробно</string>
+    <string name="log_level_debug">Отладка</string>
+    <string name="log_level_info">Информация</string>
+    <string name="log_level_warn">Предупреждение</string>
+    <string name="log_level_error">Грешка</string>
+    <string name="jump_to_top">Към върха</string>
+    <string name="jump_to_bottom">Към дъното</string>
+    <string name="save_logs_to_file">Запиши логовете във файл</string>
+    <string name="logs_saved_toast">Логовете са записани в %1$s</string>
+    <string name="logs_save_error">Неуспешно запазване на логовете</string>
+    <string name="tap_to_collapse">Докоснете, за да свиете</string>
+    <string name="app_crashed">Приложението е спряно</string>
+    <string name="share_crash_logs">СПОДЕЛЕТЕ ЛОГОВЕТЕ</string>
+    <string name="share_crash_logs_desc">Моля, изпратете логовете в Discord канал със следната
+        трасировка на стека :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Списък с промени</string>
+    <string name="update_check_for_update">Проверка за обновления…</string>
+    <string name="update_no_updates_available">Няма налични обновления</string>
+    <string name="update_installing">Инсталиране…</string>
+    <string name="update_download_error">Изтеглянето е неуспешно. Опитайте отново.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Изтегляне на делта</string>
+    <string name="ota_stage_applying_delta">Прилагане на делта</string>
+    <string name="ota_stage_downloading_entry_bundle">Изтегляне на входен пакет</string>
+    <string name="ota_stage_applying_entry_delta">Прилагане на входна делта</string>
+    <string name="ota_stage_rebuilding_apk">Преизграждане на APK</string>
+    <string name="ota_stage_downloading_update">Изтегляне на обновление</string>
+    <string name="ota_stage_verifying_checksum">Проверка на контролна сума</string>
+    <string name="ota_update_ready">Обновлението е готово</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) е готово за инсталиране.</string>
+    <string name="ota_reconstructed_delta">Възстановено чрез делта пач &amp; проверено.</string>
+    <string name="ota_full_apk_verified">Пълният APK е изтеглен &amp; проверен.</string>
+    <string name="ota_install">Инсталиране</string>
+    <string name="ota_update_error">Грешка при обновяването</string>
+    <string name="update_status_ready">Готово</string>
+    <string name="update_status_preparing_delta">Подготовка на входния делта пач...</string>
+    <string name="update_status_downloading_full">Изтегляне на пълния APK...</string>
+    <string name="update_status_patched_ready">Пачнатият APK е готов за инсталиране</string>
+    <string name="update_status_full_ready">Пълният APK е готов за инсталиране</string>
+    <string name="update_status_update_ready">Обновлението е готово за инсталиране</string>
+    <string name="update_status_installing">Отваряне на инсталатора...</string>
+    <string name="update_status_failed">Обновяването е неуспешно</string>
+    <string name="update_install_delta">Инсталиране на делта</string>
+    <string name="update_install_apk">Инсталиране на APK</string>
+    <string name="update_unable_launch_installer">Инсталаторът не може да бъде стартиран</string>
+    <string name="update_prepare_failed">Неуспешна подготовка на обновлението</string>
+    <string name="update_enable_unknown_apps">Моля, разрешете „Инсталиране на неизвестни приложения“ за Kizzy, след което опитайте отново.</string>
+    <string name="update_entry_delta_fallback">Инсталирането на входната делта не завърши; изтегляне на пълния APK.</string>
+    <string name="apk_missing_or_unreadable">APK файлът липсва или не може да се прочете: %1$s</string>
+    <string name="apk_fileprovider_error">Грешка в пътя на FileProvider: %1$s</string>
+    <string name="apk_no_installer">На това устройство няма инсталатор за Android пакети</string>
+    <string name="apk_permission_denied">Отказан достъп при стартиране на инсталатора за APK</string>
+    <string name="apk_installer_launch_failed">Инсталаторът за APK не може да бъде стартиран</string>
+    <string name="apk_unknown_sources_error">Настройките за инсталиране на неизвестни приложения не могат да се отворят</string>
+    <string name="auto_check_update">Автоматична проверка за обновления</string>
+    <string name="auto_check_update_desc">Автоматична проверка за нови версии на приложението при стартиране.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Проверете GitHub хранилището</string>
+    <string name="github_latest_release">Последна версия </string>
+    <string name="github_latest_release_desc">Търсете нова версия и списък с промени</string>
+    <string name="github_discussions">Обсъждания в GitHub</string>
+    <string name="github_discussions_desc">Задайте въпроси, съобщавайте за грешки или споделете отзив</string>
+    <string name="github_issue">GitHubissue</string>
+    <string name="github_issue_desc">Изпратете issue за отчет за грешка или заявка за функция</string>
+    <string name="privacy_policy">Политика за поверителност</string>
+    <string name="privacy_policy_desc">Проверете политиката за поверителност</string>
+    <string name="credits">Признателност</string>
+    <string name="credits_desc">Признателност към използваните библиотеки и сътрудниците</string>
+    <string name="design_credits">Признателност за дизайна</string>
+    <string name="contributors">Сътрудници</string>
+    <string name="drawer_subtitle_help">ПОМОЩ</string>
+    <string name="drawer_faq">Често задавани въпроси</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Включване на Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Потребителско име</string>
+    <string name="lastfm_password">Парола</string>
+    <string name="lastfm_login">Вход</string>
+    <string name="lastfm_logout">Изход</string>
+    <string name="lastfm_get_token">Получаване на токен</string>
+    <string name="lastfm_get_session">Получаване на сесия</string>
+    <string name="lastfm_authenticated">Удостоверен</string>
+    <string name="lastfm_not_authenticated">Не е удостоверен</string>
+    <string name="lastfm_show_password">Показване на паролата</string>
+    <string name="lastfm_hide_password">Скриване на паролата</string>
+    <string name="login_with_username_password">Вход с потребителско име и парола</string>
+    <string name="lastfm_authorize_toast">Разрешете в браузъра, след това натиснете „Получаване на сесия“</string>
+    <string name="lastfm_enter_credentials">Първо въведете потребителско име и парола</string>
+    <string name="lastfm_get_session_failed">Неуспешно получаване на сесия от Last.fm: %1$s</string>
+    <string name="lastfm_login_failed">Неуспешен вход в Last.fm</string>
+    <string name="lastfm_login_failed_detail">Неуспешен вход в Last.fm: %1$s</string>
+    <string name="lastfm_logged_in">Влязли сте в Last.fm</string>
+    <string name="lastfm_logged_in_as">Влязли сте в Last.fm като %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Включване на Libre.fm</string>
+    <string name="librefm_api_key">API ключ на Libre.fm</string>
+    <string name="librefm_secret">API тайна на Libre.fm</string>
+    <string name="librefm_username">Потребителско име за Libre.fm</string>
+    <string name="librefm_password">Парола за Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Включване на ListenBrainz</string>
+    <string name="listenbrainz_user_token">Токен на потребителя</string>
+    <string name="listenbrainz_user_token_desc">Вземете токена си от https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Потребителски токен на ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Отворете профила си в ListenBrainz чрез AuthTabIntent, копирайте потребителския си токен, след което го поставете по-долу.</string>
+    <string name="open_listenbrainz_profile">Отвори профила в ListenBrainz</string>
+    <string name="connected_as">Свързани като %1$s</string>
+    <string name="verify_and_save">Провери &amp; запази</string>
+    <string name="listenbrainz_enter_token_first">Първо въведете потребителския си токен в ListenBrainz</string>
+    <string name="listenbrainz_token_saved">Токенът на ListenBrainz е запазен</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Показване на текущия размер на групата</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Класация на Discord</string>
+    <string name="discord_leaderboard_desc">Публикуване на класация в Discord канал</string>
+    <string name="discord_leaderboard_enabled">Включване на класацията на Discord</string>
+    <string name="discord_leaderboard_bot_token">Токен на бота</string>
+    <string name="discord_leaderboard_bot_token_desc">Токен на Discord бот с достъп до канал</string>
+    <string name="discord_leaderboard_channel_id">ID на канал</string>
+    <string name="discord_leaderboard_channel_id_desc">ID на Discord канал за публикации в класацията</string>
+    <string name="discord_leaderboard_interval">Интервал на актуализация (минути)</string>
+    <string name="discord_leaderboard_interval_desc">Колко често да се публикуват актуализации на класацията</string>
+    <string name="discord_leaderboard_max_entries">Максимум записи</string>
+    <string name="discord_leaderboard_max_entries_desc">Максимален брой записи на публикация</string>
+    <string name="discord_leaderboard_title">Заглавие на класацията</string>
+    <string name="discord_leaderboard_title_desc">Заглавие на вграждането</string>
+    <string name="discord_leaderboard_description">Описание</string>
+    <string name="discord_leaderboard_description_desc">Описание на вграждането</string>
+    <string name="discord_leaderboard_submit_score">Изпращане на резултат</string>
+    <string name="discord_leaderboard_submit_score_desc">Ръчно изпращане на резултат в класацията</string>
+    <string name="discord_leaderboard_connection">Връзка</string>
+    <string name="discord_leaderboard_embed">Вграждане</string>
+    <string name="discord_leaderboard_updates">Актуализации</string>
+    <string name="discord_leaderboard_top_entries">Най-добри записи</string>
+    <string name="discord_leaderboard_no_entries">Все още няма изпратени резултати.</string>
+    <string name="discord_leaderboard_post_now">Публикувай сега</string>
+    <string name="discord_leaderboard_post_now_desc">Изпращане на текущата класация към конфигурирания канал</string>
+    <string name="discord_leaderboard_post_success">Класацията е публикувана</string>
+    <string name="discord_leaderboard_post_failed">Не може да се публикува класацията. Проверете токена на бота, ID на канала и разрешенията.</string>
+    <string name="discord_leaderboard_no_scores">Все още няма резултати за публикуване.</string>
+    <string name="discord_leaderboard_config_missing">Добавете токен на бота и ID на канал, за да започнете публикуване</string>
+    <string name="discord_leaderboard_invalid_value">Въведете валидна стойност</string>
+    <string name="discord_leaderboard_player_name">Име на играча</string>
+    <string name="discord_leaderboard_score">Резултат</string>
+    <string name="discord_leaderboard_game_id_optional">ID на играта (по избор)</string>
+    <string name="discord_leaderboard_score_saved">Резултатът е изпратен</string>
+    <string name="discord_leaderboard_entry_points">%1$d точки</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Събитието в Discord Gateway не може да се прочете; свързване отново, ако е възможно.</string>
+    <string name="api_key">Ключ API</string>
+    <string name="api_secret">Секрет API</string>
+    <string name="activity_details">Подробности за дейността</string>
+    <string name="activity_large_image">Голяма картинка на дейността</string>
+    <string name="activity_large_text">Голям текст на дейността</string>
+    <string name="activity_name">Име на дейността</string>
+    <string name="activity_state">Състояние на дейността</string>
+    <string name="activity_type">Тип дейност</string>
+    <string name="all_rpc_modes_off">Всички режимове на RPC са изключени</string>
+    <string name="app_detection">Разбиране на приложението</string>
+    <string name="apply_custom_presence">Прилагане на персонализиран статус</string>
+    <string name="artist_album">Изпълнител · Албум</string>
+    <string name="authorize">Разрешаване</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Разрешете Music Presence в браузъра си, след това кликнете «Заверши вход».</string>
+    <string name="auto_detect">Автоматично разкриване</string>
+    <string name="bot_gateway_is_ready">Bot Gateway е готов.</string>
+    <string name="bot_activity_updated">Дейността на бота е актуализирана.</string>
+    <string name="bot_token">Токен на бота</string>
+    <string name="browser_tabs">Раздели в браузъра</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Браузърът е отворен. Очакване на разрешение на Discord...</string>
+    <string name="canceling_browser_sign_in">Прекращаване на вход в браузъра...</string>
+    <string name="channel">Канал</string>
+    <string name="connect">Свързване</string>
+    <string name="connected_to_discord_desktop">Свързано с работен компютър на Discord.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Свързване с Discord Gateway като бот...</string>
+    <string name="connecting_to_discord_desktop">Свързване с работен компютър на Discord...</string>
+    <string name="connecting">Свързване…</string>
+    <string name="custom_rpc_applied">Персонализиран RPC е приложен.</string>
+    <string name="dark">Тъмен</string>
+    <string name="desktop_rpc">RPC на работен компютър</string>
+    <string name="desktop_activity_updated">Дейността на работния компютър е актуализирана.</string>
+    <string name="detect_now">Разкриване сега</string>
+    <string name="detection">Разкриване</string>
+    <string name="detection_sources">Източници на разкриване</string>
+    <string name="disconnect">Развързване</string>
+    <string name="disconnected">Развързано.</string>
+    <string name="disconnecting">Развързване...</string>
+    <string name="disconnecting_1">Развързване…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway затвори връзката; клиентът ще се опита да се свърже отново.</string>
+    <string name="discord_gateway_connection_ended">Свързването с Discord Gateway е завършено.</string>
+    <string name="discord_login">Влизане в Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Сесията на Discord OAuth е изтекла; влезте отново.</string>
+    <string name="discord_oauth2_login_cancelled">Влизане в Discord OAuth2 е отменено.</string>
+    <string name="discord_oauth2_login_timed_out">Времето за вход в Discord OAuth2 е изтекло.</string>
+    <string name="discord_bot_token">Токен на Discord bot</string>
+    <string name="discord_dark">Тъмна тема на Discord</string>
+    <string name="discord_light">Светла тема на Discord</string>
+    <string name="discord_login_was_cancelled">Влизане в Discord беше отменено.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Всеки бутон RPC е нужен етикет и URL.</string>
+    <string name="enable_app_detection">Включи откриване на приложения</string>
+    <string name="enter_a_discord_bot_token">Въведете токен на Discord bot.</string>
+    <string name="enter_a_listenbrainz_user_token">Въведете потребителски токен на ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Въведете подробности или състояние на дейността преди свързване.</string>
+    <string name="enter_an_activity_name">Въведете име на дейността.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Въведете числовия ID на приложението Discord първо.</string>
+    <string name="field_urls">URL полета</string>
+    <string name="finish_sign_in">Завершете влизане</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Завършете авторизацията, отворена в браузъра ви първо.</string>
+    <string name="follow_system_language">Следвай езика на системата</string>
+    <string name="idle_press_detect_now">Бездействие — натиснете Detect сега</string>
+    <string name="last_fm_api_key">Ключ API Last.fm</string>
+    <string name="last_fm_api_secret">Секрет API Last.fm</string>
+    <string name="libre_fm_api_key">Ключ API Libre.fm</string>
+    <string name="libre_fm_api_secret">Секрет API Libre.fm</string>
+    <string name="light">Светло</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz не използва този поток на авторизация.</string>
+    <string name="listenbrainz_token_saved_1">Токенът на ListenBrainz е запазен.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz използва потребителски токен вместо браузърна авторизация.</string>
+    <string name="listening_to_music">Слушане на музика</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Влезли като бот. Токенът е съхранен криптиран в хранилището на данни на OS.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Излезли; запасаните данни за бот бяха премахнати.</string>
+    <string name="logging_out">Излизане…</string>
+    <string name="login">Вход</string>
+    <string name="login_with_discord">Вход с Discord</string>
+    <string name="media_players">Медиен плейър</string>
+    <string name="media_detection">Откриване на медии</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Хронологията на медиите надхвърля ограниченията на временни отпечатъци на Discord.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — работна версия на Kizzy Enhanced.</string>
+    <string name="native_now_playing">Сегачасно</string>
+    <string name="no_about_me_text_is_set_on_this_account">Няма зададен текст «за мен» за този акаунт.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Няма зададена персонализирана аватарка или банер на профила.</string>
+    <string name="no_media_detected_yet">Медийни файлове не са намерени още.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Медийни файлове не са намерени. Пуснете нещо в поддържано приложение или браузър.</string>
+    <string name="not_connected">Не е свързано</string>
+    <string name="not_connected_1">Не е свързано.</string>
+    <string name="not_logged_in">Нет е влезъл в системата</string>
+    <string name="not_signed_in">Няма активна сесия</string>
+    <string name="numeric_application_id">Числов ID на приложението</string>
+    <string name="open">Отвори</string>
+    <string name="open_sign_in_link">Отвори линк за вход</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Линкът за вход в Discord е отворен в вашия браузър.</string>
+    <string name="opening_browser">Отваряне на браузър…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Позицията на възпроизвеждане не може да надвиши продължителността на трека.</string>
+    <string name="profile">Профил</string>
+    <string name="profile_artwork_loaded_from_discord">Графиката на профила е заредена от Discord.</string>
+    <string name="rpc_settings">Настройки на RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL адресите на бутоните за RPC трябва да използват HTTP или HTTPS.</string>
+    <string name="remember_bot_token">Запомни токена на бота</string>
+    <string name="reset_to_english">Нулиране на английски</string>
+    <string name="save_token">Запиши токена</string>
+    <string name="saving">Записване…</string>
+    <string name="scanning_for_media">Сканиране за медии…</string>
+    <string name="scrobbling">Скроблинг</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Скроблингът изисква заглавие и изпълнител на трека.</string>
+    <string name="show_album_name">Покажи името на албума</string>
+    <string name="show_artist_name">Покажи името на изпълнителя</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Влезте отново, за заредите подробности за профила в Discord.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Вие сте излезли от Discord; токенът OAuth2 е отменен.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Вие сте излезли. Не е намерена запасена сесия OAuth2.</string>
+    <string name="signing_out_of_discord">Изход от Discord...</string>
+    <string name="signing_out">Изход…</string>
+    <string name="starting_discord_oauth2_login">Старт на вход в Discord OAuth2...</string>
+    <string name="system_default">Системна стойност по подразбиране</string>
+    <string name="update_presence">Актуализирай пребывание</string>
+    <string name="user_token">Токен на потребителя</string>
+    <string name="asset_key_or_url">ключ на асет или URL</string>
+    <string name="hover_text">текст за навеждане</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings токен</string>
+</resources>

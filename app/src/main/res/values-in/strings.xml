@@ -1,0 +1,771 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Selamat Datang</string>
+    <string name="features">Fitur</string>
+    <string name="account">Akun</string>
+    <string name="display">Tampilan</string>
+    <string name="about">Tentang</string>
+    <string name="settings">Pengaturan</string>
+    <string name="advanced_settings">Pengaturan Lanjutan</string>
+    <string name="general_settings">Umum</string>
+    <string name="language">Bahasa</string>
+    <string name="version">Versi</string>
+    <string name="more">Lainnya</string>
+    <string name="coming_soon">Segera Hadir</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Aktif</string>
+    <string name="state_off">Nonaktif</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Ya</string>
+    <string name="cancel">Batal</string>
+    <string name="confirm">Konfirmasi</string>
+    <string name="save">Simpan</string>
+    <string name="delete">Hapus</string>
+    <string name="clear">Bersihkan</string>
+    <string name="clear_all_fields">Hapus Semua Field</string>
+    <string name="copy">Salin</string>
+    <string name="copied_to_clipboard">Disalin ke clipboard</string>
+    <string name="paste">Tempel</string>
+    <string name="update">Perbarui</string>
+    <string name="restart">Mulai Ulang</string>
+    <string name="stop">Hentikan</string>
+    <string name="exit">Keluar</string>
+    <string name="skip">Lewati</string>
+    <string name="search">Cari</string>
+    <string name="search_placeholder">Cari…</string>
+    <string name="selected">Dipilih</string>
+    <string name="are_you_sure">Apakah Anda Yakin?</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="learn_more">Pelajari Lebih Lanjut</string>
+    <string name="mandatory">Wajib</string>
+    <string name="optional">Opsional</string>
+    <string name="auto_scroll">Gulir Otomatis</string>
+    <string name="compact_mode">Mode Ringkas</string>
+    <string name="developer_mode">Mode Pengembang</string>
+    <string name="idling_notification">Sedang Idle…</string>
+    <string name="no_internet_connection">Tidak ada koneksi internet</string>
+    <string name="unknown_error">Terjadi kesalahan tak terduga</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Tambah RPC</string>
+    <string name="home_add_rpc_tooltip">Tambah instance RPC baru (Media, Manual, atau Kustom)</string>
+    <string name="add_rpc_select_type">Pilih jenis RPC:</string>
+    <string name="choose_rpc">Pilih RPC</string>
+    <string name="rich_presence_active">Rich Presence aktif</string>
+    <string name="stop_rpc">Hentikan RPC</string>
+    <string name="stop_rpc_toast">Semua layanan dihentikan</string>
+    <string name="service_enabled">Layanan aktif</string>
+    <string name="hide_on_pause">Sembunyikan RPC saat Pause</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Deteksi Aplikasi RPC</string>
+    <string name="app_detection_rpc_details">Kizzy memungkinkan Anda membagikan aktivitas Anda saat ini di Discord melalui Deteksi Aplikasi RPC dengan mendeteksi aplikasi yang sedang Anda gunakan di perangkat.</string>
+    <string name="enable_app_detection_rpc">Aktifkan Deteksi Aplikasi RPC</string>
+    <string name="start_app_detection_rpc">Mulai Deteksi Aplikasi RPC</string>
+    <string name="start_app_detection_rpc_toast">Pesan Mulai Deteksi Aplikasi RPC</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC Media</string>
+    <string name="media_rpc_details">Menggunakan kombinasi media Anda saat ini untuk Discord dengan Media RPC.</string>
+    <string name="enable_media_rpc">Aktifkan Media RPC</string>
+    <string name="start_media_rpc">Mulai Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC dimulai</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC Kustom</string>
+    <string name="custom_rpc_details">Memungkinkan pembuatan kehadiran lengkap kustom dengan Custom RPC.</string>
+    <string name="enable_custom_rpc">Aktifkan Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC dimulai</string>
+    <string name="custom_rpc_running">Custom RPC aktif</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Memungkinkan pengaturan kehadiran Discord menggunakan prasetel yang telah ditentukan dengan Console RPC.</string>
+    <string name="enable_console_rpc">Aktifkan Console RPC</string>
+    <string name="start_console_rpc_toast">Console RPC dimulai</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC Manual</string>
+    <string name="manual_rpc_details">Beralih antara Deteksi Aplikasi RPC dan Media RPC.</string>
+    <string name="enable_manual_rpc">Aktifkan Manual RPC</string>
+    <string name="start_manual_rpc">Mulai Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC dimulai</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Jalankan Aplikasi</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Nama: Nama game atau aplikasi</string>
+    <string name="activity_type_label">Tipe: Apa yang dilakukan pemain (mis., “Sedang Bermain”, “Menonton”, “Mendengarkan”)</string>
+    <string name="custom_activity_type_desc">Menggantikan jenis aktivitas bawaan. Hanya berfungsi untuk media
+        dan RPC eksperimen</string>
+    <string name="activity_type_invalid">Masukkan jenis aktivitas yang sah (0-5, kecuali 4)</string>
+    <string name="activity_type_not_rich_presence">Status Kustom (4) dan Status Hang (6) tidak ditampilkan sebagai kartu kehadiran lengkap</string>
+    <string name="activity_details_label">Detail: Deskripsi utama</string>
+    <string name="enter_details">Masukkan Detail</string>
+    <string name="activity_state_label">Status: Status sekunder</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Sedang Bermain Game</string>
+    <string name="activity_listening_title">Mendengarkan %1$s</string>
+    <string name="activity_watching_title">Menonton %1$s</string>
+    <string name="activity_competiting_title">Bersaing di %1$s</string>
+    <string name="activity_competitive">Kompetitif</string>
+    <string name="activity_streaming_title">Streaming di %1$s</string>
+    <string name="activity_type_playing">Bermain</string>
+    <string name="activity_type_streaming">Siaran langsung</string>
+    <string name="activity_type_listening">Mendengarkan</string>
+    <string name="activity_type_watching">Menonton</string>
+    <string name="activity_type_custom_status">Status kustom</string>
+    <string name="activity_type_competing">Berkompetisi</string>
+    <string name="activity_type_hang_status">Status Hang</string>
+    <string name="activity_type_auto">Otomatis</string>
+    <string name="activity_fallback_music">musik</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Otomatis · %1$s</string>
+    <string name="auto_detect_activity_type">Deteksi otomatis jenis aktivitas</string>
+    <string name="auto_detect_activity_type_desc">Aplikasi musik terdeteksi sebagai musik dan aplikasi video sebagai video, sehingga YouTube Music tidak lagi ditampilkan sebagai gim. Jenis yang dipilih untuk satu aplikasi selalu menang.</string>
+    <string name="activity_type_fallback_desc">Digunakan untuk aplikasi yang tidak dikenali, dan untuk setiap aplikasi saat deteksi otomatis dimatikan.</string>
+    <string name="custom_activity_status">Status Aktivitas Kustom</string>
+    <string name="custom_activity_status_desc">Mengganti status aktivitas default</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Daring</string>
+    <string name="status_idle">Menganggur</string>
+    <string name="status_dnd">Jangan Ganggu</string>
+    <string name="status_invisible_offline">Invisible (Offline)</string>
+    <string name="status_offline">Luring</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Party: Menampilkan ukuran dan kapasitas party</string>
+    <string name="party_max">Ukuran Party Maks</string>
+    <string name="user_profile_party">(%1$d dari %2$d)</string>
+    <string name="party_invalid_number">Ukuran party harus berupa angka</string>
+    <string name="party_less_than_zero">Ukuran party harus lebih besar dari 0</string>
+    <string name="party_greater_than_max">Ukuran party saat ini tidak boleh melebihi maks ukuran party</string>
+    <string name="party_max_cannot_be_empty">Maks ukuran party tidak boleh kosong</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Tampilkan Waktu</string>
+    <string name="activity_start_timestamps">Waktu Mulai</string>
+    <string name="activity_stop_timestamps">Waktu Berhenti</string>
+    <string name="start_timestamp_ms">Timestamp Mulai (milidetik)</string>
+    <string name="end_timestamp_ms">Timestamp Akhir (milidetik)</string>
+    <string name="timestamp_mode">Mode Timestamp</string>
+    <string name="timestamp_mode_default">Media / Aplikasi (bawaan)</string>
+    <string name="timestamp_mode_current">Sama dengan waktu saat ini</string>
+    <string name="timestamp_mode_custom">Kustom</string>
+    <string name="time_elapsed">%1$s berlalu</string>
+    <string name="time_left">%1$s tersisa</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Platform Aktivitas</string>
+    <string name="platform_none_desktop">Tidak Ada (Desktop)</string>
+    <string name="platform_desktop">Komputer</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Tombol RPC</string>
+    <string name="button1_label">Teks Tombol 1</string>
+    <string name="button1_url">URL Tombol 1</string>
+    <string name="button2_label">Teks Tombol 2</string>
+    <string name="button2_url">URL Tombol 2</string>
+    <string name="activity_button_max_character">Maks 31 karakter</string>
+    <string name="use_custom_buttons">Gunakan Tombol Kustom</string>
+    <string name="use_custom_buttons_desc">Gunakan tombol bawaan untuk ditampilkan pada Media RPC dan Deteksi Aplikasi RPC.</string>
+    <string name="stream_url">URL Stream</string>
+    <string name="stream_url_info">Hanya url https://twitch.tv/ dan https://youtube.com/ yang akan berfungsi.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL Rincian</string>
+    <string name="rpc_state_url">URL Status</string>
+    <string name="rpc_large_url">URL Gambar Besar</string>
+    <string name="rpc_small_url">URL Gambar Kecil</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Gambar Besar</string>
+    <string name="small_image">Gambar Kecil</string>
+    <string name="large_text">Teks Besar</string>
+    <string name="small_text">Teks Kecil</string>
+    <string name="browse_files">Jelajahi File</string>
+    <string name="upload_image">Unggah Gambar</string>
+    <string name="show_cover_art">Tampilkan Sampul</string>
+    <string name="show_cover_art_desc">Tampilkan sampul album sebagai gambar besar</string>
+    <string name="rpc_hide_cover_art">Sembunyikan Gambar Sampul</string>
+    <string name="rpc_hide_cover_art_desc">Tampilkan hanya teks di semua jenis RPC (Media, Kustom, Konsol, Manual). Sampul tidak akan muncul di Discord.</string>
+    <string name="rpc_default_cover_art_large">Sampul Besar Bawaan</string>
+    <string name="rpc_default_cover_art_large_desc">URL gambar yang digunakan sebagai sampul besar saat notifikasi tidak memiliki sampul</string>
+    <string name="rpc_default_cover_art_small">Sampul Kecil Bawaan</string>
+    <string name="rpc_default_cover_art_small_desc">URL gambar yang digunakan sebagai sampul kecil saat notifikasi tidak memiliki sampul</string>
+    <string name="use_low_res_icon">Gunakan Ikon Resolusi Rendah</string>
+    <string name="use_low_res_icon_desc">Gunakan ikon aplikasi beresolusi lebih rendah untuk ditampilkan di RPC (aktifkan
+        opsi ini jika RPC mengalami kerusakan). Pengaturan ini juga akan diterapkan pada Aplikasi.</string>
+    <string name="delete_saved_icon_urls">Hapus Tautan Ikon Yang Tersimpan</string>
+    <string name="delete_saved_icon_urls_desc">Hapus URL ikon aplikasi yang tersimpan di file lokal (Gunakan
+        ini hanya jika diperlukan karena akan mengirim gambar ke server Discord lagi, yang akan mengonsumsi lebih banyak
+        data)</string>
+    <string name="use_imgur_desc">Pakai Imgur sebagai alternatif proxy gambar.</string>
+    <string name="set_imgur_client_id">Atur Imgur Client ID</string>
+    <string name="set_imgur_client_id_desc">Jika gambar tidak muncul menggunakan Imgur, Anda dapat mencoba
+        mengatur ID Klien Anda sendiri</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Pratinjau RPC</string>
+    <string name="config_name">Nama Konfigurasi</string>
+    <string name="config_name_empty">Nama konfigurasi tidak boleh kosong</string>
+    <string name="load_config">Muat dari File</string>
+    <string name="save_config">Simpan Konfigurasi</string>
+    <string name="delete_configs">Hapus Konfigurasi</string>
+    <string name="share_config">Bagikan Konfigurasi</string>
+    <string name="select_a_config">Pilih Konfigurasi</string>
+    <string name="configs_directory">Folder Konfigurasi</string>
+    <string name="custom_rpc_directory">Folder untuk Custom RPC</string>
+    <string name="select_directory">Pilih Folder</string>
+    <string name="saved_config_toast">Berhasil menyimpan “%1$s”</string>
+    <string name="error_saving_config_toast">Gagal menyimpan konfigurasi</string>
+    <string name="delete_config_successfully_toast">%1$s berhasil dihapus</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Atur konfigurasi jalankan sebelumnya ke kolom
+        RPC kustom</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Atur kolom RPC kustom secara otomatis
+        dari jalankan sebelumnya</string>
+    <string name="copy_to_custom_rpc">Salin ke RPC Kustom</string>
+    <string name="copy_to_custom_rpc_desc">Salin kehadiran media/manual saat ini ke editor RPC Kustom</string>
+    <string name="copied_to_custom_rpc">Disalin ke konfigurasi RPC Kustom</string>
+    <string name="copy_to_custom_rpc_no_presence">Tidak ada kehadiran untuk disalin</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Papan RPC Kustom</string>
+    <string name="custom_rpc_board_open">Buka Papan RPC Kustom</string>
+    <string name="custom_rpc_board_open_desc">Kelola dan aktifkan papan kehadiran kustom</string>
+    <string name="custom_rpc_board_add">Tambah Papan</string>
+    <string name="custom_rpc_board_edit">Sunting Papan</string>
+    <string name="custom_rpc_board_delete">Hapus Papan</string>
+    <string name="custom_rpc_board_activate">Aktifkan</string>
+    <string name="custom_rpc_board_deactivate">Nonaktifkan</string>
+    <string name="custom_rpc_board_label">Label Papan</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC Kustom</string>
+    <string name="rpc_tab_console_presets">RPC Konsol</string>
+    <string name="rpc_tab_console_presets_desc">Pilih preset untuk mengatur Console RPC dengan cepat. Anda dapat menyesuaikan setiap nilai nanti di tab Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">Kembali ke pengaturan Custom RPC</string>
+    <string name="console_options_title">Opsi RPC Konsol</string>
+    <string name="console_presets_title">Prasetel</string>
+    <string name="console_games_title">Permainan</string>
+    <string name="console_preset_games">Game yang telah ditetapkan</string>
+    <string name="console_detected">Terdeteksi</string>
+    <string name="console_detected_in_game">Dalam gim</string>
+    <string name="console_detected_games">Permainan Terdeteksi</string>
+    <string name="console_detected_hint">Ketuk untuk menggunakan gim ini untuk Console RPC</string>
+    <string name="console_game_selected">%1$s dipilih untuk RPC Konsol</string>
+    <string name="console_auto_detect">Deteksi otomatis DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Masukkan build palsu</string>
+    <string name="console_preset_name">Nama prasetel</string>
+    <string name="console_preset_new">Prasetel baru</string>
+    <string name="console_preset_edit">Sunting prasetel</string>
+    <string name="console_preset_applied">Prasetel diterapkan</string>
+    <string name="console_preset_delete_title">Hapus prasetel?</string>
+    <string name="console_preset_delete_desc">Prasetel akan dihapus dari daftar. Prasetel bawaan tidak dapat dihapus.</string>
+    <string name="console_preset_embedded">Tertanam</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Pilihan Aplikasi</string>
+    <string name="app_preferences">Preferensi Aplikasi</string>
+    <string name="app_preferences_desc">Pilih aplikasi yang diaktifkan untuk Manual RPC</string>
+    <string name="turn_on_all_apps">Aktifkan semua aplikasi</string>
+    <string name="turn_on_all_apps_desc">Aktifkan RPC Media untuk semua aplikasi</string>
+    <string name="turn_off_all_apps">Nonaktifkan semua aplikasi</string>
+    <string name="turn_off_all_apps_desc">Nonaktifkan RPC Media untuk semua aplikasi</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Tampilkan Nama Artis</string>
+    <string name="enable_album_name">Tampilkan Nama Album</string>
+    <string name="show_app_icon">Tampilkan Ikon Aplikasi</string>
+    <string name="show_channel_icon">Tampilkan Ikon Saluran</string>
+    <string name="show_channel_icon_desc">Tampilkan avatar video/saluran sebagai gambar kecil (hanya untuk video/musik satu saluran)</string>
+    <string name="show_playback_state">Tampilkan Status Pemutaran</string>
+    <string name="show_song_as_title">Tampilkan Lagu sebagai Judul</string>
+    <string name="show_app_name_in_details">Tampilkan Nama Aplikasi di Rincian</string>
+    <string name="show_app_name_in_details_desc">Tambahkan \&quot; • nama aplikasi\&quot; pada baris rincian (baris 2) kehadiran RPC media</string>
+    <string name="media_rpc_use_apps_rpc">Tampilkan Aplikasi &amp; Permainan</string>
+    <string name="media_rpc_use_apps_rpc_desc">Saat tidak ada media yang diputar, tampilkan aplikasi atau permainan yang sedang dibuka sebagai aktivitas Discord Anda</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Tambah Tombol Media</string>
+    <string name="use_youtube_button_desc">Otomatis menambahkan tombol yang dapat diklik (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) saat memutar media</string>
+    <string name="link_to_artist_channel">Tautan ke Kanal Artis</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Izinkan Manual RPC mendeteksi aplikasi yang berjalan</string>
+    <string name="manual_rpc_detect_media">Izinkan Manual RPC mendeteksi pemutaran media</string>
+    <string name="manual_rpc_detect_artist">Izinkan RPC Manual menampilkan nama artis</string>
+    <string name="manual_rpc_detect_album">Izinkan RPC Manual menampilkan nama album</string>
+    <string name="manual_rpc_title_toggle">Judul</string>
+    <string name="manual_rpc_title_toggle_desc">Tampilkan informasi lagu di judul aktivitas
+        alih-alih nama aplikasi</string>
+    <string name="title_source_song">Nama Lagu</string>
+    <string name="title_source_artist">Artis</string>
+    <string name="rpc_settings_button_configs">Konfigurasi tombol untuk Media RPC dan AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Nama Aplikasi</string>
+    <string name="completion_app_name_detected">Nama Aplikasi Terdeteksi</string>
+    <string name="completion_media_title">Judul Lagu/Video</string>
+    <string name="completion_media_artist">Artis Utama</string>
+    <string name="completion_media_author">Penulis Utama</string>
+    <string name="completion_media_album">Nama Album</string>
+    <string name="completion_media_album_artist">Artis Album</string>
+    <string name="completion_media_duration">Durasi Lagu</string>
+    <string name="completion_media_writer">Penulis Lirik</string>
+    <string name="completion_media_composer">Penggagas</string>
+    <string name="completion_battery">Level Baterai</string>
+    <string name="completion_playback">Status Pemutaran</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Masuk melalui Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Masuk melalui aplikasi Discord lokal</string>
+    <string name="paste_account_token">Tempelkan token akun Anda secara manual</string>
+    <string name="logged_in">Sudah masuk</string>
+    <string name="logout">Keluar</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ID Aplikasi</string>
+    <string name="custom_application_id">ID Aplikasi Kustom</string>
+    <string name="custom_application_id_desc">Mengganti default Discord Application ID</string>
+    <string name="application_id_invalid">Masukkan ID Aplikasi yang valid</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Metode koneksi</string>
+    <string name="rpc_connection_method_desc">Pilih cara Kizzy terhubung ke Discord</string>
+    <string name="currently_using">Saat ini menggunakan: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (akun Discord Anda)</string>
+    <string name="rpc_connection_method_local">Aplikasi Discord lokal (tanpa login)</string>
+    <string name="discord_oauth2_authorize">Hubungkan ke Discord</string>
+    <string name="discord_oauth2_authorize_desc">Izinkan Kizzy menampilkan aktivitas Anda di profil Discord Anda</string>
+    <string name="discord_oauth2_client_id">ID Klien Discord OAuth</string>
+    <string name="discord_oauth2_client_id_desc">ID Aplikasi Discord (ID Klien) opsional dari https://discord.com/developers/applications. Kosongkan untuk menggunakan koneksi Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">Aplikasi RPC %1$s</string>
+    <string name="tap_to_authorize_app">Ketuk untuk mengotorisasi aplikasi %1$s</string>
+    <string name="authorized_app">Diotorisasi • aplikasi %1$s</string>
+    <string name="rpc_app_authorized_toast">Aplikasi RPC %1$s diotorisasi</string>
+    <string name="authorization_failed">Otorisasi gagal</string>
+    <string name="unexpected_error">Kesalahan tak terduga: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Profil Pengguna</string>
+    <string name="go_to_profile">Lihat Profil</string>
+    <string name="user_profile_bio">TENTANG SAYA</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Belum ada biografi.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Biografi tidak tersedia melalui Discord OAuth2. Masuk dengan token akun untuk menampilkannya.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Lihat Biografi Lengkap</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Tampilkan Lebih Sedikit</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Buka Pratinjau RPC</string>
+    <string name="user_profile_special_button">Tombol Spesial</string>
+    <string name="user_profile_error">Gagal Update Profil:</string>
+    <string name="no_internet_user_profile">Tidak ada koneksi internet. Coba lagi nanti.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Tema Gelap</string>
+    <string name="amoled_theme">Tema AMOLED</string>
+    <string name="follow_system">Ikuti Sistem</string>
+    <string name="dynamic_color">Warna Dinamis</string>
+    <string name="dynamic_color_desc">Terapkan warna dari wallpaper</string>
+    <string name="primary_color">Warna Utama</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Gaya Tema</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Pilih sistem desain yang digunakan di seluruh aplikasi</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Atur</string>
+    <string name="setup_desc">Sebelum melanjutkan, disarankan untuk melakukan tindakan yang diperlukan
+        guna memastikan semua fitur aplikasi berfungsi.</string>
+    <string name="discord_setup_title">Sebelum memulai</string>
+    <string name="discord_setup_desc">Pastikan Discord mengizinkan aktivitas Anda ditampilkan di profil Anda.</string>
+    <string name="discord_step1_title">Langkah 1: Buka Pengaturan Privasi</string>
+    <string name="discord_step1_content">Buka aplikasi Discord → ketuk ikon Anda (foto profil) → ketuk Pengaturan (⚙️) → gulir ke bawah dan ketuk Konten &amp; Sosial (atau Privasi Aktivitas pada versi aplikasi lama).</string>
+    <string name="discord_step2_title">Langkah 2: Aktifkan Pembagian Aktivitas</string>
+    <string name="discord_step2_content">Temukan Bagikan aktivitas saya dan nyalakan. Di bawah Di mana saya Bagikan Aktivitas, pilih Bagikan di semua server. Gulir ke Server Saya dan nyalakan server tempat Anda ingin status terlihat.</string>
+    <string name="discord_step3_title">Langkah 3: Periksa status daring Anda</string>
+    <string name="discord_step3_content">Ketuk Status Anda (di bawah nama pengguna Anda) dan pilih Online, Menganggur, atau Jangan Ganggu. ⚠️ Jangan gunakan Tidak terlihat — Discord menyembunyikan aktivitas Kizzy saat Anda tidak terlihat.</string>
+    <string name="discord_tip_title">Tidak menemukan "Bagikan aktivitas saya"?</string>
+    <string name="discord_tip_content">Beberapa versi seluler Discord menyembunyikan sakelar ini. Buka discord.com di Chrome → aktifkan Situs Desktop → masuk → Pengaturan (⚙️) → Privasi Aktivitas → nyalakan Bagikan aktivitas saya.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Izin Diperlukan</string>
+    <string name="permission_granted">Izin Diberikan</string>
+    <string name="permission_not_granted">Izin Belum Diberikan, Klik untuk Memberikan Izin</string>
+    <string name="grant_permission">Izinkan</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Akses Penyimpanan</string>
+    <string name="request_for_storage_access">Izin penyimpanan diperlukan agar fitur konfigurasi
+        berfungsi. Silakan berikan izinnya.</string>
+    <string name="text_after_permission_denied">Akses penyimpanan penting agar aplikasi ini dapat menyimpan
+        konfigurasi di direktori publik. Silakan berikan izinnya.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Akses Notifikasi</string>
+    <string name="usage_access">Akses Penggunaan Diperlukan</string>
+    <string name="usage_access_desc">Akses penggunaan diperlukan agar dapat mendeteksi aplikasi yang sedang digunakan</string>
+    <string name="allow_usage_access">Izinkan Akses Penggunaan</string>
+    <string name="allow_usage_access_desc">Langkah 2: Buka pengaturan Akses Penggunaan dan aktifkan Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Akses Penggunaan diperlukan untuk Deteksi Aplikasi RPC. Silakan berikan di Pengaturan.</string>
+    <string name="post_notification">Tampilkan Notifikasi</string>
+    <string name="request_for_post_notification">Berikan Izin untuk Menampilkan Notifikasi</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Optimisasi Baterai</string>
+    <string name="battery_optimization_desc">Biarkan Kizzy berjalan di latar belakang agar kehadiran lengkap Discord tidak berhenti setelah beberapa saat</string>
+    <string name="battery_optimization_unrestricted">Tanpa Batasan</string>
+    <string name="battery_optimization_restricted">Dibatasi</string>
+    <string name="background_data_usage">Penggunaan data latar belakang</string>
+    <string name="background_data_usage_desc">Izinkan Kizzy menggunakan data seluler di latar belakang sehingga Kehadiran Kaya tetap berfungsi saat aplikasi ditutup</string>
+    <string name="background_data_usage_allowed">Diizinkan</string>
+    <string name="background_data_usage_restricted">Terbatas</string>
+    <string name="background_data_open_settings">Buka pengaturan data</string>
+    <string name="background_data_settings_error">Tidak dapat membuka setelan data latar belakang di perangkat ini</string>
+    <string name="background_data_fallback_hint">Jika perangkat Anda membuka Info aplikasi, cari Data latar belakang, Penggunaan data, atau Penghemat baterai / Aplikasi dan izinkan aktivitas latar belakang</string>
+    <string name="use_a_vpn_desc">Masuk ke Discord mungkin tidak berfungsi di negara Anda tanpa VPN/DPI.
+        Silakan gunakan VPN/DPI untuk melanjutkan.</string>
+    <string name="user_data_policy">Aplikasi ini tidak mengumpulkan data pengguna</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Log</string>
+    <string name="pause_logs">Jeda Log</string>
+    <string name="resume_logs">Lanjutkan Log</string>
+    <string name="filter_logs">Filter Log</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Lompat ke atas</string>
+    <string name="jump_to_bottom">Lompat ke bawah</string>
+    <string name="save_logs_to_file">Simpan log ke file</string>
+    <string name="logs_saved_toast">Log tersimpan di %1$s</string>
+    <string name="logs_save_error">Gagal menyimpan log</string>
+    <string name="tap_to_collapse">Ketuk untuk melipat</string>
+    <string name="app_crashed">Aplikasi Error</string>
+    <string name="share_crash_logs">BAGIKAN LOG</string>
+    <string name="share_crash_logs_desc">Silakan kirim catatan kerusakan di saluran Discord dengan
+        jejak tumpukan berikut :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Catatan Perubahan</string>
+    <string name="update_check_for_update">Cek pembaruan…</string>
+    <string name="update_no_updates_available">Tidak ada pembaruan</string>
+    <string name="update_installing">Memasang…</string>
+    <string name="update_download_error">Unduhan gagal. Coba lagi.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Mengunduh Delta</string>
+    <string name="ota_stage_applying_delta">Menerapkan Delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Mengunduh Entry Bundle</string>
+    <string name="ota_stage_applying_entry_delta">Menerapkan Entry Delta</string>
+    <string name="ota_stage_rebuilding_apk">Membangun ulang APK</string>
+    <string name="ota_stage_downloading_update">Mengunduh pembaruan</string>
+    <string name="ota_stage_verifying_checksum">Memverifikasi checksum</string>
+    <string name="ota_update_ready">Pembaruan siap</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) siap dipasang.</string>
+    <string name="ota_reconstructed_delta">Dibangun ulang melalui patch delta ABI &amp; diverifikasi.</string>
+    <string name="ota_full_apk_verified">APK lengkap diunduh &amp; diverifikasi.</string>
+    <string name="ota_install">Pasang</string>
+    <string name="ota_update_error">Kesalahan pembaruan</string>
+    <string name="update_status_ready">Siap</string>
+    <string name="update_status_preparing_delta">Menyiapkan patch entry-delta...</string>
+    <string name="update_status_downloading_full">Mengunduh APK rilis lengkap...</string>
+    <string name="update_status_patched_ready">APK yang dipatch siap dipasang</string>
+    <string name="update_status_full_ready">APK lengkap siap dipasang</string>
+    <string name="update_status_update_ready">Pembaruan siap dipasang</string>
+    <string name="update_status_installing">Membuka pemasang paket...</string>
+    <string name="update_status_failed">Pembaruan gagal</string>
+    <string name="update_install_delta">Pasang Delta</string>
+    <string name="update_install_apk">Pasang APK</string>
+    <string name="update_unable_launch_installer">Tidak dapat membuka pemasang</string>
+    <string name="update_prepare_failed">Gagal menyiapkan pembaruan</string>
+    <string name="update_enable_unknown_apps">Aktifkan \'Pasang aplikasi yang tidak dikenal\' untuk Kizzy, lalu coba lagi.</string>
+    <string name="update_entry_delta_fallback">Instalasi entry-delta tidak selesai; mengunduh APK lengkap.</string>
+    <string name="apk_missing_or_unreadable">File APK hilang atau tidak dapat dibaca: %1$s</string>
+    <string name="apk_fileprovider_error">Kesalahan jalur FileProvider: %1$s</string>
+    <string name="apk_no_installer">Tidak ada pemasang paket Android di perangkat ini</string>
+    <string name="apk_permission_denied">Izin ditolak saat membuka pemasang APK</string>
+    <string name="apk_installer_launch_failed">Gagal membuka pemasang APK</string>
+    <string name="apk_unknown_sources_error">Tidak dapat membuka pengaturan sumber yang tidak dikenal</string>
+    <string name="auto_check_update">Periksa Pembaruan Otomatis</string>
+    <string name="auto_check_update_desc">Periksa versi aplikasi baru secara otomatis saat aplikasi dimulai.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Periksa repositori GitHub</string>
+    <string name="github_latest_release">Rilis Terbaru</string>
+    <string name="github_latest_release_desc">Cek versi terbaru dan changelog</string>
+    <string name="github_discussions">Diskusi GitHub</string>
+    <string name="github_discussions_desc">Ajukan pertanyaan, laporkan bug, atau bagikan masukan</string>
+    <string name="github_issue">Issue GitHub</string>
+    <string name="github_issue_desc">Laporkan bug atau minta fitur</string>
+    <string name="privacy_policy">Kebijakan Privasi</string>
+    <string name="privacy_policy_desc">Lihat Kebijakan Privasi</string>
+    <string name="credits">Kredit</string>
+    <string name="credits_desc">Kredit untuk library dan kontributor</string>
+    <string name="design_credits">Kredit Desain</string>
+    <string name="contributors">Kontributor</string>
+    <string name="drawer_subtitle_help">BANTUAN</string>
+    <string name="drawer_faq">Pertanyaan Umum</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Aktifkan Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Nama pengguna</string>
+    <string name="lastfm_password">Kata sandi</string>
+    <string name="lastfm_login">Masuk</string>
+    <string name="lastfm_logout">Keluar</string>
+    <string name="lastfm_get_token">Dapatkan Token</string>
+    <string name="lastfm_get_session">Dapatkan Sesi</string>
+    <string name="lastfm_authenticated">Terautentikasi</string>
+    <string name="lastfm_not_authenticated">Belum terautentikasi</string>
+    <string name="lastfm_show_password">Tampilkan kata sandi</string>
+    <string name="lastfm_hide_password">Sembunyikan kata sandi</string>
+    <string name="login_with_username_password">Masuk dengan Nama Pengguna/Kata Sandi</string>
+    <string name="lastfm_authorize_toast">Otorisasi di browser, lalu klik Dapatkan Sesi</string>
+    <string name="lastfm_enter_credentials">Masukkan nama pengguna dan kata sandi terlebih dahulu</string>
+    <string name="lastfm_get_session_failed">Gagal mendapatkan sesi Last.fm: %1$s</string>
+    <string name="lastfm_login_failed">Gagal masuk ke Last.fm</string>
+    <string name="lastfm_login_failed_detail">Gagal masuk ke Last.fm: %1$s</string>
+    <string name="lastfm_logged_in">Masuk ke Last.fm</string>
+    <string name="lastfm_logged_in_as">Masuk ke Last.fm sebagai %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Aktifkan Libre.fm</string>
+    <string name="librefm_api_key">Kunci API Libre.fm</string>
+    <string name="librefm_secret">Rahasia API Libre.fm</string>
+    <string name="librefm_username">Nama Pengguna Libre.fm</string>
+    <string name="librefm_password">Kata Sandi Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Aktifkan ListenBrainz</string>
+    <string name="listenbrainz_user_token">Token Pengguna</string>
+    <string name="listenbrainz_user_token_desc">Dapatkan token Anda dari https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Token Pengguna ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Buka profil ListenBrainz Anda melalui AuthTabIntent, salin Token Pengguna Anda, lalu tempel di bawah ini.</string>
+    <string name="open_listenbrainz_profile">Buka Profil ListenBrainz</string>
+    <string name="connected_as">Terhubung sebagai %1$s</string>
+    <string name="verify_and_save">Verifikasi &amp; Simpan</string>
+    <string name="listenbrainz_enter_token_first">Masukkan token pengguna ListenBrainz Anda terlebih dahulu</string>
+    <string name="listenbrainz_token_saved">Token ListenBrainz disimpan</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Tampilkan Jumlah Anggota Saat Ini</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Papan Peringkat Discord</string>
+    <string name="discord_leaderboard_desc">Kirim papan peringkat ke saluran Discord</string>
+    <string name="discord_leaderboard_enabled">Aktifkan Papan Peringkat Discord</string>
+    <string name="discord_leaderboard_bot_token">Token Bot</string>
+    <string name="discord_leaderboard_bot_token_desc">Token bot Discord dengan akses saluran</string>
+    <string name="discord_leaderboard_channel_id">ID Saluran</string>
+    <string name="discord_leaderboard_channel_id_desc">ID saluran Discord untuk postingan papan peringkat</string>
+    <string name="discord_leaderboard_interval">Interval Pembaruan (menit)</string>
+    <string name="discord_leaderboard_interval_desc">Seberapa sering mengirim pembaruan papan peringkat</string>
+    <string name="discord_leaderboard_max_entries">Entri Maksimal</string>
+    <string name="discord_leaderboard_max_entries_desc">Jumlah maksimal entri per postingan</string>
+    <string name="discord_leaderboard_title">Judul Papan Peringkat</string>
+    <string name="discord_leaderboard_title_desc">Judul sisipan</string>
+    <string name="discord_leaderboard_description">Deskripsi</string>
+    <string name="discord_leaderboard_description_desc">Deskripsi sisipan</string>
+    <string name="discord_leaderboard_submit_score">Kirim Skor</string>
+    <string name="discord_leaderboard_submit_score_desc">Kirim skor papan peringkat secara manual</string>
+    <string name="discord_leaderboard_connection">Koneksi</string>
+    <string name="discord_leaderboard_embed">Sisipan</string>
+    <string name="discord_leaderboard_updates">Pembaruan</string>
+    <string name="discord_leaderboard_top_entries">Entri Teratas</string>
+    <string name="discord_leaderboard_no_entries">Belum ada skor yang dikirim.</string>
+    <string name="discord_leaderboard_post_now">Kirim Sekarang</string>
+    <string name="discord_leaderboard_post_now_desc">Kirim papan peringkat saat ini ke saluran yang dikonfigurasi</string>
+    <string name="discord_leaderboard_post_success">Papan peringkat terkirim</string>
+    <string name="discord_leaderboard_post_failed">Gagal mengirim papan peringkat. Periksa token bot, ID saluran, dan izin.</string>
+    <string name="discord_leaderboard_no_scores">Belum ada skor untuk dikirim.</string>
+    <string name="discord_leaderboard_config_missing">Tambahkan token bot dan ID saluran untuk mulai mengirim</string>
+    <string name="discord_leaderboard_invalid_value">Masukkan nilai yang sah</string>
+    <string name="discord_leaderboard_player_name">Nama Pemain</string>
+    <string name="discord_leaderboard_score">Skor</string>
+    <string name="discord_leaderboard_game_id_optional">ID Permainan (opsional)</string>
+    <string name="discord_leaderboard_score_saved">Skor terkirim</string>
+    <string name="discord_leaderboard_entry_points">%1$d poin</string>
+    <string name="no_about_me_text_is_set_on_this_account">Tidak ada teks tentang saya yang diatur pada akun ini.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Tidak ada avatar atau banner profil khusus yang diatur.</string>
+    <string name="no_media_detected_yet">Belum ada media terdeteksi.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Tidak ada media terdeteksi. Putar sesuatu di aplikasi atau browser yang didukung.</string>
+    <string name="not_connected">Tidak terhubung</string>
+    <string name="not_connected_1">Tidak terhubung.</string>
+    <string name="not_logged_in">Tidak masuk</string>
+    <string name="not_signed_in">Tidak login</string>
+    <string name="numeric_application_id">ID Aplikasi Numerik</string>
+    <string name="open">Buka</string>
+    <string name="open_sign_in_link">Buka tautan masuk</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Tautan masuk Discord telah dibuka di browser Anda.</string>
+    <string name="opening_browser">Membuka browser…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Posisi pemutaran tidak dapat melebihi durasi lagu.</string>
+    <string name="profile">Profil</string>
+    <string name="profile_artwork_loaded_from_discord">Sampul profil dimuat dari Discord.</string>
+    <string name="rpc_settings">Pengaturan RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL tombol RPC harus menggunakan HTTP atau HTTPS.</string>
+    <string name="remember_bot_token">Ingat token bot</string>
+    <string name="reset_to_english">Reset ke bahasa Inggris</string>
+    <string name="save_token">Simpan token</string>
+    <string name="saving">Menyimpan…</string>
+    <string name="scanning_for_media">Memindai media…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling membutuhkan judul lagu dan nama artis.</string>
+    <string name="show_album_name">Tampilkan Nama Album</string>
+    <string name="show_artist_name">Tampilkan Nama Artis</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Masuk lagi untuk memuat detail profil Discord.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Keluar dari Discord; token OAuth2 telah dicabut.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Keluar. Tidak ada sesi OAuth2 yang tersimpan ditemukan.</string>
+    <string name="signing_out_of_discord">Sedang keluar dari Discord...</string>
+    <string name="signing_out">Sedang keluar…</string>
+    <string name="starting_discord_oauth2_login">Memulai masuk OAuth2 Discord...</string>
+    <string name="system_default">Default sistem</string>
+    <string name="update_presence">Perbarui Presence</string>
+    <string name="user_token">Token pengguna</string>
+    <string name="asset_key_or_url">kunci aset atau URL</string>
+    <string name="hover_text">teks hover</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Acara Discord Gateway tidak dapat dibaca; mencoba menghubungkan kembali jika memungkinkan.</string>
+    <string name="api_key">Kunci API</string>
+    <string name="api_secret">Kunci rahasia API</string>
+    <string name="activity_details">Detail Aktivitas</string>
+    <string name="activity_large_image">Gambar Besar Aktivitas</string>
+    <string name="activity_large_text">Teks Besar Aktivitas</string>
+    <string name="activity_name">Nama Aktivitas</string>
+    <string name="activity_state">Status Aktivitas</string>
+    <string name="activity_type">Tipe Aktivitas</string>
+    <string name="all_rpc_modes_off">Semua mode RPC mati</string>
+    <string name="app_detection">Deteksi Aplikasi</string>
+    <string name="apply_custom_presence">Terapkan kehadiran kustom</string>
+    <string name="artist_album">Penyanyi · Album</string>
+    <string name="authorize">Otorisasi</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Otorisasi Music Presence di browser Anda, lalu klik Selesai masuk.</string>
+    <string name="auto_detect">Deteksi otomatis</string>
+    <string name="bot_gateway_is_ready">Bot Gateway siap.</string>
+    <string name="bot_activity_updated">Aktivitas bot diperbarui.</string>
+    <string name="bot_token">Token bot</string>
+    <string name="browser_tabs">Tab Browser</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Browser dibuka. Menunggu otorisasi Discord...</string>
+    <string name="canceling_browser_sign_in">Membatalkan masuk browser...</string>
+    <string name="channel">Saluran</string>
+    <string name="connect">Sambungkan</string>
+    <string name="connected_to_discord_desktop">Terhubung ke desktop Discord</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Menghubungkan ke Discord Gateway sebagai bot...</string>
+    <string name="connecting_to_discord_desktop">Menghubungkan ke desktop Discord...</string>
+    <string name="connecting">Menghubungkan…</string>
+    <string name="custom_rpc_applied">RPC khusus diterapkan.</string>
+    <string name="dark">Gelap</string>
+    <string name="desktop_activity_updated">Aktivitas desktop diperbarui.</string>
+    <string name="detect_now">Deteksi sekarang</string>
+    <string name="detection">Deteksi</string>
+    <string name="detection_sources">Sumber deteksi</string>
+    <string name="disconnect">Putuskan sambungan</string>
+    <string name="disconnected">Terputus</string>
+    <string name="disconnecting">Memutuskan sambungan...</string>
+    <string name="disconnecting_1">Memutuskan sambungan…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway menutup koneksi; klien akan mencoba menyambung kembali.</string>
+    <string name="discord_gateway_connection_ended">Koneksi Discord Gateway berakhir.</string>
+    <string name="discord_login">Masuk dengan Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Sesi OAuth Discord telah kadaluarsa; masuk lagi.</string>
+    <string name="discord_oauth2_login_cancelled">Masuk OAuth2 Discord dibatalkan.</string>
+    <string name="discord_oauth2_login_timed_out">Masuk OAuth2 Discord telah habis waktu.</string>
+    <string name="discord_bot_token">Token bot Discord</string>
+    <string name="discord_dark">Discord gelap</string>
+    <string name="discord_light">Discord terang</string>
+    <string name="discord_login_was_cancelled">Masuk Discord dibatalkan.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Setiap tombol RPC memerlukan label dan URL.</string>
+    <string name="enable_app_detection">Aktifkan Deteksi Aplikasi</string>
+    <string name="enter_a_discord_bot_token">Masukkan token bot Discord.</string>
+    <string name="enter_a_listenbrainz_user_token">Masukkan token pengguna ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Masukkan detail atau status aktivitas sebelum menyambungkan.</string>
+    <string name="enter_an_activity_name">Masukkan nama aktivitas.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Masukkan ID Aplikasi Discord numerik terlebih dahulu.</string>
+    <string name="field_urls">Bidang URL</string>
+    <string name="finish_sign_in">Selesaikan masuk</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Selesaikan otorisasi yang sedang terbuka di browser Anda terlebih dahulu.</string>
+    <string name="follow_system_language">Ikuti bahasa sistem</string>
+    <string name="idle_press_detect_now">Tidak aktif — tekan Deteksi sekarang</string>
+    <string name="last_fm_api_key">Kunci API Last.fm</string>
+    <string name="last_fm_api_secret">Rahasia API Last.fm</string>
+    <string name="libre_fm_api_key">Kunci API Libre.fm</string>
+    <string name="libre_fm_api_secret">Rahasia API Libre.fm</string>
+    <string name="light">Terang</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz tidak menggunakan alur otorisasi ini.</string>
+    <string name="listenbrainz_token_saved_1">Token ListenBrainz tersimpan.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz menggunakan token pengguna bukan otorisasi browser.</string>
+    <string name="listening_to_music">Sedang mendengarkan musik</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Masuk sebagai bot. Token disimpan terenkripsi di penyimpanan kredensial OS.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Keluar; kredensial bot yang disimpan dihapus.</string>
+    <string name="logging_out">Sedang keluar…</string>
+    <string name="login">Masuk</string>
+    <string name="login_with_discord">Masuk dengan Discord</string>
+    <string name="media_players">Pemutar media</string>
+    <string name="media_detection">Deteksi media</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Garis waktu media melebihi batas stempel waktu Discord.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — reproduksi desktop Kizzy Enhanced.</string>
+    <string name="native_now_playing">Sedang Diputar</string>
+</resources>

@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Γρήγορο Kizzy</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Καλώς ήρθατε</string>
+    <string name="features">Λειτουργίες</string>
+    <string name="account">Λογαριασμός</string>
+    <string name="display">Θέαμα</string>
+    <string name="about">Σχετικά με</string>
+    <string name="settings">Ρυθμίσεις</string>
+    <string name="advanced_settings">Γραμμές ρύθμισης</string>
+    <string name="general_settings">Γενικά</string>
+    <string name="language">Γλώσσα</string>
+    <string name="version">Έκδοση</string>
+    <string name="more">Περισσότερα</string>
+    <string name="coming_soon">Εructe σύντομα</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Ενεργό</string>
+    <string name="state_off">Ανενεργό</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Ναι</string>
+    <string name="cancel">Ακύρωση</string>
+    <string name="confirm">Επιβεβαίωση</string>
+    <string name="save">Αποθήκευση</string>
+    <string name="delete">Διαγραφή</string>
+    <string name="clear">Καθαρισμός</string>
+    <string name="clear_all_fields">Εκκαθάριση όλων των πεδίων</string>
+    <string name="copy">Αντιγραφή</string>
+    <string name="copied_to_clipboard">Αντιγράφηκε στο πρόχειρο</string>
+    <string name="paste">Επικόλληση</string>
+    <string name="update">Ενημέρωση</string>
+    <string name="restart">Επανακίνηση</string>
+    <string name="stop">Σταμάτησέ</string>
+    <string name="exit">Έξοδος</string>
+    <string name="skip">Παράλειψη</string>
+    <string name="search">Αναζήτηση</string>
+    <string name="search_placeholder">Αναζήτηση…</string>
+    <string name="selected">Επιλεγμένο</string>
+    <string name="are_you_sure">Είστε βεβαιος;</string>
+    <string name="retry">Προσπαθήστε ξανά</string>
+    <string name="learn_more">Μάθετε περισσότερα</string>
+    <string name="mandatory">Αναγκαίο</string>
+    <string name="optional">Προαιρετικό</string>
+    <string name="auto_scroll">Αυτόματη κίνηση</string>
+    <string name="compact_mode">Συμπακέτη mặcourn</string>
+    <string name="developer_mode">Λειτουργία προγραμματιστή</string>
+    <string name="idling_notification">Αναβολή…</string>
+    <string name="no_internet_connection">Δεν υπάρχει σύνδεση στο διαδίκτυο</string>
+    <string name="unknown_error">Παρουσιάστηκε απροσδόκητο σφάλμα</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Προσθήκη RPC</string>
+    <string name="home_add_rpc_tooltip">Προσθήκη νέας υπόστασης RPC (Πολυμέσα, Χειροκίνητη ή Προσαρμοσμένη)</string>
+    <string name="add_rpc_select_type">Επιλογή τύπου RPC:</string>
+    <string name="choose_rpc">Επιλέξτε ένα RPC</string>
+    <string name="rich_presence_active">Ενεργό Rich Presence</string>
+    <string name="stop_rpc">Σταμάτηση RPC</string>
+    <string name="stop_rpc_toast">Όλες οι υπηρεσίες σταμάτησαν</string>
+    <string name="service_enabled">Υπηρεσία ενεργοποιήθηκε</string>
+    <string name="hide_on_pause">Απόκρυψη RPC κατά την παύση</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Ανίχνευση εφαρμογών RPC</string>
+    <string name="app_detection_rpc_details">Το Kizzy σάς επιτρέπει να μοιραστείτε την τρέχουσα δραστηριότητά σας στο Discord εντοπίζοντας ποια εφαρμογή χρησιμοποιείτε στη συσκευή σας με την Ανίχνευση εφαρμογών RPC.</string>
+    <string name="enable_app_detection_rpc">Ενεργοποίηση ανίχνευσης εφαρμογών RPC</string>
+    <string name="start_app_detection_rpc">Έναρξη ανίχνευσης εφαρμογών RPC</string>
+    <string name="start_app_detection_rpc_toast">Η ανίχνευση εφαρμογών RPC ξεκίνησε</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC πολυμέσων</string>
+    <string name="media_rpc_details">Χρησιμοποιεί τον τρέχοντα συνδυασμό πολυμέσων σας για το Discord με Media RPC.</string>
+    <string name="enable_media_rpc">Ενεργοποίηση Media RPC</string>
+    <string name="start_media_rpc">Έναρξη Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC ξεκίνησε</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Προσαρμοσμένο RPC</string>
+    <string name="custom_rpc_details">Επιτρέπει τη δημιουργία προσαρμοσμένης εμπλουτισμένης παρουσίας με Custom RPC.</string>
+    <string name="enable_custom_rpc">Ενεργοποίηση Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC ξεκίνησε</string>
+    <string name="custom_rpc_running">Το προσαρμοσμένο RPC λειτουργεί</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Επιτρέπει τον ορισμό της παρουσίας σας στο Discord με προκαθορισμένα πρότυπα και Console RPC.</string>
+    <string name="enable_console_rpc">Ενεργοποίηση RPC κονσόλας</string>
+    <string name="start_console_rpc_toast">Console RPC ξεκίνησε</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Χειροκίνητο RPC</string>
+    <string name="manual_rpc_details">Εναλλάσσεται μεταξύ ανίχνευσης εφαρμογών RPC και Media RPC.</string>
+    <string name="enable_manual_rpc">Ενεργοποίηση Manual RPC</string>
+    <string name="start_manual_rpc">Έναρξη Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC ξεκίνησε</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Έναρξη εφαρμογής τώρα</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Όνομα: Όνομα παιχνιδιού ή εφαρμογής</string>
+    <string name="activity_type_label">Τύπος: Τι κάνει ο παίκτης (π.χ. “Παίζει”, “Παρακολουθεί”, “Ακούει”)</string>
+    <string name="custom_activity_type_desc">Ανακαλύπτει τον προκαθορισμένο τύπο δραστηριότητας. Λειτουργεί μόνο για Media και Manual RPC</string>
+    <string name="activity_type_invalid">Εισαγάγετε έγκυρο τύπο δραστηριότητας (0-5, εκτός του 4)</string>
+    <string name="activity_type_not_rich_presence">Η Προσαρμοσμένη κατάσταση (4) και η Κατάσταση Hang (6) δεν εμφανίζονται ως κάρτες Rich Presence</string>
+    <string name="activity_details_label">Λεπτομέρειες: Κύριη περιγραφή</string>
+    <string name="enter_details">Καταχωρίστε λεπτομέρειες</string>
+    <string name="activity_state_label">Κατάσταση: Δευτερεύουσα κατάσταση</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Παίζει ένα παιχνίδι</string>
+    <string name="activity_listening_title">Ακούει το %1$s</string>
+    <string name="activity_watching_title">Βλέπει το %1$s</string>
+    <string name="activity_competiting_title">Συμμετέχει στο %1$s</string>
+    <string name="activity_competitive">Ανταγωνιστικό</string>
+    <string name="activity_streaming_title">Κάνει ροή στο %1$s</string>
+    <string name="activity_type_playing">Παίζει</string>
+    <string name="activity_type_streaming">Ροή</string>
+    <string name="activity_type_listening">Ακούει</string>
+    <string name="activity_type_watching">Βλέπει</string>
+    <string name="activity_type_custom_status">Προσαρμοσμένη κατάσταση</string>
+    <string name="activity_type_competing">Ανταγωνισμός</string>
+    <string name="activity_type_hang_status">Κατάσταση Hang</string>
+    <string name="activity_type_auto">Αυτόματα</string>
+    <string name="activity_fallback_music">μουσική</string>
+    <string name="activity_fallback_video">βίντεο</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Αυτόματα · %1$s</string>
+    <string name="auto_detect_activity_type">Αυτόματη ανίχνευση τύπου δραστηριότητας</string>
+    <string name="auto_detect_activity_type_desc">Οι εφαρμογές μουσικής εντοπίζονται ως μουσική και οι εφαρμογές βίντεο ως βίντεο, οπότε το YouTube Music δεν εμφανίζεται πλέον ως παιχνίδι. Ο τύπος που επιλέγεται για μία εφαρμογή έχει πάντα προτεραιότητα.</string>
+    <string name="activity_type_fallback_desc">Χρησιμοποιείται για εφαρμογές που δεν αναγνωρίζονται και για κάθε εφαρμογή όταν η αυτόματη ανίχνευση είναι απενεργοποιημένη.</string>
+    <string name="custom_activity_status">Κατάσταση δραστηριότητας προσαρμοσμένη</string>
+    <string name="custom_activity_status_desc">Ανακαλύπτει την προυθοδοσμένη κατάσταση δραστηριότητας</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Σε σύνδεση</string>
+    <string name="status_idle">Νεκρό</string>
+    <string name="status_dnd">Μη εκδίδετε ηχούς</string>
+    <string name="status_invisible_offline">Οπτικά ανόρατο και εμφανίζεται ως μη σύνδεσμος</string>
+    <string name="status_offline">Από σύνδεσης</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Ομάδα: Δείχνει το μέγεθος και τη χωρητικότητα της ομάδας</string>
+    <string name="party_max">Μέγιστο μέγεθος ομάδας</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">Το μέγεθος της ομάδας πρέπει να είναι ακέραιος</string>
+    <string name="party_less_than_zero">Το μέγεθος της ομάδας πρέπει να είναι μεγαλύτερο από το μηδέν</string>
+    <string name="party_greater_than_max">Το τρέχον μέγεθος ομάδας δεν πρέπει να υπερβαίνει το μέγιστο</string>
+    <string name="party_max_cannot_be_empty">Το μέγιστο μέγεθος ομάδας δεν μπορεί να είναι κενό</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Ενεργοποίηση χρονικών σημαιών</string>
+    <string name="activity_start_timestamps">Χρονικά σήματα έναρξης</string>
+    <string name="activity_stop_timestamps">Χρονικά σήματα κατάρτησης</string>
+    <string name="start_timestamp_ms">Αρχικό χρονικό σημάδιο (χιλιοseconds)</string>
+    <string name="end_timestamp_ms">Τελικό χρονικό σημάδιο (χιλιοseconds)</string>
+    <string name="timestamp_mode">Λειτουργία χρονικών σημαιών</string>
+    <string name="timestamp_mode_default">Μέσα / Εφαρμογή (προκαθορισμένη)</string>
+    <string name="timestamp_mode_current">Ίδια με την τρέχουσα ώρα της ημέρας</string>
+    <string name="timestamp_mode_custom">Προσαρμοσμένο</string>
+    <string name="time_elapsed">%1$s περάσα</string>
+    <string name="time_left">%1$s μαζίζεται</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Πλατφόρμα δραστηριότητας</string>
+    <string name="platform_none_desktop">Κανένας (προσωπικός υπολογιστής)</string>
+    <string name="platform_desktop">Προσωπικός υπολογιστής</string>
+    <string name="platform_web">Ιντερνετ</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Κουμπιά RPC</string>
+    <string name="button1_label">Κείμενο κουμπιού 1 δραστηριότητας</string>
+    <string name="button1_url">URL κουμπιού 1</string>
+    <string name="button2_label">Κείμενο κουμπιού 2 δραστηριότητας</string>
+    <string name="button2_url">URL κουμπιού 2</string>
+    <string name="activity_button_max_character">Το όριο χαρακτήρων είναι 31</string>
+    <string name="use_custom_buttons">Χρησιμοποιήστε προσαρμοσμένα κουμπιά</string>
+    <string name="use_custom_buttons_desc">Χρησιμοποιήστε προκαθορισμένα κουμπιά για να εμφανίζονται στον Media και AppDetection RPC</string>
+    <string name="stream_url">URL ροής</string>
+    <string name="stream_url_info">Μόνο οι διευθύνσεις https://twitch.tv/ και https://youtube.com/ θα λειτουργήσουν.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL λεπτομερειών</string>
+    <string name="rpc_state_url">URL κατάστασης</string>
+    <string name="rpc_large_url">URL μεγάλης εικόνας</string>
+    <string name="rpc_small_url">URL μικρής εικόνας</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Μεγάλη εικόνα δραστηριότητας</string>
+    <string name="small_image">Μικρή εικόνα δραστηριότητας</string>
+    <string name="large_text">Μεγάλο κείμενο δραστηριότητας</string>
+    <string name="small_text">Μικρό κείμενο δραστηριότητας</string>
+    <string name="browse_files">Περιήγηση αρχείων</string>
+    <string name="upload_image">Ανέβauen εικόνα</string>
+    <string name="show_cover_art">Εμφάνιση εξωφύλλου</string>
+    <string name="show_cover_art_desc">Εμφάνιση του εξωφύλλου του άλμπουμ ως μεγάλης εικόνας</string>
+    <string name="rpc_hide_cover_art">Απόκρυψη εικόνων εξωφύλλου</string>
+    <string name="rpc_hide_cover_art_desc">Εμφάνιση μόνο κειμένου σε όλους τους τύπους RPC (πολυμέσα, προσαρμοσμένο, κονσόλα, πειραματικό). Τα εξώφυλλα δεν θα εμφανίζονται στο Discord.</string>
+    <string name="rpc_default_cover_art_large">Προεπιλεγμένο μεγάλο εξώφυλλο</string>
+    <string name="rpc_default_cover_art_large_desc">Διεύθυνση URL εικόνας που θα χρησιμοποιηθεί ως μεγάλο εξώφυλλο όταν η ειδοποίηση δεν έχει εξώφυλλο</string>
+    <string name="rpc_default_cover_art_small">Προεπιλεγμένο μικρό εξώφυλλο</string>
+    <string name="rpc_default_cover_art_small_desc">Διεύθυνση URL εικόνας που θα χρησιμοποιηθεί ως μικρό εξώφυλλο όταν η ειδοποίηση δεν έχει εξώφυλλο</string>
+    <string name="use_low_res_icon">Χρήση εικόνων χαμηλής ανάλυσης</string>
+    <string name="use_low_res_icon_desc">Χρησιμοποιήστε ένα εικονίδιο εφαρμογής με χαμηλή ανάλυση για την εμφάνιση στο RPC (ενεργοποιήστε αν το RPC θα κρασάρει). Αυτή η ρύθμιση εφαρμόζεται και στις εφαρμογές.</string>
+    <string name="delete_saved_icon_urls">Διαγραφή αποθηκευμένων URL εικονιδίων</string>
+    <string name="delete_saved_icon_urls_desc">Διαγραφή αποθηκευμένων URL εικονιδίων εφαρμογών σε τοπικά αρχεία (χρησιμοποιήστε μόνο όταν χρειάζεστε, γιατί θα επιστρέψουν εικόνες στους σερβερους του Discord, που εξάγουν περισσότερες δεδομένες)</string>
+    <string name="use_imgur_desc">Χρήση του Imgur ως εναλλακτικού διακομιστή μεσολάβησης εικόνων.</string>
+    <string name="set_imgur_client_id">Ορισμός κωδικού πελάτη Imgur</string>
+    <string name="set_imgur_client_id_desc">Αν οι εικόνες δεν εμφανίζονται με το Imgur, μπορεί να προσπαθήσετε να ορίσετε τον δικό σας κωδικό πελάτη</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Προεπισκόπηση RPC</string>
+    <string name="config_name">Όνομα ρύθμισης</string>
+    <string name="config_name_empty">Το όνομα διαμόρφωσης δεν μπορεί να είναι κενό</string>
+    <string name="load_config">Φορτώσε από αρχεία</string>
+    <string name="save_config">Αποθήκευση ρύθμισης</string>
+    <string name="delete_configs">Διαγραφή ρύθμισης</string>
+    <string name="share_config">Κοινή χρήση ρύθμισης</string>
+    <string name="select_a_config">Επιλέξτε μια ρύθμιση</string>
+    <string name="configs_directory">Κατάλογος ρυθμίσεων</string>
+    <string name="custom_rpc_directory">Κατάλογος αποθήκευσης διαμορφώσεων προσαρμοσμένου RPC</string>
+    <string name="select_directory">Επιλέξτε φάκελο</string>
+    <string name="saved_config_toast">&amp;quot;%1$s&amp;quot; αποθηκεύθηκε με επιτυχία</string>
+    <string name="error_saving_config_toast">Σφάλμα κατά την αποθήκευση της διαμόρφωσης</string>
+    <string name="delete_config_successfully_toast">Το %1$s διαγράφηκε επιτυχώς</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Ορισμός διαμόρφωσης προηγούμενης εκτέλεσης στα πεδία
+        προσαρμοσμένου RPC</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Αυτόματος ορισμός πεδίων στο προσαρμοσμένο RPC
+        από την τελευταία εκτέλεση RPC</string>
+    <string name="copy_to_custom_rpc">Αντιγραφή στο προσαρμοσμένο RPC</string>
+    <string name="copy_to_custom_rpc_desc">Αντιγραφή της τρέχουσας παρουσίας πολυμέσων/χειροκίνητης στο πρόγραμμα επεξεργασίας προσαρμοσμένου RPC</string>
+    <string name="copied_to_custom_rpc">Αντιγράφηκε σε διαμόρφωση προσαρμοσμένου RPC</string>
+    <string name="copy_to_custom_rpc_no_presence">Δεν υπάρχει παρουσία για αντιγραφή</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Πίνακας προσαρμοσμένου RPC</string>
+    <string name="custom_rpc_board_open">Άνοιγμα πίνακα προσαρμοσμένου RPC</string>
+    <string name="custom_rpc_board_open_desc">Διαχείριση και ενεργοποίηση προσαρμοσμένων πινάκων παρουσίας</string>
+    <string name="custom_rpc_board_add">Προσθήκη πίνακα</string>
+    <string name="custom_rpc_board_edit">Επεξεργασία πίνακα</string>
+    <string name="custom_rpc_board_delete">Διαγραφή πίνακα</string>
+    <string name="custom_rpc_board_activate">Ενεργοποίηση</string>
+    <string name="custom_rpc_board_deactivate">Απενεργοποίηση</string>
+    <string name="custom_rpc_board_label">Ετικέτα πίνακα</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Προσαρμοσμένο RPC</string>
+    <string name="rpc_tab_console_presets">RPC κονσόλας</string>
+    <string name="rpc_tab_console_presets_desc">Επιλέξτε μια προεπιλογή για γρήγορη ρύθμιση του Console RPC. Μπορείτε να ρυθμίσετε κάθε τιμή αργότερα στην καρτέλα Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">Επιστροφή στις ρυθμίσεις Custom RPC</string>
+    <string name="console_options_title">Επιλογές RPC κονσόλας</string>
+    <string name="console_presets_title">Πρότυπα</string>
+    <string name="console_games_title">Παιχνίδια</string>
+    <string name="console_preset_games">Προκαθορισμένα παιχνίδια</string>
+    <string name="console_detected">Εντοπίστηκε</string>
+    <string name="console_detected_in_game">Στο παιχνίδι</string>
+    <string name="console_detected_games">Παιχνίδια που εντοπίστηκαν</string>
+    <string name="console_detected_hint">Πατήστε για να χρησιμοποιήσετε αυτό το παιχνίδι για Console RPC</string>
+    <string name="console_game_selected">Το %1$s επιλέχθηκε για RPC κονσόλας</string>
+    <string name="console_auto_detect">Αυτόματη ανίχνευση DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Συμπερίλαβε πλαστολογημένες εκδόσεις</string>
+    <string name="console_preset_name">Όνομα προτύπου</string>
+    <string name="console_preset_new">Νέο πρότυπο</string>
+    <string name="console_preset_edit">Επεξεργασία προτύπου</string>
+    <string name="console_preset_applied">Η προεπιλογή εφαρμόστηκε</string>
+    <string name="console_preset_delete_title">Διαγραφή προτύπου;</string>
+    <string name="console_preset_delete_desc">Το πρότυπο θα αφαιρεθεί από τη λίστα. Τα ενσωματωμένα πρότυπα δεν μπορούν να διαγραφούν.</string>
+    <string name="console_preset_embedded">Ενσωματωμένο</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Επιλογή εφαρμογών</string>
+    <string name="app_preferences">Προτιμήσεις εφαρμογών</string>
+    <string name="app_preferences_desc">Επιλέξτε ποιες εφαρμογές είναι ενεργοποιημένες για το Manual RPC</string>
+    <string name="turn_on_all_apps">Ενεργοποίηση όλων των εφαρμογών</string>
+    <string name="turn_on_all_apps_desc">Ενεργοποίηση RPC πολυμέσων για όλες τις εφαρμογές</string>
+    <string name="turn_off_all_apps">Απενεργοποίηση όλων των εφαρμογών</string>
+    <string name="turn_off_all_apps_desc">Απενεργοποίηση RPC πολυμέσων για όλες τις εφαρμογές</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Ενεργοποίηση ονόματος καλλιτέχνη</string>
+    <string name="enable_album_name">Ονομα álbumes ενεργοποίηση</string>
+    <string name="show_app_icon">Εμφάνιση εικονίδιας εφαρμογής</string>
+    <string name="show_channel_icon">Εμφάνιση εικονιδίου καναλιού</string>
+    <string name="show_channel_icon_desc">Εμφάνιση του avatar του βίντεο/καναλιού ως μικρής εικόνας (μόνο για βίντεο/μουσική ενός καναλιού)</string>
+    <string name="show_playback_state">Εμφάνιση κατάστασης αναπαραγωγής</string>
+    <string name="show_song_as_title">Εμφάνιση τραγουδιού ως τίτλου</string>
+    <string name="show_app_name_in_details">Εμφάνιση ονόματος εφαρμογής στις λεπτομέρειες</string>
+    <string name="show_app_name_in_details_desc">Προσάρτηση \&quot; • όνομα εφαρμογής\&quot; στη γραμμή λεπτομερειών (γραμμή 2) της παρουσίας RPC πολυμέσων</string>
+    <string name="media_rpc_use_apps_rpc">Εμφάνιση εφαρμογών &amp; παιχνιδιών</string>
+    <string name="media_rpc_use_apps_rpc_desc">Όταν δεν παίζει κανένα μέσο, εμφανίζεται η ανοιχτή εφαρμογή ή το παιχνίδι ως δραστηριότητα του Discord</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Προσθήκη κουμπιού πολυμέσων</string>
+    <string name="use_youtube_button_desc">Αυτόματη προσθήκη ενός κουμπιού με σύνδεσμο (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) κατά την αναπαραγωγή πολυμέσων</string>
+    <string name="link_to_artist_channel">Σύνδεσμος στο κανάλι του καλλιτέχνη</string>
+    <string name="link_to_artist_channel_desc">Προσθέτει ένα δεύτερο κουμπί που οδηγεί στον καλλιτέχνη του αναπαραγόμενου μέσου</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Επιτρέψτε στο Manual RPC να εντοπίζει τρέχουσες εφαρμογές</string>
+    <string name="manual_rpc_detect_media">Επιτρέψτε στο Manual RPC να εντοπίζει την αναπαραγωγή μέσων</string>
+    <string name="manual_rpc_detect_artist">Να επιτρέπεται στο χειροκίνητο RPC να εμφανίζει το όνομα του καλλιτέχνη</string>
+    <string name="manual_rpc_detect_album">Να επιτρέπεται στο χειροκίνητο RPC να εμφανίζει το όνομα του άλμπουμ</string>
+    <string name="manual_rpc_title_toggle">Τίτλος</string>
+    <string name="manual_rpc_title_toggle_desc">Προβολή πληροφοριών τραγουδιού στον τίτλο δραστηριότητας αντί για το όνομα της εφαρμογής</string>
+    <string name="title_source_song">Ονομασίες τραγουδιού</string>
+    <string name="title_source_artist">Καλλιτέχνης</string>
+    <string name="rpc_settings_button_configs">Ρυθμίσεις κουμπιών για Media και AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Το όνομα της εντοπισμένης εφαρμογής</string>
+    <string name="completion_app_name_detected">Όνομα εντοπισμένης εφαρμογής</string>
+    <string name="completion_media_title">Τίτλος τραγουδιού/βίντεο</string>
+    <string name="completion_media_artist">Κύριος καλλιτέχνης</string>
+    <string name="completion_media_author">Αρχός</string>
+    <string name="completion_media_album">Όνομα albumu</string>
+    <string name="completion_media_album_artist">Καλλιτέχνης άλμπουμ</string>
+    <string name="completion_media_duration">Διάρκεια τραβας</string>
+    <string name="completion_media_writer">Γράψαμε</string>
+    <string name="completion_media_composer">Συντελεστής</string>
+    <string name="completion_battery">Βάθμος μπαταρίας</string>
+    <string name="completion_playback">Κατάσταση αναπαραγωγής</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Σύνδεση μέσω Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Σύνδεση μέσω της τοπικής εφαρμογής Discord</string>
+    <string name="paste_account_token">Επικολλήστε το διακριτικό λογαριασμού σας χειροκίνητα</string>
+    <string name="logged_in">Συνδεδεμένος</string>
+    <string name="logout">Αποσύνδεση</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Κωδικός εφαρμογής</string>
+    <string name="custom_application_id">Προσαρμοσμένη εφαρμογή δραστηριότητας κωδικός</string>
+    <string name="custom_application_id_desc">Παράβιαση του πρε δείκτης της εφαρμογής Discord</string>
+    <string name="application_id_invalid">Παρακαλώ εισαγάγετε έγκυρο Κωδικό εφαρμογής</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Μέθοδος σύνδεσης</string>
+    <string name="rpc_connection_method_desc">Επιλέξτε πώς συνδέεται το Kizzy με το Discord</string>
+    <string name="currently_using">Χρησιμοποιείται τώρα: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (ο λογαριασμός σας στο Discord)</string>
+    <string name="rpc_connection_method_local">Τοπική εφαρμογή Discord (χωρίς σύνδεση)</string>
+    <string name="discord_oauth2_authorize">Σύνδεση στο Discord</string>
+    <string name="discord_oauth2_authorize_desc">Επιτρέψτε στο Kizzy να εμφανίζει τη δραστηριότητά σας στο προφίλ σας στο Discord</string>
+    <string name="discord_oauth2_client_id">Discord OAuth Client ID</string>
+    <string name="discord_oauth2_client_id_desc">Προαιρετικός Κωδικός εφαρμογής Discord (Client ID) από https://discord.com/developers/applications. Αφήστε το κενό για χρήση της σύνδεσης Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">Εφαρμογή RPC %1$s</string>
+    <string name="tap_to_authorize_app">Πατήστε για εξουσιοδότηση της εφαρμογής %1$s</string>
+    <string name="authorized_app">Εξουσιοδοτημένη • εφαρμογή %1$s</string>
+    <string name="rpc_app_authorized_toast">Η εφαρμογή RPC %1$s εξουσιοδοτήθηκε</string>
+    <string name="authorization_failed">Η εξουσιοδότηση απέτυχε</string>
+    <string name="unexpected_error">Απροσδόκητο σφάλμα: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Προφίλ χρήστη</string>
+    <string name="go_to_profile">Μετάβαση στο προφίλ</string>
+    <string name="user_profile_bio">ΣΧΕΡΩ ΜΟΥ</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Δεν υπάρχει ακόμη βιογραφικό.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Το βιογραφικό δεν είναι διαθέσιμο μέσω Discord OAuth2. Συνδεθείτε με διακριτικό λογαριασμού για να το εμφανίσετε.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Προβολή πλήρους βιογραφικού</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Εμφάνιση λιγότερων</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Άνοιγμα προεπισκόπησης RPC</string>
+    <string name="user_profile_special_button">Ειδικό κουμπί</string>
+    <string name="user_profile_error">Δεν ήταν δυνατή η ενημέρωση του προφίλ χρήστη:</string>
+    <string name="no_internet_user_profile">Δεν υπάρχει σύνδεση στο διαδίκτυο. Δοκιμάστε ξανά αργότερα.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Σκοτεινό θέμα</string>
+    <string name="amoled_theme">AMOLED θέμα</string>
+    <string name="follow_system">Ακολουθήστε το σύστημα</string>
+    <string name="dynamic_color">Δυναμική χρώμα</string>
+    <string name="dynamic_color_desc">Εφαρμογή χρωμάτων από το τείχος</string>
+    <string name="primary_color">Πρωτεύουσα χρώμα</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Στυλ θέματος</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Επιλέξτε το σύστημα σχεδίασης που χρησιμοποιείται σε όλη την εφαρμογή</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Ρύθμιση</string>
+    <string name="setup_desc">Πριν προχωρήσετε, συνιστάται να εκτελέσετε τις απαραίτητες ενέργειες
+        για να διασφαλίσετε ότι όλες οι λειτουργίες της εφαρμογής λειτουργούν.</string>
+    <string name="discord_setup_title">Πριν ξεκινήσετε</string>
+    <string name="discord_setup_desc">Βεβαιωθείτε ότι το Discord επιτρέπει την εμφάνιση της δραστηριότητάς σας στο προφίλ σας.</string>
+    <string name="discord_step1_title">Βήμα 1: Ανοίξτε τις ρυθμίσεις απορρήτου</string>
+    <string name="discord_step1_content">Ανοίξτε την εφαρμογή Discord → πατήστε το εικονίδιο «Εσείς» (φωτογραφία προφίλ) → πατήστε Ρυθμίσεις (⚙️) → κάντε κύλιση προς τα κάτω και πατήστε «Περιεχόμενο και κοινωνικά δίκτυα» (ή «Απόρρητο δραστηριότητας» σε παλαιότερες εκδόσεις).</string>
+    <string name="discord_step2_title">Βήμα 2: Ενεργοποιήστε την κοινή χρήση δραστηριότητας</string>
+    <string name="discord_step2_content">Βρείτε το «Κοινή χρήση της δραστηριότητάς μου» και ενεργοποιήστε το. Στο «Πού μοιράζομαι τη δραστηριότητα», επιλέξτε «Κοινή χρήση σε όλους τους διακομιστές». Κάντε κύλιση στο «Οι διακομιστές μου» και ενεργοποιήστε τους διακομιστές όπου θέλετε να φαίνεται η κατάστασή σας.</string>
+    <string name="discord_step3_title">Βήμα 3: Ελέγξτε την κατάστασή σας στο δίκτυο</string>
+    <string name="discord_step3_content">Πατήστε την Κατάστασή σας (κάτω από το όνομα χρήστη σας) και επιλέξτε Σε σύνδεση, Αδρανή ή Μην ενοχλείτε. ⚠️ Μην χρησιμοποιείτε Αόρατο — το Discord κρύβει τη δραστηριότητα του Kizzy όταν είστε Αόρατοι.</string>
+    <string name="discord_tip_title">Δεν βρίσκετε το «Κοινή χρήση της δραστηριότητάς μου»;</string>
+    <string name="discord_tip_content">Ορισμένες κινητές εκδόσεις του Discord κρύβουν αυτόν τον διακόπτη. Ανοίξτε το discord.com στο Chrome → ενεργοποιήστε το «Ιστότοπος για υπολογιστή» → συνδεθείτε → Ρυθμίσεις (⚙️) → Απόρρητο δραστηριότητας → ενεργοποιήστε το «Κοινή χρήση της δραστηριότητάς μου».</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Απαιτείται άδεια</string>
+    <string name="permission_granted">Παραχωρήθηκε</string>
+    <string name="permission_not_granted">Δεν παραχωρήθηκε – πατήστε για επιτροπή</string>
+    <string name="grant_permission">Δώστε άδεια</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Αποθηκευτική πρόσβαση</string>
+    <string name="request_for_storage_access">Η πρόσβαση στο αποθηκεύει είναι απαραίτητη για τις ρυθμίσεις παραμέτρων. Παρακαλώ δώστε άδεια.</string>
+    <string name="text_after_permission_denied">Η πρόσβαση στο αποθηκεύει είναι σημαντική για την εφαρμογή αυτή για να αποθηκεύσει ρυθμίσεις σε δημόσιους προκώπους. Παρακαλώ δώστε άδεια.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Πρόσβαση στα ειδοποιήσεις</string>
+    <string name="usage_access">Πρόσβαση χρήσης χρειάζεται</string>
+    <string name="usage_access_desc">Η πρόσβαση στη χρήση είναι απαραίτητη για την εφαρμογή να βρει την εφαρμογή που τρέχει τώρα</string>
+    <string name="allow_usage_access">Επέτρεψε την πρόσβαση χρήσης</string>
+    <string name="allow_usage_access_desc">Βήμα 2: Ανοίξτε τις ρυθμίσεις πρόσβασης χρήσης και ενεργοποιήστε το Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Η πρόσβαση χρήσης απαιτείται για την ανίχνευση εφαρμογών RPC. Παραχωρήστε την στις Ρυθμίσεις.</string>
+    <string name="post_notification">Δημοσίευση ειδοποίησης</string>
+    <string name="request_for_post_notification">Παραχώρηση άδειας εμφάνισης ειδοποίησης</string>
+    <string name="request_for_notification_access">Απαιτείται πρόσβαση στις ειδοποιήσεις για την εξαγωγή πληροφοριών πολυμέσων από την εφαρμογή. Στη λίστα ρυθμίσεων που ανοίγει, βρείτε και πατήστε το \&quot;Kizzy-Enhanced\&quot; και ενεργοποιήστε τον διακόπτη.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Βελτιστοποίηση μπαταρίας</string>
+    <string name="battery_optimization_desc">Διατηρήστε το Kizzy να λειτουργεί στο παρασκήνιο, ώστε το Discord Rich Presence να μην σταματά μετά από λίγο</string>
+    <string name="battery_optimization_unrestricted">Χωρίς περιορισμούς</string>
+    <string name="battery_optimization_restricted">Περιορισμένο</string>
+    <string name="background_data_usage">Χρήση δεδομένων παρασκηνίου</string>
+    <string name="background_data_usage_desc">Επιτρέψτε στο Kizzy να χρησιμοποιεί δεδομένα κινητής τηλεφωνίας στο παρασκήνιο, ώστε το Rich Presence να συνεχίσει να λειτουργεί όσο η εφαρμογή είναι κλειστή</string>
+    <string name="background_data_usage_allowed">Επιτρέπεται</string>
+    <string name="background_data_usage_restricted">Περιορισμένη</string>
+    <string name="background_data_open_settings">Ανοίξτε τις ρυθμίσεις δεδομένων</string>
+    <string name="background_data_settings_error">Δεν είναι δυνατό το άνοιγμα των ρυθμίσεων δεδομένων παρασκηνίου σε αυτήν τη συσκευή</string>
+    <string name="background_data_fallback_hint">Εάν η συσκευή σας άνοιξε τις Πληροφορίες εφαρμογής, αναζητήστε δεδομένα παρασκηνίου, Χρήση δεδομένων ή Εξοικονόμηση μπαταρίας μπαταρίας/εφαρμογής και επιτρέψτε τη δραστηριότητα στο παρασκήνιο</string>
+    <string name="use_a_vpn_desc">Η σύνδεση στο Discord ενδέχεται να μην λειτουργεί στη χώρα σας χωρίς VPN/DPI.
+        Χρησιμοποιήστε VPN/DPI για να συνεχίσετε.</string>
+    <string name="user_data_policy">Αυτή η εφαρμογή δεν συλλέγει δεδομένα χρηστών</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Λογοι</string>
+    <string name="pause_logs">Παύση αρχείων καταγραφής</string>
+    <string name="resume_logs">Συνέχιση αρχείων καταγραφής</string>
+    <string name="filter_logs">Φιλτράρισμα αρχείων καταγραφής</string>
+    <string name="log_level_verbose">ΛΕΠΤΟΜΕΡΗΣ</string>
+    <string name="log_level_debug">ΑΠΟΣΦΑΛΜΑΤΩΣΗ</string>
+    <string name="log_level_info">ΠΛΗΡΟΦΟΡΙΑ</string>
+    <string name="log_level_warn">ΠΡΟΕΙΔΟΠΟΙΗΣΗ</string>
+    <string name="log_level_error">ΣΦΑΛΜΑ</string>
+    <string name="jump_to_top">Μετάβαση στην κορυφή</string>
+    <string name="jump_to_bottom">Μετάβαση στο κάτω μέρος</string>
+    <string name="save_logs_to_file">Αποθήκευση αρχείων καταγραφής σε αρχείο</string>
+    <string name="logs_saved_toast">Τα αρχεία καταγραφής αποθηκεύτηκαν στο %1$s</string>
+    <string name="logs_save_error">Αποτυχία αποθήκευσης αρχείων καταγραφής</string>
+    <string name="tap_to_collapse">Πατήστε για σύμπτυξη</string>
+    <string name="app_crashed">Η εφαρμογή πέ structurally</string>
+    <string name="share_crash_logs">Κοινή χρήση αρχείων</string>
+    <string name="share_crash_logs_desc">Στείλτε τα αρχεία καταγραφής στο κανάλι του Discord με το ακόλουθο
+        stacktrace :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Αρχείο αλλαγών</string>
+    <string name="update_check_for_update">Έλεγχος για ενημέρωση…</string>
+    <string name="update_no_updates_available">Δεν υπάρχουν ενημερώσεις</string>
+    <string name="update_installing">Εγκατάσταση…</string>
+    <string name="update_download_error">Το λήψimas απέτυχε. Ελέγξτε ξανά.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Λήψη Delta</string>
+    <string name="ota_stage_applying_delta">Εφαρμογή Delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Λήψη Entry Bundle</string>
+    <string name="ota_stage_applying_entry_delta">Εφαρμογή Entry Delta</string>
+    <string name="ota_stage_rebuilding_apk">Αναδόμηση APK</string>
+    <string name="ota_stage_downloading_update">Λήψη ενημέρωσης</string>
+    <string name="ota_stage_verifying_checksum">Επαλήθευση αθροίσματος ελέγχου</string>
+    <string name="ota_update_ready">Η ενημέρωση είναι έτοιμη</string>
+    <string name="ota_ready_to_install">Το %1$s (%2$d) είναι έτοιμο για εγκατάσταση.</string>
+    <string name="ota_reconstructed_delta">Ανασυντέθηκε μέσω διόρθωσης ABI delta &amp; επαληθεύτηκε.</string>
+    <string name="ota_full_apk_verified">Το πλήρες APK κατέβηκε &amp; επαληθεύτηκε.</string>
+    <string name="ota_install">Εγκατάσταση</string>
+    <string name="ota_update_error">Σφάλμα ενημέρωσης</string>
+    <string name="update_status_ready">Έτοιμο</string>
+    <string name="update_status_preparing_delta">Προετοιμασία διόρθωσης entry-delta...</string>
+    <string name="update_status_downloading_full">Λήψη πλήρους APK έκδοσης...</string>
+    <string name="update_status_patched_ready">Το διορθωμένο APK είναι έτοιμο για εγκατάσταση</string>
+    <string name="update_status_full_ready">Το πλήρες APK είναι έτοιμο για εγκατάσταση</string>
+    <string name="update_status_update_ready">Η ενημέρωση είναι έτοιμη για εγκατάσταση</string>
+    <string name="update_status_installing">Ανοίγει ο εγκαταστάτης πακέτων...</string>
+    <string name="update_status_failed">Η ενημέρωση απέτυχε</string>
+    <string name="update_install_delta">Εγκατάσταση Delta</string>
+    <string name="update_install_apk">Εγκατάσταση APK</string>
+    <string name="update_unable_launch_installer">Δεν ήταν δυνατή η εκκίνηση του εγκαταστάτη</string>
+    <string name="update_prepare_failed">Αποτυχία προετοιμασίας ενημέρωσης</string>
+    <string name="update_enable_unknown_apps">Ενεργοποιήστε «Εγκατάσταση εφαρμογών από άγνωστες πηγές» για το Kizzy, έπειτα δοκιμάστε ξανά.</string>
+    <string name="update_entry_delta_fallback">Η εγκατάσταση της Entry Delta δεν ολοκληρώθηκε; λήψη πλήρους APK.</string>
+    <string name="apk_missing_or_unreadable">Το αρχείο APK λείπει ή δεν είναι αναγνώσιμο: %1$s</string>
+    <string name="apk_fileprovider_error">Σφάλμα διαδρομής FileProvider: %1$s</string>
+    <string name="apk_no_installer">Δεν υπάρχει εγκαταστάτης πακέτων Android σε αυτήν τη συσκευή</string>
+    <string name="apk_permission_denied">Άρνηση άδειας κατά την εκκίνηση του εγκαταστάτη APK</string>
+    <string name="apk_installer_launch_failed">Αποτυχία εκκίνησης του εγκαταστάτη APK</string>
+    <string name="apk_unknown_sources_error">Δεν ήταν δυνατό το άνοιγμα των ρυθμίσεων για άγνωστες πηγές εφαρμογών</string>
+    <string name="auto_check_update">Αυτόματος έλεγχος για ενημερώσεις</string>
+    <string name="auto_check_update_desc">Έλεγχος για νέες εκδόσεις της εφαρμογής αυτόματα κατά την εκκίνηση.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Δείτε το αποθετήριο GitHub</string>
+    <string name="github_latest_release">&amp;quot;Τελευταία έκδοση &amp;quot;</string>
+    <string name="github_latest_release_desc">Επιλογή της τελευταίας έκδοσης και αλλαγών</string>
+    <string name="github_discussions">Συζητήσεις GitHub</string>
+    <string name="github_discussions_desc">Ρωτήστε, αναφέρετε σφάλματα ή μοιραστείτε σχόλια</string>
+    <string name="github_issue">Θέμα GitHub</string>
+    <string name="github_issue_desc">Υποβολή ζητήματος για αναφορά σφάλματος ή αίτημα δυνατότητας</string>
+    <string name="privacy_policy">Πολιτική απορρήτου</string>
+    <string name="privacy_policy_desc">Δείτε την πολιτική απορρήτου</string>
+    <string name="credits">Πιστώσεις</string>
+    <string name="credits_desc">Ευχαριστίες στις βιβλιοθήκες που χρησιμοποιήθηκαν και στους συντελεστές</string>
+    <string name="design_credits">Καταploidique credits</string>
+    <string name="contributors">Συνοδοί</string>
+    <string name="drawer_subtitle_help">ΒΟΘΕΛΘ</string>
+    <string name="drawer_faq">Συχνές ερωτήσεις</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Ενεργοποίηση Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Όνομα χρήστη</string>
+    <string name="lastfm_password">Κωδικός πρόσβασης</string>
+    <string name="lastfm_login">Σύνδεση</string>
+    <string name="lastfm_logout">Αποσύνδεση</string>
+    <string name="lastfm_get_token">Λήψη διακριτικού</string>
+    <string name="lastfm_get_session">Λήψη συνεδρίας</string>
+    <string name="lastfm_authenticated">Πιστοποιημένο</string>
+    <string name="lastfm_not_authenticated">Μη πιστοποιημένο</string>
+    <string name="lastfm_show_password">Εμφάνιση κωδικού</string>
+    <string name="lastfm_hide_password">Απόκρυψη κωδικού</string>
+    <string name="login_with_username_password">Σύνδεση με όνομα χρήστη και κωδικό πρόσβασης</string>
+    <string name="lastfm_authorize_toast">Εξουσιοδοτήστε στον περιηγητή, στη συνέχεια πατήστε Λήψη συνεδρίας</string>
+    <string name="lastfm_enter_credentials">Εισαγάγετε πρώτα το όνομα χρήστη και τον κωδικό πρόσβασης</string>
+    <string name="lastfm_get_session_failed">Αποτυχία λήψης συνεδρίας Last.fm: %1$s</string>
+    <string name="lastfm_login_failed">Η σύνδεση στο Last.fm απέτυχε</string>
+    <string name="lastfm_login_failed_detail">Η σύνδεση στο Last.fm απέτυχε: %1$s</string>
+    <string name="lastfm_logged_in">Συνδεδεμένο στο Last.fm</string>
+    <string name="lastfm_logged_in_as">Συνδεδεμένο στο Last.fm ως %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Ενεργοποίηση Libre.fm</string>
+    <string name="librefm_api_key">Κλειδί API Libre.fm</string>
+    <string name="librefm_secret">Απόρρητο API Libre.fm</string>
+    <string name="librefm_username">Όνομα χρήστη Libre.fm</string>
+    <string name="librefm_password">Κωδικός Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Ενεργοποίηση ListenBrainz</string>
+    <string name="listenbrainz_user_token">Διακριτικό χρήστη</string>
+    <string name="listenbrainz_user_token_desc">Αποκτήστε το διακριτικό σας από https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Διακριτικό χρήστη ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Ανοίξτε το προφίλ σας στο ListenBrainz μέσω AuthTabIntent, αντιγράψτε το Διακριτικό χρήστη και επικολλήστε το παρακάτω.</string>
+    <string name="open_listenbrainz_profile">Άνοιγμα προφίλ ListenBrainz</string>
+    <string name="connected_as">Συνδεδεμένο ως %1$s</string>
+    <string name="verify_and_save">Επαλήθευση &amp; Αποθήκευση</string>
+    <string name="listenbrainz_enter_token_first">Εισαγάγετε πρώτα το διακριτικό χρήστη ListenBrainz</string>
+    <string name="listenbrainz_token_saved">Το διακριτικό ListenBrainz αποθηκεύτηκε</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Εμφάνιση τρέχοντος μεγέθους ομάδας</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Πίνακας κατάταξης Discord</string>
+    <string name="discord_leaderboard_desc">Δημοσίευση πίνακα κατάταξης σε κανάλι του Discord</string>
+    <string name="discord_leaderboard_enabled">Ενεργοποίηση πίνακα κατάταξης Discord</string>
+    <string name="discord_leaderboard_bot_token">Διακριτικό bot</string>
+    <string name="discord_leaderboard_bot_token_desc">Διακριτικό bot του Discord με πρόσβαση στο κανάλι</string>
+    <string name="discord_leaderboard_channel_id">ID καναλιού</string>
+    <string name="discord_leaderboard_channel_id_desc">ID καναλιού Discord για τις δημοσιεύσεις κατάταξης</string>
+    <string name="discord_leaderboard_interval">Διάστημα ενημέρωσης (λεπτά)</string>
+    <string name="discord_leaderboard_interval_desc">Πόσο συχνά δημοσιεύονται ενημερώσεις κατάταξης</string>
+    <string name="discord_leaderboard_max_entries">Μέγιστες καταχωρήσεις</string>
+    <string name="discord_leaderboard_max_entries_desc">Μέγιστος αριθμός καταχωρήσεων ανά δημοσίευση</string>
+    <string name="discord_leaderboard_title">Τίτλος πίνακα κατάταξης</string>
+    <string name="discord_leaderboard_title_desc">Τίτλος ενσωματωμένου μηνύματος</string>
+    <string name="discord_leaderboard_description">Περιγραφή</string>
+    <string name="discord_leaderboard_description_desc">Περιγραφή ενσωματωμένου μηνύματος</string>
+    <string name="discord_leaderboard_submit_score">Υποβολή βαθμολογίας</string>
+    <string name="discord_leaderboard_submit_score_desc">Χειροκίνητη υποβολή βαθμολογίας κατάταξης</string>
+    <string name="discord_leaderboard_connection">Σύνδεση</string>
+    <string name="discord_leaderboard_embed">Ενσωμάτωση</string>
+    <string name="discord_leaderboard_updates">Ενημερώσεις</string>
+    <string name="discord_leaderboard_top_entries">Κορυφαίες καταχωρήσεις</string>
+    <string name="discord_leaderboard_no_entries">Δεν έχουν υποβληθεί ακόμη βαθμολογίες.</string>
+    <string name="discord_leaderboard_post_now">Δημοσίευση τώρα</string>
+    <string name="discord_leaderboard_post_now_desc">Αποστολή του τρέχοντος πίνακα κατάταξης στο ρυθμισμένο κανάλι</string>
+    <string name="discord_leaderboard_post_success">Ο πίνακας κατάταξης δημοσιεύτηκε</string>
+    <string name="discord_leaderboard_post_failed">Δεν ήταν δυνατή η δημοσίευση του πίνακα κατάταξης. Ελέγξτε το διακριτικό bot, το ID καναλιού και τις άδειες.</string>
+    <string name="discord_leaderboard_no_scores">Δεν υπάρχουν ακόμη βαθμολογίες για δημοσίευση.</string>
+    <string name="discord_leaderboard_config_missing">Προσθέστε ένα διακριτικό bot και ένα ID καναλιού για να ξεκινήσει η δημοσίευση</string>
+    <string name="discord_leaderboard_invalid_value">Εισαγάγετε μια έγκυρη τιμή</string>
+    <string name="discord_leaderboard_player_name">Όνομα παίκτη</string>
+    <string name="discord_leaderboard_score">Βαθμολογία</string>
+    <string name="discord_leaderboard_game_id_optional">ID παιχνιδιού (προαιρετικό)</string>
+    <string name="discord_leaderboard_score_saved">Η βαθμολογία υποβλήθηκε</string>
+    <string name="discord_leaderboard_entry_points">%1$d πόντοι</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Ένα συμβάν Discord Gateway δεν μπορεί να διαβαστεί; επανασύνδεση αν είναι δυνατό.</string>
+    <string name="api_key">Κλειδί API</string>
+    <string name="api_secret">Απόρρητο API</string>
+    <string name="activity_details">Λεπτομέρειες δραστηριότητας</string>
+    <string name="activity_large_image">Μεγάλη εικόνα δραστηριότητας</string>
+    <string name="activity_large_text">Μεγαλύτερο κείμενο δραστηριότητας</string>
+    <string name="activity_name">Όνομα δραστηριότητας</string>
+    <string name="activity_state">Κατάσταση δραστηριότητας</string>
+    <string name="activity_type">Τύπος δραστηριότητας</string>
+    <string name="all_rpc_modes_off">Όλες οι λειτουργίες RPC απενεργοποιήθηκαν</string>
+    <string name="app_detection">Ανίχνευση εφαρμογών</string>
+    <string name="apply_custom_presence">Εφαρμογή προσαρμοσμένης παρουσίας</string>
+    <string name="artist_album">Καλλιτέχνης · Άλμπουμ</string>
+    <string name="authorize">Εξουσιοδότηση</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Εξουσιοδοτήστε το Music Presence στον περιηγητή σας, στη συνέχεια κάντε κλικ σε 'Ολοκλώριση σύνδεσης'.</string>
+    <string name="auto_detect">Αυτόματη ανίχνευση</string>
+    <string name="bio">Βιογραφία</string>
+    <string name="bot_gateway_is_ready">Το Bot Gateway είναι έτοιμο.</string>
+    <string name="bot_activity_updated">Η δραστηριότητα του bot ενημερώθηκε.</string>
+    <string name="bot_token">Τοκέν του bot</string>
+    <string name="browser_tabs">Καρτέλες περιηγητή</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Ο περιηγητής άνοιξε. Αναμονή για εξουσιοδότηση Discord...</string>
+    <string name="canceling_browser_sign_in">Ακύρωση σύνδεσης περιηγητή...</string>
+    <string name="channel">Κανάλι</string>
+    <string name="connect">Σύνδεση</string>
+    <string name="connected_to_discord_desktop">Συνδεδεμένοι με Desktop Discord.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Σύνδεση με Discord Gateway ως bot...</string>
+    <string name="connecting_to_discord_desktop">Σύνδεση με Desktop Discord...</string>
+    <string name="connecting">Σύνδεση…</string>
+    <string name="custom_rpc_applied">Προσαρμοσμένο RPC εφαρμόστηκε.</string>
+    <string name="dark">Σκοτεινό</string>
+    <string name="desktop_rpc">RPC Desktop</string>
+    <string name="desktop_activity_updated">Δραστηριότητα Desktop ενημερώθηκε.</string>
+    <string name="detect_now">Ανίχνευση τώρα</string>
+    <string name="detection">Ανίχνευση</string>
+    <string name="detection_sources">Πηγές ανίχνευσης</string>
+    <string name="disconnect">Απόσύνδεση</string>
+    <string name="disconnected">Αποσυνδεθήκαμε.</string>
+    <string name="disconnecting">Αποσύνδεση...</string>
+    <string name="disconnecting_1">Αποσύνδεση…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Ο Discord Gateway έκλεισε τη σύνδεση; ο πελάτης θα προσπαθήσει να συνδεθεί ξανά.</string>
+    <string name="discord_gateway_connection_ended">Η σύνδεση του Discord Gateway τελείωσε.</string>
+    <string name="discord_login">Σύνδεση στο Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Η συνεδρία Discord OAuth έχει λήξει; συνδεθείτε ξανά.</string>
+    <string name="discord_oauth2_login_cancelled">Η είσοδος στο Discord OAuth2 ακυρώθηκε.</string>
+    <string name="discord_oauth2_login_timed_out">Η είσοδος στο Discord OAuth2 έληξε.</string>
+    <string name="discord_dark">Discord σκούρο</string>
+    <string name="discord_light">Discord ανοιχτό</string>
+    <string name="discord_login_was_cancelled">Η είσοδος στο Discord ακυρώθηκε.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Κάθε κουμπί RPC χρειάζεται ετικέτα και URL.</string>
+    <string name="enable_app_detection">Ενεργοποίηση ανίχνευσης εφαρμογών</string>
+    <string name="enter_a_discord_bot_token">Πληκτρολογήστε ένα Discord bot token.</string>
+    <string name="enter_a_listenbrainz_user_token">Πληκτρολογήστε ένα ListenBrainz χρήστη token.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Πληκτρολογήστε λεπτομέρειες ή κατάσταση δραστηριότητας πριν από τη σύνδεση.</string>
+    <string name="enter_an_activity_name">Πληκτρολογήστε ένα όνομα δραστηριότητας.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Πληκτρολογήστε πρώτα το αριθμητικό ID εφαρμογής Discord.</string>
+    <string name="field_urls">URL πεδίων</string>
+    <string name="finish_sign_in">Ολοκλήρωση σύνδεσης</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Ολοκληρώστε πρώτη την εξουσιοδότηση ανοιχτή στο περιηγητή σας.</string>
+    <string name="follow_system_language">Ακολούθηση γλώσσας συστήματος</string>
+    <string name="idle_press_detect_now">Ανενεργό — πατήστε Detect τώρα</string>
+    <string name="last_fm_api_key">Last.fm API κλειδί</string>
+    <string name="last_fm_api_secret">Last.fm API μυστικό</string>
+    <string name="libre_fm_api_key">Libre.fm API κλειδί</string>
+    <string name="libre_fm_api_secret">Libre.fm API μυστικό</string>
+    <string name="light">Φως</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">Το ListenBrainz δεν χρησιμοποιεί αυτόν τον ροή εξουσιοδότησης.</string>
+    <string name="listenbrainz_token_saved_1">Το token του ListenBrainz αποθηκεύτηκε.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">Το ListenBrainz χρησιμοποιεί χρήστη token αντί για εξουσιοδότηση περιηγητή.</string>
+    <string name="listening_to_music">Ακούણેση μουσικής</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Συνδεθήκατε ως bot. Το token αποθηκεύεται κρυπτογραφημένο στο αποθεματικό πληροφοριών του OS.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Αποσυνδεθήκατε; οι αποθηκευμένα στοιχεία bot διαγράφηκαν.</string>
+    <string name="logging_out">Αποσύνδεση…</string>
+    <string name="login">Σύνδεση</string>
+    <string name="login_with_discord">Σύνδεση με Discord</string>
+    <string name="media_players">Αναπαραγωγείς μέσων</string>
+    <string name="media_detection">Ανίχνευση μέσα</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Η χρονική γραμμή των μέσων υπερβαίνει τα όρια χρονικών σημάτων του Discord.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — μια εκδοχή επιφανείας εργασίας του Kizzy Enhanced.</string>
+    <string name="native_now_playing">Εγγενής αναπαραγωγή τώρα</string>
+    <string name="no_about_me_text_is_set_on_this_account">Δεν έχει οριστεί κείμενο σχετικά με εμένα σε αυτόν τον λογαριασμό.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Δεν έχει οριστεί προσαρμοσμένο avatar ή baner προφίλ.</string>
+    <string name="no_media_detected_yet">Δεν έχουν ανιχνευθεί μέσα ακόμη.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Δεν έχουν ανιχνευθεί μέσα. Αναπαραγάστε κάτι σε μια υποστηριζόμενη εφαρμογή ή περιηγητή.</string>
+    <string name="not_connected">Δεν είναι συνδεδεμένο</string>
+    <string name="not_connected_1">Δεν είναι συνδεδεμένο.</string>
+    <string name="not_logged_in">Δεν έχει συνδεθεί</string>
+    <string name="not_signed_in">Δεν υπάρχει αποθηκευμένη συνεδρία</string>
+    <string name="numeric_application_id">Αριθμητικός κωδικός εφαρμογής</string>
+    <string name="open">Άνοιγμα</string>
+    <string name="open_sign_in_link">Άνοιγμα συνδέσμου εισόδου</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Ο σύνδεσμος εισόδου του Discord άνοιξε στον περιηγητή σας.</string>
+    <string name="opening_browser">Άνοιγμα περιηγητή…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Η θέση αναπαραγωγής δεν μπορεί να ξεπεράσει τη διάρκεια του κομματιού.</string>
+    <string name="profile">Προφίλ</string>
+    <string name="profile_artwork_loaded_from_discord">Το γραφικό του προφίλ φορτώθηκε από το Discord.</string>
+    <string name="rpc_settings">Ρυθμίσεις RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">Οι διευθύνσεις URL των κουμπιών RPC πρέπει να χρησιμοποιούν HTTP ή HTTPS.</string>
+    <string name="remember_bot_token">Να θυμάται το token του bot</string>
+    <string name="reset_to_english">Επαναφορά στα αγγλικά</string>
+    <string name="save_token">Αποθήκευση token</string>
+    <string name="saving">Αποθήκευση…</string>
+    <string name="scanning_for_media">Σάρωση για μέσα…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Το Scrobbling απαιτεί και τον τίτλο και τον καλλιτέχνη του κομματιού.</string>
+    <string name="show_album_name">Εμφάνιση ονόματος άλμπουμ</string>
+    <string name="show_artist_name">Εμφάνιση ονόματος καλλιτέχνη</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Συνδεθείτε ξανά για να φορτώσετε λεπτομέρειες προφίλ Discord.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Αποσυνδεθήκατε από το Discord; το token OAuth2 ανακλήθηκε.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Αποσυνδεθήκατε. Δεν βρέθηκε αποθηκευμένη συνεδρία OAuth2.</string>
+    <string name="signing_out_of_discord">Αποσύνδεση από Discord...</string>
+    <string name="signing_out">Αποσύνδεση…</string>
+    <string name="starting_discord_oauth2_login">Ξεκινάει η είσοδος OAuth2 στο Discord...</string>
+    <string name="system_default">Προεπιλεγμένη ρύθμιση συστήματος</string>
+    <string name="update_presence">Ενημέρωση παρουσίας</string>
+    <string name="user_token">Τoken χρήστη</string>
+    <string name="asset_key_or_url">κλειδί asset ή URL</string>
+    <string name="hover_text">κείμενο hover</string>
+</resources>

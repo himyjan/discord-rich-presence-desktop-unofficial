@@ -1,0 +1,772 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Rapid</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Bine ai venit</string>
+    <string name="features">Funcționalități</string>
+    <string name="account">Cont</string>
+    <string name="display">Afișează</string>
+    <string name="about">Despre</string>
+    <string name="settings">Setări</string>
+    <string name="advanced_settings">Setări avansate</string>
+    <string name="general_settings">Generale</string>
+    <string name="language">Limbă</string>
+    <string name="version">Versiune</string>
+    <string name="more">Mai mult</string>
+    <string name="coming_soon">În curând</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Pornit</string>
+    <string name="state_off">Oprit</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Da</string>
+    <string name="cancel">Anulează</string>
+    <string name="confirm">Confirmă</string>
+    <string name="save">Salvează</string>
+    <string name="delete">Șterge</string>
+    <string name="clear">Golește</string>
+    <string name="clear_all_fields">Golește toate câmpurile</string>
+    <string name="copy">Copiază</string>
+    <string name="copied_to_clipboard">Copiat în clipboard</string>
+    <string name="paste">Lipește</string>
+    <string name="update">Actualizează</string>
+    <string name="restart">Repornește</string>
+    <string name="stop">Oprește</string>
+    <string name="exit">Ieșire</string>
+    <string name="skip">Omite</string>
+    <string name="search">Caută</string>
+    <string name="search_placeholder">Caută…</string>
+    <string name="selected">Selectat</string>
+    <string name="are_you_sure">Sigur?</string>
+    <string name="retry">Încearcă din nou</string>
+    <string name="learn_more">Află mai multe</string>
+    <string name="mandatory">Obligatoriu</string>
+    <string name="optional">Opțional</string>
+    <string name="auto_scroll">Derulare automată</string>
+    <string name="compact_mode">Mod compact</string>
+    <string name="developer_mode">Mod dezvoltator</string>
+    <string name="idling_notification">Nu face nimic…</string>
+    <string name="no_internet_connection">Fără conexiune la internet</string>
+    <string name="unknown_error">A apărut o eroare neașteptată</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Adaugă RPC</string>
+    <string name="home_add_rpc_tooltip">Adaugă o nouă instanță RPC (Media, Manual sau Personalizat)</string>
+    <string name="add_rpc_select_type">Selectează tipul RPC:</string>
+    <string name="choose_rpc">Alegeți un RPC</string>
+    <string name="rich_presence_active">Rich Presence activ</string>
+    <string name="stop_rpc">Oprește RPC</string>
+    <string name="stop_rpc_toast">Toate serviciile au fost oprite</string>
+    <string name="service_enabled">Serviciu activat</string>
+    <string name="hide_on_pause">Ascunde RPC la pauză</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Detectarea Aplicațiilor RPC</string>
+    <string name="app_detection_rpc_details">Kizzy îți permite să îți partajezi activitatea curentă pe Discord prin detectarea aplicației pe care o folosești pe dispozitiv, cu Detectarea Aplicațiilor RPC.</string>
+    <string name="enable_app_detection_rpc">Activează detectarea aplicațiilor RPC</string>
+    <string name="start_app_detection_rpc">Pornește detectarea aplicațiilor RPC</string>
+    <string name="start_app_detection_rpc_toast">Detectarea aplicațiilor RPC a început</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC media</string>
+    <string name="media_rpc_details">Folosește combinația ta media curentă pentru Discord cu Media RPC.</string>
+    <string name="enable_media_rpc">Activează Media RPC</string>
+    <string name="start_media_rpc">Pornește Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC a început</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC personalizat</string>
+    <string name="custom_rpc_details">Permite crearea unei prezențe extinse personalizate cu Custom RPC.</string>
+    <string name="enable_custom_rpc">Activează Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC a început</string>
+    <string name="custom_rpc_running">Custom RPC rulează</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Permite setarea prezenței Discord folosind presetări predefinite cu Console RPC.</string>
+    <string name="enable_console_rpc">Activează Console RPC</string>
+    <string name="start_console_rpc_toast">Console RPC a început</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC manual</string>
+    <string name="manual_rpc_details">Comută între Detectarea Aplicațiilor RPC și Media RPC.</string>
+    <string name="enable_manual_rpc">Activează Manual RPC</string>
+    <string name="start_manual_rpc">Pornește Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC a început</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Pornește aplicația acum</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Nume: numele jocului sau al aplicației</string>
+    <string name="activity_type_label">Tip: ce face jucătorul (de exemplu, “Joacă”, “Urmărește”, “Ascultă”)</string>
+    <string name="custom_activity_type_desc">Suprascrie tipul de activitate implicit. Funcționează doar pentru
+        media și RPC experimental</string>
+    <string name="activity_type_invalid">Introdu un tip de activitate valid (0-5, excluzând 4)</string>
+    <string name="activity_type_not_rich_presence">Starea personalizată (4) și starea de întâlnire (6) nu sunt redate ca carduri de prezență extinsă</string>
+    <string name="activity_details_label">Detalii: descrierea principală</string>
+    <string name="enter_details">Introduceți detalii</string>
+    <string name="activity_state_label">Stare: status secundar</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Joci un joc</string>
+    <string name="activity_listening_title">Asculți %1$s</string>
+    <string name="activity_watching_title">Vizionezi %1$s</string>
+    <string name="activity_competiting_title">Competi cu %1$s</string>
+    <string name="activity_competitive">Competitiv</string>
+    <string name="activity_streaming_title">Transmite la %1$s</string>
+    <string name="activity_type_playing">Joc</string>
+    <string name="activity_type_streaming">Transmisiune</string>
+    <string name="activity_type_listening">Ascult</string>
+    <string name="activity_type_watching">Vizionez</string>
+    <string name="activity_type_custom_status">Stare personalizată</string>
+    <string name="activity_type_competing">Competiție</string>
+    <string name="activity_type_hang_status">Starea de întâlnire</string>
+    <string name="activity_type_auto">Automat</string>
+    <string name="activity_fallback_music">muzică</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Automat · %1$s</string>
+    <string name="auto_detect_activity_type">Detectare automată a tipului de activitate</string>
+    <string name="auto_detect_activity_type_desc">Aplicațiile muzicale sunt detectate ca muzică, iar aplicațiile video ca video, astfel YouTube Music nu mai este afișat ca joc. Tipul ales pentru o singură aplicație are întotdeauna prioritate.</string>
+    <string name="activity_type_fallback_desc">Se folosește pentru aplicațiile care nu sunt recunoscute și pentru fiecare aplicație când detectarea automată este oprită.</string>
+    <string name="custom_activity_status">Stare activitate personalizată</string>
+    <string name="custom_activity_status_desc">Suprascrie starea implicită a activității</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Conectat</string>
+    <string name="status_idle">Nu face nimic…</string>
+    <string name="status_dnd">Nu deranja</string>
+    <string name="status_invisible_offline">Invizibil și afișat ca offline</string>
+    <string name="status_offline">Deconectat</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Echipă: arată dimensiunea și capacitatea echipei</string>
+    <string name="party_max">Dimensiunea maximă a echipei</string>
+    <string name="user_profile_party">(%1$d din %2$d)</string>
+    <string name="party_invalid_number">Dimensiunea echipei trebuie să fie un număr întreg</string>
+    <string name="party_less_than_zero">Dimensiunea echipei trebuie să fie mai mare decât zero</string>
+    <string name="party_greater_than_max">Dimensiunea curentă a echipei nu trebuie să depășească dimensiunea maximă</string>
+    <string name="party_max_cannot_be_empty">Dimensiunea maximă a echipei nu poate fi goală</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Activează timestamp-urile</string>
+    <string name="activity_start_timestamps">Timestamp-uri de început</string>
+    <string name="activity_stop_timestamps">Timestamp-uri de oprire</string>
+    <string name="start_timestamp_ms">Timestamp de început (în milisecunde)</string>
+    <string name="end_timestamp_ms">Timestamp final (în milisecunde)</string>
+    <string name="timestamp_mode">Mod timestamp</string>
+    <string name="timestamp_mode_default">Media / Aplicație (implicit)</string>
+    <string name="timestamp_mode_current">La fel ca ora curentă a zilei</string>
+    <string name="timestamp_mode_custom">Personalizat</string>
+    <string name="time_elapsed">%1$s scurse</string>
+    <string name="time_left">%1$s rămas</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Platformă activitate</string>
+    <string name="platform_none_desktop">Niciunul (Desktop)</string>
+    <string name="platform_desktop">Calculator</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Butoane RPC</string>
+    <string name="button1_label">Text buton activitate 1</string>
+    <string name="button1_url">URL buton 1</string>
+    <string name="button2_label">Text buton activitate 2</string>
+    <string name="button2_url">URL buton 2</string>
+    <string name="activity_button_max_character">Limita maximă de caractere este 31</string>
+    <string name="use_custom_buttons">Folosește butoanele tale</string>
+    <string name="use_custom_buttons_desc">Folosește butoane predefinite pentru RPC Media și Detectarea aplicațiilor RPC</string>
+    <string name="stream_url">URL de streaming</string>
+    <string name="stream_url_info">Funcționează doar URL-urile de la https://twitch.tv/ și https://youtube.com/.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL detalii</string>
+    <string name="rpc_state_url">URL stare</string>
+    <string name="rpc_large_url">URL imagine mare</string>
+    <string name="rpc_small_url">URL imagine mică</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Imagine activitate mare</string>
+    <string name="small_image">Imagine activitate mică</string>
+    <string name="large_text">Text activitate mare</string>
+    <string name="small_text">Text activitate mică</string>
+    <string name="browse_files">Parcurge fișiere</string>
+    <string name="upload_image">Încarcă imaginea</string>
+    <string name="show_cover_art">Afișează coperta</string>
+    <string name="show_cover_art_desc">Afișează coperta albumului ca imagine mare</string>
+    <string name="rpc_hide_cover_art">Ascunde imaginile de copertă</string>
+    <string name="rpc_hide_cover_art_desc">Afișează doar text în toate tipurile de RPC (Media, Personalizat, Consolă, RPC manual). Copertele nu vor apărea pe Discord.</string>
+    <string name="rpc_default_cover_art_large">Copertă mare implicită</string>
+    <string name="rpc_default_cover_art_large_desc">URL-ul imaginii de folosit ca copertă mare când notificarea nu are copertă</string>
+    <string name="rpc_default_cover_art_small">Copertă mică implicită</string>
+    <string name="rpc_default_cover_art_small_desc">URL-ul imaginii de folosit ca copertă mică când notificarea nu are copertă</string>
+    <string name="use_low_res_icon">Folosește imagini cu rezoluție mică</string>
+    <string name="use_low_res_icon_desc">Folosește o pictogramă a aplicației cu rezoluție mai mică pentru afișarea în RPC (activează
+        această opțiune dacă RPC se prăbușește). Această setare se va aplica și modului Aplicații.</string>
+    <string name="delete_saved_icon_urls">Șterge linkurile iconițelor salvate</string>
+    <string name="delete_saved_icon_urls_desc">Șterge URL-urile pictogramelor aplicațiilor salvate în fișierele locale (Folosește
+        această opțiune doar când este necesar, deoarece va trimite din nou imagini către serverele Discord, ceea ce va consuma mai mult
+        trafic de date)</string>
+    <string name="use_imgur_desc">Folosește Imgur ca proxy alternativ de imagini.</string>
+    <string name="set_imgur_client_id">Setați ID-ul Client Imgur</string>
+    <string name="set_imgur_client_id_desc">Dacă imaginile nu apar folosind Imgur, poți încerca
+        să setezi propriul tău ID client</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Previzualizare RPC</string>
+    <string name="config_name">Nume configurație</string>
+    <string name="config_name_empty">Numele configurației nu poate fi gol</string>
+    <string name="load_config">Încarcă din Fișiere</string>
+    <string name="save_config">Salvează configurația</string>
+    <string name="delete_configs">Șterge configurația</string>
+    <string name="share_config">Partajează configurația</string>
+    <string name="select_a_config">Selectați o configurație</string>
+    <string name="configs_directory">Director configurații</string>
+    <string name="custom_rpc_directory">Director pentru stocarea configurațiilor Custom RPC</string>
+    <string name="select_directory">Selectați directorul</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; salvat cu succes</string>
+    <string name="error_saving_config_toast">Eroare la salvarea configurației</string>
+    <string name="delete_config_successfully_toast">%1$s a fost șters cu succes</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Setează configurația execuției anterioare în câmpurile
+        RPC personalizat</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Setează automat câmpurile RPC personalizat
+        de la ultima execuție RPC</string>
+    <string name="copy_to_custom_rpc">Copiază în RPC personalizat</string>
+    <string name="copy_to_custom_rpc_desc">Copiază prezența media/manuală curentă în editorul RPC personalizat</string>
+    <string name="copied_to_custom_rpc">Copiat în configurația RPC personalizat</string>
+    <string name="copy_to_custom_rpc_no_presence">Nicio prezență de copiat</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Panou RPC personalizat</string>
+    <string name="custom_rpc_board_open">Deschide panoul RPC personalizat</string>
+    <string name="custom_rpc_board_open_desc">Gestionează și activează panourile de prezență personalizate</string>
+    <string name="custom_rpc_board_add">Adaugă panou</string>
+    <string name="custom_rpc_board_edit">Editează panoul</string>
+    <string name="custom_rpc_board_delete">Șterge panoul</string>
+    <string name="custom_rpc_board_activate">Activează</string>
+    <string name="custom_rpc_board_deactivate">Dezactivează</string>
+    <string name="custom_rpc_board_label">Eticheta panoului</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC personalizat</string>
+    <string name="rpc_tab_console_presets">RPC consolă</string>
+    <string name="rpc_tab_console_presets_desc">Alege o presetare pentru a configura rapid Console RPC. Apoi poți regla fiecare valoare în fila Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">Înapoi la setările Custom RPC</string>
+    <string name="console_options_title">Opțiuni RPC consolă</string>
+    <string name="console_presets_title">Presetări</string>
+    <string name="console_games_title">Jocuri</string>
+    <string name="console_preset_games">Jocuri predefinite</string>
+    <string name="console_detected">Detectat</string>
+    <string name="console_detected_in_game">În joc</string>
+    <string name="console_detected_games">Jocuri detectate</string>
+    <string name="console_detected_hint">Atinge pentru a folosi acest joc pentru Console RPC</string>
+    <string name="console_game_selected">%1$s selectat pentru RPC consolă</string>
+    <string name="console_auto_detect">Detectare automată DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Includează build-uri falsificate</string>
+    <string name="console_preset_name">Numele presetării</string>
+    <string name="console_preset_new">Presetare nouă</string>
+    <string name="console_preset_edit">Editează presetarea</string>
+    <string name="console_preset_applied">Presetare aplicată</string>
+    <string name="console_preset_delete_title">Ștergi presetarea?</string>
+    <string name="console_preset_delete_desc">Presetarea va fi eliminată din listă. Presetările încorporate nu pot fi șterse.</string>
+    <string name="console_preset_embedded">Încorporat</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Selecție aplicație</string>
+    <string name="app_preferences">Preferințe aplicație</string>
+    <string name="app_preferences_desc">Alegeți ce aplicații sunt activate pentru Manual RPC</string>
+    <string name="turn_on_all_apps">Activează toate aplicațiile</string>
+    <string name="turn_on_all_apps_desc">Activează RPC media pentru toate aplicațiile</string>
+    <string name="turn_off_all_apps">Dezactivează toate aplicațiile</string>
+    <string name="turn_off_all_apps_desc">Dezactivează RPC media pentru toate aplicațiile</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Activează numele artistului</string>
+    <string name="enable_album_name">Activează numele albumului</string>
+    <string name="show_app_icon">Afișează iconița aplicației</string>
+    <string name="show_channel_icon">Afișează pictograma canalului</string>
+    <string name="show_channel_icon_desc">Afișează avatarul video/canalului ca imagine mică (doar pentru videoclipuri sau muzică de la un singur canal)</string>
+    <string name="show_playback_state">Afișează starea redării</string>
+    <string name="show_song_as_title">Afișează piesea ca titlu</string>
+    <string name="show_app_name_in_details">Afișează numele aplicației în detalii</string>
+    <string name="show_app_name_in_details_desc">Adaugă \&quot; • nume aplicație\&quot; la linia de detalii (linia 2) a prezenței RPC media</string>
+    <string name="media_rpc_use_apps_rpc">Afișează aplicațiile și jocurile</string>
+    <string name="media_rpc_use_apps_rpc_desc">Când nu se redă niciun media, afișează aplicația sau jocul deschis în prezent ca activitate Discord</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Adaugă buton Media</string>
+    <string name="use_youtube_button_desc">Adaugă automat un buton clickabil (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) la redarea media</string>
+    <string name="link_to_artist_channel">Link către canalul artistului</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Permiteți Manual RPC să detecteze aplicațiile în execuție</string>
+    <string name="manual_rpc_detect_media">Permiteți Manual RPC să detecteze redarea media</string>
+    <string name="manual_rpc_detect_artist">Permite RPC manual să afișeze numele artistului</string>
+    <string name="manual_rpc_detect_album">Permite RPC manual să afișeze numele albumului</string>
+    <string name="manual_rpc_title_toggle">Titlu</string>
+    <string name="manual_rpc_title_toggle_desc">Afișează informațiile melodiei în titlul activității
+        în locul numelui aplicației</string>
+    <string name="title_source_song">Numele piesei</string>
+    <string name="title_source_artist">Artist</string>
+    <string name="rpc_settings_button_configs">Configurarea butoanelor pentru RPC Media și AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Numele aplicației</string>
+    <string name="completion_app_name_detected">Nume aplicație detectată</string>
+    <string name="completion_media_title">Titlu piese/video</string>
+    <string name="completion_media_artist">Artist principal</string>
+    <string name="completion_media_author">Autor principal</string>
+    <string name="completion_media_album">Nume album</string>
+    <string name="completion_media_album_artist">Artist album</string>
+    <string name="completion_media_duration">Durata piesei</string>
+    <string name="completion_media_writer">Autor text</string>
+    <string name="completion_media_composer">Compozitor</string>
+    <string name="completion_battery">Nivel baterie</string>
+    <string name="completion_playback">Stare redare</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Conectați-vă prin Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Conectați-vă prin aplicația locală Discord</string>
+    <string name="paste_account_token">Lipește manual jetonul contului</string>
+    <string name="logged_in">Conectat</string>
+    <string name="logout">Deconectare</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ID aplicație</string>
+    <string name="custom_application_id">ID aplicație Discord personalizat</string>
+    <string name="custom_application_id_desc">Suprascrie ID-ul implicit al aplicației Discord</string>
+    <string name="application_id_invalid">Vă rugăm să introduceți un ID de aplicație valid</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Metodă de conectare</string>
+    <string name="rpc_connection_method_desc">Alegeți cum se conectează Kizzy la Discord</string>
+    <string name="currently_using">Se utilizează în prezent: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (contul dumneavoastră Discord)</string>
+    <string name="rpc_connection_method_local">Aplicație Discord locală (fără autentificare)</string>
+    <string name="discord_oauth2_authorize">Conectați-vă la Discord</string>
+    <string name="discord_oauth2_authorize_desc">Permiteți lui Kizzy să afișeze activitatea dumneavoastră pe profilul Discord</string>
+    <string name="discord_oauth2_client_id">ID client Discord OAuth</string>
+    <string name="discord_oauth2_client_id_desc">ID de aplicație Discord opțional (Client ID) de pe https://discord.com/developers/applications. Lăsați gol pentru a folosi conexiunea Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">Aplicația RPC %1$s</string>
+    <string name="tap_to_authorize_app">Atingeți pentru a autoriza aplicația %1$s</string>
+    <string name="authorized_app">Autorizat • aplicația %1$s</string>
+    <string name="rpc_app_authorized_toast">Aplicația RPC %1$s a fost autorizată</string>
+    <string name="authorization_failed">Autorizarea a eșuat</string>
+    <string name="unexpected_error">Eroare neașteptată: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Profil utilizator</string>
+    <string name="go_to_profile">Mergi la profil</string>
+    <string name="user_profile_bio">DESPRE MINE</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Încă nicio biografie.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Biografia nu este disponibilă prin Discord OAuth2. Conectează-te cu un jeton de cont pentru a o afișa.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Vezi biografia completă</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Arată mai puțin</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Deschide previzualizarea RPC</string>
+    <string name="user_profile_special_button">Buton special</string>
+    <string name="user_profile_error">Profilul utilizatorului nu a putut fi actualizat:</string>
+    <string name="no_internet_user_profile">Fără conexiune la internet. Încercați mai târziu.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Temă întunecată</string>
+    <string name="amoled_theme">Temă AMOLED</string>
+    <string name="follow_system">Urmează sistemul</string>
+    <string name="dynamic_color">Culoare dinamică</string>
+    <string name="dynamic_color_desc">Aplică culorile din fundal</string>
+    <string name="primary_color">Culoare primară</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Stilul temei</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Alege sistemul de proiectare folosit în întreaga aplicație</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Configurare inițială</string>
+    <string name="setup_desc">Înainte de a continua, se recomandă efectuarea acțiunilor necesare
+        pentru a vă asigura că toate funcțiile aplicației funcționează.</string>
+    <string name="discord_setup_title">Înainte de a începe</string>
+    <string name="discord_setup_desc">Asigură-te că Discord permite afișarea activității tale pe profilul tău.</string>
+    <string name="discord_step1_title">Pasul 1: Deschide setările de confidențialitate</string>
+    <string name="discord_step1_content">Deschide aplicația Discord → atinge pictograma Tu (poza de profil) → atinge Setări (⚙️) → derulează în jos și atinge Conținut și social (sau Confidențialitatea activității în versiunile mai vechi).</string>
+    <string name="discord_step2_title">Pasul 2: Pornește partajarea activității</string>
+    <string name="discord_step2_content">Găsește „Partajează activitatea mea" și pornește-l. Sub „Unde partajez activitatea", alege „Partajează în toate serverele". Derulează la „Serverele mele" și pornește serverele pe care vrei ca starea ta să fie vizibilă.</string>
+    <string name="discord_step3_title">Pasul 3: Verifică-ți starea online</string>
+    <string name="discord_step3_content">Atinge-ți starea (sub numele de utilizator) și alege Online, Inactiv sau Nu deranja. ⚠️ Nu folosi Invizibil — Discord ascunde activitatea Kizzy când ești Invizibil.</string>
+    <string name="discord_tip_title">Nu găsești „Partajează activitatea mea"?</string>
+    <string name="discord_tip_content">Unele versiuni mobile de Discord ascund acest comutator. Deschide discord.com în Chrome → activează Site desktop → autentifică-te → Setări (⚙️) → Confidențialitatea activității → pornește „Partajează activitatea mea".</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Permisiune necesară</string>
+    <string name="permission_granted">Acordată</string>
+    <string name="permission_not_granted">Nu este acordată, apăsați pentru a permite</string>
+    <string name="grant_permission">Acordă permisiunea</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Acces la stocare</string>
+    <string name="request_for_storage_access">Permisiunea de stocare este necesară pentru ca funcțiile de configurare să
+        funcționeze. Vă rugăm să acordați permisiunea.</string>
+    <string name="text_after_permission_denied">Accesul la stocare este important pentru ca această aplicație să salveze
+        configurațiile în directoarele publice. Vă rugăm să acordați permisiunea.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Permisiune notificări</string>
+    <string name="usage_access">Este necesar accesul la utilizare</string>
+    <string name="usage_access_desc">Aplicația are nevoie de acces la utilizare pentru a afla aplicația care rulează în prezent</string>
+    <string name="allow_usage_access">Permite accesul la utilizare</string>
+    <string name="allow_usage_access_desc">Pasul 2: Deschideți setările de acces la utilizare și activați Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Accesul la utilizare este necesar pentru detectarea aplicațiilor RPC. Vă rugăm să îl acordați în Setări.</string>
+    <string name="post_notification">Postează notificare</string>
+    <string name="request_for_post_notification">Acordați permisiunea de a afișa notificări</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Optimizarea bateriei</string>
+    <string name="battery_optimization_desc">Menține Kizzy în funcțiune în fundal pentru ca prezența extinsă Discord să nu se oprească după un timp</string>
+    <string name="battery_optimization_unrestricted">Nerestricționat</string>
+    <string name="battery_optimization_restricted">Restricționat</string>
+    <string name="background_data_usage">Utilizarea datelor de fundal</string>
+    <string name="background_data_usage_desc">Permiteți lui Kizzy să folosească date mobile în fundal, astfel încât Rich Presence să continue să funcționeze în timp ce aplicația este închisă</string>
+    <string name="background_data_usage_allowed">Permis</string>
+    <string name="background_data_usage_restricted">Restricţionat</string>
+    <string name="background_data_open_settings">Deschideți setările de date</string>
+    <string name="background_data_settings_error">Nu se pot deschide setările de date de fundal pe acest dispozitiv</string>
+    <string name="background_data_fallback_hint">Dacă dispozitivul dvs. a deschis informații despre aplicație, căutați Date de fundal, Utilizare date sau Economisire baterie/aplicație și permiteți activitatea de fundal</string>
+    <string name="use_a_vpn_desc">Conectarea la Discord poate să nu funcționeze în țara ta fără VPN/DPI.
+        Folosește un VPN/DPI pentru a continua.</string>
+    <string name="user_data_policy">Această aplicație nu colectează date despre utilizatori</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Jurnaluri</string>
+    <string name="pause_logs">Pauzează jurnalele</string>
+    <string name="resume_logs">Relua jurnalele</string>
+    <string name="filter_logs">Filtrează jurnalele</string>
+    <string name="log_level_verbose">Detaliat</string>
+    <string name="log_level_debug">Depanare</string>
+    <string name="log_level_info">Informație</string>
+    <string name="log_level_warn">Avertisment</string>
+    <string name="log_level_error">Eroare</string>
+    <string name="jump_to_top">Sari sus</string>
+    <string name="jump_to_bottom">Sari jos</string>
+    <string name="save_logs_to_file">Salvează jurnalele în fișier</string>
+    <string name="logs_saved_toast">Jurnalele au fost salvate în %1$s</string>
+    <string name="logs_save_error">Jurnalele nu au putut fi salvate</string>
+    <string name="tap_to_collapse">Atinge pentru a restrânge</string>
+    <string name="app_crashed">Aplicația s-a oprit</string>
+    <string name="share_crash_logs">PARTAGEAZĂ JURNALELE</string>
+    <string name="share_crash_logs_desc">Vă rugăm să trimiteți jurnalele în canalul Discord cu următoarea
+        urmă de eroare :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Jurnal de modificări</string>
+    <string name="update_check_for_update">Se verifică actualizările…</string>
+    <string name="update_no_updates_available">Nu există actualizări</string>
+    <string name="update_installing">Se instalează…</string>
+    <string name="update_download_error">Descărcarea a eșuat. Încercați din nou.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Se descarcă delta</string>
+    <string name="ota_stage_applying_delta">Se aplică delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Se descarcă pachetul inițial</string>
+    <string name="ota_stage_applying_entry_delta">Se aplică delta pachetului inițial</string>
+    <string name="ota_stage_rebuilding_apk">Se reconstruiește APK</string>
+    <string name="ota_stage_downloading_update">Se descarcă actualizarea</string>
+    <string name="ota_stage_verifying_checksum">Se verifică suma de control</string>
+    <string name="ota_update_ready">Actualizare gata</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) este gata de instalat.</string>
+    <string name="ota_reconstructed_delta">Reconstruit prin patch delta ABI &amp; verificat.</string>
+    <string name="ota_full_apk_verified">APK complet descărcat &amp; verificat.</string>
+    <string name="ota_install">Instalează</string>
+    <string name="ota_update_error">Eroare de actualizare</string>
+    <string name="update_status_ready">Gata</string>
+    <string name="update_status_preparing_delta">Se pregătește patch-ul delta...</string>
+    <string name="update_status_downloading_full">Se descarcă APK-ul complet al versiunii...</string>
+    <string name="update_status_patched_ready">APK modificat pregătit pentru instalare</string>
+    <string name="update_status_full_ready">APK complet pregătit pentru instalare</string>
+    <string name="update_status_update_ready">Actualizare pregătită pentru instalare</string>
+    <string name="update_status_installing">Se deschide programul de instalare...</string>
+    <string name="update_status_failed">Actualizarea a eșuat</string>
+    <string name="update_install_delta">Instalează delta</string>
+    <string name="update_install_apk">Instalează APK</string>
+    <string name="update_unable_launch_installer">Nu se poate lansa programul de instalare</string>
+    <string name="update_prepare_failed">Nu s-a putut pregăti actualizarea</string>
+    <string name="update_enable_unknown_apps">Vă rugăm să activați \'Instalarea aplicațiilor necunoscute\' pentru Kizzy, apoi încercați din nou.</string>
+    <string name="update_entry_delta_fallback">Instalarea delta nu s-a finalizat; se descarcă APK-ul complet.</string>
+    <string name="apk_missing_or_unreadable">Fișierul APK lipsește sau nu poate fi citit: %1$s</string>
+    <string name="apk_fileprovider_error">Eroare de cale FileProvider: %1$s</string>
+    <string name="apk_no_installer">Nu există un program de instalare a pachetelor Android pe acest dispozitiv</string>
+    <string name="apk_permission_denied">Permisiunea a fost refuzată la lansarea programului de instalare APK</string>
+    <string name="apk_installer_launch_failed">Nu s-a putut lansa programul de instalare APK</string>
+    <string name="apk_unknown_sources_error">Nu se pot deschide setările pentru surse de aplicații necunoscute</string>
+    <string name="auto_check_update">Verifică automat actualizările</string>
+    <string name="auto_check_update_desc">Verifică automat noi versiuni ale aplicației la pornire.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Verificați repository-ul GitHub</string>
+    <string name="github_latest_release">&quot;Ultima versiune &quot;</string>
+    <string name="github_latest_release_desc">Căutați versiuni noi și jurnalul de modificări</string>
+    <string name="github_discussions">Discuții GitHub</string>
+    <string name="github_discussions_desc">Puneți întrebări, raportați erori sau oferiți feedback</string>
+    <string name="github_issue">Problema GitHub</string>
+    <string name="github_issue_desc">Trimiteți o problemă pentru raport de eroare sau cerere de funcționalitate</string>
+    <string name="privacy_policy">Politica de confidențialitate</string>
+    <string name="privacy_policy_desc">Verificați politica de confidențialitate</string>
+    <string name="credits">Credite</string>
+    <string name="credits_desc">Credite pentru bibliotecile folosite și contribuitori</string>
+    <string name="design_credits">Credite design</string>
+    <string name="contributors">Contribuitori</string>
+    <string name="drawer_subtitle_help">AJUTOR</string>
+    <string name="drawer_faq">Întrebări frecvente</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Activează Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Nume de utilizator</string>
+    <string name="lastfm_password">Parolă</string>
+    <string name="lastfm_login">Conectare</string>
+    <string name="lastfm_logout">Deconectare</string>
+    <string name="lastfm_get_token">Obține jetonul</string>
+    <string name="lastfm_get_session">Obține sesiunea</string>
+    <string name="lastfm_authenticated">Autentificat</string>
+    <string name="lastfm_not_authenticated">Neautentificat</string>
+    <string name="lastfm_show_password">Afișează parola</string>
+    <string name="lastfm_hide_password">Ascunde parola</string>
+    <string name="login_with_username_password">Autentificare cu nume de utilizator/parolă</string>
+    <string name="lastfm_authorize_toast">Autorizați în browser, apoi faceți clic pe Obține sesiunea</string>
+    <string name="lastfm_enter_credentials">Introduceți mai întâi numele de utilizator și parola</string>
+    <string name="lastfm_get_session_failed">Obținerea sesiunii Last.fm a eșuat: %1$s</string>
+    <string name="lastfm_login_failed">Conectarea la Last.fm a eșuat</string>
+    <string name="lastfm_login_failed_detail">Conectarea la Last.fm a eșuat: %1$s</string>
+    <string name="lastfm_logged_in">Conectat la Last.fm</string>
+    <string name="lastfm_logged_in_as">Conectat la Last.fm ca %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Activează Libre.fm</string>
+    <string name="librefm_api_key">Cheia API Libre.fm</string>
+    <string name="librefm_secret">Secretul API Libre.fm</string>
+    <string name="librefm_username">Nume de utilizator Libre.fm</string>
+    <string name="librefm_password">Parolă Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Activează ListenBrainz</string>
+    <string name="listenbrainz_user_token">Jetonul utilizatorului</string>
+    <string name="listenbrainz_user_token_desc">Obțineți jetonul de pe https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Jetonul utilizatorului ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Deschideți-vă profilul ListenBrainz prin AuthTabIntent, copiați jetonul utilizatorului, apoi lipiți-l mai jos.</string>
+    <string name="open_listenbrainz_profile">Deschideți profilul ListenBrainz</string>
+    <string name="connected_as">Conectat ca %1$s</string>
+    <string name="verify_and_save">Verifică &amp; Salvează</string>
+    <string name="listenbrainz_enter_token_first">Introduceți mai întâi jetonul de utilizator ListenBrainz</string>
+    <string name="listenbrainz_token_saved">Jetonul ListenBrainz a fost salvat</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Afișează dimensiunea curentă a grupului</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Clasament Discord</string>
+    <string name="discord_leaderboard_desc">Publică clasamentul în canalul Discord</string>
+    <string name="discord_leaderboard_enabled">Activează clasamentul Discord</string>
+    <string name="discord_leaderboard_bot_token">Jeton bot</string>
+    <string name="discord_leaderboard_bot_token_desc">Jetonul botului Discord cu acces la canal</string>
+    <string name="discord_leaderboard_channel_id">ID canal</string>
+    <string name="discord_leaderboard_channel_id_desc">ID-ul canalului Discord pentru publicarea clasamentului</string>
+    <string name="discord_leaderboard_interval">Interval de actualizare (minute)</string>
+    <string name="discord_leaderboard_interval_desc">Cât de des se publică actualizările clasamentului</string>
+    <string name="discord_leaderboard_max_entries">Număr maxim de intrări</string>
+    <string name="discord_leaderboard_max_entries_desc">Numărul maxim de intrări per publicare</string>
+    <string name="discord_leaderboard_title">Titlul clasamentului</string>
+    <string name="discord_leaderboard_title_desc">Titlul mesajului încorporat</string>
+    <string name="discord_leaderboard_description">Descriere</string>
+    <string name="discord_leaderboard_description_desc">Descrierea mesajului încorporat</string>
+    <string name="discord_leaderboard_submit_score">Trimite scorul</string>
+    <string name="discord_leaderboard_submit_score_desc">Trimite manual un scor în clasament</string>
+    <string name="discord_leaderboard_connection">Conexiune</string>
+    <string name="discord_leaderboard_embed">Mesaj încorporat</string>
+    <string name="discord_leaderboard_updates">Actualizări</string>
+    <string name="discord_leaderboard_top_entries">Primele intrări</string>
+    <string name="discord_leaderboard_no_entries">Nu a fost trimis încă niciun scor.</string>
+    <string name="discord_leaderboard_post_now">Publică acum</string>
+    <string name="discord_leaderboard_post_now_desc">Trimite clasamentul curent către canalul configurat</string>
+    <string name="discord_leaderboard_post_success">Clasament publicat</string>
+    <string name="discord_leaderboard_post_failed">Clasamentul nu a putut fi publicat. Verifică jetonul botului, ID-ul canalului și permisiunile.</string>
+    <string name="discord_leaderboard_no_scores">Nu există scoruri de publicat încă.</string>
+    <string name="discord_leaderboard_config_missing">Adaugă un jeton bot și un ID de canal pentru a începe publicarea</string>
+    <string name="discord_leaderboard_invalid_value">Introdu o valoare validă</string>
+    <string name="discord_leaderboard_player_name">Numele jucătorului</string>
+    <string name="discord_leaderboard_score">Scor</string>
+    <string name="discord_leaderboard_game_id_optional">ID joc (opțional)</string>
+    <string name="discord_leaderboard_score_saved">Scor trimis</string>
+    <string name="discord_leaderboard_entry_points">%1$d puncte</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Un eveniment al Gateway-ului Discord nu a putut fi citit; reconectare, dacă este posibil.</string>
+    <string name="api_key">Cheie API</string>
+    <string name="api_secret">Secret API</string>
+    <string name="activity_details">Detalii activitate</string>
+    <string name="activity_large_image">Imagine mare activitate</string>
+    <string name="activity_large_text">Text mare activitate</string>
+    <string name="activity_name">Nume activitate</string>
+    <string name="activity_state">Stare activitate</string>
+    <string name="activity_type">Tip activitate</string>
+    <string name="all_rpc_modes_off">Toate modulele RPC sunt oprite</string>
+    <string name="app_detection">Detecție aplicație</string>
+    <string name="apply_custom_presence">Aplicare prezență personalizată</string>
+    <string name="authorize">Autorizare</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizați Music Presence în browserul dvs., apoi faceți clic pe Finalizare autentificare.</string>
+    <string name="auto_detect">Detecție automată</string>
+    <string name="bot_gateway">Gateway bot</string>
+    <string name="bot_gateway_is_ready">Gateway-ul botului este gata.</string>
+    <string name="bot_activity_updated">Activitatea botului a fost actualizată.</string>
+    <string name="bot_token">Token bot</string>
+    <string name="browser_tabs">Taburi browser</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Browser deschis. Așteptare autorizare Discord...</string>
+    <string name="canceling_browser_sign_in">Anulare autentificare browser...</string>
+    <string name="channel">Canal</string>
+    <string name="connect">Conectare</string>
+    <string name="connected_to_discord_desktop">Conectat la Discord desktop</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Conectare la Gateway Discord ca bot...</string>
+    <string name="connecting_to_discord_desktop">Conectare la desktop Discord...</string>
+    <string name="connecting">Conectare…</string>
+    <string name="custom_rpc_applied">RPC personalizată aplicată.</string>
+    <string name="dark">Întunecat</string>
+    <string name="desktop_rpc">RPC desktop</string>
+    <string name="desktop_activity_updated">Activitate desktop actualizată.</string>
+    <string name="detect_now">Detectare acum</string>
+    <string name="detection">Detecție</string>
+    <string name="detection_sources">Sursa detectării</string>
+    <string name="disconnect">Deconectare</string>
+    <string name="disconnected">Deconectat</string>
+    <string name="disconnecting">Deconectare...</string>
+    <string name="disconnecting_1">Deconectare…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway a închis conexiunea; clientul va încerca să se reconecteze.</string>
+    <string name="discord_gateway_connection_ended">Conexiunea cu Discord Gateway s-a încheiat.</string>
+    <string name="discord_login">Logare cu Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Sesiunea OAuth de la Discord a expirat; conectați-vă din nou.</string>
+    <string name="discord_oauth2_login_cancelled">Autentificarea OAuth2 de la Discord a fost anulată.</string>
+    <string name="discord_oauth2_login_timed_out">Autentificarea OAuth2 de la Discord a expirat (timp depășit).</string>
+    <string name="discord_bot_token">Tokenul botului Discord</string>
+    <string name="discord_dark">Tema întunecată Discord</string>
+    <string name="discord_light">Tema iluminată Discord</string>
+    <string name="discord_login_was_cancelled">Autentificarea cu Discord a fost anulată.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Fiecare buton RPC trebuie să aibă atât un etichetă, cât și o URL.</string>
+    <string name="enable_app_detection">Activați detectarea aplicațiilor</string>
+    <string name="enter_a_discord_bot_token">Introduceți un token al botului Discord.</string>
+    <string name="enter_a_listenbrainz_user_token">Introduceți un token de utilizator ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Introduceți detaliile sau starea activității înainte de conectare.</string>
+    <string name="enter_an_activity_name">Introduceți un nume de activitate.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Introduceți mai întâi ID-ul numeric al aplicației Discord.</string>
+    <string name="field_urls">Câmpuri URL</string>
+    <string name="finish_sign_in">Finalizați autentificarea</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Finalizați mai întâi autorizarea deschisă în browserul dvs.</string>
+    <string name="follow_system_language">Urmăriți limba sistemului</string>
+    <string name="idle_press_detect_now">Inactiv — faceți clic pe Detectați acum</string>
+    <string name="last_fm_api_key">Cheie API Last.fm</string>
+    <string name="last_fm_api_secret">Secret API Last.fm</string>
+    <string name="libre_fm_api_key">Cheie API Libre.fm</string>
+    <string name="libre_fm_api_secret">Secret API Libre.fm</string>
+    <string name="light">Luminoz</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz nu utilizează acest flux de autorizare.</string>
+    <string name="listenbrainz_token_saved_1">Tokenul ListenBrainz a fost salvat.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz utilizează un token de utilizator în locul autorizării prin browser.</string>
+    <string name="listening_to_music">Ascultare muzică</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Conectat ca bot. Tokenul este stocat criptat în depozitul de credentiale al sistemului de operare.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Deconectat; credentialele salvate ale botului au fost eliminate.</string>
+    <string name="logging_out">Deconectare…</string>
+    <string name="login">Autentificare</string>
+    <string name="login_with_discord">Autentificare cu Discord</string>
+    <string name="media_players">Redătoare media</string>
+    <string name="media_detection">Detectare media</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Linia de timp a media depășește limitele de timestamp ale Discordului.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — o reproducere desktop a lui Kizzy Enhanced.</string>
+    <string name="native_now_playing">Redare nativă</string>
+    <string name="no_about_me_text_is_set_on_this_account">Nu este setat niciun text despre mine pe acest cont.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Nicio avatară sau banner de profil personalizat nu este setat.</string>
+    <string name="no_media_detected_yet">Nicio medie detectată încă.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Nicio medie detectată. Reproduceți ceva în o aplicație sau browser acceptat.</string>
+    <string name="not_connected">Deconectat</string>
+    <string name="not_connected_1">Deconectat.</string>
+    <string name="not_logged_in">Nu sunteți autentificat</string>
+    <string name="not_signed_in">Nu sunteți conectat</string>
+    <string name="numeric_application_id">ID numeric al aplicației</string>
+    <string name="open">Deschide</string>
+    <string name="open_sign_in_link">Deschide linkul de autentificare</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Linkul de autentificare Discord a fost deschis în browserul dvs.</string>
+    <string name="opening_browser">Deschiderea browserului…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Poziția de redare nu poate depăși durata piesei.</string>
+    <string name="profile">Profil</string>
+    <string name="profile_artwork_loaded_from_discord">Imaginea de profil a fost încărcată de la Discord.</string>
+    <string name="rpc_settings">Setări RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL-urile butoanelor RPC trebuie să utilizeze HTTP sau HTTPS.</string>
+    <string name="remember_bot_token">Păstrați tokenul botului</string>
+    <string name="reset_to_english">Resetare la engleză</string>
+    <string name="save_token">Salvați tokenul</string>
+    <string name="saving">Salvare…</string>
+    <string name="scanning_for_media">Căutare de medie…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling necesită atât titlul piesei, cât și artistul.</string>
+    <string name="show_album_name">Afișați numele albumului</string>
+    <string name="show_artist_name">Afișați numele artistului</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Autentificați-vă din nou pentru a încărca detaliile profilului Discord.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Deconectați-vă de la Discord; tokenul OAuth2 a fost revocat.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Deconectați-vă. Nicio sesiune OAuth2 salvată nu a fost găsită.</string>
+    <string name="signing_out_of_discord">Deconectare de la Discord...</string>
+    <string name="signing_out">Deconectare…</string>
+    <string name="starting_discord_oauth2_login">Pornire autentificare OAuth2 Discord...</string>
+    <string name="system_default">Implicit sistem</string>
+    <string name="update_presence">Actualizare prezență</string>
+    <string name="user_token">Tokenul utilizatorului</string>
+    <string name="asset_key_or_url">cheia activului sau URL</string>
+    <string name="hover_text">text la trecerea cursorului</string>
+</resources>

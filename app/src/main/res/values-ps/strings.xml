@@ -1,0 +1,764 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">ښه راغلاست</string>
+    <string name="features">وړتیاکي</string>
+    <string name="account">حساب</string>
+    <string name="display">ښودل</string>
+    <string name="about">درباره</string>
+    <string name="settings">تنظیمات</string>
+    <string name="advanced_settings">د پیژو وېسپنو</string>
+    <string name="general_settings">عمومي</string>
+    <string name="language">ژبه</string>
+    <string name="version">نسخه</string>
+    <string name="more">نور</string>
+    <string name="coming_soon">ژر به راشي</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">فعال</string>
+    <string name="state_off">بند</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">هو</string>
+    <string name="cancel">لغوه</string>
+    <string name="confirm">تایید</string>
+    <string name="save">خوندي کول</string>
+    <string name="delete">ړنګول</string>
+    <string name="clear">پاکول</string>
+    <string name="clear_all_fields">ټول میدانګونه پاکول</string>
+    <string name="copy">کاپی کړئ</string>
+    <string name="copied_to_clipboard">کاپي شو</string>
+    <string name="paste">پیست کړئ</string>
+    <string name="update">نوی کړل</string>
+    <string name="restart">بیا پیلول</string>
+    <string name="stop">درول</string>
+    <string name="exit">وتل</string>
+    <string name="skip">پاتې پرېږدل</string>
+    <string name="search">لټون</string>
+    <string name="search_placeholder">لټون…</string>
+    <string name="selected">غوره شوی</string>
+    <string name="are_you_sure">څ sure یاست؟</string>
+    <string name="retry">بیا هڅه وکړئ</string>
+    <string name="learn_more">نور زده کړئ</string>
+    <string name="mandatory">اړین</string>
+    <string name="optional">اختیاري</string>
+    <string name="auto_scroll">خودکار scroll</string>
+    <string name="compact_mode">کمپکټ ډول</string>
+    <string name="developer_mode">د پرمختګ کوونکی حالت</string>
+    <string name="idling_notification">هیڅ نشته…</string>
+    <string name="no_internet_connection">د انټرنیټ اتصال نشته</string>
+    <string name="unknown_error">غیر متوقعه تېروتنه رامنځته شوه</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC اضافه کړئ</string>
+    <string name="home_add_rpc_tooltip">نوی RPC نمونه زیات کړئ (رسنی، لاسي یا دودیز)</string>
+    <string name="add_rpc_select_type">د RPC ډول غوره کړئ:</string>
+    <string name="choose_rpc">RPC وټاکئ</string>
+    <string name="rich_presence_active">Rich Presence فعال</string>
+    <string name="stop_rpc">RPC درول</string>
+    <string name="stop_rpc_toast">ټولې خدمتونه درول شوي</string>
+    <string name="service_enabled">خدمت فعال دی</string>
+    <string name="hide_on_pause">په وقفه کې RPC پټول</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">د اپلیکیشن کشف RPC</string>
+    <string name="app_detection_rpc_details">Kizzy تاسو ته اجازه درکوي چې خپل اوسنی فعالیت په Discord کې د اپلیکیشن کشف RPC سره شریک کړئ، دا معلومولو سره چې تاسو په خپل وسیله کوم اپلیکیشن کاروئ.</string>
+    <string name="enable_app_detection_rpc">د اپلیکیشن کشف RPC فعالول</string>
+    <string name="start_app_detection_rpc">د اپلیکیشن کشف RPC پیل کړئ</string>
+    <string name="start_app_detection_rpc_toast">د اپلیکیشن کشف RPC پیل شو</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">میدیا RPC</string>
+    <string name="media_rpc_details">د Discord لپاره ستاسو اوسني رسنی ترکیب څخه Media RPC سره کار اخلي.</string>
+    <string name="enable_media_rpc">Media RPC فعالول</string>
+    <string name="start_media_rpc">Media RPC پیلول</string>
+    <string name="start_media_rpc_toast">Media RPC پیل شو</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">دودیز RPC</string>
+    <string name="custom_rpc_details">دودیز Rich Presence Custom RPC سره جوړولو ته اجازه ورکوي.</string>
+    <string name="enable_custom_rpc">Custom RPC فعالول</string>
+    <string name="start_custom_rpc_toast">Custom RPC پیل شو</string>
+    <string name="custom_rpc_running">Custom RPC روان وي</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">د مخکې ټاکل شويو ترتیباتو په کارولو سره ستاسو Discord حالت Console RPC سره ټاکلو ته اجازه ورکوي.</string>
+    <string name="enable_console_rpc">Console RPC فعالول</string>
+    <string name="start_console_rpc_toast">Console RPC پیل شو</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">لاسي RPC</string>
+    <string name="manual_rpc_details">د اپلیکیشن کشف RPC او رسنیو RPC ترمنځ څرخیږئ.</string>
+    <string name="enable_manual_rpc">Manual RPC فعالول</string>
+    <string name="start_manual_rpc">Manual RPC پیلول</string>
+    <string name="start_manual_rpc_toast">Manual RPC پیل شو</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">اوس اپلیکیشن پیلول</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">نوم: د لوبۍ یا اپلیکیشن نوم</string>
+    <string name="activity_type_label">ډول: لوبغاړی څه کوي (لکه، “لوبې کوي”, “ګوري”, “اوريدل”)</string>
+    <string name="custom_activity_type_desc">د تلواله فعالیت ډول بدلوي. یوازې د رسنیو
+        او تجربوي RPC لپاره کار کوي</string>
+    <string name="activity_type_invalid">یوه معتبره فعالیت ډول داخل کړئ (0-5، پرته له 4)</string>
+    <string name="activity_type_not_rich_presence">دودیز حالت (4) او د Hang حالت (6) د Rich Presence کارتونو په توګه نه ښودل کیږي</string>
+    <string name="activity_details_label">تفصیل: اصلي وضاحت</string>
+    <string name="enter_details">جزئیات ولیکئ</string>
+    <string name="activity_state_label">حالت: ثانوي حالت</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">یو ګیم کوي</string>
+    <string name="activity_listening_title">د %1$s ګورې</string>
+    <string name="activity_watching_title">%1$s ګورې</string>
+    <string name="activity_competiting_title">د %1$s سره مسابقه دی</string>
+    <string name="activity_competitive">سیالي کوونکی</string>
+    <string name="activity_streaming_title">په %1$s کې جوړوي</string>
+    <string name="activity_type_playing">لوبه کوي</string>
+    <string name="activity_type_streaming">خپرونه</string>
+    <string name="activity_type_listening">اورېدل</string>
+    <string name="activity_type_watching">کتل</string>
+    <string name="activity_type_custom_status">دودیز حالت</string>
+    <string name="activity_type_competing">سیالي</string>
+    <string name="activity_type_hang_status">د Hang حالت</string>
+    <string name="activity_type_auto">اتومات</string>
+    <string name="activity_fallback_music">موسیقي</string>
+    <string name="activity_fallback_video">ویډیو</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">خودکار · %1$s</string>
+    <string name="auto_detect_activity_type">د فعالیت ډول خودکار کشف</string>
+    <string name="auto_detect_activity_type_desc">د موسیقي اپلیکیشنونه د موسیقي په توګه او د ویډیو اپلیکیشنونه د ویډیو په توګه کشف کېږي، ځکه YouTube Music اوس د لوبې په توګه نه ښکاره کېږي. د یوې اپلیکیشن لپاره غوره شوی ډول تل وړتیا لري.</string>
+    <string name="activity_type_fallback_desc">د ناڅرګند شویو اپلیکیشنونو لپاره، او د هر اپلیکیشن لپاره کله چې خودکار کشف بند وي.</string>
+    <string name="custom_activity_status">دېځودل شوی فعالیت حالت</string>
+    <string name="custom_activity_status_desc">اصلي فعالیت حالت ځایږوي</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">آنلاین</string>
+    <string name="status_idle">هیڅ نشته…</string>
+    <string name="status_dnd">نه راځوږئ</string>
+    <string name="status_invisible_offline">ناڅرګند او د offline په توګه ښودل کېږي</string>
+    <string name="status_offline">آفلاین</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">ډله: د ډله اندازه او ظرفیت ښیي</string>
+    <string name="party_max">د ډله تر ټولو لوړه اندازه</string>
+    <string name="user_profile_party">(%1$d له %2$d څخه)</string>
+    <string name="party_invalid_number">د ډله اندازه باید بشپړه شمېر وي</string>
+    <string name="party_less_than_zero">د ډله اندازه باید له صفر لوړه وي</string>
+    <string name="party_greater_than_max">د ډله اوسنۍ اندازه نشي له تر ټولو لوړې اندازې زیاته شي</string>
+    <string name="party_max_cannot_be_empty">د ډله تر ټولو لوړه اندازه نه شي خالي کېدل</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">وختونه فعالول</string>
+    <string name="activity_start_timestamps">پیل وخت</string>
+    <string name="activity_stop_timestamps">ختم وخت</string>
+    <string name="start_timestamp_ms">د پیل وخت نښه (په ملی ثانیو)</string>
+    <string name="end_timestamp_ms">د ختم وخت نښه (په ملی ثانیو)</string>
+    <string name="timestamp_mode">د وخت نښې ډول</string>
+    <string name="timestamp_mode_default">مدیا / اپلیکیشن (اصلي)</string>
+    <string name="timestamp_mode_current">د نن ورځې اوسنۍ وخت سره یوښت</string>
+    <string name="timestamp_mode_custom">دېځودل شوی</string>
+    <string name="time_elapsed">%1$s تېرې شوی</string>
+    <string name="time_left">%1$s پاتې</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">د فعالیت پلیټفارم</string>
+    <string name="platform_none_desktop">هیڅ نه (ډیسکټاپ)</string>
+    <string name="platform_desktop">ډیسکټاپ</string>
+    <string name="platform_web">ویب</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">د RPC تڼۍ</string>
+    <string name="button1_label">د فعالیت 1 متن</string>
+    <string name="button1_url">د تڼۍ 1 URL</string>
+    <string name="button2_label">د فعالیت 2 متن</string>
+    <string name="button2_url">د تڼۍ 2 URL</string>
+    <string name="activity_button_max_character">حداکثر حد یو شمېر 31 دی</string>
+    <string name="use_custom_buttons">خپل تڼۍ وکاروئ</string>
+    <string name="use_custom_buttons_desc">د رسنیو RPC او اپلیکیشن کشف RPC کې د ښودلو لپاره مخکې ټاکل شوې تڼۍ وکاروئ.</string>
+    <string name="stream_url">د stream URL</string>
+    <string name="stream_url_info">یوازې له https://twitch.tv/ او https://youtube.com/ څخه لینکونه کار کوي.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">د توضیحاتو URL</string>
+    <string name="rpc_state_url">د حالت URL</string>
+    <string name="rpc_large_url">د لوی انځور URL</string>
+    <string name="rpc_small_url">د کوچني انځور URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">د فعالیت لوړه انځور</string>
+    <string name="small_image">د فعالیت کوچنۍ انځور</string>
+    <string name="large_text">د فعالیت لوړ متن</string>
+    <string name="small_text">د فعالیت کوچنی متن</string>
+    <string name="browse_files">ملاحظه فایلونه</string>
+    <string name="upload_image">انځور پورته کول</string>
+    <string name="show_cover_art">کاور ښودل</string>
+    <string name="show_cover_art_desc">د الېبم کاور د لوړې انځور په توګه ښودل</string>
+    <string name="rpc_hide_cover_art">د پوښ انځورونه پټ کړئ</string>
+    <string name="rpc_hide_cover_art_desc">په ټولو RPC ډولونو (رسنۍ، دودیز، کنسول، تجربوي) کې یوازې متن ښکاره کړئ. پوښونه به په Discord کې نه ښکاریږي.</string>
+    <string name="rpc_default_cover_art_large">تلواله لوی پوښ</string>
+    <string name="rpc_default_cover_art_large_desc">د انځور URL چې د لوی پوښ په توګه وکارول شي کله چې خبرتیا کې پوښ نه وي</string>
+    <string name="rpc_default_cover_art_small">تلواله کوچنی پوښ</string>
+    <string name="rpc_default_cover_art_small_desc">د انځور URL چې د کوچني پوښ په توګه وکارول شي کله چې خبرتیا کې پوښ نه وي</string>
+    <string name="use_low_res_icon">د ټیټه ریزولوشن انځورونه وکاروئ</string>
+    <string name="use_low_res_icon_desc">د RPC کې د ښودلو لپاره د ټیټ کیفیت اپلیکیشن آیکون وکاروئ (که RPC خراب کیږي
+        دا چالان کړئ). دا تنظیم به په اپلیکیشنونو باندې هم پلي شي.</string>
+    <string name="delete_saved_icon_urls">خوندي شوي آیکن لینکونه ړنګول</string>
+    <string name="delete_saved_icon_urls_desc">په محلي فایلونو کې خوندي شوي د اپلیکیشن آیکون URLونه حذف کړئ (یوازې هغه وخت وکاروئ
+        چې اړتیا وي، ځکه چې دا به انځورونه بیرته Discord سرورونو ته واستوي، کوم چې به ډیر
+        ډیټا مصرف کړي)</string>
+    <string name="use_imgur_desc">د انځور بدیل پروکسي لپاره Imgur وکاروئ.</string>
+    <string name="set_imgur_client_id">د Imgur کلاینت ID ټاکئ</string>
+    <string name="set_imgur_client_id_desc">که د Imgur په کارولو سره انځورونه نه ښکاریږي، تاسو کولی شئ
+        خپل مراجع ID تنظیم کړئ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">د RPC پیش‌نمایش</string>
+    <string name="config_name">د config نوم</string>
+    <string name="config_name_empty">د config نوم نه شي خالي وي</string>
+    <string name="load_config">له فایلونو څخه بارول</string>
+    <string name="save_config">config خوندي کول</string>
+    <string name="delete_configs">config ړنګول</string>
+    <string name="share_config">config شریکول</string>
+    <string name="select_a_config">config وټاکئ</string>
+    <string name="configs_directory">د config پوښۍ</string>
+    <string name="custom_rpc_directory">د Custom RPC configs ذخیرې کولو پوښۍ</string>
+    <string name="select_directory">پوښۍ وټاکئ</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; په بریالیتوب سره خوندي شو</string>
+    <string name="error_saving_config_toast">د config ساتلو کې تېروتنه</string>
+    <string name="delete_config_successfully_toast">%1$s په بریالیتوب سره ړنګل شو</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">د تیر چلون تنظیم د دودیز RPC
+        برخو ته وټاکئ</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">په دودیز RPC کې برخې په اتوماتيک ډول تنظیم کړئ
+        د وروستي چلون شوي RPC څخه</string>
+    <string name="copy_to_custom_rpc">دودیز RPC ته کاپي کړئ</string>
+    <string name="copy_to_custom_rpc_desc">اوسنی رسنی/لاسي حالت د دودیز RPC ایډیټر ته کاپي کړئ</string>
+    <string name="copied_to_custom_rpc">د دودیز RPC تنظیم ته کاپي شو</string>
+    <string name="copy_to_custom_rpc_no_presence">د کاپي کولو لپاره هیڅ حالت نشته</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">د دودیز RPC بورډ</string>
+    <string name="custom_rpc_board_open">د دودیز RPC بورډ خلاص کړئ</string>
+    <string name="custom_rpc_board_open_desc">د دودیز حالت بورډونه اداره او فعال کړئ</string>
+    <string name="custom_rpc_board_add">بورډ اضافه کړئ</string>
+    <string name="custom_rpc_board_edit">بورډ سم کړئ</string>
+    <string name="custom_rpc_board_delete">بورډ حذف کړئ</string>
+    <string name="custom_rpc_board_activate">فعال کړئ</string>
+    <string name="custom_rpc_board_deactivate">غیر فعال کړئ</string>
+    <string name="custom_rpc_board_label">د بورډ لیبل</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">دودیز RPC</string>
+    <string name="rpc_tab_console_presets">د کنسول RPC</string>
+    <string name="rpc_tab_console_presets_desc">د Console RPC چې ړنګې جوړولو لپاره یو preset وټونئ. وروسته Custom RPC ټیب کې هر ارزښت تنظیم کولی شئ.</string>
+    <string name="rpc_tab_back_to_settings">بېرته Custom RPC تنظیماتو ته</string>
+    <string name="console_options_title">د کنسول RPC اختیارونه</string>
+    <string name="console_presets_title">ترتیبات</string>
+    <string name="console_games_title">لوبې</string>
+    <string name="console_preset_games">پیش جوړ شوي ګیمونه</string>
+    <string name="console_detected">کشف شوی</string>
+    <string name="console_detected_in_game">په لوب کې</string>
+    <string name="console_detected_games">کشف شوي لوبې</string>
+    <string name="console_detected_hint">ونږۍ د دې لوبې لپاره Console RPC ولوبوئ</string>
+    <string name="console_game_selected">%1$s د کنسول RPC لپاره وټاکل شو</string>
+    <string name="console_auto_detect">DroidDeck / Eden خودکار کشف</string>
+    <string name="console_include_spoofed">پکړې جوړړنې پورته کړئ</string>
+    <string name="console_preset_name">د ترتیب نوم</string>
+    <string name="console_preset_new">نوی ترتیب</string>
+    <string name="console_preset_edit">ترتیب سم کړئ</string>
+    <string name="console_preset_applied">ترتیب پلي شو</string>
+    <string name="console_preset_delete_title">ترتیب حذف کړئ؟</string>
+    <string name="console_preset_delete_desc">ترتیب به له لیست څخه لرې شي. جوړ شوي ترتیبونه نشي حذف کیدی.</string>
+    <string name="console_preset_embedded">ځای پرځای شوی</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">د اپلیکیشن انتخاب</string>
+    <string name="app_preferences">د اپلیکیشن ترجیحات</string>
+    <string name="app_preferences_desc">د Manual RPC لپاره وټاکي چې کوم اپلیکیشنونو فعال وي</string>
+    <string name="turn_on_all_apps">ټول اپلیکیشنونه چالان کړئ</string>
+    <string name="turn_on_all_apps_desc">د ټولو اپلیکیشنونو لپاره د رسنیو RPC چالان کړئ</string>
+    <string name="turn_off_all_apps">ټول اپلیکیشنونه بند کړئ</string>
+    <string name="turn_off_all_apps_desc">د ټولو اپلیکیشنونو لپاره د رسنیو RPC بند کړئ</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">د هنرمن نوم فعالول</string>
+    <string name="enable_album_name">د الېبم نوم فعالول</string>
+    <string name="show_app_icon">د اپلیکیشن آیکن ښودل</string>
+    <string name="show_channel_icon">د چینل آیکون ښکاره کړئ</string>
+    <string name="show_channel_icon_desc">د ویډیو/چینل انځور د کوچني انځور په توګه ښکاره کړئ (یوازې د یو چینل ویډیو/موسیقي)</string>
+    <string name="show_playback_state">د play back حالت ښودل</string>
+    <string name="show_song_as_title">غږ د عنوان په توګه ښودل</string>
+    <string name="show_app_name_in_details">د اپلیکیشن نوم په توضیحاتو کې ښکاره کړئ</string>
+    <string name="show_app_name_in_details_desc">د رسنیو RPC حالت د توضیحاتو کرښې (کرښه 2) ته \&quot; • د اپلیکیشن نوم\&quot; اضافه کړئ</string>
+    <string name="media_rpc_use_apps_rpc">اپلیکیشنونه او لوبې ښکاره کړئ</string>
+    <string name="media_rpc_use_apps_rpc_desc">کله چې هیڅ رسنۍ نه غږول کیږي، اوسنی خلاص اپلیکیشن یا لوبه ستاسو د Discord فعالیت په توګه ښکاره کړئ</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">مدیا تڼۍ زیاتول</string>
+    <string name="use_youtube_button_desc">د رسنیو غږولو پر مهال په اتوماتيک ډول د کلیک وړ تڼۍ (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) اضافه کړئ</string>
+    <string name="link_to_artist_channel">د هنرمن چینل ته لینک</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">اجازه ورکړئ چې Manual RPC کې روان اپلیکیشنونه کشف کړي</string>
+    <string name="manual_rpc_detect_media">اجازه ورکړئ چې Manual RPC مدیا play back کشف کړي</string>
+    <string name="manual_rpc_detect_artist">لاسي RPC ته اجازه ورکړئ چې د هنرمند نوم وښیي</string>
+    <string name="manual_rpc_detect_album">لاسي RPC ته اجازه ورکړئ چې د البوم نوم وښیي</string>
+    <string name="manual_rpc_title_toggle">عنوان</string>
+    <string name="manual_rpc_title_toggle_desc">د سندرې معلومات د اپلیکیشن نوم پر ځای
+        د فعالیت په سرلیک کې ښکاره کړئ</string>
+    <string name="title_source_song">د غږ نوم</string>
+    <string name="title_source_artist">هنرمن</string>
+    <string name="rpc_settings_button_configs">د Media RPC او AppDetection RPC لپاره د تڼۍ تنظیمات</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">د اپلیکیشن نوم</string>
+    <string name="completion_app_name_detected">د کشف شوي اپليکیشن نوم</string>
+    <string name="completion_media_title">د غږ/ویډیو نوم</string>
+    <string name="completion_media_artist">اصلي هنرمن</string>
+    <string name="completion_media_author">اصلي لیکوال</string>
+    <string name="completion_media_album">د الېبم نوم</string>
+    <string name="completion_media_album_artist">د الېبم هنرمن</string>
+    <string name="completion_media_duration">د ټرک اوږدوال</string>
+    <string name="completion_media_writer">د متن لیکوال</string>
+    <string name="completion_media_composer">جوړونکی</string>
+    <string name="completion_battery">د بټري کچه</string>
+    <string name="completion_playback">د play back حالت</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">DL Discord Gateway وړاندې کول</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">DL tele Discord application وړاندې کول</string>
+    <string name="paste_account_token">خپل حساب ټوکن په لاسه پیست کړئ</string>
+    <string name="logged_in">ننوتل شوی</string>
+    <string name="logout">وتل</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">د اپلیکیشن ID</string>
+    <string name="custom_application_id">دېځودل شوی Discord اپلیکیشن ID</string>
+    <string name="custom_application_id_desc">اصلي Discord اپلیکیشن ID ځایږوي</string>
+    <string name="application_id_invalid">مهرباني وکړئ یوه معتبره د اپلیکیشن ID داخل کړئ</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">د اتصال لاره</string>
+    <string name="rpc_connection_method_desc">وټاکړئ چې Kizzy څنګه له Discord سره اړتیا ده</string>
+    <string name="currently_using">اوس کاروی: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (ستاسو Discord حساب)</string>
+    <string name="rpc_connection_method_local">محلي Discord اپلیکیشن (پرته له ننوتل)</string>
+    <string name="discord_oauth2_authorize">له Discord سره اړتیا</string>
+    <string name="discord_oauth2_authorize_desc">اجازه ورکړئ چې Kizzy ستاسو فعالیت ستاسو پروفایل کې ښودلی شي</string>
+    <string name="discord_oauth2_client_id">د Discord OAuth مراجع ID</string>
+    <string name="discord_oauth2_client_id_desc">اختیاري Discord Application ID (Client ID) ترلاسه کړئ له https://discord.com/developers/applications. که خالي پرېږدئ، د Gateway اتصال وکاروئ.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC اپلیکیشن %1$s</string>
+    <string name="tap_to_authorize_app">ټاپ وړئ ترڅو اپلیکیشن %1$s ته اجازه ورکړل شي</string>
+    <string name="authorized_app">اجازه ورکړل شوی • اپلیکیشن %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC اپلیکیشن %1$s ته اجازه ورکړل شوه</string>
+    <string name="authorization_failed">د اجازې ورکول ناکام شو</string>
+    <string name="unexpected_error">غیر متوقعه تېروتنه: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">د کارونکي پروفایل</string>
+    <string name="go_to_profile">پروفایل ته ورځئ</string>
+    <string name="user_profile_bio">زما په اړه</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">تر اوسه ژوندلیک نشته.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">ژوندلیک د Discord OAuth2 له لارې شتون نلري. د ښودلو لپاره د حساب ټوکن سره ننوتل وکړئ.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">بشپړ ژوندلیک وګورئ</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">لږ ښکاره کړئ</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">د RPC مخکتنه خلاصه کړئ</string>
+    <string name="user_profile_special_button">ځانګړی تڼۍ</string>
+    <string name="user_profile_error">د کارونکي پروفایل نوی کړل ونه شو:</string>
+    <string name="no_internet_user_profile">د انټرنیټ اتصال نشته. وروسته هڅه وکړئ.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">تیاره ډیم</string>
+    <string name="amoled_theme">د AMOLED ډیم</string>
+    <string name="follow_system">د سیستم لپاره</string>
+    <string name="dynamic_color">ځوځنده رنګ</string>
+    <string name="dynamic_color_desc">د والي پاپټري رنګونه وکاروئ</string>
+    <string name="primary_color">اصلي رنګ</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">د تیمې سټایل</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">د هغه ډیزاین سیسټم غوره کړئ چې په ټول اپلیکیشن کې کارول کیږي</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">پی setup</string>
+    <string name="setup_desc">د مخکې تګ څخه وړاندې سپارښتنه کیږي چې اړین اقدامات ترسره کړئ
+        ترڅو ډاډ ترلاسه کړئ چې د اپلیکیشن ټولې ځانګړتیاوې کار کوي.</string>
+    <string name="discord_setup_title">مخکې له پیل</string>
+    <string name="discord_setup_desc">ډاګړه وکړئ چې Discord ستاسې فعالیت ستاسې پروفایل کې ښودلی ته اجازه ورکوي.</string>
+    <string name="discord_step1_title">1 ګام: محرمانیت تنظیمات پرانیزئ</string>
+    <string name="discord_step1_content">د Discord اپلیکیشن پرانیزئ → خپل "ته" (د پروفایل انځور) نښه ته ونږۍ → تنظیمات (⚙️) ته ونږۍ → ښکته scroll کړئ او "منځپانګه او ټولنیزې شبکې" (یا په کړنۍو اپلیکیشن نسخو کې "د فعالیت محرمانیت") ته ونږۍ.</string>
+    <string name="discord_step2_title">2 ګام: د فعالیت شریکول فعال کړئ</string>
+    <string name="discord_step2_content">"زما فعالیت شریکول" وپیژئ او ON یې کړئ. د "زما فعالیت چیرې شریکوم" لاندې "په ټولو سرورونو کې شریکول" غوره کړئ. د "زما سرورونه" ته ورځږئ او هغه سرورونه ON کړئ چې غواړئ ستاسې حالت ښکاره شي.</string>
+    <string name="discord_step3_title">3 ګام: خپل آنلاین حالت وګورئ</string>
+    <string name="discord_step3_content">خپل حالت (ستاسې د کاروونکي نوم لاندې) ته ونږۍ وښک په آنلاین، بېکاره یا مه شړ کړئ تر ټولو غوره کړئ. ⚠️ پټې مه کاروئ — Discord ستاسې Kizzy فعالیت پټوي کله چې تاسو پټې یاست.</string>
+    <string name="discord_tip_title">"زما فعالیت شریکول" نه موندل کېږي؟</string>
+    <string name="discord_tip_content">د Discord د ځینې موبایل نسخې دا ټوګل پټوي. په Chrome کې discord.com پرانیزئ → Desktop سایټ فعال کړئ → ولېږئ → تنظیمات (⚙️) → د فعالیت محرمانیت → "زما فعالیت شریکول" ON کړئ.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">اجازه اړینه ده</string>
+    <string name="permission_granted">ورکړل شوی</string>
+    <string name="permission_not_granted">نه ده ورکړل شوی، د اجازې لپاره کلیک وکړئ</string>
+    <string name="grant_permission">اجازه ورکړئ</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">د ذخیرې لاسرسی</string>
+    <string name="request_for_storage_access">د تنظیم ځانګړتیاو د کار کولو لپاره
+        د ذخیره کولو اجازه اړینه ده. مهرباني وکړئ اجازه ورکړئ.</string>
+    <string name="text_after_permission_denied">د عامو ډایرکټریو کې د تنظیماتو خوندي کولو لپاره د دې اپلیکیشن لپاره
+        د ذخیره کولو لاسرسي مهم دی. مهرباني وکړئ اجازه ورکړئ.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">د خبرتیاوې اجازه</string>
+    <string name="usage_access">د کارولو لاسرسی اړینه ده</string>
+    <string name="usage_access_desc">اپلیکیشن ته د اوسنۍ روان اپلیکیشن پوهېدل لپاره د کارولو اجازه اړینه ده</string>
+    <string name="allow_usage_access">د کارونې لاسرسي اجازه ورکړئ</string>
+    <string name="allow_usage_access_desc">ګام 2: د کارونې لاسرسي تنظیمات خلاص کړئ او Kizzy-Enhanced چالان کړئ.</string>
+    <string name="usage_access_required_for_app_detection_rpc">د اپلیکیشن کشف RPC لپاره د کارونې لاسرسي اړین دی. مهرباني وکړئ په تنظیماتو کې اجازه ورکړئ.</string>
+    <string name="post_notification">خبرتیا ولېکئ</string>
+    <string name="request_for_post_notification">د خبرتیا ښودلو اجازه ورکړئ</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">د بیټرۍ اصلاح کول</string>
+    <string name="battery_optimization_desc">Kizzy په شالید کې روان وساتئ ترڅو د Discord Rich Presence د څه وخت وروسته ونه دریږي</string>
+    <string name="battery_optimization_unrestricted">بې محدودیت</string>
+    <string name="battery_optimization_restricted">محدود شوی</string>
+    <string name="background_data_usage">د شاليد معلوماتو کارول</string>
+    <string name="background_data_usage_desc">Kizzy ته اجازه ورکړئ چې په شاليد کې د موبایل ډیټا وکاروئ نو Rich Presence کار ته دوام ورکړي پداسې حال کې چې اپلیکیشن بند وي</string>
+    <string name="background_data_usage_allowed">اجازه ورکړل شوه</string>
+    <string name="background_data_usage_restricted">بندیز</string>
+    <string name="background_data_open_settings">د معلوماتو تنظیمات خلاص کړئ</string>
+    <string name="background_data_settings_error">په دې وسیله د شالید ډیټا ترتیبات خلاصولو توان نلري</string>
+    <string name="background_data_fallback_hint">که ستاسو وسیله د اپلیکیشن معلومات خلاص کړي ، د شالید ډیټا ، ډیټا کارول ، یا د بیټرۍ / ایپ بیټرۍ سیور وګورئ او د شالید فعالیت ته اجازه ورکړئ</string>
+    <string name="use_a_vpn_desc">ستاسو په هیواد کې د VPN/DPI پرته د Discord ننوتل ښايي کار ونکړي.
+        د دوام لپاره VPN/DPI وکاروئ.</string>
+    <string name="user_data_policy">دا اپلیکیشن د کارونکي ډیټا جمع نهوي</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">لاستې</string>
+    <string name="pause_logs">لاستې وځنډوئ</string>
+    <string name="resume_logs">لاستې بیا پیل کړئ</string>
+    <string name="filter_logs">لاستې فلټر کړئ</string>
+    <string name="log_level_verbose">تفصیلي</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">خبرداری</string>
+    <string name="log_level_error">تېروتنه</string>
+    <string name="jump_to_top">پورته ځئ</string>
+    <string name="jump_to_bottom">لانې ځئ</string>
+    <string name="save_logs_to_file">لاستې په فایل کې خوندي کړئ</string>
+    <string name="logs_saved_toast">لاستې په %1$s کې خوندي شوې</string>
+    <string name="logs_save_error">لاستې نه شوې خوندي کړل.</string>
+    <string name="tap_to_collapse">د لرې کولو لپاره ټاپ وړئ</string>
+    <string name="app_crashed">اپلیکیشن کرښ ځي</string>
+    <string name="share_crash_logs">لاستې شریکول</string>
+    <string name="share_crash_logs_desc">مهرباني وکړئ لاګونه په Discord چینل کې له لاندې
+        سټیک ټریس سره واستوئ :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">د تغییرات تاریخ</string>
+    <string name="update_check_for_update">نوی کړل چېکل کېږي…</string>
+    <string name="update_no_updates_available">نوی کړل شتون نلري</string>
+    <string name="update_installing">نصب کېږي…</string>
+    <string name="update_download_error">ښکته کول ناکام شو. بیا هڅه وکړئ.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">ډیلټا ښکته کیږي</string>
+    <string name="ota_stage_applying_delta">ډیلټا پلي کیږي</string>
+    <string name="ota_stage_downloading_entry_bundle">د Entry Bundle ښکته کیږي</string>
+    <string name="ota_stage_applying_entry_delta">د Entry Delta پلي کیږي</string>
+    <string name="ota_stage_rebuilding_apk">APK بیا جوړیږي</string>
+    <string name="ota_stage_downloading_update">نوی کړل ښکته کیږي</string>
+    <string name="ota_stage_verifying_checksum">Checksum تایید کیږي</string>
+    <string name="ota_update_ready">نوی کړل چمتو دی</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) د نصب لپاره چمتو دی.</string>
+    <string name="ota_reconstructed_delta">له ABI delta patch سره بیا جوړ شو &amp; تایید شو.</string>
+    <string name="ota_full_apk_verified">بشپړ APK ښکته شو &amp; تایید شو.</string>
+    <string name="ota_install">نصب کړئ</string>
+    <string name="ota_update_error">د نوي کړل تېروتنه</string>
+    <string name="update_status_ready">چمتو دی</string>
+    <string name="update_status_preparing_delta">د Entry delta patch چمتو کیږي...</string>
+    <string name="update_status_downloading_full">بشپړ د ریلیس APK ښکته کیږي...</string>
+    <string name="update_status_patched_ready">patch شوی APK د نصب لپاره چمتو دی</string>
+    <string name="update_status_full_ready">بشپړ APK د نصب لپاره چمتو دی</string>
+    <string name="update_status_update_ready">نوی کړل د نصب لپاره چمتو دی</string>
+    <string name="update_status_installing">د پېکيج نصب کوونکی خلاصیږي...</string>
+    <string name="update_status_failed">نوی کړل ناکام شو</string>
+    <string name="update_install_delta">ډیلټا نصب کړئ</string>
+    <string name="update_install_apk">APK نصب کړئ</string>
+    <string name="update_unable_launch_installer">د نصب کوونکی نه شو پیل کیدی</string>
+    <string name="update_prepare_failed">د نوي کړل چمتو کول ناکام شو</string>
+    <string name="update_enable_unknown_apps">مهرباني وکړئ د Kizzy لپاره \'نامعلوم اپلیکیشنونه ونصب کړئ\' فعال کړئ، بیا هڅه وکړئ.</string>
+    <string name="update_entry_delta_fallback">د Entry delta نصب بشپړ نه شو; بشپړ APK ښکته کیږي.</string>
+    <string name="apk_missing_or_unreadable">APK فایل شتون نلري یا نه شي لوستل کیدی: %1$s</string>
+    <string name="apk_fileprovider_error">د FileProvider لارې تېروتنه: %1$s</string>
+    <string name="apk_no_installer">په دې وسیله کې Android د پېکيج نصب کوونکی شتون نلري</string>
+    <string name="apk_permission_denied">د APK نصب کوونکي پیل کولو کې اجازه نه ورکړل شوه</string>
+    <string name="apk_installer_launch_failed">د APK نصب کوونکی نه شو پیل کیدی</string>
+    <string name="apk_unknown_sources_error">د نامعلومو سرچینو تنظیمات نه شي خلاص کیدی</string>
+    <string name="auto_check_update">د نوي کړل په اتوماتيک ډول چک کړئ</string>
+    <string name="auto_check_update_desc">د اپلیکیشن تازه نسخې په اتوماتيک ډول د پیل وخت کې وګورئ.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">د GitHub repository وګورئ</string>
+    <string name="github_latest_release">&quot;وروستۍ خپرونه &quot;</string>
+    <string name="github_latest_release_desc">نوی نسخه او د تغییرات تاریخ ولټئ</string>
+    <string name="github_discussions">GitHub بحثونه</string>
+    <string name="github_discussions_desc">پوښتنې وپوښئ، تېروتنې رپورټ کړئ یا فیدبک شریک کړئ</string>
+    <string name="github_issue">د GitHub ستونزه</string>
+    <string name="github_issue_desc">د تېروتنې د رپورټ یا نوې وړتیا د غواښتنې په لپاره issue ولیکئ</string>
+    <string name="privacy_policy">د محرمانیت پالیسۍ</string>
+    <string name="privacy_policy_desc">د محرمانیت پالیسۍ وګورئ</string>
+    <string name="credits">پېژندنه</string>
+    <string name="credits_desc">پېژندنه کومو کتابتونو او مرستندوی په‌دلیل</string>
+    <string name="design_credits">د ډیزاین پېژندنه</string>
+    <string name="contributors">مرستندوی</string>
+    <string name="drawer_subtitle_help">مرسته</string>
+    <string name="drawer_faq">مکرر پوښتل شوي پوښتنې</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm فعال کړئ</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">کارن نوم</string>
+    <string name="lastfm_password">پاسورډ</string>
+    <string name="lastfm_login">ننوتل</string>
+    <string name="lastfm_logout">وتل</string>
+    <string name="lastfm_get_token">ټوکن ترلاسه کړئ</string>
+    <string name="lastfm_get_session">ناسته ترلاسه کړئ</string>
+    <string name="lastfm_authenticated">تایید شوی</string>
+    <string name="lastfm_not_authenticated">تایید شوی نه دی</string>
+    <string name="lastfm_show_password">پاسورډ ښکاره کړئ</string>
+    <string name="lastfm_hide_password">پاسورډ پټ کړئ</string>
+    <string name="login_with_username_password">په کارن نوم او پاسورډ سره ننوتل</string>
+    <string name="lastfm_authorize_toast">په براوزر کې اجازه ورکړئ، بیا \'ناسته ترلاسه کړئ\' کلیک وکړئ</string>
+    <string name="lastfm_enter_credentials">لومدی کارن نوم او پاسورډ داخل کړئ</string>
+    <string name="lastfm_get_session_failed">Last.fm ناسته ترلاسه کول ناکام شو: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm ننوتل ناکام شو</string>
+    <string name="lastfm_login_failed_detail">Last.fm ننوتل ناکام شو: %1$s</string>
+    <string name="lastfm_logged_in">په Last.fm کې ننوتل شوی</string>
+    <string name="lastfm_logged_in_as">په Last.fm کې په %1$s نوم ننوتل شوی</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm فعال کړئ</string>
+    <string name="librefm_api_key">د Libre.fm API کی</string>
+    <string name="librefm_secret">د Libre.fm API پټه کی</string>
+    <string name="librefm_username">د Libre.fm کارن نوم</string>
+    <string name="librefm_password">د Libre.fm پاسورډ</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz فعال کړئ</string>
+    <string name="listenbrainz_user_token">د کارونکي ټوکن</string>
+    <string name="listenbrainz_user_token_desc">خپل ټوکن ترلاسه کړئ: https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">د ListenBrainz کارن ټوکن</string>
+    <string name="listenbrainz_setup_desc">خپل د ListenBrainz پروفایل د AuthTabIntent له لارې خلاص کړئ، خپل کارن ټوکن کاپی کړئ، بیا لاندې پیست کړئ.</string>
+    <string name="open_listenbrainz_profile">د ListenBrainz پروفایل خلاص کړئ</string>
+    <string name="connected_as">په %1$s نوم نښلول شوی</string>
+    <string name="verify_and_save">تایید &amp; خوندي کړئ</string>
+    <string name="listenbrainz_enter_token_first">لومدی خپل د ListenBrainz کارن ټوکن داخل کړئ</string>
+    <string name="listenbrainz_token_saved">د ListenBrainz ټوکن خوندي شو</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">د ډلې اوسنی شمیر ښکاره کړئ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">د Discord لیډربورډ</string>
+    <string name="discord_leaderboard_desc">لیډربورډ Discord چینل ته پوسټ کړئ</string>
+    <string name="discord_leaderboard_enabled">د Discord لیډربورډ فعال کړئ</string>
+    <string name="discord_leaderboard_bot_token">د بوټ ټوکن</string>
+    <string name="discord_leaderboard_bot_token_desc">د چینل لاسرسي سره د Discord بوټ ټوکن</string>
+    <string name="discord_leaderboard_channel_id">د چینل ID</string>
+    <string name="discord_leaderboard_channel_id_desc">د لیډربورډ پوسټونو لپاره د Discord چینل ID</string>
+    <string name="discord_leaderboard_interval">د تازه کولو وقفه (دقیقې)</string>
+    <string name="discord_leaderboard_interval_desc">د لیډربورډ تازه معلومات څو ځله پوسټ کړئ</string>
+    <string name="discord_leaderboard_max_entries">اعظمي داخلې</string>
+    <string name="discord_leaderboard_max_entries_desc">په هر پوسټ کې د داخلې اعظمي شمیر</string>
+    <string name="discord_leaderboard_title">د لیډربورډ سرلیک</string>
+    <string name="discord_leaderboard_title_desc">د ځای پرځای شوي پیغام سرلیک</string>
+    <string name="discord_leaderboard_description">توضیحات</string>
+    <string name="discord_leaderboard_description_desc">د ځای پرځای شوي پیغام توضیحات</string>
+    <string name="discord_leaderboard_submit_score">نمره وړاندې کړئ</string>
+    <string name="discord_leaderboard_submit_score_desc">په لاسي ډول د لیډربورډ نمره وړاندې کړئ</string>
+    <string name="discord_leaderboard_connection">اړیکه</string>
+    <string name="discord_leaderboard_embed">ځای پرځای شوی</string>
+    <string name="discord_leaderboard_updates">تازه معلومات</string>
+    <string name="discord_leaderboard_top_entries">غوره داخلې</string>
+    <string name="discord_leaderboard_no_entries">تر اوسه هیڅ نمرې وړاندې شوي ندي.</string>
+    <string name="discord_leaderboard_post_now">اوس پوسټ کړئ</string>
+    <string name="discord_leaderboard_post_now_desc">اوسنی لیډربورډ ټاکل شوي چینل ته واستوئ</string>
+    <string name="discord_leaderboard_post_success">لیډربورډ پوسټ شو</string>
+    <string name="discord_leaderboard_post_failed">د لیډربورډ پوسټ نشو. د بوټ ټوکن، چینل ID او اجازې وګورئ.</string>
+    <string name="discord_leaderboard_no_scores">تر اوسه د پوسټ کولو لپاره هیڅ نمرې نشته.</string>
+    <string name="discord_leaderboard_config_missing">د پوسټ کولو پیل لپاره د بوټ ټوکن او چینل ID اضافه کړئ</string>
+    <string name="discord_leaderboard_invalid_value">یوه معتبره ارزښت داخل کړئ</string>
+    <string name="discord_leaderboard_player_name">د لوبغاړي نوم</string>
+    <string name="discord_leaderboard_score">نمره</string>
+    <string name="discord_leaderboard_game_id_optional">د لوبې ID (اختیاري)</string>
+    <string name="discord_leaderboard_score_saved">نمره وړاندې شوه</string>
+    <string name="discord_leaderboard_entry_points">%1$d ټکي</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">د ډسکورټ ګیټوې پېښه خواندول نه شتي؛ هرګور شته وړاندې کیږي.</string>
+    <string name="api_key">کلید API</string>
+    <string name="api_secret">راز API</string>
+    <string name="activity_details">د فعالیت تفصیلات</string>
+    <string name="activity_large_image">د فعالیت کلې تصویر</string>
+    <string name="activity_large_text">د فعالیت کلې متن</string>
+    <string name="activity_name">د فعالیت نوم</string>
+    <string name="activity_state">د فعالیت حالت</string>
+    <string name="activity_type">د فعالیت نوع</string>
+    <string name="all_rpc_modes_off">ټرګ RPC ويزوونه وېنه شي</string>
+    <string name="app_detection">د پروګرامو کېشیړونکۍ</string>
+    <string name="apply_custom_presence">دخصوصی وجود وکړي</string>
+    <string name="artist_album">هنرمند · البم</string>
+    <string name="authorize">مجاز کول</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Music Presence په براوېزره مجاز کول، نه لږي 'تکمیل ساین-ان' کول.</string>
+    <string name="auto_detect">خودکار کېشیړول</string>
+    <string name="bio">ژوند وړه</string>
+    <string name="bot_gateway">بوټ ګیټوې</string>
+    <string name="bot_gateway_is_ready">بوټ ګیټې تیای شي.</string>
+    <string name="bot_activity_updated">بوټ فعالیت نوې شول.</string>
+    <string name="bot_token">بوټ توکن</string>
+    <string name="browser_tabs">براوېزر ټېګونه</string>
+    <string name="browser_opened_waiting_for_discord_authorization">براوېزر وېدل. Discord مجاز ویلې شي...</string>
+    <string name="canceling_browser_sign_in">براوېزر په ویلته ساین-ان مخ شول...</string>
+    <string name="channel">کانال</string>
+    <string name="connect">تېړېدل</string>
+    <string name="connected_to_discord_desktop">د ډسکورټ ډېسکټپ تېړېدل شوی.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">د ډسکورټ ګیټوې په بوټ ښکل تېړېدل...</string>
+    <string name="connecting_to_discord_desktop">د ډسکورټ ډېسکټپ تېړېدل...</string>
+    <string name="connecting">تېړېدل…</string>
+    <string name="custom_rpc_applied">دخصوصی RPC وکړل شوی.</string>
+    <string name="dark">تاریک</string>
+    <string name="desktop_rpc">ډېسکټپ RPC</string>
+    <string name="desktop_activity_updated">د ډېسکټپ فعالیت نوې شوی.</string>
+    <string name="detect_now">اوس کېشیړول</string>
+    <string name="detection">کېشیړول</string>
+    <string name="detection_sources">د کېشیړول منابع</string>
+    <string name="disconnect">مخ شول</string>
+    <string name="disconnected">مخ شوی</string>
+    <string name="disconnecting">مخ شول...</string>
+    <string name="disconnecting_1">مخ شول…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">د Discord Gateway وژنته وکړل شو؛ کلینټ وروسته وصالتی کانيش کولای شي.</string>
+    <string name="discord_gateway_connection_ended">د Discord Gateway وژنته شول شو.</string>
+    <string name="discord_login">د Discord لاگین</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">د Discord OAuth sesyon xoalida shu; ba rәtal no لاګن kaw.</string>
+    <string name="discord_oauth2_login_cancelled">د Discord OAuth2 لاګن radәl shu.</string>
+    <string name="discord_oauth2_login_timed_out">د Discord OAuth2 لاګن waqt paiza shu.</string>
+    <string name="discord_bot_token">د Discord bәt token</string>
+    <string name="discord_dark">د Discord تاریک</string>
+    <string name="discord_light">د Discord نورى</string>
+    <string name="discord_login_was_cancelled">د Discord لاګن radәl shu.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">ترله RPC button da label or URL pažhi kaw.</string>
+    <string name="enable_app_detection">د پروګرامې پېژندې tendencies فعال کړئ.</string>
+    <string name="enter_a_discord_bot_token">يه Discord bәt token entry kaw.</string>
+    <string name="enter_a_listenbrainz_user_token">يه ListenBrainz user token entry kaw.</string>
+    <string name="enter_activity_details_or_state_before_connecting">activity details or state ba connecting pәlәshta kaw.</string>
+    <string name="enter_an_activity_name">activity name entry kaw.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Pehle numeric Discord Application ID entry kaw.</string>
+    <string name="field_urls">fields URLs</string>
+    <string name="finish_sign_in">sign-in khatam kaw.</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">authorization browser da khatam kaw pehle.</string>
+    <string name="follow_system_language">system language follow kaw.</string>
+    <string name="idle_press_detect_now">Idle — Detect now pažhi kaw.</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz da this authorization flow uso na kaw.</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz token saved shu.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz user token uso kaw browser authorization ba sәtәr.</string>
+    <string name="listening_to_music">music listening</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Logged in as bot. token OS credential store encrypted shu.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Logged out; saved bot credentials removed shu.</string>
+    <string name="login_with_discord">Login with Discord</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Media timeline Discord timestamp limits pažhi kaw.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced desktop reproduction.</string>
+    <string name="no_about_me_text_is_set_on_this_account">په دا حساب په ‘about-me’ متن نه شته و کرید.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">په دا حساب د custom avatar یا profile banner نه شته و کرید.</string>
+    <string name="no_media_detected_yet">Media هېدۀ پایل وپاړئ.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Media هېدۀ پایل وپاړئ. app یا browser endorsed د کسی چيرا cinematiclly toyd.</string>
+    <string name="not_connected">مرتبط نه شته</string>
+    <string name="not_connected_1">مرتبط نه شته.</string>
+    <string name="not_logged_in">لاګوال نه شته</string>
+    <string name="not_signed_in">سائن ان نه شته</string>
+    <string name="numeric_application_id">شمري Application ID</string>
+    <string name="open">بخشيې</string>
+    <string name="open_sign_in_link">لاګوال لنک بخشيې</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord لاګوال لنک په tapiko browser ngango bargawi shu.</string>
+    <string name="opening_browser">Browser نې kali shu…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Playback پوزیشن track duration څرګند شتون نه يې.</string>
+    <string name="profile">پروفایل</string>
+    <string name="profile_artwork_loaded_from_discord">پروفایل هنر کارو Discord خې loafo shu.</string>
+    <string name="rpc_settings">RPC سيټينګز</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPCetonوUTTONوURLز HTTP یا HTTPSکارwał ی.</string>
+    <string name="remember_bot_token">بوت تېكن yaad راوړئ</string>
+    <string name="reset_to_english">انګليسي pë bagaṣ</string>
+    <string name="save_token">ټوکن سمټ په</string>
+    <string name="saving">سمټوваあれは…</string>
+    <string name="scanning_for_media">mediaکتنې…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling track title او artist دillery transporting پر.</string>
+    <string name="show_album_name">الбом Num prnam Woēday</string>
+    <string name="show_artist_name">artist Num prnam Woēday</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Discord پروفایل힐ове details لوډ شولل Prangi sain.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">از Discord signing out شو; OAuth2eton genevated shu.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">sign out شو. هر Heyt session OAuth2 نه است پهې کړئ.</string>
+    <string name="signing_out_of_discord">از Discord signing out shu...</string>
+    <string name="signing_out">signing out…</string>
+    <string name="starting_discord_oauth2_login">Discord OAuth2 signing in bolyar...</string>
+    <string name="system_default">system default</string>
+    <string name="update_presence">présence grapheme neo</string>
+    <string name="user_token">کارون tonn</string>
+    <string name="asset_key_or_url">asset key با URL</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings ٹوکن</string>
+</resources>

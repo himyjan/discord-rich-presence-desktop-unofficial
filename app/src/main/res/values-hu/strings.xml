@@ -1,0 +1,757 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Üdvözöljük</string>
+    <string name="features">Funkciók</string>
+    <string name="account">Fiók</string>
+    <string name="display">Kijelző</string>
+    <string name="about">Névjegy</string>
+    <string name="settings">Beállítások</string>
+    <string name="advanced_settings">Haladó beállítások</string>
+    <string name="general_settings">Általános</string>
+    <string name="language">Nyelv</string>
+    <string name="version">Verzió</string>
+    <string name="more">További</string>
+    <string name="coming_soon">Hamarosan</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Be</string>
+    <string name="state_off">Ki</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Igen</string>
+    <string name="cancel">Mégsem</string>
+    <string name="confirm">Megerősítés</string>
+    <string name="save">Mentés</string>
+    <string name="delete">Törlés</string>
+    <string name="clear">Törlés</string>
+    <string name="clear_all_fields">Mezők törlése</string>
+    <string name="copy">Másolás</string>
+    <string name="copied_to_clipboard">Másolva a vágólapra</string>
+    <string name="paste">Beillesztés</string>
+    <string name="update">Frissítés</string>
+    <string name="restart">Újraindítás</string>
+    <string name="stop">Leállítás</string>
+    <string name="exit">Kilépés</string>
+    <string name="skip">Kihagyás</string>
+    <string name="search">Keresés</string>
+    <string name="search_placeholder">Keresés…</string>
+    <string name="selected">Kiválasztva</string>
+    <string name="are_you_sure">Biztos benne?</string>
+    <string name="retry">Újra</string>
+    <string name="learn_more">További információk</string>
+    <string name="mandatory">Kötelező</string>
+    <string name="optional">Opcionális</string>
+    <string name="auto_scroll">Automatikó görgetés</string>
+    <string name="compact_mode">Tömörített mód</string>
+    <string name="developer_mode">Fejlesztői mód</string>
+    <string name="idling_notification">Türelmi…</string>
+    <string name="no_internet_connection">Nincs internetkapcsolat</string>
+    <string name="unknown_error">Váratlan hiba történt</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC hozzáadása</string>
+    <string name="home_add_rpc_tooltip">Új RPC-példány hozzáadása (Médiás, Kézi vagy Egyéni)</string>
+    <string name="add_rpc_select_type">RPC típusának kiválasztása:</string>
+    <string name="choose_rpc">RPC kiválasztása</string>
+    <string name="rich_presence_active">Rich Presence aktív</string>
+    <string name="stop_rpc">RPC leállítás</string>
+    <string name="stop_rpc_toast">Minden szolgáltatás leállítva</string>
+    <string name="service_enabled">Szolgáltatás engedélyezve</string>
+    <string name="hide_on_pause">RPC elrejtése szüneteltetéskor</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Alkalmazásfelismerés RPC</string>
+    <string name="app_detection_rpc_details">A Kizzy lehetővé teszi, hogy aktuális tevékenységét osztsa meg a Discordon az Alkalmazásfelismerés RPC-pel, felismerve, milyen alkalmazást használ az eszközén.</string>
+    <string name="enable_app_detection_rpc">Alkalmazásfelismerés RPC engedélyezése</string>
+    <string name="start_app_detection_rpc">Alkalmazásfelismerés RPC indítása</string>
+    <string name="start_app_detection_rpc_toast">Alkalmazásfelismerési RPC értesítés indítása</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Média RPC</string>
+    <string name="media_rpc_details">A jelenlegi média-kombinációt használja a Discordhoz a Média RPC-vel.</string>
+    <string name="enable_media_rpc">Média RPC engedélyezése</string>
+    <string name="start_media_rpc">Média RPC indítása</string>
+    <string name="start_media_rpc_toast">Média RPC elindítva</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Egyedi RPC</string>
+    <string name="custom_rpc_details">Egyéni Rich Presence létrehozását teszi lehetővé az Egyedi RPC-vel.</string>
+    <string name="enable_custom_rpc">Egyedi RPC engedélyezése</string>
+    <string name="start_custom_rpc_toast">Custom RPC elindítva</string>
+    <string name="custom_rpc_running">Egyedi RPC fut</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Lehetővé teszi a Discord jelenlét beállítását előre definiált beállításokkal és a Console RPC-vel.</string>
+    <string name="enable_console_rpc">Konzol RPC engedélyezése</string>
+    <string name="start_console_rpc_toast">Console RPC elindítva</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Kézi RPC</string>
+    <string name="manual_rpc_details">Váltogass az Alkalmazásfelismerés RPC és a Média RPC között.</string>
+    <string name="enable_manual_rpc">Kísérleti RPC engedélyezése</string>
+    <string name="start_manual_rpc">Kísérleti RPC indítása</string>
+    <string name="start_manual_rpc_toast">Kézi RPC elindítva</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Alkalmazás indítása most</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Név: játék vagy alkalmazás neve</string>
+    <string name="activity_type_label">Típus: mit csinál a játékos (pl., “Játék”, “Megtekintés”, “Hallgatja”)</string>
+    <string name="custom_activity_type_desc">Felülírja az alapértelmezett tevékenység típusát. Csak média és kísérleti RPC esetén működik</string>
+    <string name="activity_type_invalid">Adj meg egy érvényes tevékenység típust (0–5, a 4 kivételével)</string>
+    <string name="activity_type_not_rich_presence">Az Egyéni állapot (4) és a Hang állapot (6) nem jelenik meg Rich Presence kártyaként</string>
+    <string name="activity_details_label">Részletek: fő leírás</string>
+    <string name="enter_details">Részletek megadása</string>
+    <string name="activity_state_label">Állapot: másodlagos állapot</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Játék játszása</string>
+    <string name="activity_listening_title">Hallgat %1$s</string>
+    <string name="activity_watching_title">Nézi %1$s</string>
+    <string name="activity_competiting_title">Versenyzik %1$s</string>
+    <string name="activity_competitive">Versengő</string>
+    <string name="activity_streaming_title">Streámol %1$s</string>
+    <string name="activity_type_playing">Játszás</string>
+    <string name="activity_type_streaming">Közvetítés</string>
+    <string name="activity_type_listening">Hallgatás</string>
+    <string name="activity_type_watching">Nézés</string>
+    <string name="activity_type_custom_status">Egyedi állapot</string>
+    <string name="activity_type_competing">Versenyzés</string>
+    <string name="activity_type_hang_status">Hang állapot</string>
+    <string name="activity_type_auto">Automatikus</string>
+    <string name="activity_fallback_music">zene</string>
+    <string name="activity_fallback_video">videó</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Automatikus · %1$s</string>
+    <string name="auto_detect_activity_type">Tevékenységtípus automatikus felismerése</string>
+    <string name="auto_detect_activity_type_desc">A zenei alkalmazások zenei, a videóalkalmazások videóként észlelésre kerülnek, így a YouTube Music már nem jelenik meg játékként. Egy adott alkalmazáshoz kiválasztott típus mindig elsőbbséget élvez.</string>
+    <string name="activity_type_fallback_desc">A nem felismerhető alkalmazásoknál, valamint minden alkalmazásnál használatos, ha az automatikus felismerés ki van kapcsolva.</string>
+    <string name="custom_activity_status">Egyedi tevékenység állapota</string>
+    <string name="custom_activity_status_desc">Felülírja az alapértelmezett tevékenység állapotát</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Online</string>
+    <string name="status_idle">Türelmi</string>
+    <string name="status_dnd">Ne zavarjon</string>
+    <string name="status_invisible_offline">Látogatható és offlineként jelenik meg</string>
+    <string name="status_offline">Offline</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Csoport: megjeleníti a csoport méretét és kapacitását</string>
+    <string name="party_max">Maximális csoport mérete</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">A csoport mérete egész számnak kell lennie</string>
+    <string name="party_less_than_zero">A csoport méretének nagyobbnak kell lennie nullánál</string>
+    <string name="party_greater_than_max">A jelenlegi csoport mérete nem haladhatja meg a maximális csoport méretet</string>
+    <string name="party_max_cannot_be_empty">A maximális csoport mérete nem lehet üres</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Időbélyeg engedélyezése</string>
+    <string name="activity_start_timestamps">Kezdő időbélyeg</string>
+    <string name="activity_stop_timestamps">Befejező időbélyeg</string>
+    <string name="start_timestamp_ms">Kezdő időbélyeg (milliszekundumban)</string>
+    <string name="end_timestamp_ms">Befejező időbélyeg (milliszekundumban)</string>
+    <string name="timestamp_mode">Időbélyeg módja</string>
+    <string name="timestamp_mode_default">Média / Alkalmazás (alapértelmezett)</string>
+    <string name="timestamp_mode_current">Ugyanaz, mint a jelenlegi nappalidő</string>
+    <string name="timestamp_mode_custom">Egyéni</string>
+    <string name="time_elapsed">%1$s eltelt</string>
+    <string name="time_left">%1$s maradt</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Tevékenység platformja</string>
+    <string name="platform_none_desktop">Nincs (Asztali)</string>
+    <string name="platform_desktop">Asztali</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC gombok</string>
+    <string name="button1_label">Tevékenység gomb 1 szövege</string>
+    <string name="button1_url">Gomb 1 URL</string>
+    <string name="button2_label">Tevékenység gomb 2 szövege</string>
+    <string name="button2_url">Gomb 2 URL</string>
+    <string name="activity_button_max_character">Maximális karakterlimit 31</string>
+    <string name="use_custom_buttons">Egyéni gombok használata</string>
+    <string name="use_custom_buttons_desc">Előre meghatározott gombok használata a Média RPC és AppDetection RPC-en.</string>
+    <string name="stream_url">Közvetítési URL</string>
+    <string name="stream_url_info">Csak a https://twitch.tv/ és https://youtube.com/ URL működni fog.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">Részletek URL</string>
+    <string name="rpc_state_url">Állapot URL</string>
+    <string name="rpc_large_url">Nagy kép URL</string>
+    <string name="rpc_small_url">Kis kép URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Nagy tevékenységi kép</string>
+    <string name="small_image">Kicsi tevékenységi kép</string>
+    <string name="large_text">Nagy tevékenységi szöveg</string>
+    <string name="small_text">Kicsi tevékenységi szöveg</string>
+    <string name="browse_files">Fájlok tallózása</string>
+    <string name="upload_image">Kép feltöltése</string>
+    <string name="show_cover_art">Borító megjelenítése</string>
+    <string name="show_cover_art_desc">Borító megjelenítése nagy képként</string>
+    <string name="rpc_hide_cover_art">Borítóképek elrejtése</string>
+    <string name="rpc_hide_cover_art_desc">Csak szöveg megjelenítése minden RPC típusnál (Média, Egyéni, Konzol, Kísérleti). A borítók nem jelennek meg a Discordon.</string>
+    <string name="rpc_default_cover_art_large">Alapértelmezett nagy borítókép</string>
+    <string name="rpc_default_cover_art_large_desc">Kép-URL nagy borítóképként, ha az értesítésnek nincs borítóképe</string>
+    <string name="rpc_default_cover_art_small">Alapértelmezett kis borítókép</string>
+    <string name="rpc_default_cover_art_small_desc">Kép-URL kis borítóképként, ha az értesítésnek nincs borítóképe</string>
+    <string name="use_low_res_icon">Alacsony felbontású képek használata</string>
+    <string name="use_low_res_icon_desc">Alacsonyabb felbontású alkalmazásikon használata az RPC megjelenítéséhez (kapcsolja be, ha az RPC összeomlik). Ez a beállítás alkalmazásokra is érvényes lesz.</string>
+    <string name="delete_saved_icon_urls">Mentett ikon hivatkozások törlése</string>
+    <string name="delete_saved_icon_urls_desc">Alkalmazásikon hivatkozások törlése a helyi fájlokból (csak szükség esetén használja, mert ez újra képeket küld a Discord szerverekhez, ami több adatot fogyaszt)</string>
+    <string name="use_imgur_desc">Használja az Imgur-t alternatív kép proxyként.</string>
+    <string name="set_imgur_client_id">Imgur ügyfél azonosító beállítása</string>
+    <string name="set_imgur_client_id_desc">Ha a képek nem jelennek meg az Imgurral, próbálja meg beállítani saját ügyfél azonosítóját</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC előnézet</string>
+    <string name="config_name">Konfiguráció neve</string>
+    <string name="config_name_empty">A konfiguráció neve nem lehet üres</string>
+    <string name="load_config">Betöltés fájlból</string>
+    <string name="save_config">Konfiguráció mentése</string>
+    <string name="delete_configs">Konfiguráció törlése</string>
+    <string name="share_config">Konfiguráció megosztása</string>
+    <string name="select_a_config">Konfiguráció kiválasztása</string>
+    <string name="configs_directory">Konfigurációs könyvtár</string>
+    <string name="custom_rpc_directory">Könyvtár az Egyedi RPC konfigurációk tárolásához</string>
+    <string name="select_directory">Könyvtár kiválasztása</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; sikeresen mentve</string>
+    <string name="error_saving_config_toast">Hiba a konfiguráció mentésekor</string>
+    <string name="delete_config_successfully_toast">%1$s sikeresen törölve</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Előző futás konfiguráció beállítása az Egyedi RPC mezőkben</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Az Egyedi RPC mezőinek automatikus beállítása az előző futó RPC-ből</string>
+    <string name="copy_to_custom_rpc">Másolás az egyéni RPC-be</string>
+    <string name="copy_to_custom_rpc_desc">A jelenlegi média/kézi jelenlét másolása az egyéni RPC szerkesztőjébe</string>
+    <string name="copied_to_custom_rpc">Másolva az egyéni RPC beállításába</string>
+    <string name="copy_to_custom_rpc_no_presence">Nincs másolandó jelenlét</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Egyéni RPC tábla</string>
+    <string name="custom_rpc_board_open">Egyéni RPC tábla megnyitása</string>
+    <string name="custom_rpc_board_open_desc">Egyéni jelenlét táblák kezelése és aktiválása</string>
+    <string name="custom_rpc_board_add">Tábla hozzáadása</string>
+    <string name="custom_rpc_board_edit">Tábla szerkesztése</string>
+    <string name="custom_rpc_board_delete">Tábla törlése</string>
+    <string name="custom_rpc_board_activate">Aktiválás</string>
+    <string name="custom_rpc_board_deactivate">Deaktiválás</string>
+    <string name="custom_rpc_board_label">Tábla felirata</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Egyedi RPC</string>
+    <string name="rpc_tab_console_presets">Konzol RPC</string>
+    <string name="rpc_tab_console_presets_desc">Válassz előbeállítást a Console RPC gyors beállításához. Minden értéket később a Custom RPC fülön finomhangolhat.</string>
+    <string name="rpc_tab_back_to_settings">Vissza a Custom RPC beállításokhoz</string>
+    <string name="console_options_title">Konzol RPC beállításai</string>
+    <string name="console_presets_title">Beállítások</string>
+    <string name="console_games_title">Játékok</string>
+    <string name="console_preset_games">Előre beállított játékok</string>
+    <string name="console_detected">Észlelve</string>
+    <string name="console_detected_in_game">Játékban</string>
+    <string name="console_detected_games">Felismert játékok</string>
+    <string name="console_detected_hint">Koppintson, hogy ezt a játékot használhassa a Console RPC-hez</string>
+    <string name="console_game_selected">%1$s kiválasztva Konzol RPC-hez</string>
+    <string name="console_auto_detect">DroidDeck / Eden automatikus felismerése</string>
+    <string name="console_include_spoofed">Hamisített buildeket is tartalmazza</string>
+    <string name="console_preset_name">Beállítás neve</string>
+    <string name="console_preset_new">Új beállítás</string>
+    <string name="console_preset_edit">Beállítás szerkesztése</string>
+    <string name="console_preset_applied">Beállítás alkalmazva</string>
+    <string name="console_preset_delete_title">Beállítás törlése?</string>
+    <string name="console_preset_delete_desc">A beállítás eltávolításra kerül a listából. A beépített beállítások nem törölhetők.</string>
+    <string name="console_preset_embedded">Beágyazott</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Alkalmazás kiválasztása</string>
+    <string name="app_preferences">Alkalmazás beállítások</string>
+    <string name="app_preferences_desc">Válassza ki, milyen alkalmazások engedélyezve vannak a Kísérleti RPC-hez</string>
+    <string name="turn_on_all_apps">Minden alkalmazás bekapcsolása</string>
+    <string name="turn_on_all_apps_desc">Média RPC bekapcsolása minden alkalmazáshoz</string>
+    <string name="turn_off_all_apps">Minden alkalmazás kikapcsolása</string>
+    <string name="turn_off_all_apps_desc">Média RPC kikapcsolása minden alkalmazáshoz</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Előadó neve engedélyezése</string>
+    <string name="enable_album_name">Album neve engedélyezése</string>
+    <string name="show_app_icon">Alkalmazás ikon megjelenítése</string>
+    <string name="show_channel_icon">Csatornaikon megjelenítése</string>
+    <string name="show_channel_icon_desc">A videó/csatorna avatarjának megjelenítése kis képként (csak egycsatornás videó/zene)</string>
+    <string name="show_playback_state">Lejátszási állapot megjelenítése</string>
+    <string name="show_song_as_title">Dal címeként megjelenítése</string>
+    <string name="show_app_name_in_details">Alkalmazásnév megjelenítése a részletekben</string>
+    <string name="show_app_name_in_details_desc">„ • alkalmazásnév” hozzáadása a média RPC jelenlét részletei sorához (2. sor)</string>
+    <string name="media_rpc_use_apps_rpc">Alkalmazások és játékok megjelenítése</string>
+    <string name="media_rpc_use_apps_rpc_desc">Amikor nem szól média, a jelenleg megnyitott alkalmazást vagy játékot jeleníti meg Discord-tevékenységként</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Média gomb hozzáadása</string>
+    <string name="use_youtube_button_desc">Automatikusan hozzáad egy kattintható gombot (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) a média lejátszása során</string>
+    <string name="link_to_artist_channel">Kapcsolódás az előadó csatornához</string>
+    <string name="link_to_artist_channel_desc">A gomb az előadó csatornához kapcsol, nem a dal/videóhoz</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Engedélyezze a Kísérleti RPC-nek, hogy felismerje a futó alkalmazásokat</string>
+    <string name="manual_rpc_detect_media">Engedélyezze a Kísérleti RPC-nek, hogy felismerje a média lejátszást</string>
+    <string name="manual_rpc_detect_artist">A Kézi RPC megjelenítheti az előadó nevét</string>
+    <string name="manual_rpc_detect_album">A Kézi RPC megjelenítheti az album nevét</string>
+    <string name="manual_rpc_title_toggle">Cím</string>
+    <string name="manual_rpc_title_toggle_desc">Dal információ megjelenítése a tevékenység címében az alkalmazás nevé helyett</string>
+    <string name="title_source_song">Dal neve</string>
+    <string name="title_source_artist">Előadó</string>
+    <string name="rpc_settings_button_configs">Média RPC és AppDetection RPC gombbeállításai</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Alkalmazás neve</string>
+    <string name="completion_app_name_detected">Felfedezett alkalmazás neve</string>
+    <string name="completion_media_title">Dísz/Video cím</string>
+    <string name="completion_media_artist">Fő előadó</string>
+    <string name="completion_media_author">Fő szerző</string>
+    <string name="completion_media_album">Album neve</string>
+    <string name="completion_media_album_artist">Album előadója</string>
+    <string name="completion_media_duration">Dal hossza</string>
+    <string name="completion_media_writer">Író</string>
+    <string name="completion_media_composer">Zenész</string>
+    <string name="completion_battery">Akkumulátor szintje</string>
+    <string name="completion_playback">Lejátszási állapot</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Bejelentkezés Discord Gatewayen keresztül</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Bejelentkezés helyi Discord alkalmazáson keresztül</string>
+    <string name="paste_account_token">Illeszd be a fióktokened kézzel</string>
+    <string name="logged_in">Bejelentkezve</string>
+    <string name="logout">Kijelentkezés</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Alkalmazás azonosító</string>
+    <string name="custom_application_id">Egyedi tevékenység alkalmazás azonosító</string>
+    <string name="custom_application_id_desc">Felülírja az alapértelmezett Discord alkalmazás azonosítót</string>
+    <string name="application_id_invalid">Adj meg egy érvényes alkalmazás-ID-t</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Kapcsolódási mód</string>
+    <string name="rpc_connection_method_desc">Válassza ki, hogyan kapcsolódik a Kizzy a Discordhoz</string>
+    <string name="currently_using">Jelenleg használt: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (a Discord-fiókja)</string>
+    <string name="rpc_connection_method_local">Helyi Discord alkalmazás (bejelentkezés nélkül)</string>
+    <string name="discord_oauth2_authorize">Kapcsolódás a Discordhoz</string>
+    <string name="discord_oauth2_authorize_desc">Engedélyezze a Kizzy-nek, hogy megjelenítse a tevékenységét a Discord-profilján</string>
+    <string name="discord_oauth2_client_id">Discord OAuth kliensazonosító</string>
+    <string name="discord_oauth2_client_id_desc">Opcionális Discord Alkalmazás azonosító (Client ID) a(z) https://discord.com/developers/applications címről. Hagyja üresen a Gateway-kapcsolat használatához.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC-alkalmazás %1$s</string>
+    <string name="tap_to_authorize_app">Koppintson a(z) %1$s alkalmazás engedélyezéséhez</string>
+    <string name="authorized_app">Engedélyezve • alkalmazás %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC-alkalmazás %1$s engedélyezve</string>
+    <string name="authorization_failed">Az engedélyezés nem sikerült</string>
+    <string name="unexpected_error">Váratlan hiba: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Felhasználói profil</string>
+    <string name="go_to_profile">Profilra lépés</string>
+    <string name="user_profile_bio">NÉZÜN</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Még nincs bemutatkozás.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">A bemutatkozás nem érhető el a Discord OAuth2-n keresztül. Jelentkezz be fiók tokennel a megjelenítéshez.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Teljes bemutatkozás megtekintése</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Kevesebb megjelenítése</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">RPC előnézet megnyitása</string>
+    <string name="user_profile_special_button">Speciális gomb</string>
+    <string name="user_profile_error">Nem sikerült frissíteni a felhasználói profilt:</string>
+    <string name="no_internet_user_profile">Nincs internetkapcsolat. Próbálja meg később újra.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Sötét téma</string>
+    <string name="amoled_theme">AMOLED téma</string>
+    <string name="follow_system">Rendszer követése</string>
+    <string name="dynamic_color">Dinamikus szín</string>
+    <string name="dynamic_color_desc">Színek alkalmazása a tápról</string>
+    <string name="primary_color">Elsődleges szín</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Téma stílusa</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Válaszd ki az alkalmazásban használt designt</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Beállítás</string>
+    <string name="setup_desc">A folytatás előtt ajánlott a szükséges műveletek elvégzése, hogy biztosítsuk, hogy az alkalmazás összes funkciója működjön.</string>
+    <string name="discord_setup_title">Mielőtt elkezdené</string>
+    <string name="discord_setup_desc">Győződjön meg róla, hogy a Discord lehetővé teszi a tevékenysége megjelenítését a profilján.</string>
+    <string name="discord_step1_title">1. lépés: Nyissa meg az adatvédelmi beállításokat</string>
+    <string name="discord_step1_content">Nyissa meg a Discord alkalmazást → koppintson a „Te” ikonjára (profilkép) → koppintson a Beállításokra (⚙️) → görgessen le, és koppintson a „Tartalom és közösség” elemre (vagy a régebbi alkalmazásverziókban a „Tevékenység adatvédelmére”).</string>
+    <string name="discord_step2_title">2. lépés: Kapcsolja be a tevékenység megosztását</string>
+    <string name="discord_step2_content">Keresse meg a „Saját tevékenységem megosztása” elemet, és kapcsolja be. A „Hol osztom meg a tevékenységemet” alatt válassza a „Megosztás az összes kiszolgálón” lehetőséget. Görgessen le a „Saját kiszolgálóim” részhez, és kapcsolja be azokat a kiszolgálókat, ahol szeretné látni az állapotát.</string>
+    <string name="discord_step3_title">3. lépés: Ellenőrizze az online állapotát</string>
+    <string name="discord_step3_content">Koppintson az állapotra (a felhasználónév alatt), és válassza az Online, a Tétlen vagy a Ne zavarjon lehetőséget. ⚠️ Ne használja a Láthatatlant — a Discord elrejti a Kizzy tevékenységét, amikor Láthatatlan.</string>
+    <string name="discord_tip_title">Nem találja a „Saját tevékenységem megosztása” elemet?</string>
+    <string name="discord_tip_content">A Discord egyes mobilverziói elrejtik ezt a kapcsolót. Nyissa meg a discord.com oldalt a Chrome-ban → engedélyezze az „Asztali webhely” funkciót → jelentkezzen be → Beállítások (⚙️) → Tevékenység adatvédelme → kapcsolja be a „Saját tevékenységem megosztása” elemet.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Engedély szükséges</string>
+    <string name="permission_granted">Engedélyezve</string>
+    <string name="permission_not_granted">Engedélyezve nincs, kattintson az engedélyezéshez</string>
+    <string name="grant_permission">Engedély megadása</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Tárolóhozzáférés</string>
+    <string name="request_for_storage_access">A konfigurációs funkciók működéséhez szükséges a tárolóhozzáférés. Kérjük, adja meg az engedélyt.</string>
+    <string name="text_after_permission_denied">A tárolóhozzáférés fontos, hogy ez az alkalmazás konfigurációkat mentsek nyilvános könyvtárakba. Kérjük, adja meg az engedélyt.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Értesítési hozzáférési engedély</string>
+    <string name="usage_access">Használati hozzáférés szükséges</string>
+    <string name="usage_access_desc">Használati hozzáférés szükséges az alkalmazáshoz, hogy megszerezze a futó alkalmazást</string>
+    <string name="allow_usage_access">Használati hozzáférés engedélyezése</string>
+    <string name="allow_usage_access_desc">2. lépés: Nyisd meg a Használati hozzáférés beállításait, és kapcsold be a Kizzy-Enhanced-et.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Az alkalmazásfelismerés RPC-hez Használati hozzáférés szükséges. Engedélyezd a Beállításokban.</string>
+    <string name="post_notification">Értesítés közzététele</string>
+    <string name="request_for_post_notification">Engedély megadása az értesítés megjelenítéséhez</string>
+    <string name="request_for_notification_access">Értesítési hozzáférés szükséges az alkalmazáshoz, hogy média adatokat lekérhessen.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Akkumulátor-optimalizálás</string>
+    <string name="battery_optimization_desc">A Kizzy futása a háttérben, hogy a Discord Rich Presence ne álljon le egy idő után</string>
+    <string name="battery_optimization_unrestricted">Korlátozás nélküli</string>
+    <string name="battery_optimization_restricted">Korlátozott</string>
+    <string name="background_data_usage">Háttér adathasználat</string>
+    <string name="background_data_usage_desc">Engedélyezze a Kizzy számára a mobiladat-használatot a háttérben, hogy a Rich Presence továbbra is működjön, amíg az alkalmazás be van zárva</string>
+    <string name="background_data_usage_allowed">Engedélyezett</string>
+    <string name="background_data_usage_restricted">Korlátozott</string>
+    <string name="background_data_open_settings">Nyissa meg az adatbeállításokat</string>
+    <string name="background_data_settings_error">Nem lehet megnyitni a háttéradatok beállításait ezen az eszközön</string>
+    <string name="background_data_fallback_hint">Ha eszköze megnyitotta az Alkalmazásinformációkat, keresse meg a Háttéradatok, Adathasználat vagy Akkumulátor/Alkalmazás akkumulátorkímélő lehetőséget, és engedélyezze a háttértevékenységet.</string>
+    <string name="use_a_vpn_desc">A Discord bejelentkezés nem lehet, hogy működik az Ön országában VPN/DPI nélkül. Kérjük, használjon VPN/DPI-t a folytatáshoz.</string>
+    <string name="user_data_policy">Ez az alkalmazás nem gyűjt felhasználói adatokat</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Naplók</string>
+    <string name="pause_logs">Naplók szüneteltetése</string>
+    <string name="resume_logs">Naplók folytatása</string>
+    <string name="filter_logs">Naplók szűrése</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Ugrás a tetejére</string>
+    <string name="jump_to_bottom">Ugrás az aljára</string>
+    <string name="save_logs_to_file">Naplókok mentése fájlba</string>
+    <string name="logs_saved_toast">A naplókok a(z) %1$s fájlba lettek mentve</string>
+    <string name="logs_save_error">A naplók mentése nem sikerült</string>
+    <string name="tap_to_collapse">Koppintson az összecsukáshoz</string>
+    <string name="app_crashed">Alkalmazás összeomlott</string>
+    <string name="share_crash_logs">NAPLOK MEGOSZTÁSA</string>
+    <string name="share_crash_logs_desc">Kérjük, küldje el a naplókat a Discord csatornára a következő veremnyomkövetéssel:</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Változási napló</string>
+    <string name="update_check_for_update">Frissítés ellenőrzése…</string>
+    <string name="update_no_updates_available">Nincs elérhető frissítés</string>
+    <string name="update_installing">Telepítés…</string>
+    <string name="update_download_error">Letöltés sikertelan. Próbálja meg újra.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Delta letöltése</string>
+    <string name="ota_stage_applying_delta">Delta alkalmazása</string>
+    <string name="ota_stage_downloading_entry_bundle">Entry Bundle letöltése</string>
+    <string name="ota_stage_applying_entry_delta">Entry Delta alkalmazása</string>
+    <string name="ota_stage_rebuilding_apk">APK újraépítése</string>
+    <string name="ota_stage_downloading_update">Frissítés letöltése</string>
+    <string name="ota_stage_verifying_checksum">Ellenőrzőösszeg ellenőrzése</string>
+    <string name="ota_update_ready">Frissítés kész</string>
+    <string name="ota_ready_to_install">A(z) %1$s (%2$d) telepítésre kész.</string>
+    <string name="ota_reconstructed_delta">ABI delta patch segítségével újraépítve &amp; ellenőrizve.</string>
+    <string name="ota_full_apk_verified">Teljes APK letöltve &amp; ellenőrizve.</string>
+    <string name="ota_install">Telepítés</string>
+    <string name="ota_update_error">Frissítési hiba</string>
+    <string name="update_status_ready">Kész</string>
+    <string name="update_status_preparing_delta">Entry-delta patch előkészítése...</string>
+    <string name="update_status_downloading_full">Teljes kiadási APK letöltése...</string>
+    <string name="update_status_patched_ready">Patchelt APK telepítésre kész</string>
+    <string name="update_status_full_ready">Teljes APK telepítésre kész</string>
+    <string name="update_status_update_ready">Frissítés telepítésre kész</string>
+    <string name="update_status_installing">Csomagtelepítő megnyitása...</string>
+    <string name="update_status_failed">A frissítés nem sikerült</string>
+    <string name="update_install_delta">Delta telepítése</string>
+    <string name="update_install_apk">APK telepítése</string>
+    <string name="update_unable_launch_installer">A telepítő indítása nem sikerült</string>
+    <string name="update_prepare_failed">Nem sikerült előkészíteni a frissítést</string>
+    <string name="update_enable_unknown_apps">Engedélyezze az „Ismeretlen alkalmazások telepítése” beállítást a Kizzy számára, majd próbálja újra.</string>
+    <string name="update_entry_delta_fallback">Az entry-delta telepítése nem fejeződött be; a teljes APK letöltése folyamatban.</string>
+    <string name="apk_missing_or_unreadable">Az APK-fájl hiányzik vagy nem olvasható: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider útvonalhiba: %1$s</string>
+    <string name="apk_no_installer">Nincs Android csomagtelepítő ezen az eszközön</string>
+    <string name="apk_permission_denied">Jogosultság megtagadva az APK-telepítő indítása közben</string>
+    <string name="apk_installer_launch_failed">Nem sikerült elindítani az APK-telepítőt</string>
+    <string name="apk_unknown_sources_error">Nem sikerült megnyitni az Ismeretlen alkalmazásforrások beállításait</string>
+    <string name="auto_check_update">Automatikus frissítéskeresés</string>
+    <string name="auto_check_update_desc">Indításkor automatikusan ellenőrzi az alkalmazás új verzióit.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">GitHub tároló megtekintése</string>
+    <string name="github_latest_release">&quot;Legújabb kiadás &quot;</string>
+    <string name="github_latest_release_desc">Új verzió és módosítési napló keresése</string>
+    <string name="github_discussions">GitHub vitafórum</string>
+    <string name="github_discussions_desc">Kérdések feltevése, hibák bejelentése vagy visszajelzés megosztása</string>
+    <string name="github_issue">GitHub hiba</string>
+    <string name="github_issue_desc">Hibabejelentés vagy funkciókérés beküldése</string>
+    <string name="privacy_policy">Adatvédelmi irányelv</string>
+    <string name="privacy_policy_desc">Adatvédelmi irányelv megtekintése</string>
+    <string name="credits">Köszönet</string>
+    <string name="credits_desc">Köszönet a használt könyvtárak és Közreműködőknek</string>
+    <string name="design_credits">Tervezés köszönet</string>
+    <string name="contributors">Közreműködők</string>
+    <string name="drawer_subtitle_help">SÚGÓ</string>
+    <string name="drawer_faq">GYIK</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm engedélyezése</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Felhasználónév</string>
+    <string name="lastfm_password">Jelszó</string>
+    <string name="lastfm_login">Bejelentkezés</string>
+    <string name="lastfm_logout">Kijelentkezés</string>
+    <string name="lastfm_get_token">Token lekérése</string>
+    <string name="lastfm_get_session">Munkamenet lekérése</string>
+    <string name="lastfm_authenticated">Hitelesítve</string>
+    <string name="lastfm_not_authenticated">Nincs hitelesítve</string>
+    <string name="lastfm_show_password">Jelszó megjelenítése</string>
+    <string name="lastfm_hide_password">Jelszó elrejtése</string>
+    <string name="login_with_username_password">Bejelentkezés felhasználónévvel/jelszóval</string>
+    <string name="lastfm_authorize_toast">Engedélyezze a böngészőben, majd kattintson a Munkamenet lekérése gombra</string>
+    <string name="lastfm_enter_credentials">Előbb adja meg a felhasználónevet és a jelszót</string>
+    <string name="lastfm_get_session_failed">A Last.fm munkamenet lekérése nem sikerült: %1$s</string>
+    <string name="lastfm_login_failed">A Last.fm bejelentkezés nem sikerült</string>
+    <string name="lastfm_login_failed_detail">A Last.fm bejelentkezés nem sikerült: %1$s</string>
+    <string name="lastfm_logged_in">Bejelentkezve a Last.fm oldalára</string>
+    <string name="lastfm_logged_in_as">Bejelentkezve a Last.fm oldalára: %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm engedélyezése</string>
+    <string name="librefm_api_key">Libre.fm API-kulcs</string>
+    <string name="librefm_secret">Libre.fm API titkos kulcs</string>
+    <string name="librefm_username">Libre.fm felhasználónév</string>
+    <string name="librefm_password">Libre.fm jelszó</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz engedélyezése</string>
+    <string name="listenbrainz_user_token">Felhasználói token</string>
+    <string name="listenbrainz_user_token_desc">A token a(z) https://listenbrainz.org/profile/ címről szerezhető be.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz felhasználói token</string>
+    <string name="listenbrainz_setup_desc">Nyissa meg ListenBrainz-profilját az AuthTabIntent segítségével, másolja ki a felhasználói tokenjét, majd illessze be alább.</string>
+    <string name="open_listenbrainz_profile">ListenBrainz profil megnyitása</string>
+    <string name="connected_as">Csatlakozva mint %1$s</string>
+    <string name="verify_and_save">Ellenőrzés &amp; Mentés</string>
+    <string name="listenbrainz_enter_token_first">Előbb adja meg a ListenBrainz felhasználói tokenjét</string>
+    <string name="listenbrainz_token_saved">A ListenBrainz token elmentve</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Jelenlegi csapatméret megjelenítése</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord ranglista</string>
+    <string name="discord_leaderboard_desc">Ranglista közzététele a Discord csatornán</string>
+    <string name="discord_leaderboard_enabled">Discord ranglista engedélyezése</string>
+    <string name="discord_leaderboard_bot_token">Bot token</string>
+    <string name="discord_leaderboard_bot_token_desc">Discord bot token csatornahozzáféréssel</string>
+    <string name="discord_leaderboard_channel_id">Csatorna azonosító</string>
+    <string name="discord_leaderboard_channel_id_desc">Discord csatorna azonosító a ranglista bejegyzésekhez</string>
+    <string name="discord_leaderboard_interval">Frissítési intervallum (perc)</string>
+    <string name="discord_leaderboard_interval_desc">Hányszor kerüljön közzétételre a ranglista-frissítés</string>
+    <string name="discord_leaderboard_max_entries">Maximális bejegyzések</string>
+    <string name="discord_leaderboard_max_entries_desc">A bejegyzések maximális száma közzétételenként</string>
+    <string name="discord_leaderboard_title">Ranglista címe</string>
+    <string name="discord_leaderboard_title_desc">Beágyazás címe</string>
+    <string name="discord_leaderboard_description">Leírás</string>
+    <string name="discord_leaderboard_description_desc">Beágyazás leírása</string>
+    <string name="discord_leaderboard_submit_score">Pontszám beküldése</string>
+    <string name="discord_leaderboard_submit_score_desc">Ranglista-pontszám kézi beküldése</string>
+    <string name="discord_leaderboard_connection">Kapcsolat</string>
+    <string name="discord_leaderboard_embed">Beágyazás</string>
+    <string name="discord_leaderboard_updates">Frissítések</string>
+    <string name="discord_leaderboard_top_entries">Legjobb bejegyzések</string>
+    <string name="discord_leaderboard_no_entries">Még nincs beküldött pontszám.</string>
+    <string name="discord_leaderboard_post_now">Közzététel most</string>
+    <string name="discord_leaderboard_post_now_desc">A jelenlegi ranglista elküldése a beállított csatornára</string>
+    <string name="discord_leaderboard_post_success">Ranglista közzétéve</string>
+    <string name="discord_leaderboard_post_failed">A ranglista nem küldhető el. Ellenőrizd a bot token, a csatorna azonosító és a jogosultságokat.</string>
+    <string name="discord_leaderboard_no_scores">Nincs közzéteendő pontszám.</string>
+    <string name="discord_leaderboard_config_missing">Adj hozzá egy bot token és csatorna azonosítót a közzétételhez</string>
+    <string name="discord_leaderboard_invalid_value">Adj meg egy érvényes értéket</string>
+    <string name="discord_leaderboard_player_name">Játékos neve</string>
+    <string name="discord_leaderboard_score">Pontszám</string>
+    <string name="discord_leaderboard_game_id_optional">Játék azonosító (nem kötelező)</string>
+    <string name="discord_leaderboard_score_saved">Pontszám beküldve</string>
+    <string name="discord_leaderboard_entry_points">%1$d pont</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">A Discord Gateway esemény nem olvasható; újracsatlakozás, ha lehetséges.</string>
+    <string name="api_key">API-kulcs</string>
+    <string name="api_secret">API-titok</string>
+    <string name="activity_details">Tevékenység részletei</string>
+    <string name="activity_large_image">Nagy tevékenységi kép</string>
+    <string name="activity_large_text">Nagy tevékenységi szöveg</string>
+    <string name="activity_name">Tevékenység neve</string>
+    <string name="activity_state">Tevékenység állapota</string>
+    <string name="activity_type">Tevékenység típusa</string>
+    <string name="all_rpc_modes_off">Minden RPC mód kikapcsolva</string>
+    <string name="app_detection">Alkalmazásfelismerés</string>
+    <string name="apply_custom_presence">Egyéni jelenlét alkalmazása</string>
+    <string name="artist_album">Előadó · Album</string>
+    <string name="authorize">Engedélyezd</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Engedélyezd a Music Presence-t a böngésződben, majd kattints a 'Bejelentkezés befejezése' gombra.</string>
+    <string name="auto_detect">Automatikus felismerés</string>
+    <string name="bio">Életrajz</string>
+    <string name="bot_gateway_is_ready">Bot Gateway készen áll.</string>
+    <string name="bot_activity_updated">Bot tevékenysége frissítve.</string>
+    <string name="browser_tabs">Böngészőlapok</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Böngésző megnyitva. Várakozás a Discord engedélyezésére...</string>
+    <string name="canceling_browser_sign_in">Böngészőbe bejelentkezés visszavonása...</string>
+    <string name="channel">Csatorna</string>
+    <string name="connect">Csatlakozz</string>
+    <string name="connected_to_discord_desktop">Csatlakoztatva a Discord asztali géphez.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Csatlakozás a Discord Gateway-hez botként...</string>
+    <string name="connecting_to_discord_desktop">Csatlakozás a Discord asztali géphez...</string>
+    <string name="connecting">Csatlakozás…</string>
+    <string name="custom_rpc_applied">Egyéni RPC alkalmazva.</string>
+    <string name="dark">Sötét</string>
+    <string name="desktop_rpc">Asztali RPC</string>
+    <string name="desktop_activity_updated">Asztali tevékenység frissítve.</string>
+    <string name="detect_now">Észlelés most</string>
+    <string name="detection">Észlelés</string>
+    <string name="detection_sources">Észlelési források</string>
+    <string name="disconnect">Kapcsolat bontása</string>
+    <string name="disconnected">Kapcsolat bontva.</string>
+    <string name="disconnecting">Kapcsolat bontása...</string>
+    <string name="disconnecting_1">Kapcsolat bontása…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">A Discord Gateway bezárta a kapcsolatot; az ügyfél újra próbál csatlakozni.</string>
+    <string name="discord_gateway_connection_ended">A Discord Gateway kapcsolat bontva.</string>
+    <string name="discord_login">Bejelentkezés a Discordon</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">A Discord OAuth munkamenet lejárta; jelentkezz be újra.</string>
+    <string name="discord_oauth2_login_cancelled">A Discord OAuth2 bejelentkezés törölve.</string>
+    <string name="discord_oauth2_login_timed_out">A Discord OAuth2 bejelentkezés lejárt.</string>
+    <string name="discord_dark">Discord sötét</string>
+    <string name="discord_light">Discord világos</string>
+    <string name="discord_login_was_cancelled">A Discord bejelentkezés törölve lett.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Minden RPC gombnak szüksége van egy címke és egy URL-re.</string>
+    <string name="enable_app_detection">Alkalmazásfelismerés engedélyezése</string>
+    <string name="enter_a_discord_bot_token">Adja meg a Discord bot tokent.</string>
+    <string name="enter_a_listenbrainz_user_token">Adja meg a ListenBrainz felhasználói tokent.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Adja meg az tevékenység részleteit vagy állapotát a csatlakozás előtt.</string>
+    <string name="enter_an_activity_name">Adja meg a tevékenység nevét.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Először adja meg a Discord alkalmazás numerikus azonosítóját.</string>
+    <string name="field_urls">Mező URL-ek</string>
+    <string name="finish_sign_in">Bejelentkezés befejezése</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Először végezze el a böngészőben nyitott hitsigazolást.</string>
+    <string name="follow_system_language">Kövesse a rendszer nyelvét</string>
+    <string name="idle_press_detect_now">Tétel — nyomja meg a Detect-et most</string>
+    <string name="last_fm_api_key">Last.fm API kulcs</string>
+    <string name="last_fm_api_secret">Last.fm API titok</string>
+    <string name="libre_fm_api_key">Libre.fm API kulcs</string>
+    <string name="libre_fm_api_secret">Libre.fm API titok</string>
+    <string name="light">Világos</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">A ListenBrainz nem használ ezt az engedélyezési folyamatot.</string>
+    <string name="listenbrainz_token_saved_1">A ListenBrainz token mentve.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">A ListenBrainz felhasználói tokent használ a böngészőhitsigazolás helyett.</string>
+    <string name="listening_to_music">Zene hallgatása</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Botként bejelentkezve. A token titkosítva tárolva van az OS hitelesítő tárolójában.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Kijelentkezve; a mentett bot hitelesítő adatok eltávolítva lettek.</string>
+    <string name="logging_out">Kijelentkezés…</string>
+    <string name="login">Bejelentkezés</string>
+    <string name="login_with_discord">Bejelentkezés Discorddal</string>
+    <string name="media_players">Médialejátszók</string>
+    <string name="media_detection">Médiafelismerés</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">A média idősora meghaladja a Discord időbélyegkorlátainak határait.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — asztali verzió a Kizzy Enhancedből.</string>
+    <string name="native_now_playing">Nativ mostaná lejátszás</string>
+    <string name="no_about_me_text_is_set_on_this_account">Ezen a fiókon nincs beállítva Névjegy szöveg.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Nincs beállítva egyéni avatar vagy profilbannér.</string>
+    <string name="no_media_detected_yet">Még nincs média észlelve.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Nincs média észlelve. Lejtsz valamit támogatott alkalmazásban vagy böngészőben.</string>
+    <string name="not_connected">Nem csatlakozik</string>
+    <string name="not_connected_1">Nem csatlakozik.</string>
+    <string name="not_logged_in">Nem bejelentkezve</string>
+    <string name="not_signed_in">Nincs mentett munkamenet</string>
+    <string name="numeric_application_id">Alkalmazás numerikus azonosítója</string>
+    <string name="open">Megnyitás</string>
+    <string name="open_sign_in_link">Bejelentkezési link megnyitása</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">A Discord bejelentkezési linkje megnyitva a böngésződben.</string>
+    <string name="opening_browser">Böngésző megnyitása…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">A lejátszási pozíció nem haladhat meg a pista hosszát.</string>
+    <string name="profile">Profil</string>
+    <string name="profile_artwork_loaded_from_discord">A profilkép a Discorból betöltve.</string>
+    <string name="rpc_settings">RPC beállítások</string>
+    <string name="rpc_button_urls_must_use_http_or_https">A RPC gomb URL-jeinek HTTP-t vagy HTTPS-t kell használniuk.</string>
+    <string name="remember_bot_token">Bot token emlékeztetése</string>
+    <string name="reset_to_english">Visszaállítás angolra</string>
+    <string name="save_token">Token mentése</string>
+    <string name="saving">Mentés…</string>
+    <string name="scanning_for_media">Médiák keresése…</string>
+    <string name="scrobbling">Scrobbeling</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">A scrobbelinghez szükség a pista címére és előadóra is.</string>
+    <string name="show_album_name">Albumnév megjelenítése</string>
+    <string name="show_artist_name">Előadónév megjelenítése</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Jelentkezz be újra a Discord profiladatok betöltéséhez.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Kiléptél a Discórdából; az OAuth2 token visszavonva lett.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Kiléptél. Nem található mentett OAuth2-munkamenet.</string>
+    <string name="signing_out_of_discord">Kijelentkezés a Discórdából...</string>
+    <string name="signing_out">Kijelentkezés…</string>
+    <string name="starting_discord_oauth2_login">Discord OAuth2 bejelentkezés indítása...</string>
+    <string name="system_default">Rendszer alapértelmezett</string>
+    <string name="update_presence">Jelenlét frissítése</string>
+    <string name="user_token">Felhasználói token</string>
+    <string name="asset_key_or_url">asset kulcs vagy URL</string>
+    <string name="hover_text">hover szöveg</string>
+</resources>

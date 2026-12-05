@@ -1,0 +1,773 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy lasterbidea</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Ongi etorri</string>
+    <string name="features">Ezaugarriak</string>
+    <string name="account">Kontua</string>
+    <string name="display">Erakutsi</string>
+    <string name="about">Honi buruzko</string>
+    <string name="settings">Ezarpenak</string>
+    <string name="advanced_settings">Ezarpen aurreratuak</string>
+    <string name="general_settings">Orokorra</string>
+    <string name="language">Hizkuntza</string>
+    <string name="version">Bertsioa</string>
+    <string name="more">Gehiago</string>
+    <string name="coming_soon">Laster</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Piztuta</string>
+    <string name="state_off">Itzalita</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Bai</string>
+    <string name="cancel">Utzi</string>
+    <string name="confirm">Berretsi</string>
+    <string name="save">Gorde</string>
+    <string name="delete">Ezabatu</string>
+    <string name="clear">Garbitu</string>
+    <string name="clear_all_fields">Garbitu eremu guztiak</string>
+    <string name="copy">Kopiatu</string>
+    <string name="copied_to_clipboard">Arbelera kopiatuta</string>
+    <string name="paste">Itsatsi</string>
+    <string name="update">Eguneratu</string>
+    <string name="restart">Berriz hasi</string>
+    <string name="stop">Gelditu</string>
+    <string name="exit">Irten</string>
+    <string name="skip">Saltatu</string>
+    <string name="search">Bilatu</string>
+    <string name="search_placeholder">Bilatu…</string>
+    <string name="selected">Hautatuta</string>
+    <string name="are_you_sure">Ziur zaude?</string>
+    <string name="retry">Saiatu berriro</string>
+    <string name="learn_more">Gehiago  Learn</string>
+    <string name="mandatory">Derrigorrezkoa</string>
+    <string name="optional">Aukerakoa</string>
+    <string name="auto_scroll">Korritze automatikoa</string>
+    <string name="compact_mode">Modu trinkoa</string>
+    <string name="developer_mode">Garatzaile modua</string>
+    <string name="idling_notification">Esku…</string>
+    <string name="no_internet_connection">Internet konexiorik ez dago</string>
+    <string name="unknown_error">Errore gabe aurrezitutako bat gertatu da</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Gehitu RPC</string>
+    <string name="home_add_rpc_tooltip">Gehitu RPC instantzia berria (Multimedia, Eskuz edo Pertsonalizatua)</string>
+    <string name="add_rpc_select_type">Hautatu RPC mota:</string>
+    <string name="choose_rpc">Aukeratu RPC bat</string>
+    <string name="rich_presence_active">Rich Presence aktibo</string>
+    <string name="stop_rpc">Gelditu RPC</string>
+    <string name="stop_rpc_toast">Zerbitzu guztiak geldituta</string>
+    <string name="service_enabled">Zerbitzua gaituta</string>
+    <string name="hide_on_pause">Ezkutatu RPC pausatzean</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Aplikazioen detekzioa RPC</string>
+    <string name="app_detection_rpc_details">Kizzy-k zure uneko jarduera Discord-en aplikazio-detekzio RPC-rekin partekatzeko aukera ematen dizu, zure gailuan erabiltzen ari zaren aplikazioa detektatuz.</string>
+    <string name="enable_app_detection_rpc">Gaitu aplikazioen detekzio RPC-a</string>
+    <string name="start_app_detection_rpc">Hasi aplikazio-detekzio RPC-a</string>
+    <string name="start_app_detection_rpc_toast">Aplikazio-detekzioa RPC hasi da</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Multimedia RPC</string>
+    <string name="media_rpc_details">Zure uneko multimedia-konbinazioa erabiltzen du Discorderako Media RPC-rekin.</string>
+    <string name="enable_media_rpc">Gaitu Media RPC</string>
+    <string name="start_media_rpc">Hasi Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC hasi da</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC pertsonalizatua</string>
+    <string name="custom_rpc_details">Rich Presence pertsonalizatua sortzea ahalbidetzen du Custom RPC-rekin.</string>
+    <string name="enable_custom_rpc">Gaitu Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC hasi da</string>
+    <string name="custom_rpc_running">Custom RPC martxan</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Aurrez definitutako txantiloiak erabiliz Discord egoera ezartzea ahalbidetzen du Console RPC-rekin.</string>
+    <string name="enable_console_rpc">Gaitu Console RPC</string>
+    <string name="start_console_rpc_toast">Console RPC hasi da</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Eskuzko RPC</string>
+    <string name="manual_rpc_details">Txandakatu aplikazioen detekzio RPC eta Media RPC artean.</string>
+    <string name="enable_manual_rpc">Gaitu Manual RPC</string>
+    <string name="start_manual_rpc">Hasi Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC hasi da</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Hasi aplikazioa orain</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Izena: Jokoaren edo aplikazioaren izena</string>
+    <string name="activity_type_label">Mota: Jokalariak zer egiten duen (adib., “Jolasten”, “Ikusten”, “Entzuten”)</string>
+    <string name="custom_activity_type_desc">Jarduera-mota lehenetsia gainidazten du. Multimedia eta
+        RPC esperimentalerako bakarrik funtzionatzen du</string>
+    <string name="activity_type_invalid">Sartu jarduera-mota baliozkoa (0-5, 4 izan ezik)</string>
+    <string name="activity_type_not_rich_presence">Egoera pertsonalizatua (4) eta Hang egoera (6) ez dira Rich Presence txartel gisa erakusten</string>
+    <string name="activity_details_label">Xehetasunak: Azalpen nagusia</string>
+    <string name="enter_details">Sartu xehetasunak</string>
+    <string name="activity_state_label">Egoera: Bigarren mailako egoera</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Jokua jokuan</string>
+    <string name="activity_listening_title">%1$s entzuten</string>
+    <string name="activity_watching_title">%1$s ikusten</string>
+    <string name="activity_competiting_title">%1$s-rekin lehian</string>
+    <string name="activity_competitive">Lehiakorra</string>
+    <string name="activity_streaming_title">%1$s-n transmititzen</string>
+    <string name="activity_type_playing">Jolasten</string>
+    <string name="activity_type_streaming">Transmititzen</string>
+    <string name="activity_type_listening">Entzuten</string>
+    <string name="activity_type_watching">Ikusten</string>
+    <string name="activity_type_custom_status">Egoera pertsonalizatua</string>
+    <string name="activity_type_competing">Lehiatzen</string>
+    <string name="activity_type_hang_status">Hang egoera</string>
+    <string name="activity_type_auto">Automatikoa</string>
+    <string name="activity_fallback_music">musika</string>
+    <string name="activity_fallback_video">bideoa</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Automatikoa · %1$s</string>
+    <string name="auto_detect_activity_type">Jarduera mota auto-detectatu</string>
+    <string name="auto_detect_activity_type_desc">Musika aplikazioak musikatzat eta bideo aplikazioak bideotat detektatzen dira, beraz YouTube Music jada joko gisa ez da agertzen. Mota batek aplikazio bakarreko bat aukeratzen badu, beti nagusia izaten da.</string>
+    <string name="activity_type_fallback_desc">Erabiltzen da aplikazio ezagutuak ez direnentzat, eta aplikazio guztietarako ere detekzio automatikoa itzalita dagoenean.</string>
+    <string name="custom_activity_status">Ekintza egoera pertsonalizatua</string>
+    <string name="custom_activity_status_desc">Ekintza egoera lehenetsia gainditzen du</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Linean</string>
+    <string name="status_idle">Esku</string>
+    <string name="status_dnd">Ez irutsi</string>
+    <string name="status_invisible_offline">Ezkutatuta eta offline gisa agertzen da</string>
+    <string name="status_offline">Lineaz kanpo</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Taldea: Taldearen tamaina eta edukiera erakusten du</string>
+    <string name="party_max">Taldearen gehienezko tamaina</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">Taldearen tamaina zenbakizko osoa izan behar du</string>
+    <string name="party_less_than_zero">Taldearen tamaina zero baino handiagoa izan behar du</string>
+    <string name="party_greater_than_max">Uneko taldearen tamainak ezin du gaindik beste taldearen gehienezko tamaina</string>
+    <string name="party_max_cannot_be_empty">Taldearen gehienezko tamaina hutsik egon ezin da</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Gaitu denborak</string>
+    <string name="activity_start_timestamps">Hasierako denborak</string>
+    <string name="activity_stop_timestamps">Amaierako denborak</string>
+    <string name="start_timestamp_ms">Hasierako denbora (milisegundoetan)</string>
+    <string name="end_timestamp_ms">Amaierako denbora (milisegundoetan)</string>
+    <string name="timestamp_mode">Denbora modua</string>
+    <string name="timestamp_mode_default">Multimedia / Aplikazioa (lehetsia)</string>
+    <string name="timestamp_mode_current">Eguneko uneko orduarekin bere</string>
+    <string name="timestamp_mode_custom">Pertsonalizatuta</string>
+    <string name="time_elapsed">%1$s pasatuta</string>
+    <string name="time_left">%1$s geratzen</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Ekintzaren plataforma</string>
+    <string name="platform_none_desktop">Bat ere ez (mahai-gunea)</string>
+    <string name="platform_desktop">Mahai-gunea</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC botoiak</string>
+    <string name="button1_label">1. botoiaren testua</string>
+    <string name="button1_url">1. botoiaren URL-a</string>
+    <string name="button2_label">2. botoiaren testua</string>
+    <string name="button2_url">2. botoiaren URL-a</string>
+    <string name="activity_button_max_character">Gehieneko karaktere mugarrenda 31 da dira</string>
+    <string name="use_custom_buttons">Erabili zure botoiak</string>
+    <string name="use_custom_buttons_desc">Erabili aurrez definitutako botoiak multimedia RPC eta aplikazio-detekzio RPCan erakusteko.</string>
+    <string name="stream_url">Transmizioaren URL-a</string>
+    <string name="stream_url_info">https://twitch.tv/ eta https://youtube.com/ URL-ek bakarrik funtzionatuko dute.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">Xehetasunen URLa</string>
+    <string name="rpc_state_url">Egoeraren URLa</string>
+    <string name="rpc_large_url">Irudi handiaren URLa</string>
+    <string name="rpc_small_url">Irudi txikiaren URLa</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Ekintzaren irudi handia</string>
+    <string name="small_image">Ekintzaren irudi txikia</string>
+    <string name="large_text">Ekintzaren testu handia</string>
+    <string name="small_text">Ekintzaren testu txikia</string>
+    <string name="browse_files">Fitxategiak arakatu</string>
+    <string name="upload_image">Irratzi irudia</string>
+    <string name="show_cover_art">Erakutsi estalkia</string>
+    <string name="show_cover_art_desc">Erakutsi albumaren estalkia irudi handi gisa</string>
+    <string name="rpc_hide_cover_art">Ezkutatu azal-irudiak</string>
+    <string name="rpc_hide_cover_art_desc">Erakutsi testua soilik RPC mota guztietan (multimedia, pertsonalizatua, kontsola, Eskuzko). Azalak ez dira Discorden agertuko.</string>
+    <string name="rpc_default_cover_art_large">Azal handi lehenetsia</string>
+    <string name="rpc_default_cover_art_large_desc">Irudiaren URLa azal handi gisa erabiltzeko jakinarazpenak azalik ez duenean</string>
+    <string name="rpc_default_cover_art_small">Azal txiki lehenetsia</string>
+    <string name="rpc_default_cover_art_small_desc">Irudiaren URLa azal txiki gisa erabiltzeko jakinarazpenak azalik ez duenean</string>
+    <string name="use_low_res_icon">Erabili erresoluzio txikiko irudiak</string>
+    <string name="use_low_res_icon_desc">Erabili bereizmen txikiagoko aplikazio-ikonoa RPCan erakusteko (aktibatu
+        hau RPCa hondatzen bada). Ezarpen hau aplikazioei ere aplikatuko zaie.</string>
+    <string name="delete_saved_icon_urls">Gordetako ikonoen estekak ezabatu</string>
+    <string name="delete_saved_icon_urls_desc">Ezabatu tokiko fitxategietan gordetako aplikazio-ikonoen URLak (erabili bakarrik behar izanez gero, irudiak berriro Discord zerbitzariei bidaltzen baitzaizkie eta datu gehiago
+        kontsumitzen baitira)</string>
+    <string name="use_imgur_desc">Erabili Imgur irudi-proxy alternatibo bezala.</string>
+    <string name="set_imgur_client_id">Ezarri Imgur bezeroaren ID-a</string>
+    <string name="set_imgur_client_id_desc">Irudiak Imgurekin ikusten ez badira, saia zaitezke zure
+        bezero IDa ezartzen</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC-aren aurreikusia</string>
+    <string name="config_name">Konfigurazioaren izena</string>
+    <string name="config_name_empty">Konfigurazioaren izena hutsik egon ezin da</string>
+    <string name="load_config">Kargatu fitxategietatik</string>
+    <string name="save_config">Konfigurazioa gorde</string>
+    <string name="delete_configs">Konfigurazioa ezabatu</string>
+    <string name="share_config">Konfigurazioa partekatu</string>
+    <string name="select_a_config">Aukeratu konfigurazio bat</string>
+    <string name="configs_directory">Konfigurazioen direktorioa</string>
+    <string name="custom_rpc_directory">Custom RPC konfigurazioak gordeko direktorioa</string>
+    <string name="select_directory">Aukeratu direktorioa</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; behar bezala gorde da</string>
+    <string name="error_saving_config_toast">Errorea konfigurazioa gordetzean</string>
+    <string name="delete_config_successfully_toast">%1$s behar bezala ezabatuta</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Ezarri aurreko exekuzioko konfigurazioa RPC pertsonalizatuaren
+        eremuetan</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Ezarri RPC pertsonalizatuaren eremuak automatikoki
+        azken exekuzioko RPCtik</string>
+    <string name="copy_to_custom_rpc">Kopiatu RPC pertsonalizatuetara</string>
+    <string name="copy_to_custom_rpc_desc">Kopiatu uneko multimedia/eskuzko egoera RPC pertsonalizatuaren editoretzera</string>
+    <string name="copied_to_custom_rpc">RPC pertsonalizatuaren konfiguraziora kopiatuta</string>
+    <string name="copy_to_custom_rpc_no_presence">Ez dago kopiatzeko egoerarik</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">RPC pertsonalizatuaren taula</string>
+    <string name="custom_rpc_board_open">Ireki RPC pertsonalizatuaren taula</string>
+    <string name="custom_rpc_board_open_desc">Kudeatu eta aktibatu egoera-taula pertsonalizatuak</string>
+    <string name="custom_rpc_board_add">Gehitu taula</string>
+    <string name="custom_rpc_board_edit">Editatu taula</string>
+    <string name="custom_rpc_board_delete">Ezabatu taula</string>
+    <string name="custom_rpc_board_activate">Aktibatu</string>
+    <string name="custom_rpc_board_deactivate">Desaktibatu</string>
+    <string name="custom_rpc_board_label">Taularen etiketa</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC pertsonalizatua</string>
+    <string name="rpc_tab_console_presets">Kontsola RPC</string>
+    <string name="rpc_tab_console_presets_desc">Aukeratu aurrezko bat Console RPC azkar urruntzeko. Balio guztiak geroago doitu ditzakezu Custom RPC fitxan.</string>
+    <string name="rpc_tab_back_to_settings">Atzera Custom RPC ezarpenetara</string>
+    <string name="console_options_title">Kontsola RPC aukerak</string>
+    <string name="console_presets_title">Txantiloiak</string>
+    <string name="console_games_title">Jokoak</string>
+    <string name="console_preset_games">Aurrez definitutako jokalak</string>
+    <string name="console_detected">Detektatuta</string>
+    <string name="console_detected_in_game">Jokoaren barruan</string>
+    <string name="console_detected_games">Detektatutako jokoak</string>
+    <string name="console_detected_hint">Usaizu joko hau erabiltzeko Console RPC-rako</string>
+    <string name="console_game_selected">%1$s hautatuta kontsola RPCrako</string>
+    <string name="console_auto_detect">DroidDeck / Eden auto-detectatu</string>
+    <string name="console_include_spoofed">Sartu eraikuntza faltsuak</string>
+    <string name="console_preset_name">Txantiloiaren izena</string>
+    <string name="console_preset_new">Txantiloi berria</string>
+    <string name="console_preset_edit">Editatu txantiloia</string>
+    <string name="console_preset_applied">Txantiloia aplikatuta</string>
+    <string name="console_preset_delete_title">Ezabatu txantiloia?</string>
+    <string name="console_preset_delete_desc">Txantiloia zerrendatik kenduko da. Barneko txantiloiak ezin dira ezabatu.</string>
+    <string name="console_preset_embedded">Txertatuta</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Aplikazioaren aukera</string>
+    <string name="app_preferences">Aplikazioaren ezarpenak</string>
+    <string name="app_preferences_desc">Aukeratu zein aplikazio gaituta dauden Manual RPC-rentzat</string>
+    <string name="turn_on_all_apps">Piztu aplikazio guztiak</string>
+    <string name="turn_on_all_apps_desc">Piztu multimedia RPC aplikazio guztietarako</string>
+    <string name="turn_off_all_apps">Itzali aplikazio guztiak</string>
+    <string name="turn_off_all_apps_desc">Itzali multimedia RPC aplikazio guztietarako</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Gaitu artistaren izena</string>
+    <string name="enable_album_name">Gaitu albumaren izena</string>
+    <string name="show_app_icon">Erakutsi aplikazioaren ikonoa</string>
+    <string name="show_channel_icon">Erakutsi kanalaren ikonoa</string>
+    <string name="show_channel_icon_desc">Erakutsi bideoaren/kanalaren avatara irudi txiki gisa (kanal bakarreko bideoa/musika soilik)</string>
+    <string name="show_playback_state">Erakutsi erreprodukzioaren egoera</string>
+    <string name="show_song_as_title">Erakutsi kantua izenburua gisa</string>
+    <string name="show_app_name_in_details">Erakutsi aplikazioaren izena xehetasunetan</string>
+    <string name="show_app_name_in_details_desc">Gehitu \&quot; • aplikazioaren izena\&quot; multimedia RPC egoeraren xehetasun-lerroan (2. lerroa)</string>
+    <string name="media_rpc_use_apps_rpc">Erakutsi aplikazioak eta jokoak</string>
+    <string name="media_rpc_use_apps_rpc_desc">Mundiarik ez dagoenean, erakutsi irekitako aplikazioa edo jokoa zure Discord jarduera gisa</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Gehitu Multimedia botoia</string>
+    <string name="use_youtube_button_desc">Gehitu automatikoki botoi klikagarri bat (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) multimedia erreproduzitzean</string>
+    <string name="link_to_artist_channel">Estekatu artistaren kanalera</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Baimendu Manual RPC-ek exekutatzen ari diren aplikazioak detektatzea</string>
+    <string name="manual_rpc_detect_media">Baimendu Manual RPC-ek multimedia erreprodukzioa detektatzea</string>
+    <string name="manual_rpc_detect_artist">Baimendu eskuzko RPCari artistaren izena erakustea</string>
+    <string name="manual_rpc_detect_album">Baimendu eskuzko RPCari albumaren izena erakustea</string>
+    <string name="manual_rpc_title_toggle">Izenburua</string>
+    <string name="manual_rpc_title_toggle_desc">Erakutsi abestiaren informazioa jardueraren izenburuan
+        aplikazioaren izenaren ordez</string>
+    <string name="title_source_song">Kantuaren izena</string>
+    <string name="title_source_artist">Artista</string>
+    <string name="rpc_settings_button_configs">Media RPC eta AppDetection RPC-rako botoien konfigurazioa</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Aplikazioaren izena</string>
+    <string name="completion_app_name_detected">Detektatutako aplikazioaren izena</string>
+    <string name="completion_media_title">Kantuaren/bidearen izenburua</string>
+    <string name="completion_media_artist">Artista nagusia</string>
+    <string name="completion_media_author">Egile nagusia</string>
+    <string name="completion_media_album">Albumaren izena</string>
+    <string name="completion_media_album_artist">Albumaren artista</string>
+    <string name="completion_media_duration">Pistaren iraupena</string>
+    <string name="completion_media_writer">Idatzilea</string>
+    <string name="completion_media_composer">Konpositorea</string>
+    <string name="completion_battery">Bateriaren maila</string>
+    <string name="completion_playback">Erreprodukzioaren egoera</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Saioa hasi Discord Gatewaykin</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Saioa hasi Discord aplikazio lokalerik</string>
+    <string name="paste_account_token">Itsatsi eskuz zure kontu-tokena</string>
+    <string name="logged_in">Saioa hasita</string>
+    <string name="logout">Amaitu saioa</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Aplikazioaren ID-a</string>
+    <string name="custom_application_id">Discord aplikazioaren ID pertsonalizatua</string>
+    <string name="custom_application_id_desc">Discord aplikazioaren ID lehenetsia gainditzen du</string>
+    <string name="application_id_invalid">Sartu baliozko Aplikazioaren ID bat</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Konexio metodoa</string>
+    <string name="rpc_connection_method_desc">Aukeratu nola Kizzy Discordera konektatzen den</string>
+    <string name="currently_using">Unean erabiltzen: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (zure Discord kontua)</string>
+    <string name="rpc_connection_method_local">Discord aplikazio lokala (saio hasierik gabe)</string>
+    <string name="discord_oauth2_authorize">Konektatu Discordera</string>
+    <string name="discord_oauth2_authorize_desc">Utzi Kizzy-ri zure jardueraren erakustea zure Discord profilearen</string>
+    <string name="discord_oauth2_client_id">Discord OAuth bezeroaren ID</string>
+    <string name="discord_oauth2_client_id_desc">Aukerakoa den Discord Aplikazioaren IDa (Bezeroaren IDa) https://discord.com/developers/applications helbidetik. Utzi hutsik Gateway konexioa erabiltzeko.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC aplikazioa %1$s</string>
+    <string name="tap_to_authorize_app">Sakatu %1$s aplikazioa baimentzeko</string>
+    <string name="authorized_app">Baimenduta • aplikazioa %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC aplikazioa %1$s baimendu da</string>
+    <string name="authorization_failed">Baimentzeak huts egin du</string>
+    <string name="unexpected_error">Ustekabeko errorea: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Erabiltzailearen profila</string>
+    <string name="go_to_profile">Joan zure profilera</string>
+    <string name="user_profile_bio">NI BURUZ NI</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Oraindik ez dago biografiarik.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Biografia ez dago eskuragarri Discord OAuth2 bidez. Erakusteko, hasi saioa kontu-token batekin.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Ikusi biografia osoa</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Erakutsi gutxiago</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Ireki RPCaren aurrebista</string>
+    <string name="user_profile_special_button">Botoi berezia</string>
+    <string name="user_profile_error">Erabiltzailearen profila eguneratu ezin izan da:</string>
+    <string name="no_internet_user_profile">Internet konexiorik ez dago. Saiatu geroago.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Gaia iluna</string>
+    <string name="amoled_theme">AMOLED gaia</string>
+    <string name="follow_system">Jarraitu sistemari</string>
+    <string name="dynamic_color">Kolore dinamikoa</string>
+    <string name="dynamic_color_desc">Aplikatu hormapaperaren koloreak</string>
+    <string name="primary_color">Kolore nagusia</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Gaia estiloa</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Aukeratu aplikazio osoan erabiltzen den diseinu-sistema</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Konfigurazioa</string>
+    <string name="setup_desc">Jarraitu aurretik, gomendagarria da beharrezko ekintzak egitea
+        aplikazioaren ezaugarri guztiek behar bezala funtziona dezaten.</string>
+    <string name="discord_setup_title">Aurretik hasi</string>
+    <string name="discord_setup_desc">Ziurtatu Discord-ek zure jarduera zure profilean erakustea bai.</string>
+    <string name="discord_step1_title">1. urratsa: Ireki pribatutasun ezarpenak</string>
+    <string name="discord_step1_content">Irekiti Discord aplikazioa → sakatu zure Nor (argazkia) ikonoa → sakatu Ezarpenak (⚙️) → joan behera eta sakatu Edukia eta Gizartekoa (edo Jardueren pribatutasuna aplikazioaren bertsio zaharretan).</string>
+    <string name="discord_step2_title">2. urratsa: Aktibatu jardueren partekatzea</string>
+    <string name="discord_step2_content">Aurkitu "Nire jarduera partekatu" eta piztu EZ. "Nire jarduera non partekatzen dut" azpian, hautatu "Partekatu zerbitzari guztietan". Joan nire zerbitzarietara eta piztu zerbitzariak non zure egoera ikusi nahi duzun.</string>
+    <string name="discord_step3_title">3. urratsa: Aztertu zure egoera online</string>
+    <string name="discord_step3_content">Usaizu zure egoera (zure erabiltzaile-izena azpian) eta hautatu On line, Esku edo Ez perturbatu. ⚠️ Ez erabili Ezkutatuta — Discord ezkutatzen du Kizzy jarduera zure egoera ezkutatuta dagoenean.</string>
+    <string name="discord_tip_title">Ezin duzu "Nire jarduera partekatu" aurkitu?</string>
+    <string name="discord_tip_content">Discord-en zenbaki batzuk ezkutatzen dute bigarren hau. Irekiti discord.com Chrome-n → gaitasun webgunea mahai-gunean → hasi saioa → Ezarpenak (⚙️) → Jardueren pribatutasuna → piztu "Nire jarduera partekatu".</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Baimena beharrezkoa</string>
+    <string name="permission_granted">Emantuta</string>
+    <string name="permission_not_granted">Ez da eman, sakatu baimena emateko</string>
+    <string name="grant_permission">Eman baimena</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Biltegiaren sarbidea</string>
+    <string name="request_for_storage_access">Biltegiratze-baimena behar da konfigurazio-funtzioek
+        funtziona dezaten. Mesedez, eman baimena.</string>
+    <string name="text_after_permission_denied">Biltegiratze-sarbidea garrantzitsua da aplikazio honek konfigurazioak
+        direktorio publikoetan gordetzeko. Mesedez, eman baimena.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Jakinarazpen baimena</string>
+    <string name="usage_access">Erabilera-baimena beharrezkoa</string>
+    <string name="usage_access_desc">Aplikazioak unean exekutatzen ari den aplikazioa eskuratzeko erabilera-baimena behar du</string>
+    <string name="allow_usage_access">Baimendu erabilera-sarbidea</string>
+    <string name="allow_usage_access_desc">2. urratsa: ireki erabilera-sarbidearen ezarpenak eta aktibatu Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Aplikazio-detekzio RPC-rako erabilera-sarbidea behar da. Mesedez, eman ezarpenetan.</string>
+    <string name="post_notification">Jakinarazpena bidali</string>
+    <string name="request_for_post_notification">Eman baimena jakinarazpena erakusteko</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Bateriaren optimizazioa</string>
+    <string name="battery_optimization_desc">Mantendu Kizzy atzealdean martxan, Discord Rich Presence denbora baten ondoren gelditu ez dadin</string>
+    <string name="battery_optimization_unrestricted">Murriztapenik gabe</string>
+    <string name="battery_optimization_restricted">Mugatuta</string>
+    <string name="background_data_usage">Atzeko planoko datuen erabilera</string>
+    <string name="background_data_usage_desc">Baimendu Kizzy-ri datu mugikorrak atzeko planoan erabiltzeko, Rich Presence-k funtzionatzen jarrai dezan aplikazioa itxita dagoen bitartean</string>
+    <string name="background_data_usage_allowed">Baimenduta</string>
+    <string name="background_data_usage_restricted">Mugatuta</string>
+    <string name="background_data_open_settings">Ireki datuen ezarpenak</string>
+    <string name="background_data_settings_error">Ezin dira ireki atzeko planoko datuen ezarpenak gailu honetan</string>
+    <string name="background_data_fallback_hint">Zure gailuak aplikazioaren informazioa ireki badu, bilatu Atzeko planoko datuak, Datuen erabilera edo Bateria/Aplikazioaren bateria-aurrezlea eta baimendu atzeko planoko jarduerak</string>
+    <string name="use_a_vpn_desc">Discord-en saioa hastea agian ez dabil zure herrialdean VPN/DPI gabe.
+        Jarraitzeko, erabili VPN/DPI bat.</string>
+    <string name="user_data_policy">Aplikazio honek ez ditu erabiltzailearen datuak bilzen</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Erregistroak</string>
+    <string name="pause_logs">Erregistroak pausatu</string>
+    <string name="resume_logs">Jarraitu erregistroekin</string>
+    <string name="filter_logs">Erregistroak iragazi</string>
+    <string name="log_level_verbose">XEHATASUNA</string>
+    <string name="log_level_debug">ARAZKETA</string>
+    <string name="log_level_info">INFORMAZIOA</string>
+    <string name="log_level_warn">ABISUA</string>
+    <string name="log_level_error">ERROREA</string>
+    <string name="jump_to_top">Joan gora</string>
+    <string name="jump_to_bottom">Joan behera</string>
+    <string name="save_logs_to_file">Gorde logak fitxategian</string>
+    <string name="logs_saved_toast">Logak gorde dira %1$s</string>
+    <string name="logs_save_error">Ezin izan dira logak gorde</string>
+    <string name="tap_to_collapse">Sakatu tolesteko</string>
+    <string name="app_crashed">Aplikazioa txoriatu da</string>
+    <string name="share_crash_logs">PARTEKATU ERREGISTROAK</string>
+    <string name="share_crash_logs_desc">Bidali erregistroak Discord kanalera honako
+        pila-trazarekin:</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Aldaketen logua</string>
+    <string name="update_check_for_update">Eguneraketik begira…</string>
+    <string name="update_no_updates_available">Eguneraketa ez dago</string>
+    <string name="update_installing">Instalatzen…</string>
+    <string name="update_download_error">Deskargatzea huts egin du. Saiatu berriro.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Delta deskargatzen</string>
+    <string name="ota_stage_applying_delta">Delta aplikatzen</string>
+    <string name="ota_stage_downloading_entry_bundle">Sarrerako paketea deskargatzen</string>
+    <string name="ota_stage_applying_entry_delta">Sarrerako delta aplikatzen</string>
+    <string name="ota_stage_rebuilding_apk">APK berreraikitzen</string>
+    <string name="ota_stage_downloading_update">Eguneraketa deskargatzen</string>
+    <string name="ota_stage_verifying_checksum">Checksum-a egiaztatzen</string>
+    <string name="ota_update_ready">Eguneraketa prest</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) instalatzeko prest dago.</string>
+    <string name="ota_reconstructed_delta">ABI delta adabakiaren bidez berreraikia &amp; egiaztatuta.</string>
+    <string name="ota_full_apk_verified">APK osoa deskargatua &amp; egiaztatuta.</string>
+    <string name="ota_install">Instalatu</string>
+    <string name="ota_update_error">Eguneraketaren errorea</string>
+    <string name="update_status_ready">Prest</string>
+    <string name="update_status_preparing_delta">Delta adabakia prestatzen...</string>
+    <string name="update_status_downloading_full">Argitalpen osoaren APK deskargatzen...</string>
+    <string name="update_status_patched_ready">Adabakidun APK instalatzeko prest</string>
+    <string name="update_status_full_ready">APK osoa instalatzeko prest</string>
+    <string name="update_status_update_ready">Eguneraketa instalatzeko prest</string>
+    <string name="update_status_installing">Pakete-instalatzailea irekitzen...</string>
+    <string name="update_status_failed">Eguneraketak huts egin du</string>
+    <string name="update_install_delta">Instalatu delta</string>
+    <string name="update_install_apk">Instalatu APK</string>
+    <string name="update_unable_launch_installer">Ezin da instalatzailea abiarazi</string>
+    <string name="update_prepare_failed">Ezin izan da eguneraketa prestatu</string>
+    <string name="update_enable_unknown_apps">Gaitu \'Instalatu aplikazio ezezagunak\' Kizzy-rako, gero saiatu berriro.</string>
+    <string name="update_entry_delta_fallback">Sarrerako delta instalazioa ez da amaitu; APK osoa deskargatzen.</string>
+    <string name="apk_missing_or_unreadable">APK fitxategia falta da edo ezin da irakurri: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider bidearen errorea: %1$s</string>
+    <string name="apk_no_installer">Ez dago Android-eko pakete-instalatzailerik gailu honetan</string>
+    <string name="apk_permission_denied">Baimena ukatu da APK instalatzailea abiaraztean</string>
+    <string name="apk_installer_launch_failed">APK instalatzailea abiarazi ezin izan da</string>
+    <string name="apk_unknown_sources_error">Ezin dira aplikazio ezezagunak instalatzeko ezarpenak ireki</string>
+    <string name="auto_check_update">Egiaztatu eguneraketak automatikoki</string>
+    <string name="auto_check_update_desc">Aplikazioen bertsio berriak automatikoki egiaztatzen ditu abiatzean.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Begiratu GitHub biltegia</string>
+    <string name="github_latest_release">&quot;Azken bertsioa &quot;</string>
+    <string name="github_latest_release_desc">Bilatu bertsio berria eta aldaketen logua</string>
+    <string name="github_discussions">GitHub eztabaidak</string>
+    <string name="github_discussions_desc">Egin galderak, bidali akatsen txostena edo partekatu iruzkinak</string>
+    <string name="github_issue">GitHub arazo</string>
+    <string name="github_issue_desc">Bidali arazo bat errorearen berreportagatik edo ezaugarri eskaeraren arabera</string>
+    <string name="privacy_policy">Pribatutasun politika</string>
+    <string name="privacy_policy_desc">Begiratu pribatutasun politika</string>
+    <string name="credits">Aitorpenak</string>
+    <string name="credits_desc">Erabilitako liburutegien eta laguntzaileen aitorpenak</string>
+    <string name="design_credits">Diseinu aitorpenak</string>
+    <string name="contributors">Laguntzaileak</string>
+    <string name="drawer_subtitle_help">LAGUNTZA</string>
+    <string name="drawer_faq">Ohiko galderak</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Gaitu Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Erabiltzaile-izena</string>
+    <string name="lastfm_password">Pasahitza</string>
+    <string name="lastfm_login">Hasi saioa</string>
+    <string name="lastfm_logout">Amaitu saioa</string>
+    <string name="lastfm_get_token">Lortu tokena</string>
+    <string name="lastfm_get_session">Lortu saioa</string>
+    <string name="lastfm_authenticated">Autentikatuta</string>
+    <string name="lastfm_not_authenticated">Autentikatu gabe</string>
+    <string name="lastfm_show_password">Erakutsi pasahitza</string>
+    <string name="lastfm_hide_password">Ezkutatu pasahitza</string>
+    <string name="login_with_username_password">Hasi saioa erabiltzaile-izenarekin/pasahitzarekin</string>
+    <string name="lastfm_authorize_toast">Baimendu nabigatzailean, gero sakatu Lortu saioa</string>
+    <string name="lastfm_enter_credentials">Sartu aurrena erabiltzaile-izena eta pasahitza</string>
+    <string name="lastfm_get_session_failed">Last.fm-en saioa lortzea huts egin du: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm-en saioa hasitea huts egin du</string>
+    <string name="lastfm_login_failed_detail">Last.fm-en saioa hasitea huts egin du: %1$s</string>
+    <string name="lastfm_logged_in">Saioa hasita Last.fm-en</string>
+    <string name="lastfm_logged_in_as">Saioa hasita Last.fm-en %1$s gisa</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Gaitu Libre.fm</string>
+    <string name="librefm_api_key">Libre.fm API gakoa</string>
+    <string name="librefm_secret">Libre.fm API sekretua</string>
+    <string name="librefm_username">Libre.fm erabiltzaile-izena</string>
+    <string name="librefm_password">Libre.fm pasahitza</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Gaitu ListenBrainz</string>
+    <string name="listenbrainz_user_token">Erabiltzaile-tokena</string>
+    <string name="listenbrainz_user_token_desc">Lortu zure tokena https://listenbrainz.org/profile/ helbidetik.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz erabiltzaile-tokena</string>
+    <string name="listenbrainz_setup_desc">Ireki zure ListenBrainz profila AuthTabIntent bidez, kopiatu zure erabiltzaile-tokena eta ondoan itsatsi hemen.</string>
+    <string name="open_listenbrainz_profile">Ireki ListenBrainz profila</string>
+    <string name="connected_as">%1$s gisa konektatuta</string>
+    <string name="verify_and_save">Egiaztatu &amp; Gorde</string>
+    <string name="listenbrainz_enter_token_first">Sartu aurrena zure ListenBrainz erabiltzaile-tokena</string>
+    <string name="listenbrainz_token_saved">ListenBrainz tokena gorde da</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Erakutsi taldearen uneko tamaina</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord sailkapena</string>
+    <string name="discord_leaderboard_desc">Argitaratu sailkapena Discord kanal batean</string>
+    <string name="discord_leaderboard_enabled">Gaitu Discord sailkapena</string>
+    <string name="discord_leaderboard_bot_token">Bot tokena</string>
+    <string name="discord_leaderboard_bot_token_desc">Kanalerako sarbidea duen Discord bot tokena</string>
+    <string name="discord_leaderboard_channel_id">Kanal IDa</string>
+    <string name="discord_leaderboard_channel_id_desc">Discord kanal IDa sailkapen-argitalpenetarako</string>
+    <string name="discord_leaderboard_interval">Eguneratze-tartea (minututan)</string>
+    <string name="discord_leaderboard_interval_desc">Zenbat maiztasunez argitaratu sailkapen-eguneraketak</string>
+    <string name="discord_leaderboard_max_entries">Sarrera gehienez</string>
+    <string name="discord_leaderboard_max_entries_desc">Argitalpen bakoitzeko sarrera-kopuru maximoa</string>
+    <string name="discord_leaderboard_title">Sailkapenaren izenburua</string>
+    <string name="discord_leaderboard_title_desc">Txertatutakoaren izenburua</string>
+    <string name="discord_leaderboard_description">Deskribapena</string>
+    <string name="discord_leaderboard_description_desc">Txertatutakoaren deskribapena</string>
+    <string name="discord_leaderboard_submit_score">Bidali puntuazioa</string>
+    <string name="discord_leaderboard_submit_score_desc">Bidali sailkapeneko puntuazioa eskuz</string>
+    <string name="discord_leaderboard_connection">Konexioa</string>
+    <string name="discord_leaderboard_embed">Txertatu</string>
+    <string name="discord_leaderboard_updates">Eguneraketak</string>
+    <string name="discord_leaderboard_top_entries">Sarrera onenak</string>
+    <string name="discord_leaderboard_no_entries">Oraindik ez da puntuaziorik bidali.</string>
+    <string name="discord_leaderboard_post_now">Argitaratu orain</string>
+    <string name="discord_leaderboard_post_now_desc">Bidali uneko sailkapena konfiguratutako kanalera</string>
+    <string name="discord_leaderboard_post_success">Sailkapena argitaratuta</string>
+    <string name="discord_leaderboard_post_failed">Ezin izan da sailkapena argitaratu. Egiaztatu bot tokena, kanal IDa eta baimenak.</string>
+    <string name="discord_leaderboard_no_scores">Oraindik ez dago argitaratzeko puntuaziorik.</string>
+    <string name="discord_leaderboard_config_missing">Gehitu bot tokena eta kanal IDa argitaratzen hasteko</string>
+    <string name="discord_leaderboard_invalid_value">Sartu balio baliozko bat</string>
+    <string name="discord_leaderboard_player_name">Jokalariaren izena</string>
+    <string name="discord_leaderboard_score">Puntuazioa</string>
+    <string name="discord_leaderboard_game_id_optional">Jokoaren IDa (aukerakoa)</string>
+    <string name="discord_leaderboard_score_saved">Puntuazioa bidali da</string>
+    <string name="discord_leaderboard_entry_points">%1$d puntu</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway-ekin ezin da kalkulatu; konexioa berrezarri saiatu.</string>
+    <string name="api_key">API gakoa</string>
+    <string name="api_secret">API ezbakia</string>
+    <string name="activity_details">Gertaeraren xehetasunak</string>
+    <string name="activity_large_image">Gertaeraren argazkia handiagoz</string>
+    <string name="activity_large_text">Gertaeraren testua handiagoz</string>
+    <string name="activity_name">Gertaeraren izena</string>
+    <string name="activity_state">Gertaeraren egoera</string>
+    <string name="activity_type">Gertaeraren mota</string>
+    <string name="all_rpc_modes_off">RPC modu guztiak desaktibatuta</string>
+    <string name="app_detection">Aplikazioaren detektazioa</string>
+    <string name="apply_custom_presence">Ezpeztresun pertsonalizatua aplikatu</string>
+    <string name="artist_album">Artista · Albuma</string>
+    <string name="authorize">Autorizatu</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizatu Music Presence zure webgunean, ondoren klikatu 'Hasiera amaitu'.</string>
+    <string name="auto_detect">Detektazioa automatikoki</string>
+    <string name="bot_gateway_is_ready">Bot Gateway prestagoa da.</string>
+    <string name="bot_activity_updated">Botaren gertaera eguneratua da.</string>
+    <string name="bot_token">Botaren token</string>
+    <string name="browser_tabs">Webgunearen laukiak</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Webgunera ireki da. Diskorden autorizazioak astezat...</string>
+    <string name="canceling_browser_sign_in">Webgunearen hasieratzen txarto...</string>
+    <string name="channel">Kanala</string>
+    <string name="connect">Konektatu</string>
+    <string name="connected_to_discord_desktop">Diskorden mangaera konektatuta da.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Bot bezala Diskorden Gateway-ra konektatzen...</string>
+    <string name="connecting_to_discord_desktop">Diskorden mangaerara konektatzen...</string>
+    <string name="connecting">Konektatzen…</string>
+    <string name="custom_rpc_applied">RPC pertsonalizatua aplikatua da.</string>
+    <string name="dark">Iluna</string>
+    <string name="desktop_rpc">Mangakera RPC</string>
+    <string name="desktop_activity_updated">Mangakera gertaera eguneratua da.</string>
+    <string name="detect_now">Detektatu orain</string>
+    <string name="detection">Detektazioa</string>
+    <string name="detection_sources">Detektazio iturriak</string>
+    <string name="disconnect">Konexioa txertatu</string>
+    <string name="disconnected">Konexioa txertatuta da.</string>
+    <string name="disconnecting">Konexioa txertatuz...</string>
+    <string name="disconnecting_1">Konexioa txertatuz…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway konexioa itxi du; klietako konexioa berriz eta egiteko saiatu izango du.</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway konexioa amaitu da.</string>
+    <string name="discord_login">Sartu Discord-en</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth sesioa bukatuta da; berriro saiatu.</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 saioa konexioa gelditu da.</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 saioa konexioaren denbora bukatuta da.</string>
+    <string name="discord_bot_token">Discord bot-en tokena</string>
+    <string name="discord_dark">Discord iluna</string>
+    <string name="discord_light">Discord argia</string>
+    <string name="discord_login_was_cancelled">Discord-en saioa konexioa gelditu da.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">RPC bakoitzek botoi batetik labelinga eta URL bat behar dugu.</string>
+    <string name="enable_app_detection">Aplikazioen detektatzea gaitzu</string>
+    <string name="enter_a_discord_bot_token">Idatzi Discord bot-en tokena.</string>
+    <string name="enter_a_listenbrainz_user_token">Idatzi ListenBrainz erabiltzaile tokena.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Idatzi zetaaren informazioa edo egoera konektatu aurretik.</string>
+    <string name="enter_an_activity_name">Idatzi zetaaren izena.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Aurretik ID zenbakia Discord aplikazioari sartu.</string>
+    <string name="field_urls">Eremu URLak</string>
+    <string name="finish_sign_in">Saioa bukatzea</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Aurretik bukatuko dugu zure webgunesan irekitako aukorapenua.</string>
+    <string name="follow_system_language">Sistemoa hizkuntzaren arabera</string>
+    <string name="idle_press_detect_now">Txalapena — sakatu Detect orain</string>
+    <string name="last_fm_api_key">Last.fm API giltza</string>
+    <string name="last_fm_api_secret">Last.fm API zarakia</string>
+    <string name="libre_fm_api_key">Libre.fm API giltza</string>
+    <string name="libre_fm_api_secret">Libre.fm API zarakia</string>
+    <string name="light">Argia</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz ez du autorizazio hau erabiltzen.</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz tokena gorde da.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz erabiltzaile tokena erabiltzen du browser-OR enbadesean.</string>
+    <string name="listening_to_music">Musikantzat jestapen</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Saioa hasita bot bezala. Tokenak kodekatuta gordetzen da OS kredentzialen gordailuan.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Saioa amaitu da; gordatutako bot-en aukerak kentzakendu dira.</string>
+    <string name="logging_out">Saioa itzali…</string>
+    <string name="login">Saioa hasita</string>
+    <string name="login_with_discord">Sartu Discord-en</string>
+    <string name="media_players">Media-reproductoak</string>
+    <string name="media_detection">Media detektaketa</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Media-linikoa Diskords-denbora karrikalak ukatzen du.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhanced konputadoreko ereinakin.</string>
+    <string name="native_now_playing">Nativa orain egiten</string>
+    <string name="no_about_me_text_is_set_on_this_account">Hurrengo kontuan ez dago hiriari buruzko testurik.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Ez du auzarik personalizatuta edo profil-en bannera.</string>
+    <string name="no_media_detected_yet">Mediorik eskatu gabe.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Mediorik eskatu gabe. Jasotz aplikazio batekin edo web-navigadoreko.</string>
+    <string name="not_connected">Ez konektatuta</string>
+    <string name="not_connected_1">Ez konektatuta.</string>
+    <string name="not_logged_in">Ez saioa hasi</string>
+    <string name="not_signed_in">Saioa gabe</string>
+    <string name="numeric_application_id">Aplikaziozko Zenbaki ID</string>
+    <string name="open">Ireki</string>
+    <string name="open_sign_in_link">Ireki saioa hasteko esteka</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord saioa hasteko esteka irekita da zure web-navigadroan.</string>
+    <string name="opening_browser">Web-navigadorek irekitate…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Erreprodukzio-posizioak leinaren denboradura gain ez duago.</string>
+    <string name="profile">Profila</string>
+    <string name="profile_artwork_loaded_from_discord">Profilaren argazkia kargatu da Discordinetik.</string>
+    <string name="rpc_settings">RPC konfigurazioa</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC-kupeen URL-ek HTTP edo HTTPS erabili behar ditzaile.</string>
+    <string name="remember_bot_token">Bota token-a gogoratu</string>
+    <string name="reset_to_english">Ingelesez berrezarri</string>
+    <string name="save_token">Gorde token-a</string>
+    <string name="saving">Gordetzen…</string>
+    <string name="scanning_for_media">Midiak eskaintzen…</string>
+    <string name="scrobbling">Skrobling</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Skrobbling-ak leinaren izena eta artista batzuk behar dituzte.</string>
+    <string name="show_album_name">Erakurri albumea izena</string>
+    <string name="show_artist_name">Erakurri artista izena</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Saioa berre hasi Discordin profilaren datuak kargatzeko.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Saioa baskitu da Discordinetik; OAuth2 token-a kentzea da.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Saioa baskitu da. OAuth2 sesioa bat datorrenik ez da aurkitu.</string>
+    <string name="signing_out_of_discord">Saioa baskitzeko...</string>
+    <string name="signing_out">Saioa baskitzeko…</string>
+    <string name="starting_discord_oauth2_login">Discord OAuth2 saioa hasteko...</string>
+    <string name="system_default">Sistemaren balio-xede</string>
+    <string name="update_presence">Prentsa eguneratu</string>
+    <string name="user_token">Erabiltzailearen token-a</string>
+    <string name="asset_key_or_url">asset gakoa edo URL</string>
+    <string name="hover_text">hover testua</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings token-a</string>
+</resources>

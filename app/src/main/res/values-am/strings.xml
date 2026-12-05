@@ -1,0 +1,759 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">እንኳን ደህና መጡ</string>
+    <string name="features">ባህሪያት</string>
+    <string name="account">መለያ</string>
+    <string name="display">ማሳያ</string>
+    <string name="about">ስለ</string>
+    <string name="settings">ቅንብሮች</string>
+    <string name="advanced_settings">የላቁ ቅንብሮች</string>
+    <string name="general_settings">አጠቃላይ</string>
+    <string name="language">ቋንቋ</string>
+    <string name="version">ስሪት</string>
+    <string name="more">ተጨማሪ</string>
+    <string name="coming_soon">በቅርብ ወጥ</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">አብራ</string>
+    <string name="state_off">አጥፉ</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">አዎ</string>
+    <string name="cancel">ሰርዝ</string>
+    <string name="confirm">አረጋግጥ</string>
+    <string name="save">አስቀምጥ</string>
+    <string name="delete">ሰርዝ</string>
+    <string name="clear">አጽዳ</string>
+    <string name="clear_all_fields">ሁሉንም መስኮች አጽዳ</string>
+    <string name="copy">ቅዳ</string>
+    <string name="copied_to_clipboard">ወደ ክሊፕቦርድ ተገለበጠ</string>
+    <string name="paste">ለጥፍ</string>
+    <string name="update">አዘምን</string>
+    <string name="restart">እንደገና ጀምር</string>
+    <string name="stop">አቁም</string>
+    <string name="exit">ውጣ</string>
+    <string name="skip">ዝለል</string>
+    <string name="search">ፈልግ</string>
+    <string name="search_placeholder">ፈልግ…</string>
+    <string name="selected">ተመርጧል</string>
+    <string name="are_you_sure">እርግጠኛ ነዎት?</string>
+    <string name="retry">እንደገና ሞክር</string>
+    <string name="learn_more">ተጨማሪ ይወቁ</string>
+    <string name="mandatory">ግዴታ</string>
+    <string name="optional">አማራጭ</string>
+    <string name="auto_scroll">ራስ-ሰር ማሸብለል</string>
+    <string name="compact_mode">የታመቀ ሁኔታ</string>
+    <string name="developer_mode">የገንቢ ሁነታ</string>
+    <string name="idling_notification">በማይሠራበት ጊዜ…</string>
+    <string name="no_internet_connection">ምንም የኢንተርኔት ግንኙነት የለም</string>
+    <string name="unknown_error">ያልተጠበቀ ስህተት ተከስቷል</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC አክል</string>
+    <string name="home_add_rpc_tooltip">አዲስ RPC ኢንስታንስ አክል (የሚዲያ፣ የእጅ ወይም ብጁ)</string>
+    <string name="add_rpc_select_type">የRPC አይነት ይምረጡ፡</string>
+    <string name="choose_rpc">RPC ይምረጡ</string>
+    <string name="rich_presence_active">Rich Presence ነቅቷል</string>
+    <string name="stop_rpc">RPC አቁም</string>
+    <string name="stop_rpc_toast">ሁሉም አገልግሎቶች ቆመዋል</string>
+    <string name="service_enabled">አገልግሎቱ ነቅቷል</string>
+    <string name="hide_on_pause">ሲያቆሙ RPC ደብቅ</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">የመተግበሪያ ማወቂያ RPC</string>
+    <string name="app_detection_rpc_details">Kizzy በመሳሪያዎ ላይ የትኛውን መተግበሪያ እየተጠቀሙ እንደሆነ በመለየት የአሁን እንቅስቃሴዎን በዲስኮርድ ከመተግበሪያ ማወቂያ RPC ጋር እንዲያካፍሉ ያስችልዎታል።</string>
+    <string name="enable_app_detection_rpc">የመተግበሪያ ማወቂያ RPC አንቃ</string>
+    <string name="start_app_detection_rpc">የመተግበሪያ ማወቂያ RPC ጀምር</string>
+    <string name="start_app_detection_rpc_toast">የመተግበሪያ ማወቂያ RPC ጀምስ ማሳወቂያ</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">የሚዲያ RPC</string>
+    <string name="media_rpc_details">ለDiscord ያለውን የሚዲያ ጥምረትዎን በሚዲያ RPC ይጠቀማል።</string>
+    <string name="enable_media_rpc">የሚዲያ RPC አንቃ</string>
+    <string name="start_media_rpc">የሚዲያ RPC ጀምር</string>
+    <string name="start_media_rpc_toast">የሚዲያ RPC ጀምሯል</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">ብጁ RPC</string>
+    <string name="custom_rpc_details">ብጁ የበለጸገ መገኘት በብጁ RPC መፍጠር ያስችላል።</string>
+    <string name="enable_custom_rpc">ብጁ RPC አንቃ</string>
+    <string name="start_custom_rpc_toast">ብጁ RPC ጀምሯል</string>
+    <string name="custom_rpc_running">ብጁ RPC እየሰራ ነው</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">ቅድመ-የተገለጹ ቅድመ-ቅምጦችን በመጠቀም የDiscord መገኘትዎን በኮንሶል RPC ማዘጋጀት ያስችላል።</string>
+    <string name="enable_console_rpc">ኮንሶል RPC አንቃ</string>
+    <string name="start_console_rpc_toast">ኮንሶል RPC ጀምሯል</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">የሙከራ RPC</string>
+    <string name="manual_rpc_details">የመተግበሪያ ማወቂያ RPC እና ሚዲያ RPC መተካት።</string>
+    <string name="enable_manual_rpc">የሙከራ RPC አንቃ</string>
+    <string name="start_manual_rpc">የሙከራ RPC ጀምር</string>
+    <string name="start_manual_rpc_toast">የእጅ RPC ጀምሯል</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">መተግበሪያውን አሁን ጀምር</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">ስም: የጨዋታ ወይም የመተግበሪያ ስም</string>
+    <string name="activity_type_label">ዓይነት: ተጫዋቹ የሚሠራው (ለምሳል “ማጫወት”, “ማያየት”, “ማዳመጥ”)</string>
+    <string name="custom_activity_type_desc">ነባሪውን የእንቅስቃሴ ዓይነት ይሽራል።</string>
+    <string name="activity_type_invalid">ትክክለኛ የእንቅስቃሴ አይነት ያስገቡ (0-5፣ 4ን ሳይጨምር)</string>
+    <string name="activity_type_not_rich_presence">ብጁ ሁኔታ (4) እና የሃንግ ሁኔታ (6) እንደ የበለጸገ መገኘት ካርዶች አይታዩም</string>
+    <string name="activity_details_label">ዝርዝሮች: ዋና መግለጫ</string>
+    <string name="enter_details">ዝርዝሮችን ያስገቡ</string>
+    <string name="activity_state_label">ሁኔታ: ሁለተኛ ሁኔታ</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">ጨዋታ በመጫወት ላይ</string>
+    <string name="activity_listening_title">%1$s በማዳመጥ ላይ</string>
+    <string name="activity_watching_title">%1$s በመመልከት ላይ</string>
+    <string name="activity_competiting_title">በ %1$s ላይ በመወዳደር ላይ</string>
+    <string name="activity_competitive">ተወዳዳሪ</string>
+    <string name="activity_streaming_title">በ %1$s ላይ በመልቀቅ ላይ</string>
+    <string name="activity_type_playing">መጫወት</string>
+    <string name="activity_type_streaming">መልቀቅ</string>
+    <string name="activity_type_listening">ማዳመጥ</string>
+    <string name="activity_type_watching">መመልከት</string>
+    <string name="activity_type_custom_status">ብጁ ሁኔታ</string>
+    <string name="activity_type_competing">መወዳደር</string>
+    <string name="activity_type_hang_status">የሃንግ ሁኔታ</string>
+    <string name="activity_type_auto">ራስ-ሰር</string>
+    <string name="activity_fallback_music">ሙዚቃ</string>
+    <string name="activity_fallback_video">ቪዲዮ</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">ራስ-አርተ · %1$s</string>
+    <string name="auto_detect_activity_type">የእንቅስቃሴ ዓይነት ራስ-አርተ መለያ</string>
+    <string name="auto_detect_activity_type_desc">የሙዚቃ መተግበሪያዎች ሙዚቃ በመሆኑ የቪዲዮ መተግበሪያዎች ቪዲዮ ይሆናሉ፤ ስለዚህ YouTube Music ከአሁን ወደገም ጨዋታ አይታያም። ለአንድ መተግበሪያ የተመረጠው ዓይነት ሁልጊዜ አሸናፊ ነው።</string>
+    <string name="activity_type_fallback_desc">ያልታወቁ መተግበሪያዎችና ራስ-አርተ መለያ ሲጠፋ ለእያንዳንዱ መተግበሪያ ይጠቀማል።</string>
+    <string name="custom_activity_status">ብጁ የእንቅስቃሴ ሁኔታ</string>
+    <string name="custom_activity_status_desc">ነባሪውን የእንቅስቃሴ ሁኔታ ይሽራል።</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">ኦንላይን</string>
+    <string name="status_idle">በመቁም ላይ</string>
+    <string name="status_dnd">አትረብሽ</string>
+    <string name="status_invisible_offline">የማይታይ እና ከመስመር ውጭ ሆኖ ይታያል</string>
+    <string name="status_offline">ከመስመር ውጭ</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">ፓርቲ: የፓርቲ መጠንና ችሎታ ያሳያል</string>
+    <string name="party_max">ከፍተኛው የፓርቲ መጠን</string>
+    <string name="user_profile_party">(ከ %2$d %1$d)</string>
+    <string name="party_invalid_number">የፓርቲ መጠን ሙሉ ቁጥር መሆን አለበት</string>
+    <string name="party_less_than_zero">የፓርቲ መጠን ከዜሮ በላይ መሆን አለበት</string>
+    <string name="party_greater_than_max">የአሁን የፓርቲ መጠን ከከፍተኛው የፓርቲ መጠን መብለጥ የለበትም</string>
+    <string name="party_max_cannot_be_empty">ከፍተኛው የፓርቲ መጠን ባዶ መሆን አይችልም</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">የጊዜ ማህተሞችን አንቃ</string>
+    <string name="activity_start_timestamps">የመነሻ ጊዜ ማህተሞች</string>
+    <string name="activity_stop_timestamps">የማቆሚያ ጊዜ ማህተሞች</string>
+    <string name="start_timestamp_ms">የመነሻ ጊዜ ማህተም (በሚሊሰከንዶች)</string>
+    <string name="end_timestamp_ms">የማጠናቀቂያ ጊዜ ማህተም (በሚሊሰከንዶች)</string>
+    <string name="timestamp_mode">የጊዜ ማህተም ሁኔታ</string>
+    <string name="timestamp_mode_default">ሚዲያ / መተግበሪያ (ነባሪ)</string>
+    <string name="timestamp_mode_current">ከአሁኑ የቀኑ ሰዓት ጋር ተመሳሳይ</string>
+    <string name="timestamp_mode_custom">ብጁ</string>
+    <string name="time_elapsed">%1$s አልፈዋል</string>
+    <string name="time_left">%1$s ቀርተዋል</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">የእንቅስቃሴ መድረክ</string>
+    <string name="platform_none_desktop">ምንም (ዴስክቶፕ)</string>
+    <string name="platform_desktop">ዴስክቶፕ</string>
+    <string name="platform_web">ዌብ</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC ቁልፎች</string>
+    <string name="button1_label">የእንቅስቃሴ ቁልፍ 1 ጽሑፍ</string>
+    <string name="button1_url">የቁልፍ 1 URL</string>
+    <string name="button2_label">የእንቅስቃሴ ቁልፍ 2 ጽሑፍ</string>
+    <string name="button2_url">የቁልፍ 2 URL</string>
+    <string name="activity_button_max_character">ከፍተኛው የቁምፊ ገደብ 31 ነው</string>
+    <string name="use_custom_buttons">ብጁ ቁልፎችን ይጠቀሙ</string>
+    <string name="use_custom_buttons_desc">በሚዲያ RPC እና በመተግበሪያ ማወቂያ RPC ላይ ለማሳየት ቀድሞ የተገለጹ ቁልፎችን ይጠቀሙ።</string>
+    <string name="stream_url">የዥረት ዩአርኤል</string>
+    <string name="stream_url_info">የሚሠሩት https://twitch.tv/ እና https://youtube.com/ ዩአርኤሎች ብቻ ናቸው።</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">ዝርዝሮች URL</string>
+    <string name="rpc_state_url">ሁኔታ URL</string>
+    <string name="rpc_large_url">ትልቅ ምስል URL</string>
+    <string name="rpc_small_url">ትንሽ ምስል URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">ትልቅ የእንቅስቃሴ ምስል</string>
+    <string name="small_image">ትንሽ የእንቅስቃሴ ምስል</string>
+    <string name="large_text">ትልቅ የእንቅስቃሴ ጽሑፍ</string>
+    <string name="small_text">ትንሽ የእንቅስቃሴ ጽሑፍ</string>
+    <string name="browse_files">ፋይሎችን ያስሱ</string>
+    <string name="upload_image">ምስል ስቀል</string>
+    <string name="show_cover_art">የሽፋን ስነ-ጥበብ አሳይ</string>
+    <string name="show_cover_art_desc">የአልበም ሽፋን ስነ-ጥበብን እንደ ትልቅ ምስል አሳይ</string>
+    <string name="rpc_hide_cover_art">የሽፋን ምስሎችን ደብቅ</string>
+    <string name="rpc_hide_cover_art_desc">በሁሉም የRPC አይነቶች (ሚዲያ፣ ብጁ፣ ኮንሶል፣ ሙከራ) ላይ ጽሑፍ ብቻ አሳይ። ሽፋኖች በDiscord ላይ አይታዩም።</string>
+    <string name="rpc_default_cover_art_large">ነባሪ ትልቅ የሽፋን ምስል</string>
+    <string name="rpc_default_cover_art_large_desc">ማሳወቂያው የሽፋን ምስል ከሌለው እንደ ትልቅ የሽፋን ምስል የሚጠቀም የምስል URL</string>
+    <string name="rpc_default_cover_art_small">ነባሪ ትንሽ የሽፋን ምስል</string>
+    <string name="rpc_default_cover_art_small_desc">ማሳወቂያው የሽፋን ምስል ከሌለው እንደ ትንሽ የሽፋን ምስል የሚጠቀም የምስል URL</string>
+    <string name="use_low_res_icon">ዝቅተኛ ጥራት ያላቸው ምስሎችን ይጠቀሙ</string>
+    <string name="use_low_res_icon_desc">በ-RPC ላይ ለማሳየት ዝቅተኛ ጥራት ያለው የመተግበሪያ አዶ ይጠቀሙ።</string>
+    <string name="delete_saved_icon_urls">የተቀመጡ የአዶ አገናኞችን ሰርዝ</string>
+    <string name="delete_saved_icon_urls_desc">በአካባቢያዊ ፋይሎች ውስጥ የተቀመጡ የመተግበሪያ አዶ ዩ አር ኤሎችን ሰርዝ</string>
+    <string name="use_imgur_desc">Imgurን እንደ አማራጭ የምስል ፕሮክሲ ተጠቀም።</string>
+    <string name="set_imgur_client_id">የ-Imgur ደንበኛ መታወቂያ አዘጋጅ</string>
+    <string name="set_imgur_client_id_desc">ምስሎች በ-Imgur ካልታዩ የራስዎን ደንበኛ መታወቂያ ለማዘጋጀት መሞከር ይችላሉ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC አስቀድሞ ተመልከት</string>
+    <string name="config_name">የውቅር ስም</string>
+    <string name="config_name_empty">የውቅር ስም ባዶ መሆን አይችልም</string>
+    <string name="load_config">ከፋይሎች ጫን</string>
+    <string name="save_config">ውቅረትን አስቀምጥ</string>
+    <string name="delete_configs">ውቅረትን ሰርዝ</string>
+    <string name="share_config">ውቅር አጋራ</string>
+    <string name="select_a_config">ውቅረት ይምረጡ</string>
+    <string name="configs_directory">የውቅሮች ማውጫ</string>
+    <string name="custom_rpc_directory">ብጁ የ-RPC ውቅሮችን ለማከማቻ ማውጫ</string>
+    <string name="select_directory">ማውጫ ይምረጡ</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; በተሳካ ሁኔታ ተቀምጧል</string>
+    <string name="error_saving_config_toast">ውቅር ሲቀመጥ ስህተት ተከስቷል</string>
+    <string name="delete_config_successfully_toast">%1$s በተሳካ ሁኔታ ተሰርዟል</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">ቀደም ሲል የነበረውን ውቅር ወደ ብጁ RPC መስኮች አዘጋጅ</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">ከመጨረሻው የሰራው RPC በብጁ RPC ውስጥ ያሉትን መስኮች በራስ-ሰር አዘጋጅ</string>
+    <string name="copy_to_custom_rpc">ወደ ብጁ RPC ገልብጥ</string>
+    <string name="copy_to_custom_rpc_desc">ያለውን የሚዲያ/እጅ መገኘት ወደ ብጁ RPC አርታኢ ገልብጥ</string>
+    <string name="copied_to_custom_rpc">ወደ ብጁ RPC ውቅር ተገልቧል</string>
+    <string name="copy_to_custom_rpc_no_presence">ለመገልበጥ ምንም መገኘት የለም</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">የብጁ RPC ሰሌዳ</string>
+    <string name="custom_rpc_board_open">የብጁ RPC ሰሌዳን ክፈት</string>
+    <string name="custom_rpc_board_open_desc">ብጁ የመገኘት ሰሌዳዎችን ያስተዳድሩ እና ያንቁ</string>
+    <string name="custom_rpc_board_add">ሰሌዳ አክል</string>
+    <string name="custom_rpc_board_edit">ሰሌዳ አርትዕ</string>
+    <string name="custom_rpc_board_delete">ሰሌዳ ሰርዝ</string>
+    <string name="custom_rpc_board_activate">አንቃ</string>
+    <string name="custom_rpc_board_deactivate">አጥፋ</string>
+    <string name="custom_rpc_board_label">የሰሌዳ መለያ</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">ብጁ RPC</string>
+    <string name="rpc_tab_console_presets">ኮንሶል RPC</string>
+    <string name="rpc_tab_console_presets_desc">አንድን ቅንብ ይምረጡ የConsole RPCን በፈጣን ለማስተካከል። እዛሬ ሁሉንም የራሱን መረጃ በCustom RPC ትሮት ውስጥ ማሻሰር ይችላሉ።</string>
+    <string name="rpc_tab_back_to_settings">ወደ Custom RPC ቅንብናት መለስ</string>
+    <string name="console_options_title">የኮንሶል RPC አማራጮች</string>
+    <string name="console_presets_title">ቅድመ-ቅምጦች</string>
+    <string name="console_games_title">ጨዋታዎች</string>
+    <string name="console_preset_games">ቅድም የተዘጋጁ ጨዋታዎች</string>
+    <string name="console_detected">ተመልክቷል</string>
+    <string name="console_detected_in_game">በጨዋታ ውስጥ</string>
+    <string name="console_detected_games">የተገኙ ጨዋታዎች</string>
+    <string name="console_detected_hint">ይህን ጨዋታን ለConsole RPC ለመጠቀም ንክክል አድርግ</string>
+    <string name="console_game_selected">ለኮንሶል RPC %1$s ተመርጧል</string>
+    <string name="console_auto_detect">DroidDeck / Eden ራስ-አርተ መለያ</string>
+    <string name="console_include_spoofed">የተገነበ ግንባ᫭ዎችን አካት</string>
+    <string name="console_preset_name">የቅድመ-ቅምጥ ስም</string>
+    <string name="console_preset_new">አዲስ ቅድመ-ቅምጥ</string>
+    <string name="console_preset_edit">ቅድመ-ቅምጥ አርትዕ</string>
+    <string name="console_preset_applied">ቅድመ-ቅምጥ ተተግብሯል</string>
+    <string name="console_preset_delete_title">ቅድመ-ቅምጥን ሰርዝ?</string>
+    <string name="console_preset_delete_desc">ቅድመ-ቅምጥ ከዝርዝር ውስጥ ይወገዳል። አብሮ የተሰሩ ቅድመ-ቅምጦች ሊሰረዙ አይችሉም።</string>
+    <string name="console_preset_embedded">የተካተተ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">የመተግበሪያ ምርጫ</string>
+    <string name="app_preferences">የመተግበሪያ ምርጫዎች</string>
+    <string name="app_preferences_desc">ለሙከራ RPC የትኞቹ መተግበሪያዎች እንደነቁ ይምረጡ</string>
+    <string name="turn_on_all_apps">ሁሉንም መተግበሪያዎች አንቃ</string>
+    <string name="turn_on_all_apps_desc">ለሁሉም መተግበሪያዎች የሚዲያ RPC አንቃ</string>
+    <string name="turn_off_all_apps">ሁሉንም መተግበሪያዎች አጥፋ</string>
+    <string name="turn_off_all_apps_desc">ለሁሉም መተግበሪያዎች የሚዲያ RPC አጥፋ</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">የአርቲስት ስም አንቃ</string>
+    <string name="enable_album_name">የአልበም ስም አንቃ</string>
+    <string name="show_app_icon">የመተግበሪያ አዶ አሳይ</string>
+    <string name="show_channel_icon">የሰርጥ አዶ አሳይ</string>
+    <string name="show_channel_icon_desc">የቪዲዮ/ሰርጥ አቫታርን እንደ ትንሽ ምስል አሳይ (ለአንድ ሰርጥ ብቻ ለሆኑ ቪዲዮ/ሙዚቃ)</string>
+    <string name="show_playback_state">የመልሶ ማጫወት ሁኔታ አሳይ</string>
+    <string name="show_song_as_title">ዘፈንን እንደ ርዕስ አሳይ</string>
+    <string name="show_app_name_in_details">የመተግበሪያ ስም በዝርዝሮች ውስጥ አሳይ</string>
+    <string name="show_app_name_in_details_desc">ለሚዲያ RPC መገኘት ዝርዝር መስመር (መስመር 2) \&quot; • የመተግበሪያ ስም\&quot; ጨምር</string>
+    <string name="media_rpc_use_apps_rpc">መተግበሪያዎችን እና ጨዋታዎችን አሳይ</string>
+    <string name="media_rpc_use_apps_rpc_desc">ምንም ሚዲያ ሲያጫውት ካልሆነ፣ ያሁኑን ክፍት መተግበሪያ ወይም ጨዋታ እንደ Discord እንቅስቃሴዎ አሳይ</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">የሚዲያ ቁልፍ ጨምር</string>
+    <string name="use_youtube_button_desc">ሚዲያ በሚጫወትበት ጊዜ ሊ क्लिक የሚደረግ ቁልፍ በራስ-ሰር ጨምር (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic)</string>
+    <string name="link_to_artist_channel">ወደ አርቲስት ቻናል አገናኝ</string>
+    <string name="link_to_artist_channel_desc">ቁልፉ ከትራክ/ቪዲዮ ይልቅ ወደ አርቲስት ቻናል ያገናኛል</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">የሙከራ RPC የሚሠሩ መተግበሪያዎችን እንዲያገኝ ፍቀድ</string>
+    <string name="manual_rpc_detect_media">የሙከራ RPC የሚዲያ መልሶ ማጫወትን እንዲያገኝ ፍቀድ</string>
+    <string name="manual_rpc_detect_artist">ለእጅ RPC የአርቲስት ስም ማሳያ ፍቀድ</string>
+    <string name="manual_rpc_detect_album">ለእጅ RPC የአልበም ስም ማሳያ ፍቀድ</string>
+    <string name="manual_rpc_title_toggle">ርዕስ</string>
+    <string name="manual_rpc_title_toggle_desc">የመተግበሪያ ስም ፋንታ በእንቅስቃሴ ርዕስ ውስጥ የዘፈን መረጃን አሳይ</string>
+    <string name="title_source_song">የዘፈን ስም</string>
+    <string name="title_source_artist">አርቲስት</string>
+    <string name="rpc_settings_button_configs">ለሚዲያ RPC እና ለመተግበሪያ ማወቂያ RPC የቁልፍ ውቅር</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">የመተግበሪያ ስም</string>
+    <string name="completion_app_name_detected">የተገኘ የመተግበሪያ ስም</string>
+    <string name="completion_media_title">የዘፈን/ቪዲዮ ርዕስ</string>
+    <string name="completion_media_artist">ዋና አርቲስት</string>
+    <string name="completion_media_author">ዋና ደራሲ</string>
+    <string name="completion_media_album">የአልበም ስም</string>
+    <string name="completion_media_album_artist">የአልበም አርቲስት</string>
+    <string name="completion_media_duration">የዘፈን ቆይታ</string>
+    <string name="completion_media_writer">ጸሐፊ</string>
+    <string name="completion_media_composer">አቀናባሪ</string>
+    <string name="completion_battery">የባትሪ ደረጃ</string>
+    <string name="completion_playback">የመልሶ ማጫወት ሁኔታ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">በ Discord Gateway ይገባእላል</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">በ ውስጥ Discord ፕሮግራም ይገባእላል</string>
+    <string name="paste_account_token">የመለያ ቁልፍን በእጅ አድርግ</string>
+    <string name="logged_in">ገብቷል</string>
+    <string name="logout">ውጣ</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">የመተግበሪያ መታወቂያ</string>
+    <string name="custom_application_id">ብጁ የእንቅስቃሴ መተግበሪያ መታወቂያ</string>
+    <string name="custom_application_id_desc">ነባሪውን የዲስኮርድ መተግበሪያ መታወቂያ ይሽራል።</string>
+    <string name="application_id_invalid">እባክዎ ትክክለኛ የመተግበሪያ መታወቂያ ያስገቡ</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">የግንክና ዘዴ</string>
+    <string name="rpc_connection_method_desc">Kizzy ከ Discord ጋር እንዴት ለመገናኝ ይምረጡ</string>
+    <string name="currently_using">አሁን የሚጠቀሙት: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (የእርስዎ ዲስካርድ መለያ)</string>
+    <string name="rpc_connection_method_local">የአካባቢ Discord መተግበሪያ (መግባት የለም)</string>
+    <string name="discord_oauth2_authorize">ከ Discord ጋር ይገናኙ</string>
+    <string name="discord_oauth2_authorize_desc">የእርስዎን እንድቤት በዲስካርድ መገልጫ ላይ የKizzy ንብር ይሰጡ</string>
+    <string name="discord_oauth2_client_id">የDiscord OAuth ደንበኛ ID</string>
+    <string name="discord_oauth2_client_id_desc">አማራጭ የDiscord መተግበሪያ መታወቂያ (የደንበኛ መታወቂያ ID) ከ https://discord.com/developers/applications። ለGateway ግንኙነት መጠቀም ባዶ ይተዉት።</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC መተግበሪያ %1$s</string>
+    <string name="tap_to_authorize_app">መተግበሪያ %1$s ለመፈቀድ በመንካት ይፈቅዱ</string>
+    <string name="authorized_app">ተፈቅዷል • መተግበሪያ %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC መተግበሪያ %1$s ተፈቅዷል</string>
+    <string name="authorization_failed">ማረጋገጫ አልተሳካም</string>
+    <string name="unexpected_error">ያልተጠበቀ ስህተት: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">የተጠቃሚ መገለጫ</string>
+    <string name="go_to_profile">ወደ መገለጫ ሂድ</string>
+    <string name="user_profile_bio">ስለ እኔ</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">ገና የህይወት ታሪክ የለም።</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">የህይወት ታሪክ በDiscord OAuth2 አይገኝም። ለማሳየት በመለያ ማስመሰያ ገብት።</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">ሙሉ የህይወት ታሪክን ይመልከቱ</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">ያነሰ አሳይ</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">የRPC ቅድመ እይታን ክፈት</string>
+    <string name="user_profile_special_button">ልዩ ቁልፍ</string>
+    <string name="user_profile_error">የተጠቃሚ መገለጫ ማዘመን አልተቻለም፦</string>
+    <string name="no_internet_user_profile">ምንም የኢንተርኔት ግንኙነት የለም። ቆየት ብለው እንደገና ይሞክሩ።</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">ጨለማ ገጽታ</string>
+    <string name="amoled_theme">AMOLED ገጽታ</string>
+    <string name="follow_system">ሲስተሙን ተከተል</string>
+    <string name="dynamic_color">ተለዋዋጭ ቀለም</string>
+    <string name="dynamic_color_desc">ከዎልፔፐር ቀለሞችን ተግብር</string>
+    <string name="primary_color">ዋና ቀለም</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">የገጽታ ዘይቤ</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">በመተግበሪያው ውስጥ ጥቅም ላይ የሚውለውን የንድፍ ስርዓት ይምረጡ</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">ማዋቀር</string>
+    <string name="setup_desc">ከመቀጠልዎ በፊት ሁሉም የመተግበሪያው ገጽታዎች መስራታቸውን ለማረጋገጥ አስፈላጊዎቹን እርምጃዎች እንዲወስዱ ይመከራል።</string>
+    <string name="discord_setup_title">ከመጀመርዎ በፊት</string>
+    <string name="discord_setup_desc">Discord በመገለጫዎ ላይ እንቅስቃሴዎን እንዲያሳይ የሚፈቃ መሆኑን ያረጋግጡ።</string>
+    <string name="discord_step1_title">ደረጃ 1፦ የግልጽነት ቅንብሮችን ክፈት</string>
+    <string name="discord_step1_content">የDiscord መተግበሪያውን ክፈት → የእኔን እንቅስቃሴ ንክክል ክፈት → ንክክል ክፈት → ስርዓት ላይ አስቀምጥ → ይደረስንህና ይህን ክፈት።</string>
+    <string name="discord_step2_title">ደረጃ 2፦ የእንቅስቃሴ ማጋራትን አብርህ</string>
+    <string name="discord_step2_content">የእኔን እንቅስቃሴ ማጋራት ተግኝቶ ON አድርለው ክፈት። ከታች በተገኘው የእኔን እንቅስቃሴ ላለት ቦታ ላይ በሁሉም ሰርቨሮች ማጋራት ይምረጡ። ወደ ሰርቨሮቼ ሲያወርዱ እና በትክክል ሁክት የሚታይበት ሰርቨሮች ክፈት።</string>
+    <string name="discord_step3_title">ደረጃ 3፦ የመስመር ሁክትዎን ያረጋግጡ</string>
+    <string name="discord_step3_content">ክፈልህበትህ መልእክት (በተጠቃሚው ስም ውስጥ) ን ንክክል አድርግ። በመስመር አንድ ከርህን ይምረጡ። ⚠️ የማይታይበትን አትጠቀም — በማይታይበት ሁክት Discord የKizzy እንቅስቃሴን ይደብቃል።</string>
+    <string name="discord_tip_title">የእኔን እንቅስቃሴ ማጋራት አላገኘዎትም?</string>
+    <string name="discord_tip_content">የDiscord ስልክ አንዳንድ ዝማኔዎች ይህን ቁልፍ ይደብቃሉ። በChrome ውስጥ discord.com ክፈት → የዴስክቶፕ ሳይት አብርህ → ግባ → ቅንብሮች (⚙️) → የእንቅስቃሴ ግልጽነት → የእኔን እንቅስቃሴ ማጋራት አብርህ።</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">ፈቃድ ያስፈልጋል</string>
+    <string name="permission_granted">ተፈቅዷል</string>
+    <string name="permission_not_granted">አልተፈቀደም፣ ለመፍቀድ ጠቅ ያድርጉ</string>
+    <string name="grant_permission">ፈቃድ ስጥ</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">የማከማቻ መዳረሻ</string>
+    <string name="request_for_storage_access">ለዋቅር ባህሪያት እንዲሠሩ የማከማቻ ፈቃድ ያስፈልጋል። እባክዎ ፈቃዱን ይስጡ።</string>
+    <string name="text_after_permission_denied">መተግበሪያው ውቅሮችን በሕዝብ ማውጫዎች ውስጥ ለማስቀመጥ የማከማቻ መዳረሻ አስፈላጊ ነው። እባክዎ ፈቃዱን ይስጡ።</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">የማሳወቂያ መዳረሻ ፈቃድ</string>
+    <string name="usage_access">የአጠቃቀም መዳረሻ ያስፈልጋል</string>
+    <string name="usage_access_desc">መተግበሪያው አሁን እየሰራ ያለውን መተግበሪያ ለማግኘት የአጠቃቀም መዳረሻ ያስፈልጋል</string>
+    <string name="allow_usage_access">የአጠቃቀም መዳረሻ ፍቀድ</string>
+    <string name="allow_usage_access_desc">ደረጃ 2፡ የአጠቃቀም መዳረሻ ቅንብሮችን ክፈት እና Kizzy-Enhancedን አንቃ።</string>
+    <string name="usage_access_required_for_app_detection_rpc">የአጠቃቀም መዳረሻ ለመተግበሪያ ማወቂያ RPC አስፈላጊ ነው። እባክዎ በቅንብሮች ውስጥ ይፍቀዱ።</string>
+    <string name="post_notification">ማሳወቂያ ለጥፍ</string>
+    <string name="request_for_post_notification">ማሳወቂያዎችን ለማሳየት ፈቃድ ስጥ</string>
+    <string name="request_for_notification_access">መተግበሪያው የሚዲያ መረጃዎችን ለማውጣት የማሳወቂያ መዳረሻ ያስፈልገዋል።</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">የባትሪ ማመቻቸት</string>
+    <string name="battery_optimization_desc">Kizzy ከበስተጀርባ እንዲሄድ ያድርጉ፣ ስለዚህ የDiscord የበለጸገ መገኘት ከጊዜ በኋላ አይቆምም</string>
+    <string name="battery_optimization_unrestricted">ምንም ገደብ የለም</string>
+    <string name="battery_optimization_restricted">የተገደበ</string>
+    <string name="background_data_usage">የዳራ ውሂብ አጠቃቀም</string>
+    <string name="background_data_usage_desc">Kizzy የሞባይል ዳታ ከበስተጀርባ እንዲጠቀም ይፍቀዱለት ስለዚህ Rich Presence መተግበሪያው ሲዘጋ መስራቱን ይቀጥላል</string>
+    <string name="background_data_usage_allowed">ተፈቅዷል</string>
+    <string name="background_data_usage_restricted">የተገደበ</string>
+    <string name="background_data_open_settings">የውሂብ ቅንብሮችን ክፈት</string>
+    <string name="background_data_settings_error">በዚህ መሣሪያ ላይ የበስተጀርባ ውሂብ ቅንብሮችን መክፈት አልተቻለም</string>
+    <string name="background_data_fallback_hint">የእርስዎ መሣሪያ የመተግበሪያ መረጃን ከከፈተ፣ የጀርባ ውሂብን፣ የውሂብ አጠቃቀምን ወይም የባትሪ / መተግበሪያን ባትሪ ቆጣቢ ይፈልጉ እና የጀርባ እንቅስቃሴን ይፍቀዱ</string>
+    <string name="use_a_vpn_desc">ከVPN/DPI ውጭ ባሉበት ሀገር የዲስኮርድ መግቢያ ላይሰራ ይችላል። ለመቀጠል እባክዎ VPN/DPI ይጠቀሙ።</string>
+    <string name="user_data_policy">ይህ መተግበሪያ ምንም ዓይነት የተጠቃሚ ውሂብ አይሰበስብም</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">መዝገቦች</string>
+    <string name="pause_logs">መዝገቦችን አቁም</string>
+    <string name="resume_logs">መዝገቦችን ቀጥል</string>
+    <string name="filter_logs">መዝገቦችን አጣራ</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">ወደላይ ዝለል</string>
+    <string name="jump_to_bottom">ወደታች ዝለል</string>
+    <string name="save_logs_to_file">መዝጋቦዎችን ወደ ፋይል አስቀምጥ</string>
+    <string name="logs_saved_toast">መዝጋቦዎች ወደ %1$s ተቀምጠዋል</string>
+    <string name="logs_save_error">መዝጋቦዎችን ማስቀመን አልተቻለም</string>
+    <string name="tap_to_collapse">በመንካት አጥፋ</string>
+    <string name="app_crashed">መተግበሪያው ተበላሽቷል</string>
+    <string name="share_crash_logs">ሎግ አጋራ</string>
+    <string name="share_crash_logs_desc">እባክዎ መዝገቦቹን (Logs) በሚከተለው የቁልል ሄድ በዲስኮርድ ቻናል ይላኩ፡</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">የለውጥ መዝገብ</string>
+    <string name="update_check_for_update">ማሻሻያ በመፈተሽ ላይ…</string>
+    <string name="update_no_updates_available">ምንም ማሻሻያዎች የሉም</string>
+    <string name="update_installing">በመጫን ላይ…</string>
+    <string name="update_download_error">ማውረድ አልተሳካም። እንደገና ሞክር።</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Delta በመውረድ ላይ</string>
+    <string name="ota_stage_applying_delta">Delta በመተግበር ላይ</string>
+    <string name="ota_stage_downloading_entry_bundle">Entry Bundle በመውረድ ላይ</string>
+    <string name="ota_stage_applying_entry_delta">Entry Delta በመተግበር ላይ</string>
+    <string name="ota_stage_rebuilding_apk">APK በመጠገን ላይ</string>
+    <string name="ota_stage_downloading_update">ማሻሻያ በመውረድ ላይ</string>
+    <string name="ota_stage_verifying_checksum">Checksum በመረጋገጥ ላይ</string>
+    <string name="ota_update_ready">ማሻሻያ ዝግጁ ነው</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) ለመጫን ዝግጁ ነው።</string>
+    <string name="ota_reconstructed_delta">በABI delta patch ተጠገነ &amp; ተረጋግጧል።</string>
+    <string name="ota_full_apk_verified">ሙሉ APK ወርዷል &amp; ተረጋግጧል።</string>
+    <string name="ota_install">ጫን</string>
+    <string name="ota_update_error">የማሻሻያ ስህተት</string>
+    <string name="update_status_ready">ዝግጁ</string>
+    <string name="update_status_preparing_delta">Entry-delta patch በመዘጋጀት ላይ...</string>
+    <string name="update_status_downloading_full">ሙሉ የስሪት APK በመውረድ ላይ...</string>
+    <string name="update_status_patched_ready">ተጠግኖ የሚጫን APK ዝግጁ ነው</string>
+    <string name="update_status_full_ready">ሙሉ APK ለመጫን ዝግጁ ነው</string>
+    <string name="update_status_update_ready">ማሻሻያ ለመጫን ዝግጁ ነው</string>
+    <string name="update_status_installing">የፕኬጅ መጫኛ በመክፈት ላይ...</string>
+    <string name="update_status_failed">ማሻሻያ አልተሳካም</string>
+    <string name="update_install_delta">Delta ጫን</string>
+    <string name="update_install_apk">APK ጫን</string>
+    <string name="update_unable_launch_installer">መጫኛ ማስወጣት አልተቻለም</string>
+    <string name="update_prepare_failed">ማሻሻያ ማዘጋጀት አልተሳካም</string>
+    <string name="update_enable_unknown_apps">እባክዎ ለ Kizzy \'Install unknown apps\'ን አንቃ፣ ከዚያ እንደገና ይሞክሩ።</string>
+    <string name="update_entry_delta_fallback">የ Entry-delta ጫን አልተካሄደ፤ ሙሉ APK በመውረድ ላይ።</string>
+    <string name="apk_missing_or_unreadable">APK ፋይል ጠፍቶ ወይም አልተነበብም: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider መንገድ ስህተት: %1$s</string>
+    <string name="apk_no_installer">በዚህ መሣሪያ ላይ የ Androidፕኬጅ መጫኛ የለም</string>
+    <string name="apk_permission_denied">APK መጫኛ ሲያስወጣ ፈቃድ አልተፈቀደም</string>
+    <string name="apk_installer_launch_failed">APK መጫኛ ማስወጣት አልተሳካም</string>
+    <string name="apk_unknown_sources_error">የማይታወቁ ምንጮች ቅንብሮችን መክፈት አልተቻለም</string>
+    <string name="auto_check_update">በራስ-ሰር ማሻሻያ ማየት</string>
+    <string name="auto_check_update_desc">በሚጀመርበት ጊዜ አዲስ የመተግበሪያ ቅጂዎችን በራስ-ሰር ይፈትሹ።</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">አንብበኝ (README)</string>
+    <string name="github_readme_desc">የጊትሃብ ማከማቻን ይፈትሹ</string>
+    <string name="github_latest_release">&quot;የመጨረሻ ልቀት &quot;</string>
+    <string name="github_latest_release_desc">አዲስ ስሪት እና የለውጥ መዝገብ ይፈልጉ</string>
+    <string name="github_discussions">የGitHub ውይይቶች</string>
+    <string name="github_discussions_desc">ጥያቄዎች ያቀርቡ፣ ሳንካዎችን ያሳውቁ ወይም አስተያያት ያጋሩ</string>
+    <string name="github_issue">የጊትሃብ ችግር</string>
+    <string name="github_issue_desc">የሳንካ ሪፖርት ወይም የባህሪ ጥያቄ ያቅርቡ</string>
+    <string name="privacy_policy">የግላዊነት ፖሊሲ</string>
+    <string name="privacy_policy_desc">የግላዊነት ፖሊሲውን ይፈትሹ</string>
+    <string name="credits">ክሬዲቶች</string>
+    <string name="credits_desc">ለተጠቀሙባቸው ቤተ-መጻሕፍት እና አስተዋጽዖ አበርካቾች ምስጋና</string>
+    <string name="design_credits">የንድፍ ክሬዲቶች</string>
+    <string name="contributors">አስተዋጽዖ አበርካቾች</string>
+    <string name="drawer_subtitle_help">እርዳታ</string>
+    <string name="drawer_faq">ተደጋጋሚ ጥያቄዎች (FAQ)</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm አንቃ</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">የተጠቃሚ ስም</string>
+    <string name="lastfm_password">የይለፍ ቃል</string>
+    <string name="lastfm_login">ገብ</string>
+    <string name="lastfm_logout">ውጣ</string>
+    <string name="lastfm_get_token">ማስመሰያ ያግኙ</string>
+    <string name="lastfm_get_session">ክፍለ ጊዜ ያግኙ</string>
+    <string name="lastfm_authenticated">ማረጋገጫ ተሰጥቷል</string>
+    <string name="lastfm_not_authenticated">ማረጋገጫ አልተሰጠም</string>
+    <string name="lastfm_show_password">የይለፍ ቃል አሳይ</string>
+    <string name="lastfm_hide_password">የይለፍ ቃል ደብቅ</string>
+    <string name="login_with_username_password">በተጠቃሚ ስም እና በይለፍ ቃል ይግቡ</string>
+    <string name="lastfm_authorize_toast">በбраውዝር ውስጥ ያፈቅዱ፣ ከዚያ ክፍለ ጊዜ ያግኙን በመንካት ይክፈቱ።</string>
+    <string name="lastfm_enter_credentials">መጀመሪያ ተጠቃሚ ስምና የይለፍ ቃል ያስገቡ</string>
+    <string name="lastfm_get_session_failed">Last.fm ክፍለ ጊዜ ማግኘት አልተሳካም: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm ግቤት አልተሳካም</string>
+    <string name="lastfm_login_failed_detail">Last.fm ግቤት አልተሳካም: %1$s</string>
+    <string name="lastfm_logged_in">ወደ Last.fm ገብቷል</string>
+    <string name="lastfm_logged_in_as">በ %1$s ስም ወደ Last.fm ገብቷል</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm አንቃ</string>
+    <string name="librefm_api_key">የLibre.fm API ቁልፍ</string>
+    <string name="librefm_secret">የLibre.fm API ሚስጥር</string>
+    <string name="librefm_username">የLibre.fm ተጠቃሚ ስም</string>
+    <string name="librefm_password">የLibre.fm የይለፍ ቃል</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz አንቃ</string>
+    <string name="listenbrainz_user_token">የተጠቃሚ ማስመሰያ</string>
+    <string name="listenbrainz_user_token_desc">ማስመሰያዎን ከ https://listenbrainz.org/profile/ ያግኙ።</string>
+    <string name="listenbrainz_setup_title">የListenBrainz የተጠቃሚ ማስመሰያ</string>
+    <string name="listenbrainz_setup_desc">የListenBrainz መገለጫዎን በ AuthTabIntent ክፈት፣ የተጠቃሚ ማስመሰያዎን ቅዳ፣ ከዚያ ከታች ለጥፍ።</string>
+    <string name="open_listenbrainz_profile">የListenBrainz መገለጫ ክፈት</string>
+    <string name="connected_as">በ %1$s ስም ተገናኗል</string>
+    <string name="verify_and_save">አረጋግጥ &amp; አስቀምጥ</string>
+    <string name="listenbrainz_enter_token_first">የListenBrainz የተጠቃሚ ማስመሰያዎን መጀመሪያ ያስገቡ</string>
+    <string name="listenbrainz_token_saved">የListenBrainz ማስመሰያ ተቀምጧል</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">ያለው የቡድን መጠን አሳይ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">የDiscord መሪዎች ዝርዝር</string>
+    <string name="discord_leaderboard_desc">የመሪዎች ዝርዝርን ወደ Discord ሰርጥ ለጥፍ</string>
+    <string name="discord_leaderboard_enabled">የDiscord መሪዎች ዝርዝር አንቃ</string>
+    <string name="discord_leaderboard_bot_token">የቦት ማስመሰያ</string>
+    <string name="discord_leaderboard_bot_token_desc">የሰርጥ መዳረሻ ያለው የDiscord ቦት ማስመሰያ</string>
+    <string name="discord_leaderboard_channel_id">የሰርጥ ID</string>
+    <string name="discord_leaderboard_channel_id_desc">ለመሪዎች ዝርዝር ልጥፎች የDiscord ሰርጥ ID</string>
+    <string name="discord_leaderboard_interval">የዝማኔ ክፍተት (ደቂቃዎች)</string>
+    <string name="discord_leaderboard_interval_desc">የመሪዎች ዝርዝር ዝማኔዎች ምን ያህል ጊዜ መለጠፍ አለባቸው</string>
+    <string name="discord_leaderboard_max_entries">ከፍተኛ ግቤቶች</string>
+    <string name="discord_leaderboard_max_entries_desc">በአንድ ልጥፍ ውስጥ ከፍተኛው የግቤቶች ብዛት</string>
+    <string name="discord_leaderboard_title">የመሪዎች ዝርዝር ርእስ</string>
+    <string name="discord_leaderboard_title_desc">የተካተተ መልእክት ርእስ</string>
+    <string name="discord_leaderboard_description">መግለጫ</string>
+    <string name="discord_leaderboard_description_desc">የተካተተ መልእክት መግለጫ</string>
+    <string name="discord_leaderboard_submit_score">ነጥብ አስገባ</string>
+    <string name="discord_leaderboard_submit_score_desc">የመሪዎች ዝርዝር ነጥብ በእጅ አስገባ</string>
+    <string name="discord_leaderboard_connection">ግንኙነት</string>
+    <string name="discord_leaderboard_embed">የተካተተ መልእክት</string>
+    <string name="discord_leaderboard_updates">ዝማኔዎች</string>
+    <string name="discord_leaderboard_top_entries">ከፍተኛ ግቤቶች</string>
+    <string name="discord_leaderboard_no_entries">ገና ምንም ነጥቦች አልተገቡም።</string>
+    <string name="discord_leaderboard_post_now">አሁን ለጥፍ</string>
+    <string name="discord_leaderboard_post_now_desc">ያለውን የመሪዎች ዝርዝር ወደ ተዘጋጀው ሰርጥ ይላኩ</string>
+    <string name="discord_leaderboard_post_success">የመሪዎች ዝርዝር ተለጠፈ</string>
+    <string name="discord_leaderboard_post_failed">የመሪዎች ዝርዝርን መለጠፍ አልተቻለም። የቦት ማስመሰያን፣ የሰርጥ ID እና ፍቀዶችን ያረጋግጡ።</string>
+    <string name="discord_leaderboard_no_scores">ለመለጠፍ ገና ምንም ነጥቦች የሉም።</string>
+    <string name="discord_leaderboard_config_missing">መለጠፍ ለመጀመር የቦት ማስመሰያ እና የሰርጥ ID ያክሉ</string>
+    <string name="discord_leaderboard_invalid_value">ትክክለኛ እሴት ያስገቡ</string>
+    <string name="discord_leaderboard_player_name">የተጫዋች ስም</string>
+    <string name="discord_leaderboard_score">ነጥብ</string>
+    <string name="discord_leaderboard_game_id_optional">የጨዋታ ID (አማራጭ)</string>
+    <string name="discord_leaderboard_score_saved">ነጥብ ተገብቷል</string>
+    <string name="discord_leaderboard_entry_points">%1$d ነጥብ</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">የ Discord Gateway ስህተቱን አልተከላክለውም; ከፍተኛ ሆነ ጊዜ ይዘጋግዣል.</string>
+    <string name="api_key">API ቁልፍ</string>
+    <string name="api_secret">API ሥርዓት</string>
+    <string name="activity_details">የ ስራ ዝርዝሮች</string>
+    <string name="activity_large_image">ትልቅ የስራ ስልጠና</string>
+    <string name="activity_large_text">ትልቅ የስራ ጽሑፍ</string>
+    <string name="activity_name">የስራ ስም</string>
+    <string name="activity_state">የስራ ሁኔታ</string>
+    <string name="activity_type">የስራ ዓይነት</string>
+    <string name="all_rpc_modes_off">የ RPC ሁሉም ሁኔቶች ጥፋት</string>
+    <string name="app_detection">የ አፑ መረጋገጫ</string>
+    <string name="apply_custom_presence">የሕክምና መግለጫ ይጠቀሙ</string>
+    <string name="artist_album">መስክርተኛ · አሠራር</string>
+    <string name="authorize">ይቀየሱ</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Music Presence በድረገ መረጃ ያስቀረዋል, በ 'ይቀረው ይቀየር' ጠቅልው.</string>
+    <string name="auto_detect">በአቶማትክ ዝህዘር</string>
+    <string name="bot_gateway_is_ready">Bot Gateway ተመስሎአል.</string>
+    <string name="bot_activity_updated">የ ቦት ስራ ዝርዝሮች ተቀየሯል.</string>
+    <string name="bot_token">የ ቦት ቁልፍ</string>
+    <string name="browser_tabs">የ ድረገ መረጃ ትብቶች</string>
+    <string name="browser_opened_waiting_for_discord_authorization">ድረገ መረጃ ተከናወነ፡ Discord ይቀየሱበት ይዘብኛል...</string>
+    <string name="canceling_browser_sign_in">የ ድረገ መረጃ ይቀየር ተቋቋሙ...</string>
+    <string name="channel">አገልግሎት</string>
+    <string name="connect">ይጠቀሙ</string>
+    <string name="connected_to_discord_desktop">በ Discord የሪክኒኦት አጠቃላይ ይጎናሪዋል.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">ወደ Discord Gateway ይጎናራል እንዲህ 'ቦት'...</string>
+    <string name="connecting_to_discord_desktop">ወደ Discord ይጎናራል...</string>
+    <string name="connecting">ይጎናራል…</string>
+    <string name="custom_rpc_applied">የአስተዳዳሪ RPC ተቀየሯል.</string>
+    <string name="dark">ጥራት</string>
+    <string name="desktop_rpc">የ መሣሪያ RPC</string>
+    <string name="desktop_activity_updated">የ መሣሪያ ስራ ዝርዝሮች ተቀየሯል.</string>
+    <string name="detect_now">አሁን ዝህዘር</string>
+    <string name="detection">ዝህዘር</string>
+    <string name="detection_sources">የዝህዘር ስልጠናት</string>
+    <string name="disconnect">ይለውጡ</string>
+    <string name="disconnected">ተለውጧል.</string>
+    <string name="disconnecting">ይለውጣል...</string>
+    <string name="disconnecting_1">ይለውጣል…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway አንድነቱን የፈጠረ; አገልግሎቱ ወደ አንድነት መምረጥ ይሞክሩት።</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway አንድነቱ ተገደለ።</string>
+    <string name="discord_login">Discord ግባ</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth ስራዊ ጊዜው የጣዘወለለ; ይሞክሩ እንደቀጥተኝ።</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 ግባው ተሰማረዝ።</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 ግባው ጊዜው ወደቀ።</string>
+    <string name="discord_bot_token">Discord ሮቦት ቦታ</string>
+    <string name="discord_dark">Discord ጥራት</string>
+    <string name="discord_light">Discord ብርሃን</string>
+    <string name="discord_login_was_cancelled">Discord ግባው ተሰማረዝ።</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">የሁሉም RPC መምጣተ ንብረት እና URL አስፈላጊ ነው።</string>
+    <string name="enable_app_detection">መረዳት አስቀምጥ</string>
+    <string name="enter_a_discord_bot_token">Discord ሮቦት ቦታውን አስገባዢልን።</string>
+    <string name="enter_a_listenbrainz_user_token">ListenBrainz ተጠቃሚ ቦታውን አስገባዢልን።</string>
+    <string name="enter_activity_details_or_state_before_connecting">በመጠን በፊት ስራዎች ወይም ሁኔታውን አስገባዢልን።</string>
+    <string name="enter_an_activity_name">ስራውን ስም አስገባዢልን።</string>
+    <string name="enter_the_numeric_discord_application_id_first">የተቆረጸ Discord መቁሳተር ID-ን አልቀርን።</string>
+    <string name="field_urls">መድኃኒናዎች URL</string>
+    <string name="finish_sign_in">ግባውን ያዘጋጁ</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">አሁኑ በትርፋርዎ ውስጥ እንዲህ የሆነ መቀነስን ወደወደደው አስቀምጩ።</string>
+    <string name="follow_system_language">የስርዓት ቋንቋንድ አረጋግጥ</string>
+    <string name="idle_press_detect_now">ተከመረ — አስመልክት አለብን።</string>
+    <string name="last_fm_api_key">Last.fm API ቦታ</string>
+    <string name="last_fm_api_secret">Last.fm API ምስል</string>
+    <string name="libre_fm_api_key">Libre.fm API ቦታ</string>
+    <string name="libre_fm_api_secret">Libre.fm API ምስል</string>
+    <string name="light">ብርሃን</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz ይህ መቀነስ ዝርዝር አይጠቀምም።</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz ቦታ ተጠበቃል።</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz በትርፋር መቀነስ በላይ ተጠቃሚ ቦታ ይጠቀማል።</string>
+    <string name="listening_to_music">ሙዚቃ ሲሞክር</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">እንደ ሮቶቹ የገበደለል። ቦቱን በOS የዝርዝር አስቀስጥ አስቀምጠለል።</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">ውጣ ተከሰተል። የተቀረበ ሮቶች ተሰናክሰለት።</string>
+    <string name="logging_out">ውጣድርሻ…</string>
+    <string name="login">ግባ</string>
+    <string name="login_with_discord">Discord እንደገበር</string>
+    <string name="media_players">ሚዲያ ድርጊቶች</string>
+    <string name="media_detection">ሚዲያ መረዳት</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">የሚዲያ የጊዜ መንገድ Discord የጊዜው ውስጥ ወላጆችን ይወዳሰቃል።</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — የኮምፒውተር Kizzy Enhanced ስርዓት።</string>
+    <string name="native_now_playing">ለሁሉም ስራ ስነስርኢት</string>
+    <string name="no_about_me_text_is_set_on_this_account">የዚህ መሪ ላዌ ስለ ራሱ ጽሑፍ የለም።</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">የገና ማስታወቂያ አያት ወይም የፕሮዋዕል ባነራ አልተቀመጠም።</string>
+    <string name="no_media_detected_yet">ማድኛ አላገኘም።</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">ማድኛ አልተገኘም። አንዱን በደረጱም ፕሮግራም ወይም ድረገ አድራሻ ይመለከቱ።</string>
+    <string name="not_connected">በአንቀጳት አይደለም፦</string>
+    <string name="not_connected_1">በአንቀጳት አይደለም፦</string>
+    <string name="not_logged_in">ይግቡ አልተገኘም፦</string>
+    <string name="not_signed_in">በዓይነት ይግቡ አልተገኘም፦</string>
+    <string name="numeric_application_id">ቁመደት ተጠቃሚ መመሪያ ID</string>
+    <string name="open">ክፈት</string>
+    <string name="open_sign_in_link">ይግቡ ስብስብ ቁልፍ ክፈት</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">የ Discord ስብስብ ቁልፍ ቁልፍውን በድረሱ ድረገ አድራሻ የመፁሑጥበት ነው፦</string>
+    <string name="opening_browser">ድረገ አድራሻ ይክፈትኛል…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">መስቀል መንገድ የሚያረጋግጡት ንቅኔ ድረስ አይደለም፦</string>
+    <string name="profile">መሪ</string>
+    <string name="profile_artwork_loaded_from_discord">የመሪው ጥራት ከ Discord ተቀረባል፦</string>
+    <string name="rpc_settings">RPC መተግበሪያዎች</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC መለያ ድረገዎች HTTP ወይም HTTPS አለመጠቀሙ፦</string>
+    <string name="remember_bot_token">ቦት ጣቢያ አንቀበል</string>
+    <string name="reset_to_english">ወደ እንግሊዝኛ አስቀድማ አድርጌ</string>
+    <string name="save_token">ጣቢያውን ቀረብ</string>
+    <string name="saving">ቀረባለህ…</string>
+    <string name="scanning_for_media">ለማድኛ ይፈልጋሉ…</string>
+    <string name="scrobbling">ስኮብሊንግ</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">ስኮብሊንግ ለሁሉም ዘለዋ ተገለጠና አረሳን ፈረስ፦</string>
+    <string name="show_album_name">የአለቡን ስም አሳይ</string>
+    <string name="show_artist_name">የአረሳውን ስም አሳይ</string>
+    <string name="sign_in_again_to_load_discord_profile_details">በሌላው ጊዜ ይግቡና የ Discord መሪ ዝርዝሮችን ይጫኑ</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">ከ Discord ተዋህዷል፦ OAuth2 ጣቢያውም ተነሳሳለህ፦</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">ተዋህዷል፦ ተቀረባውን OAuth2 መቀነስ የተገኙ አልተገኙም፦</string>
+    <string name="signing_out_of_discord">ከ Discord ይዋህዷል...</string>
+    <string name="signing_out">ይዋህዷል…</string>
+    <string name="starting_discord_oauth2_login">Discord OAuth2 ይግቡ ይጀምረዋል...</string>
+    <string name="system_default">ስርዓቱ ዘለዋ መተግበሪያ</string>
+    <string name="update_presence">የመሪያውን አስቀድማ አቀራረብ</string>
+    <string name="user_token">ተጠቃሚ ጣቢያ</string>
+    <string name="asset_key_or_url">asset ቁልፍ ወይም URL</string>
+    <string name="hover_text">hover ጽሑፍ</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings ጣቢያ</string>
+</resources>

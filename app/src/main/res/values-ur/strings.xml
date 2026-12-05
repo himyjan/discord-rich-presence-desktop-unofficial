@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">خوش آمدید</string>
+    <string name="features">فیچرز</string>
+    <string name="account">اکاؤنٹ</string>
+    <string name="display">ڈسپلے</string>
+    <string name="about">بارے میں</string>
+    <string name="settings">سیٹنگز</string>
+    <string name="advanced_settings">ایڈوانس سیٹنگز</string>
+    <string name="general_settings">عام سیٹنگز</string>
+    <string name="language">زبان</string>
+    <string name="version">ورژن</string>
+    <string name="more">مزید</string>
+    <string name="coming_soon">جلد آگ رہا ہے</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">آن</string>
+    <string name="state_off">آف</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">ہاں</string>
+    <string name="cancel">منسوخ کریں</string>
+    <string name="confirm">تصدیق کریں</string>
+    <string name="save">سیو کریں</string>
+    <string name="delete">ڈیلیٹ کریں</string>
+    <string name="clear">کلیئر کریں</string>
+    <string name="clear_all_fields">تمام خانے صاف کریں</string>
+    <string name="copy">کاپی کریں</string>
+    <string name="copied_to_clipboard">کلپ بورڈ پر کاپی ہو گیا</string>
+    <string name="paste">پیسٹ کریں</string>
+    <string name="update">اپڈیٹ کریں</string>
+    <string name="restart">دوبارہ شروع کریں</string>
+    <string name="stop">روک دیں</string>
+    <string name="exit">باہر نکلنا</string>
+    <string name="skip">اسکپ کریں</string>
+    <string name="search">تلاش کریں</string>
+    <string name="search_placeholder">تلاش کریں…</string>
+    <string name="selected">منتخب شدہ</string>
+    <string name="are_you_sure">کیا آپ یقین رکھتے ہیں؟</string>
+    <string name="retry">دوبارہ کوشش کریں</string>
+    <string name="learn_more"> مزید جانیں</string>
+    <string name="mandatory">لازمی</string>
+    <string name="optional">اختیاری</string>
+    <string name="auto_scroll">آٹو Scroll</string>
+    <string name="compact_mode">کمپیکٹ مود</string>
+    <string name="developer_mode">ڈویلپر موڈ</string>
+    <string name="idling_notification">آئیڈل…</string>
+    <string name="no_internet_connection">انٹرنیٹ کنکشن نہیں ہے</string>
+    <string name="unknown_error">ایک غیر متوقع خرابی پیش آئی ہے</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC شامل کریں</string>
+    <string name="home_add_rpc_tooltip">نیا RPC انسٹنس شامل کریں (میڈیا، منوئل یا کاسٹم)</string>
+    <string name="add_rpc_select_type">RPC کی قسم منتخب کریں:</string>
+    <string name="choose_rpc">ایک RPC منتخب کریں</string>
+    <string name="rich_presence_active">Rich Presence فعال ہے</string>
+    <string name="stop_rpc">RPC روک دیں</string>
+    <string name="stop_rpc_toast">تمام خدمات رک گئیں</string>
+    <string name="service_enabled">سروس فعال کر دی گئی ہے</string>
+    <string name="hide_on_pause">وقفہ پر RPC چھپائیں</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">ایپ ڈیٹیکشن RPC</string>
+    <string name="app_detection_rpc_details">Kizzy آپ کو اپنی موجودہ سرگرمی کو Discord پر ایپ ڈیٹیکشن RPC کے ساتھ شیئر کرنے کی اجازت دیتا ہے۔ اس طرح کہ آپ اپنے ڈیوائس پر کون سی ایپ استعمال کر رہے ہیں اس کی تشخیص کر کے۔</string>
+    <string name="enable_app_detection_rpc">ایپ ڈیٹیکشن RPC فعال کریں</string>
+    <string name="start_app_detection_rpc">ایپ ڈیٹیکشن RPC شروع کریں</string>
+    <string name="start_app_detection_rpc_toast">ایپ ڈیٹیکشن RPC شروع ہو گیا</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">میڈیا RPC</string>
+    <string name="media_rpc_details">Discord کے لیے آپ کی موجودہ میڈیا ترکیب Media RPC کے ساتھ استعمال کرتا ہے.</string>
+    <string name="enable_media_rpc">میڈیا RPC فعال کریں</string>
+    <string name="start_media_rpc">میڈیا RPC شروع کریں</string>
+    <string name="start_media_rpc_toast">میڈیا RPC شروع ہو گیا</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">کاسٹم RPC</string>
+    <string name="custom_rpc_details">حسب منصور Rich Presence بنانے کے لیے Custom RPC کی اجازت دیتا ہے.</string>
+    <string name="enable_custom_rpc">کاسٹم RPC فعال کریں</string>
+    <string name="start_custom_rpc_toast">کاسٹم RPC شروع ہو گیا</string>
+    <string name="custom_rpc_running">حسب منصور RPC چل رہی ہے</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">پہلے سے مقرر پریسیٹس کا استعمال کر کے آپ کی Discord موجودگی Console RPC کے ساتھ مقرر کرنے کی اجازت دیتا ہے.</string>
+    <string name="enable_console_rpc">کنسول RPC فعال کریں</string>
+    <string name="start_console_rpc_toast">کنسول RPC شروع ہو گیا</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">منوئل RPC</string>
+    <string name="manual_rpc_details">ایپ ڈیٹیکشن RPC اور میڈیا RPC کے درمیان تبدیلی کریں۔</string>
+    <string name="enable_manual_rpc">ایکسپیرمنٹل RPC فعال کریں</string>
+    <string name="start_manual_rpc">ایکسپیرمنٹل RPC شروع کریں</string>
+    <string name="start_manual_rpc_toast">منوئل RPC شروع ہو گیا</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">ایپ ابھی شروع کریں</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">نام: گیم یا ایپ کا نام</string>
+    <string name="activity_type_label">قسم: کھلاڑی کیا کر رہا ہے (مثلاً “کھیل رہا ہے”، “دیکھ رہا ہے”، “سن رہا ہے”)</string>
+    <string name="custom_activity_type_desc">ڈیفالٹ سرگرمی کی قسم أووررائیڈ کرتی ہے۔ صرف میڈیا اور ایکسپیرمنٹل RPC کیلئے کام کرتی ہے</string>
+    <string name="activity_type_invalid">ایک درست سرگرمی کی قسم درج کریں (0-5، 4 کو چھوڑ کر)</string>
+    <string name="activity_type_not_rich_presence">حسب منصور حیثیت (4) اور Hang Status (6) Rich Presence کارڈز کے طور پر پیش نہیں کیے جاتے</string>
+    <string name="activity_details_label">تفصیلات: بنیادی وضاحت</string>
+    <string name="enter_details">تفصیلات درج کریں</string>
+    <string name="activity_state_label">حیثیت: ثانویہ حیثیت</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">گیم کھیل رہا ہے</string>
+    <string name="activity_listening_title">%1$s سن رہا ہے</string>
+    <string name="activity_watching_title">%1$s دیکھ رہا ہے</string>
+    <string name="activity_competiting_title">%1$s میں مقابلہ کر رہا ہے</string>
+    <string name="activity_competitive">مقابلاتی</string>
+    <string name="activity_streaming_title">%1$s پر سٹریم کر رہا ہے</string>
+    <string name="activity_type_playing">کھیل رہا ہے</string>
+    <string name="activity_type_streaming">سٹریمنگ</string>
+    <string name="activity_type_listening">سن رہا ہے</string>
+    <string name="activity_type_watching">دیکھ رہا ہے</string>
+    <string name="activity_type_custom_status">کاسٹم حیثیت</string>
+    <string name="activity_type_competing">مقابلہ</string>
+    <string name="activity_type_hang_status">ہینگ سٹیٹس</string>
+    <string name="activity_type_auto">خودکار</string>
+    <string name="activity_fallback_music">موسیقی</string>
+    <string name="activity_fallback_video">ویڈیو</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">خودکار · %1$s</string>
+    <string name="auto_detect_activity_type">سرگرمی کی قسم خودکار طور پر پہچانیں</string>
+    <string name="auto_detect_activity_type_desc">موسیقی ایپس موسیقی اور ویڈیو ایپس ویڈیو کے طور پر پہچانی جاتی ہیں، اس لیے YouTube Music اب گیم کے طور پر نہیں دکھایا جاتا۔ ایک ایپ کے لیے منتخب کردہ قسم ہمیشہ اولیت رکھتا ہے۔</string>
+    <string name="activity_type_fallback_desc">ان ایپس کے لیے استعمال ہوتا ہے جو پہچانے نہیں جاتیں، اور ہر ایپ کے لیے جب خودکار پہچان بند ہو۔</string>
+    <string name="custom_activity_status">کاسٹم سرگرمی کی حیثیت</string>
+    <string name="custom_activity_status_desc">طے شدہ سرگرمی کی حالت کو بدل دیتا ہے</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">آن لائن</string>
+    <string name="status_idle">آئیڈل</string>
+    <string name="status_dnd">ڈو نانٹ ڈیisurban</string>
+    <string name="status_invisible_offline">نامرئیے اور آف لائن)</string>
+    <string name="status_offline">آف لائن</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">پارٹی: پارٹی کا سائز اور صلاحیت دکھاتا ہے</string>
+    <string name="party_max">پارٹی سائز کاzimisserat</string>
+    <string name="user_profile_party">(%1$d میں %2$d)</string>
+    <string name="party_invalid_number">پارٹی کا سائز صحیح عدد ہونا چاہیے</string>
+    <string name="party_less_than_zero">پارٹی کا سائز صفر سے زیادہ ہونا چاہیے</string>
+    <string name="party_greater_than_max">موجودہ پارٹی کا سائز زیادہ سے زیادہ سائز سے نہیں بڑھنا چاہیے</string>
+    <string name="party_max_cannot_be_empty">زیادہ سے زیادہ پارٹی کا سائز خالی نہیں ہو سکتا</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">ٹائم اسٹیمپ فعال کریں</string>
+    <string name="activity_start_timestamps">شروع ہونے کا ٹائم اسٹیمپ</string>
+    <string name="activity_stop_timestamps">رک جانے کا ٹائم اسٹیمپ</string>
+    <string name="start_timestamp_ms">شروع ہونے کا ٹائم اسٹیمپ (مilisیکنڈ)</string>
+    <string name="end_timestamp_ms">اختتام کا ٹائم اسٹیمپ (مilisیکنڈ)</string>
+    <string name="timestamp_mode">ٹائم اسٹیمپ موڈ</string>
+    <string name="timestamp_mode_default">میڈیا / ایپ (ڈیفالٹ)</string>
+    <string name="timestamp_mode_current">موجودہ دن کے وقت کے برابر</string>
+    <string name="timestamp_mode_custom">کاسٹم</string>
+    <string name="time_elapsed">%1$s گزر گیا</string>
+    <string name="time_left">%1$s باقی</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">سرگرمی کا پلیٹ فارم</string>
+    <string name="platform_none_desktop">کوشنگ (ڈیسکٹاپ)</string>
+    <string name="platform_desktop">ڈیسکٹاپ</string>
+    <string name="platform_web">ویب</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC بٹن</string>
+    <string name="button1_label">سرگرمی بٹن 1 کا متن</string>
+    <string name="button1_url">بٹن 1 URL</string>
+    <string name="button2_label">سرگرمی بٹن 2 کا متن</string>
+    <string name="button2_url">بٹن 2 URL</string>
+    <string name="activity_button_max_character">زیادہ سے زیادہ حروف کی حد 31 ہے</string>
+    <string name="use_custom_buttons">کاسٹم بٹن استعمال کریں</string>
+    <string name="use_custom_buttons_desc">میڈیا RPC اور ایپ ڈیٹیکشن RPC میں پری-ڈیفائنڈ بٹن استعمال کریں۔</string>
+    <string name="stream_url">سٹریم URL</string>
+    <string name="stream_url_info">صرف https://twitch.tv/ اور https://youtube.com/ URL کام کریں گے۔</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">تفصیلات کا URL</string>
+    <string name="rpc_state_url">حیثیت کا URL</string>
+    <string name="rpc_large_url">بڑی تصویر کا URL</string>
+    <string name="rpc_small_url">چھوٹی تصویر کا URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">سرگرمی کی بڑی تصویر</string>
+    <string name="small_image">سرگرمی کی چھوٹی تصویر</string>
+    <string name="large_text">سرگرمی کا بڑا متن</string>
+    <string name="small_text">سرگرمی کا چھوٹا متن</string>
+    <string name="browse_files">فائلیں براوز کریں</string>
+    <string name="upload_image">تصویر اپ لوڈ کریں</string>
+    <string name="show_cover_art">کور آرٹ دکھائیں</string>
+    <string name="show_cover_art_desc">البم کور آرٹ کو بڑی تصویر کے طور پر دکھائیں</string>
+    <string name="rpc_hide_cover_art">کور آرٹ تصاویر چھپائیں</string>
+    <string name="rpc_hide_cover_art_desc">تمام RPC قسموں (میڈیا، حسب منصور، کنسول، تجرباتی) میں صرف متن دکھائیں۔ Discord پر کور نظر نہیں آئیں گے۔</string>
+    <string name="rpc_default_cover_art_large">طے شدہ بڑی کور آرٹ</string>
+    <string name="rpc_default_cover_art_large_desc">جب نوٹیفکیشن کے پاس کور آرٹ نہ ہو تو بڑی کور آرٹ کے طور پر استعمال کرنے کے لیے تصویر کا URL</string>
+    <string name="rpc_default_cover_art_small">طے شدہ چھوٹی کور آرٹ</string>
+    <string name="rpc_default_cover_art_small_desc">جب نوٹیفکیشن کے پاس کور آرٹ نہ ہو تو چھوٹی کور آرٹ کے طور پر استعمال کرنے کے لیے تصویر کا URL</string>
+    <string name="use_low_res_icon">کم ریزولوشن کا تصویر استعمال کریں</string>
+    <string name="use_low_res_icon_desc">RPC میں ایپ آئکان دکھانے کے لیے کم ریزولوشن استعمال کریں (RPC کرے ہو تو چالو کریں)۔ یہ سیٹنگ ایپس کے لیے بھی لاگو ہوگی۔</string>
+    <string name="delete_saved_icon_urls">محفوظ کردہ آئکن URL ڈیلیٹ کریں</string>
+    <string name="delete_saved_icon_urls_desc">لوکل فائل میں محفوظ کردہ ایپ آئکان URL ڈیلیٹ کریں (صرف ضرورت کے مطابق استعمال کریں کیونکہ یہ ڈسکورڈ سرور پر دوبارہ تصاویر بھیجے گا، جس سے زیادہ ڈیٹا خرچ ہوگا)</string>
+    <string name="use_imgur_desc">متبادل تصویر پراکسی کے طور پر Imgur استعمال کریں۔</string>
+    <string name="set_imgur_client_id">ایم اور کلائنٹ آئی ڈی سیٹ کریں</string>
+    <string name="set_imgur_client_id_desc">ایم اور تصاویر دکھائی نہیں دے رہیں تو اپنا کلائنٹ آئی ڈی سیٹ کرنے کی کوشش کریں</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC پری ویو</string>
+    <string name="config_name">کانفیگریشن کا نام</string>
+    <string name="config_name_empty">کنفیگریشن کا نام خالی نہیں ہو سکتا</string>
+    <string name="load_config">فائل سے لوڈ کریں</string>
+    <string name="save_config">کانفیگریشن محفوظ کریں</string>
+    <string name="delete_configs">کانفیگریشن ڈیلیٹ کریں</string>
+    <string name="share_config">کانفیگریشن شیئر کریں</string>
+    <string name="select_a_config">ایک کانفیگریشن منتخب کریں</string>
+    <string name="configs_directory">کانفیگریشن ڈائریکٹری</string>
+    <string name="custom_rpc_directory">حسب منصور RPC کنفیگریشنز ذخیرہ کرنے کی ڈائریکٹری</string>
+    <string name="select_directory">ڈائریکٹری منتخب کریں</string>
+    <string name="saved_config_toast">&amp;quot;%1$s&amp;quot; کامیابی سے سیو کیا گیا</string>
+    <string name="error_saving_config_toast">کنفیگریشن محفوظ کرنے میں غلطی</string>
+    <string name="delete_config_successfully_toast">%1$s کامیابی سے حذف کر دیا گیا</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">پچھلی رن کی کنفیگریشن کو حسب منصور RPC خانوں میں مقرر کریں</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">حسب منصور RPC خانوں کو آخری رن RPC سے خودکار طور پر مقرر کریں</string>
+    <string name="copy_to_custom_rpc">حسب منصور RPC پر کاپی کریں</string>
+    <string name="copy_to_custom_rpc_desc">موجودہ میڈیا/منوئل موجودگی کو حسب منصور RPC ایڈیٹر پر کاپی کریں</string>
+    <string name="copied_to_custom_rpc">حسب منصور RPC کنفیگریشن پر کاپی ہو گیا</string>
+    <string name="copy_to_custom_rpc_no_presence">کاپی کرنے کے لیے کوئی موجودگی نہیں</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">حسب منصور RPC بورڈ</string>
+    <string name="custom_rpc_board_open">حسب منصور RPC بورڈ کھولیں</string>
+    <string name="custom_rpc_board_open_desc">حسب منصور موجودگی بورڈز کا انتظام اور فعال کریں</string>
+    <string name="custom_rpc_board_add">بورڈ شامل کریں</string>
+    <string name="custom_rpc_board_edit">بورڈ میں ترمیم کریں</string>
+    <string name="custom_rpc_board_delete">بورڈ حذف کریں</string>
+    <string name="custom_rpc_board_activate">فعال کریں</string>
+    <string name="custom_rpc_board_deactivate">غیر فعال کریں</string>
+    <string name="custom_rpc_board_label">بورڈ لیبل</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">کاسٹم RPC</string>
+    <string name="rpc_tab_console_presets">کنسول RPC</string>
+    <string name="rpc_tab_console_presets_desc">Console RPC کو جلدی سیٹ کرنے کے لیے ایک پری سیٹ منتخب کریں۔ آپ بعد میں Custom RPC ٹیب میں ہر قدر تبدیل کر سکتے ہیں۔</string>
+    <string name="rpc_tab_back_to_settings">Custom RPC سیٹنگز پر واپس جائیں</string>
+    <string name="console_options_title">کنسول RPC اختیارات</string>
+    <string name="console_presets_title">پریسیٹس</string>
+    <string name="console_games_title">گیمز</string>
+    <string name="console_preset_games">پری سیٹ گیمز</string>
+    <string name="console_detected">پہچان لیا گیا</string>
+    <string name="console_detected_in_game">گیم میں</string>
+    <string name="console_detected_games">تشخیست شدہ گیمز</string>
+    <string name="console_detected_hint">Console RPC کے لیے اس گیم کو استعمال کرنے کے لیے ٹیپ کریں</string>
+    <string name="console_game_selected">%1$s کنسول RPC کے لیے منتخب کیا گیا</string>
+    <string name="console_auto_detect">DroidDeck / Eden کی خودکار شناخت</string>
+    <string name="console_include_spoofed">جعلی بلڈ شامل کریں</string>
+    <string name="console_preset_name">پریسیٹ کا نام</string>
+    <string name="console_preset_new">نیا پریسیٹ</string>
+    <string name="console_preset_edit">پریسیٹ میں ترمیم کریں</string>
+    <string name="console_preset_applied">پریسیٹ لاگو ہو گیا</string>
+    <string name="console_preset_delete_title">پریسیٹ حذف کریں؟</string>
+    <string name="console_preset_delete_desc">پریسیٹ فہرست سے ہٹا دیا جائے گا۔ داخلی پریسیٹس حذف نہیں کیے جا سکتے۔</string>
+    <string name="console_preset_embedded">ایمبیڈڈ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">ایپ {{ éistance</string>
+    <string name="app_preferences">ایپ پرinciples</string>
+    <string name="app_preferences_desc">ایکسپیرمنٹل RPC کے لیے کون سی ایپس این ایبل ہیں select کریں</string>
+    <string name="turn_on_all_apps">تمام ایپس آن کریں</string>
+    <string name="turn_on_all_apps_desc">تمام ایپس کے لیے میڈیا RPC آن کریں</string>
+    <string name="turn_off_all_apps">تمام ایپس آف کریں</string>
+    <string name="turn_off_all_apps_desc">تمام ایپس کے لیے میڈیا RPC آف کریں</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">فنانس کا نام فعال کریں</string>
+    <string name="enable_album_name">البم کا نام فعال کریں</string>
+    <string name="show_app_icon">ایپ آئکان دکھائیں</string>
+    <string name="show_channel_icon">چینل آئیکن دکھائیں</string>
+    <string name="show_channel_icon_desc">ویڈیو/چینل کے اوتار کو چھوٹی تصویر کے طور پر دکھائیں (صرف ایک چینل ویڈیو/موسیقی کے لیے)</string>
+    <string name="show_playback_state">پلے بیک حیثیت دکھائیں</string>
+    <string name="show_song_as_title">گانے کو عنوان کے طور پر دکھائیں</string>
+    <string name="show_app_name_in_details">تفصیلات میں ایپ کا نام دکھائیں</string>
+    <string name="show_app_name_in_details_desc">میڈیا RPC موجودگی کی تفصیلات کی لائن (لائن 2) میں \&quot; • ایپ کا نام\&quot; شامل کریں</string>
+    <string name="media_rpc_use_apps_rpc">ایپس اور گیمز دکھائیں</string>
+    <string name="media_rpc_use_apps_rpc_desc">جب کوئی میڈیا نہیں چل رہا ہو، تو ابھی کھلا ہوا ایپ یا گیم اپنی Discord سرگرمی کے طور پر دکھائیں</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">میڈیا بٹن شامل کریں</string>
+    <string name="use_youtube_button_desc">میڈیا چلتے وقت ایک قابل کلک بٹن (YouTube، Spotify،
+ Apple Music، Deezer، SoundCloud، StreetVoice، YMusic) خودکار طور پر شامل کریں</string>
+    <string name="link_to_artist_channel">کاری نام چینل کا لنک</string>
+    <string name="link_to_artist_channel_desc">چلتے ہوئے میڈیا کے کاری نام سے جوڑنے والا دوسرا بٹن شامل کرتا ہے</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">چلتی ہوئی ایپس کی تشخیص کے لیے منوئل RPC کی اجازت دیں</string>
+    <string name="manual_rpc_detect_media">میڈیا پلے بیک کی تشخیص کے لیے منوئل RPC کی اجازت دیں</string>
+    <string name="manual_rpc_detect_artist">کاری نام دکھانے کے لیے منوئل RPC کی اجازت دیں</string>
+    <string name="manual_rpc_detect_album">البم کا نام دکھانے کے لیے منوئل RPC کی اجازت دیں</string>
+    <string name="manual_rpc_title_toggle">شیرٹہ</string>
+    <string name="manual_rpc_title_toggle_desc">ایپ کے نام کے بجائے سرگرمی کے عنوان میں گانے کی معلومات دکھائیں</string>
+    <string name="title_source_song">گیت ka نام</string>
+    <string name="title_source_artist">کلر Urdu</string>
+    <string name="rpc_settings_button_configs">میڈیا RPC اور ایپ ڈیٹیکشن RPC بٹن کانفیگریشن</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">ایپ کا نام</string>
+    <string name="completion_app_name_detected">تشخیست شدہ ایپ کا نام</string>
+    <string name="completion_media_title">گیت / ویڈیو کا سرTitle</string>
+    <string name="completion_media_artist">مرتب callerId</string>
+    <string name="completion_media_author">مرکزی مصنف</string>
+    <string name="completion_media_album">البم کا نام</string>
+    <string name="completion_media_album_artist">البم کا کاری نام</string>
+    <string name="completion_media_duration">ٹریک کا دورانیہ</string>
+    <string name="completion_media_writer">مصنف</string>
+    <string name="completion_media_composer">موسیقار</string>
+    <string name="completion_battery">بیٹری لیول</string>
+    <string name="completion_playback">پلے بیک کی حالت</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">ڈسکورڈ گیٹ وے کے ذریعے لاگ ان کریں</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">مقامی ڈسکورڈ ایپ کے ذریعے لاگ ان کریں</string>
+    <string name="paste_account_token">اپنا اکاؤنٹ ٹوکن دستی طور پر پیسٹ کریں</string>
+    <string name="logged_in">لاگ ان ہو گیا</string>
+    <string name="logout">لاگ آؤٹ</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ایپلی کیشن آئی ڈی</string>
+    <string name="custom_application_id">کسٹم سرگرمی ایپلیکیشن آئی ڈی</string>
+    <string name="custom_application_id_desc">طے شدہ ڈسکارڈ ایپلیکیشن آئی ڈی کو بدل دیتا ہے</string>
+    <string name="application_id_invalid">براہ کرم درست Application ID درج کریں</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">کنکشن کا طریقہ</string>
+    <string name="rpc_connection_method_desc">منتخب کریں کہ Kizzy Discord سے کیسے جڑتا ہے</string>
+    <string name="currently_using">فی الحال استعمال: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (آپ کا Discord اکاؤنٹ)</string>
+    <string name="rpc_connection_method_local">مقامی Discord ایپ (بغیر لاگ ان)</string>
+    <string name="discord_oauth2_authorize">Discord سے جڑیں</string>
+    <string name="discord_oauth2_authorize_desc">اپنے Discord پروفائل پر اپنی سرگرمی دکھانے کے لیے Kizzy کو اجازت دیں</string>
+    <string name="discord_oauth2_client_id">Discord OAuth کلائنٹ ID</string>
+    <string name="discord_oauth2_client_id_desc">اختیاری Discord Application ID (Client ID) https://discord.com/developers/applications سے۔ Gateway کنکشن استعمال کرنے کے لیے خالی چھوڑیں۔</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC ایپ %1$s</string>
+    <string name="tap_to_authorize_app">ایپ %1$s کو اجازت دینے کے لیے ٹیپ کریں</string>
+    <string name="authorized_app">اجازت یافتہ • ایپ %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC ایپ %1$s کو اجازت دے دی گئی</string>
+    <string name="authorization_failed">اجازت نہیں دی جا سکی</string>
+    <string name="unexpected_error">غیر متوقع خرابی: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">یوزر پرOFFLİNE</string>
+    <string name="go_to_profile">پروائفائل پر جائیں</string>
+    <string name="user_profile_bio">میرے بارے میں</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">ابھی کوئی بائیو نہیں۔</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">بائیو Discord OAuth2 کے ذریعے دستیاب نہیں ہے۔ اسے دکھانے کے لیے اکاؤنٹ ٹوکن سے لاگ ان کریں۔</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">مکمل بائیو دیکھیں</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">کم دکھائیں</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">RPC پیش منظر کھولیں</string>
+    <string name="user_profile_special_button">خصوصی بٹن</string>
+    <string name="user_profile_error">صارف پروفائل اپ ڈیٹ نہیں ہو سکا:</string>
+    <string name="no_internet_user_profile">انٹرنیٹ کنکشن نہیں ہے۔ بعد میں دوبارہ کوشش کریں۔</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">ڈارک تھیم</string>
+    <string name="amoled_theme">ایم ایل او ایڈ تھیم</string>
+    <string name="follow_system">سیسٹم فالو کریں</string>
+    <string name="dynamic_color">ڈائنامک رنگ</string>
+    <string name="dynamic_color_desc">وال پیپرز سے رنگ لگائیں</string>
+    <string name="primary_color">بنیادی رنگ</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">تھیم کا انداز</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">پوری ایپ میں استعمال ہونے والے ڈیزائن سسٹم کا انتخاب کریں</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">سیٹ اپ</string>
+    <string name="setup_desc">آگے بڑھنے سے پہلے، یہ تجویز کیا جاتا ہے کہ ضروری اقدامات اٹھائیں تاکہ ایپ کی تمام خصوصیات کام کرتی ہیں۔</string>
+    <string name="discord_setup_title">شروع کرنے سے پہلے</string>
+    <string name="discord_setup_desc">یقینی بنائیں کہ Discord آپ کی سرگرمی آپ کے پروفائل پر دکھانے کی اجازت دیتا ہے۔</string>
+    <string name="discord_step1_title">مرحلہ 1: پرائیویسی ترتیبات کھولیں</string>
+    <string name="discord_step1_content">Discord ایپ کھولیں → اپنے &quot;آپ&quot; (پروفائل تصویر) آئیکن پر ٹیپ کریں → ترتیبات (⚙️) پر ٹیپ کریں → نیچے اسکرول کریں اور &quot;مواد اور سوشل&quot; (یا پرانی ایپ ورژن میں &quot;سرگرمی پرائیویسی&quot;) پر ٹیپ کریں۔</string>
+    <string name="discord_step2_title">مرحلہ 2: سرگرمی شیئر کرنا ON کریں</string>
+    <string name="discord_step2_content">&quot;میری سرگرمی شیئر کریں&quot; تلاش کریں اور اسے ON کریں۔ &quot;میں اپنی سرگرمی کہاں شیئر کرتا ہوں&quot; کے تحت &quot;تمام سرورز پر شیئر کریں&quot; منتخب کریں۔ اپنے سرورز تک اسکرول کریں اور ان سرورز کو ON کریں جہاں آپ اپنی حالت دکھانا چاہتے ہیں۔</string>
+    <string name="discord_step3_title">مرحلہ 3: اپنی آن لائن حالت چیک کریں</string>
+    <string name="discord_step3_content">اپنی حالت پر (صارف نام کے نیچے) ٹیپ کریں اور آن لائن، بے کار یا براہ راہ مراسمہ منتخب کریں۔ ⚠️ نامعلوم استعمال نہ کریں — جب آپ نامعلوم ہوتے ہیں تو Discord Kizzy کی سرگرمی چھپا دیتا ہے۔</string>
+    <string name="discord_tip_title">&quot;میری سرگرمی شیئر کریں&quot; نہیں مل رہا؟</string>
+    <string name="discord_tip_content">Discord کے کچھ موبائل ورژن یہ ٹوگل چھپاتے ہیں۔ Chrome میں discord.com کھولیں → ڈیسک ٹاپ سائٹ فعال کریں → لاگ اِن کریں → ترتیبات (⚙️) → سرگرمی پرائیویسی → &quot;میری سرگرمی شیئر کریں&quot; ON کریں۔</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">اجازت درکار ہے</string>
+    <string name="permission_granted">اجازت دی گئی</string>
+    <string name="permission_not_granted">اجازت نہیں دی گئی، اجازت دینے کے لیے کلک کریں</string>
+    <string name="grant_permission">اجازت دیں</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">اسٹوریج رسائی</string>
+    <string name="request_for_storage_access">کنفیگریشن کی خصوصیات کے کام کے لیے اسٹوریج کی اجازت درکار ہے۔ براہ کرم اجازت دیں۔</string>
+    <string name="text_after_permission_denied">یہ ایپ پبلک ڈائریکٹری میں کانفیگریشن محفوظ کرنے کے لیے اسٹوریج ایکسز ضروری ہے۔ براہ کرم اجازت دیں۔</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">نوٹیفیکیشن رسائی اجازت</string>
+    <string name="usage_access">استعمال رسائی درکار ہے</string>
+    <string name="usage_access_desc">مرحلہ 1: ایپ معلومات کھولیں (⋮ → محدود سیٹنگز کی اجازت دیں)، پھر مرحلہ 2: استعمال کی رسائی آن کریں۔</string>
+    <string name="allow_usage_access">استعمال کی رسائی کی اجازت دیں</string>
+    <string name="allow_usage_access_desc">مرحلہ 2: استعمال کی رسائی کی سیٹنگز کھولیں اور Kizzy-Enhanced کو آن کریں۔</string>
+    <string name="usage_access_required_for_app_detection_rpc">ایپ ڈیٹیکشن RPC کے لیے استعمال کی رسائی درکار ہے۔ براہ کرم سیٹنگز میں اسے اجازت دیں۔</string>
+    <string name="post_notification">نوٹیفیکیشن پوسٹ کریں</string>
+    <string name="request_for_post_notification">نوٹیفکیشن دکھانے کے لیے اجازت دیں</string>
+    <string name="request_for_notification_access">ایپ کو میڈیا معلومات نکالنے کے لیے نوٹیفکیشن رسائی درکار ہے۔ کھلنے والی سیٹنگز کی فہرست میں، \&quot;Kizzy-Enhanced\&quot; تلاش کریں اور ٹیپ کریں، پھر ٹوگل آن کریں۔</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">بیٹری بہتری</string>
+    <string name="battery_optimization_desc">Discord Rich Presence کچھ دیر بعد نہ رکے اس لیے Kizzy کو پس منظر میں چلتی رہنے دیں</string>
+    <string name="battery_optimization_unrestricted">غیر محدود</string>
+    <string name="battery_optimization_restricted">محدود</string>
+    <string name="background_data_usage">پس منظر میں ڈیٹا کا استعمال</string>
+    <string name="background_data_usage_desc">Kizzy کو پس منظر میں موبائل ڈیٹا استعمال کرنے کی اجازت دیں تاکہ ایپ بند ہونے کے دوران Rich Presence کام کرتی رہے۔</string>
+    <string name="background_data_usage_allowed">اجازت ہے۔</string>
+    <string name="background_data_usage_restricted">محدود</string>
+    <string name="background_data_open_settings">ڈیٹا کی ترتیبات کھولیں۔</string>
+    <string name="background_data_settings_error">اس ڈیوائس پر بیک گراؤنڈ ڈیٹا کی ترتیبات کھولنے سے قاصر ہے۔</string>
+    <string name="background_data_fallback_hint">اگر آپ کے آلے نے ایپ کی معلومات کھولی ہے، تو پس منظر کا ڈیٹا، ڈیٹا کا استعمال، یا بیٹری / ایپ بیٹری سیور تلاش کریں اور پس منظر کی سرگرمی کی اجازت دیں۔</string>
+    <string name="use_a_vpn_desc">VPN/DPI کے بغیر آپ کے ملک میں Discord لاگ ان کام نہیں کر سکتا۔
+ براہ کرم آگے بڑھنے کے لیے VPN/DPI استعمال کریں۔</string>
+    <string name="user_data_policy">یہ ایپ کوئی بھی صارف کا ڈیٹا جمع نہیں کرتی</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">لاگز</string>
+    <string name="pause_logs">لاگز روکیں</string>
+    <string name="resume_logs">لاگز جاری رکھیں</string>
+    <string name="filter_logs">لاگز فلٹر کریں</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">اوپر جائیں</string>
+    <string name="jump_to_bottom">نیچے جائیں</string>
+    <string name="save_logs_to_file">لاگ فائل میں محفوظ کریں</string>
+    <string name="logs_saved_toast">لاگز %1$s میں محفوظ ہو گئے</string>
+    <string name="logs_save_error">لاگز محفوظ نہیں ہو سکے</string>
+    <string name="tap_to_collapse">سمیٹنے کے لیے ٹیپ کریں</string>
+    <string name="app_crashed">ایپ کراش ہو گئی</string>
+    <string name="share_crash_logs">لایگ شیئر کریں</string>
+    <string name="share_crash_logs_desc">براہ کرم لاگز کو مندرجہ ذیل اسٹیک ٹریس کے ساتھ Discord چینل میں بھیجیں :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">چینج لاج</string>
+    <string name="update_check_for_update">اپ ڈیٹ کی جانچ ہو رہی ہے…</string>
+    <string name="update_no_updates_available">کوئی اپ ڈیٹ دستیاب نہیں</string>
+    <string name="update_installing">ان اسٹال ہو رہا ہے…</string>
+    <string name="update_download_error">ڈاؤن لوڈ ناکام ہوا ہے۔ دوبارہ کوشش کریں۔</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">ڈیلٹا ڈاؤن لوڈ ہو رہا ہے</string>
+    <string name="ota_stage_applying_delta">ڈیلٹا لاگو ہو رہا ہے</string>
+    <string name="ota_stage_downloading_entry_bundle">انٹری بنڈل ڈاؤن لوڈ ہو رہا ہے</string>
+    <string name="ota_stage_applying_entry_delta">انٹری ڈیلٹا لاگو ہو رہا ہے</string>
+    <string name="ota_stage_rebuilding_apk">APK دوبارہ تیار ہو رہا ہے</string>
+    <string name="ota_stage_downloading_update">اپڈیٹ ڈاؤن لوڈ ہو رہی ہے</string>
+    <string name="ota_stage_verifying_checksum">چیک سم تصدیق ہو رہا ہے</string>
+    <string name="ota_update_ready">اپڈیٹ تیار ہے</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) انسٹال کرنے کے لیے تیار ہے۔</string>
+    <string name="ota_reconstructed_delta">ABI ڈیلٹا پیچ کے ذریعے دوبارہ تیار کیا گیا &amp; تصدیق شدہ۔</string>
+    <string name="ota_full_apk_verified">مکمل APK ڈاؤن لوڈ ہو گیا &amp; تصدیق شدہ۔</string>
+    <string name="ota_install">انسٹال کریں</string>
+    <string name="ota_update_error">اپڈیٹ کی خرابی</string>
+    <string name="update_status_ready">تیار</string>
+    <string name="update_status_preparing_delta">انٹری ڈیلٹا پیچ تیار ہو رہا ہے...</string>
+    <string name="update_status_downloading_full">مکمل ریلیز APK ڈاؤن لوڈ ہو رہا ہے...</string>
+    <string name="update_status_patched_ready">پیچ شدہ APK انسٹال کرنے کے لیے تیار ہے</string>
+    <string name="update_status_full_ready">مکمل APK انسٹال کرنے کے لیے تیار ہے</string>
+    <string name="update_status_update_ready">اپڈیٹ انسٹال کرنے کے لیے تیار ہے</string>
+    <string name="update_status_installing">پیکج انسٹالر کھول رہا ہے...</string>
+    <string name="update_status_failed">اپڈیٹ ناکام ہو گئی</string>
+    <string name="update_install_delta">ڈیلٹا انسٹال کریں</string>
+    <string name="update_install_apk">APK انسٹال کریں</string>
+    <string name="update_unable_launch_installer">انسٹالر شروع کرنے سے قاصر</string>
+    <string name="update_prepare_failed">اپڈیٹ تیار کرنے میں ناکامی</string>
+    <string name="update_enable_unknown_apps">براہ کرم Kizzy کے لیے \'نامعلوم ایپس کو انسٹال کریں\' فعال کریں، پھر دوبارہ کوشش کریں۔</string>
+    <string name="update_entry_delta_fallback">انٹری ڈیلٹا انسٹال مکمل نہیں ہوا؛ مکمل APK ڈاؤن لوڈ ہو رہا ہے۔</string>
+    <string name="apk_missing_or_unreadable">APK فائل غائب یا پڑھنے کے قابل نہیں: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider پاتھ کی خرابی: %1$s</string>
+    <string name="apk_no_installer">اس ڈیوائس پر کوئی Android پیکج انسٹالر دستیاب نہیں</string>
+    <string name="apk_permission_denied">APK انسٹالر شروع کرتے وقت اجازت مسترد</string>
+    <string name="apk_installer_launch_failed">APK انسٹالر شروع کرنے میں ناکامی</string>
+    <string name="apk_unknown_sources_error">نامعلوم ایپ کے ذرائع کی ترتیبات کھولنے سے قاصر</string>
+    <string name="auto_check_update">خودکار اپڈیٹ چیک کریں</string>
+    <string name="auto_check_update_desc">شروع ہونے پر نئے ایپ ورژن خودکار طور پر چیک کریں۔</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">گٹ ہب ریپوزٹری دیکھیں</string>
+    <string name="github_latest_release">&amp;quot;نئی ترین ejected &amp;quot;</string>
+    <string name="github_latest_release_desc">نئی ejected اور ڈیلٹccióن کھوجیں</string>
+    <string name="github_discussions">GitHub گفتگو</string>
+    <string name="github_discussions_desc">سوالات پوچھیں، باگز کی اطلاع دیں یا رائے شیئر کریں</string>
+    <string name="github_issue">گیٹ ہب مسئلہ</string>
+    <string name="github_issue_desc">باگ رپورٹ یا فیچر کی درخواست کے لیے ایک مسئلہ جمع کریں</string>
+    <string name="privacy_policy">پرائیویسی پالیسی</string>
+    <string name="privacy_policy_desc">پرائیویسی پالیسی دیکھیں</string>
+    <string name="credits">کریڈٹ</string>
+    <string name="credits_desc">استعمال شدہ لائبریریوں ا Contributors کا تذکرہ</string>
+    <string name="design_credits">ڈیزائن کریڈٹ</string>
+    <string name="contributors">کانٹریبیوٹرز</string>
+    <string name="drawer_subtitle_help">مدد</string>
+    <string name="drawer_faq">سوالات</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm فعال کریں</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">صارف نام</string>
+    <string name="lastfm_password">پاس ورڈ</string>
+    <string name="lastfm_login">لاگ ان</string>
+    <string name="lastfm_logout">لاگ آؤٹ</string>
+    <string name="lastfm_get_token">ٹوکن حاصل کریں</string>
+    <string name="lastfm_get_session">سیشن حاصل کریں</string>
+    <string name="lastfm_authenticated">تصدیق شدہ</string>
+    <string name="lastfm_not_authenticated">تصدیق نہیں شدہ</string>
+    <string name="lastfm_show_password">پاس ورڈ دکھائیں</string>
+    <string name="lastfm_hide_password">پاس ورڈ چھپائیں</string>
+    <string name="login_with_username_password">صارف نام/پاس ورڈ سے لاگ ان کریں</string>
+    <string name="lastfm_authorize_toast">براؤزر میں اجازت دیں، پھر سیشن حاصل کریں پر کلک کریں</string>
+    <string name="lastfm_enter_credentials">پہلے صارف نام اور پاس ورڈ درج کریں</string>
+    <string name="lastfm_get_session_failed">Last.fm سیشن حاصل کرنے میں ناکامی: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm لاگ ان ناکام ہو گیا</string>
+    <string name="lastfm_login_failed_detail">Last.fm لاگ ان ناکام ہو گیا: %1$s</string>
+    <string name="lastfm_logged_in">Last.fm پر لاگ ان ہو گیا</string>
+    <string name="lastfm_logged_in_as">%1$s کے طور پر Last.fm پر لاگ ان ہو گیا</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm فعال کریں</string>
+    <string name="librefm_api_key">Libre.fm API کلید</string>
+    <string name="librefm_secret">Libre.fm API راز</string>
+    <string name="librefm_username">Libre.fm صارف نام</string>
+    <string name="librefm_password">Libre.fm پاس ورڈ</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz فعال کریں</string>
+    <string name="listenbrainz_user_token">صارف ٹوکن</string>
+    <string name="listenbrainz_user_token_desc">اپنا ٹوکن https://listenbrainz.org/profile/ سے حاصل کریں۔</string>
+    <string name="listenbrainz_setup_title">ListenBrainz صارف ٹوکن</string>
+    <string name="listenbrainz_setup_desc">AuthTabIntent کے ذریعے اپنا ListenBrainz پروفائل کھولیں، اپنا صارف ٹوکن کاپی کریں، پھر نیچے پیسٹ کریں۔</string>
+    <string name="open_listenbrainz_profile">ListenBrainz پروفائل کھولیں</string>
+    <string name="connected_as">%1$s کے طور پر منسلک</string>
+    <string name="verify_and_save">تصدیق &amp; محفوظ کریں</string>
+    <string name="listenbrainz_enter_token_first">پہلے اپنا ListenBrainz صارف ٹوکن درج کریں</string>
+    <string name="listenbrainz_token_saved">ListenBrainz ٹوکن محفوظ ہو گیا</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">موجودہ پارٹی کا سائز دکھائیں</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord لیڈر بورڈ</string>
+    <string name="discord_leaderboard_desc">لیڈر بورڈ کو Discord چینل میں پوسٹ کریں</string>
+    <string name="discord_leaderboard_enabled">Discord لیڈر بورڈ فعال کریں</string>
+    <string name="discord_leaderboard_bot_token">بوت ٹوکن</string>
+    <string name="discord_leaderboard_bot_token_desc">چینل رسائی کے ساتھ Discord بوٹ ٹوکن</string>
+    <string name="discord_leaderboard_channel_id">چینل ID</string>
+    <string name="discord_leaderboard_channel_id_desc">لیڈر بورڈ پوسٹس کے لیے Discord چینل ID</string>
+    <string name="discord_leaderboard_interval">اپ ڈیٹ انٹروول (منٹ)</string>
+    <string name="discord_leaderboard_interval_desc">لیڈر بورڈ اپ ڈیٹس کتنی بار پوسٹ کرنے ہیں</string>
+    <string name="discord_leaderboard_max_entries">زیادہ سے زیادہ اندراجات</string>
+    <string name="discord_leaderboard_max_entries_desc">فی پوسٹ زیادہ سے زیادہ اندراجات کی تعداد</string>
+    <string name="discord_leaderboard_title">لیڈر بورڈ عنوان</string>
+    <string name="discord_leaderboard_title_desc">ایمبیڈ عنوان</string>
+    <string name="discord_leaderboard_description">تفصیل</string>
+    <string name="discord_leaderboard_description_desc">ایمبیڈ تفصیل</string>
+    <string name="discord_leaderboard_submit_score">اسکور جمع کریں</string>
+    <string name="discord_leaderboard_submit_score_desc">لیڈر بورڈ اسکور دستی طور پر جمع کریں</string>
+    <string name="discord_leaderboard_connection">کنکشن</string>
+    <string name="discord_leaderboard_embed">ایمبیڈ</string>
+    <string name="discord_leaderboard_updates">اپ ڈیٹس</string>
+    <string name="discord_leaderboard_top_entries">اعلی اندراجات</string>
+    <string name="discord_leaderboard_no_entries">ابھی کوئی اسکور جمع نہیں کیا گیا۔</string>
+    <string name="discord_leaderboard_post_now">ابھی پوسٹ کریں</string>
+    <string name="discord_leaderboard_post_now_desc">موجودہ لیڈر بورڈ کو ترتیب شدہ چینل میں بھیجیں</string>
+    <string name="discord_leaderboard_post_success">لیڈر بورڈ پوسٹ ہو گیا</string>
+    <string name="discord_leaderboard_post_failed">لیڈر بورڈ پوسٹ نہیں ہو سکا۔ بوٹ ٹوکن، چینل ID اور اجازتیں چیک کریں۔</string>
+    <string name="discord_leaderboard_no_scores">ابھی پوسٹ کرنے کے لیے کوئی اسکور نہیں۔</string>
+    <string name="discord_leaderboard_config_missing">پوسٹنگ شروع کرنے کے لیے بوٹ ٹوکن اور چینل ID شامل کریں</string>
+    <string name="discord_leaderboard_invalid_value">ایک درست قیمت درج کریں</string>
+    <string name="discord_leaderboard_player_name">کھلاڑی کا نام</string>
+    <string name="discord_leaderboard_score">اسکور</string>
+    <string name="discord_leaderboard_game_id_optional">گیم ID (اختیاری)</string>
+    <string name="discord_leaderboard_score_saved">اسکور جمع ہو گیا</string>
+    <string name="discord_leaderboard_entry_points">%1$d امتیازات</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway کے واقعے کو پڑھا نہ جا سکا؛ اگر ممکن ہو تو دوبارہ منسلک کیا جا رہا ہے</string>
+    <string name="api_key">کلیدِ API</string>
+    <string name="api_secret">رازِ API</string>
+    <string name="activity_details">سرگرمی کی تفصیلات</string>
+    <string name="activity_large_image">سرگرمی کی بڑی تصویر</string>
+    <string name="activity_large_text">سرگرمی کا بڑا متن</string>
+    <string name="activity_name">سرگرمی کا نام</string>
+    <string name="activity_state">سرگرمی کی حالت</string>
+    <string name="activity_type">سرگرمی کی قسم</string>
+    <string name="all_rpc_modes_off">تمام RPC موڈ بند ہیں</string>
+    <string name="app_detection">ایپ کی شناخت</string>
+    <string name="apply_custom_presence">خودمختار موجودگی ترتیب دیں</string>
+    <string name="artist_album">فنکار · البم</string>
+    <string name="authorize">مجاز کریں</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">اپنے براؤزر میں Music Presence کو مجاز کریں، پھر 'سائن-ان مکمل کریں' پر کلک کریں۔</string>
+    <string name="auto_detect">خودکار دریافت</string>
+    <string name="bot_gateway">بوٹ گیٹ وے</string>
+    <string name="bot_gateway_is_ready">بوٹ گیٹ وے تیار ہے۔</string>
+    <string name="bot_activity_updated">بوٹ سرگرمی اپ ڈیٹ ہو گئی ہے۔</string>
+    <string name="bot_token">بوٹ ٹوکن</string>
+    <string name="browser_tabs">براؤزر ٹیب</string>
+    <string name="browser_opened_waiting_for_discord_authorization">براؤزر کھول دیا گیا۔ Discord کی اجازت کا انتظار کیا جا رہا ہے...</string>
+    <string name="canceling_browser_sign_in">براؤزر ذریعے سائن ان منسوخ کیا جا رہا ہے...</string>
+    <string name="channel">چینل</string>
+    <string name="connect">منسلک کریں</string>
+    <string name="connected_to_discord_desktop">Discord ڈیسک ٹاپ سے منسلک ہو گیا ہے</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">بوٹ کے طور پر Discord گیٹ وے سے منسلک کیا جا رہا ہے...</string>
+    <string name="connecting_to_discord_desktop">Discord ڈیسک ٹاپ سے منسلک کیا جا رہا ہے...</string>
+    <string name="connecting">منسلک کیا جا رہا ہے…</string>
+    <string name="custom_rpc_applied">خاص RPC لاگو کر دیا گیا ہے۔</string>
+    <string name="dark">اندھیرا</string>
+    <string name="desktop_rpc">ڈیسک ٹاپ RPC</string>
+    <string name="desktop_activity_updated">ڈیسک ٹاپ سرگرمی اپ ڈیٹ ہو گئی ہے۔</string>
+    <string name="detect_now">ابھی دریافت کریں</string>
+    <string name="detection">دریافت</string>
+    <string name="detection_sources">دریافت کے ذرائع</string>
+    <string name="disconnect">منسلک ہٹائیں</string>
+    <string name="disconnected">منسلک ہٹا دیا گیا ہے</string>
+    <string name="disconnecting">منسلک ہٹایا جا رہا ہے...</string>
+    <string name="disconnecting_1">منسلک ہٹایا جا رہا ہے…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway کنکشن بند کر دیا گیا؛ کلائنٹ دوبارہ منسلک ہونے کی کوشش کرے گا۔</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway کنکشن ختم ہو گیا۔</string>
+    <string name="discord_login">Discord کے ساتھ لاگ ان کریں</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth سیشن ختم ہو گیا ہے؛ دوبارہ لاگ ان کریں۔</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 لاگ ان منسوخ کر دیا گیا۔</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 لاگ ان کا وقت ختم ہو گیا۔</string>
+    <string name="discord_bot_token">Discord bot ٹوکن</string>
+    <string name="discord_dark">Discord تاریک थीم</string>
+    <string name="discord_light">Discord روشن थीم</string>
+    <string name="discord_login_was_cancelled">Discord لاگ ان منسوخ کر دیا گیا۔</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">ہر RPC بٹن کے لیے لیبل اور URL دونوں ضروری ہیں۔</string>
+    <string name="enable_app_detection">ایپ discovery فعال کریں</string>
+    <string name="enter_a_discord_bot_token">ایک Discord bot ٹوکن داخل کریں۔</string>
+    <string name="enter_a_listenbrainz_user_token">ایک ListenBrainz user ٹوکن داخل کریں۔</string>
+    <string name="enter_activity_details_or_state_before_connecting">منسلک ہونے سے پہلے سرگرمی کی تفصیلات یا حالت داخل کریں۔</string>
+    <string name="enter_an_activity_name">سرگرمی کا نام داخل کریں۔</string>
+    <string name="enter_the_numeric_discord_application_id_first">پہلے عددی Discord Application ID داخل کریں۔</string>
+    <string name="field_urls">فیلڈ URLs</string>
+    <string name="finish_sign_in">لاگ ان مکمل کریں</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">اپنے براؤزر میں کھुले implausible اجازت نامے کو پہلے مکمل کریں۔</string>
+    <string name="follow_system_language">system ki zaban pe amal karo</string>
+    <string name="idle_press_detect_now">غیر فعال — Detect now دبائیں</string>
+    <string name="last_fm_api_key">Last.fm API کی</string>
+    <string name="last_fm_api_secret">Last.fm API راز</string>
+    <string name="libre_fm_api_key">Libre.fm API کی</string>
+    <string name="libre_fm_api_secret">Libre.fm API راز</string>
+    <string name="light">روشن</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz اس اجازت نامے کے بہاؤ کا استعمال نہیں کرتا۔</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz ٹوکن محفوظ کر دیا گیا۔</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz براؤ저 اجازت نامے کے بجائے user ٹوکن استعمال کرتا ہے۔</string>
+    <string name="listening_to_music">موسیقی سن رہی ہے</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">bot کے طور پر لاگ ان کیا گیا۔ ٹوکن OS credential store میں encrypt کی셋 جگہ محفوظ ہے۔</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">لاگ آؤٹ ہو گیا؛ محفوظ bot credentials ختم کر دیے گئے۔</string>
+    <string name="logging_out">لاگ آؤٹ ہو رہا ہے…</string>
+    <string name="login">لاگ ان</string>
+    <string name="login_with_discord">Discord کے ساتھ لاگ ان</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Media timeline Discord کے ٹائم سٹیمپ حدود سے بڑھ گیا ہے۔</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktop reproduction Kizzy Enhanced.</string>
+    <string name="no_about_me_text_is_set_on_this_account">اس اکاؤنٹ پر کوئی about-me متن نہیں سیٹ کیا گیا ہے۔</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">کوئی Custom avatar یا profile banner سیٹ نہیں ہے۔</string>
+    <string name="no_media_detected_yet">ابھی تک کوئی media نہیں ملا۔</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">کوئی media نہیں ملا۔ کسی supported app یا browser میں چلایں۔</string>
+    <string name="not_connected">CONNECTED نہیں</string>
+    <string name="not_connected_1">CONNECTED نہیں۔</string>
+    <string name="not_logged_in">لاگ ان نہیں کیا گیا</string>
+    <string name="not_signed_in">سائن ان نہیں کیا گیا</string>
+    <string name="numeric_application_id">عددی Application ID</string>
+    <string name="open">کھولیں</string>
+    <string name="open_sign_in_link">Sign-in لنک کھولیں</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord sign-in لنک آپ کے براؤزر میں کھول دیا گیا ہے۔</string>
+    <string name="opening_browser">براؤزر کھولا جا رہا ہے…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Playback پوزیشن ٹریک دورانیہ سے بڑھ نہیں سکتی۔</string>
+    <string name="profile">پروفائل</string>
+    <string name="profile_artwork_loaded_from_discord">پروفائل ڈیزائن Discord سے لوڈ ہوا ہے۔</string>
+    <string name="rpc_settings">RPC سیٹنگز</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC بٹن URLs HTTP یا HTTPS استعمال کرنے چاہئیں۔</string>
+    <string name="remember_bot_token">Bot ٹوکن یاد رکھیں</string>
+    <string name="reset_to_english">انگریزی پر Reset کریں</string>
+    <string name="save_token">ٹوکن سیو کریں</string>
+    <string name="saving">سیو ہو رہا ہے…</string>
+    <string name="scanning_for_media">Media اسکین ہو رہا ہے…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling کے لیے ٹریک ٹائٹل اور artista ضروری ہیں۔</string>
+    <string name="show_album_name">آلبوم کا نام دکھائیں</string>
+    <string name="show_artist_name">آرٹسٹ کا نام دکھائیں</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Discord پروفائل کی تفصیلات لوڈ کرنے کے لیے دوبارہ سائن ان کریں۔</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Discord سے سائن آؤٹ ہو گیا; OAuth2 ٹوکن منسوخ کر دیا گیا ہے۔</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">سائن آؤٹ ہو گیا۔ کوئی محفوظ OAuth2 سیشن نہیں ملا۔</string>
+    <string name="signing_out_of_discord">Discord سے سائن آؤٹ ہو رہا ہے...</string>
+    <string name="signing_out">سائن آؤٹ ہو رہا ہے…</string>
+    <string name="starting_discord_oauth2_login">Discord OAuth2 لاگ ان شروع ہو رہا ہے...</string>
+    <string name="system_default">نظامی ڈیفالٹ</string>
+    <string name="update_presence">موجودگی اپ ڈیٹ کریں</string>
+    <string name="user_token">صارف ٹوکن</string>
+    <string name="asset_key_or_url">aset کی یا URL</string>
+    <string name="hover_text">hover ٹیکسٹ</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings ٹوکن</string>
+</resources>

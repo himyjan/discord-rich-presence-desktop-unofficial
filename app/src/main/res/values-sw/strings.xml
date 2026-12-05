@@ -1,0 +1,767 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Karibu</string>
+    <string name="features">Vipengele</string>
+    <string name="account">Akaunti</string>
+    <string name="display">Onyesho</string>
+    <string name="about">Kuhusu</string>
+    <string name="settings">Mipangilio</string>
+    <string name="advanced_settings">Mipangilio ya hali ya juu</string>
+    <string name="general_settings">Jumla</string>
+    <string name="language">Lugha</string>
+    <string name="version">Toleo</string>
+    <string name="more">Zaidi</string>
+    <string name="coming_soon">Karibuni</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Iwashwa</string>
+    <string name="state_off">Imezimwa</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Ndiyo</string>
+    <string name="cancel">Ghairi</string>
+    <string name="confirm">Thibitisha</string>
+    <string name="save">Hifadhi</string>
+    <string name="delete">Futa</string>
+    <string name="clear">Futa</string>
+    <string name="clear_all_fields">Futa sehemu zote</string>
+    <string name="copy">Nakili</string>
+    <string name="copied_to_clipboard">Imekopishwa kwenye ubao klipu</string>
+    <string name="paste">Bandika</string>
+    <string name="update">Sasisha</string>
+    <string name="restart">Anzisha upya</string>
+    <string name="stop">Simamisha</string>
+    <string name="exit">Toka</string>
+    <string name="skip">Ruka</string>
+    <string name="search">Tafuta</string>
+    <string name="search_placeholder">Tafuta…</string>
+    <string name="selected">Imechaguliwa</string>
+    <string name="are_you_sure">Una uhakika?</string>
+    <string name="retry">Jaribu tena</string>
+    <string name="learn_more">Jifunze zaidi</string>
+    <string name="mandatory">Inahitajika</string>
+    <string name="optional">Si lazima</string>
+    <string name="auto_scroll">Kuzungusha kiotomatiki</string>
+    <string name="compact_mode">Hali ya kifupishi</string>
+    <string name="developer_mode">Hali ya msanidi</string>
+    <string name="idling_notification">Hakuna kitu…</string>
+    <string name="no_internet_connection">Hakuna muunganisho wa mtandao</string>
+    <string name="unknown_error">Hitilafu isiyotarajiwa imetokea</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Ongeza RPC</string>
+    <string name="home_add_rpc_tooltip">Ongeza RPC mpya (Media, Mikono au Maalum)</string>
+    <string name="add_rpc_select_type">Chagua aina ya RPC:</string>
+    <string name="choose_rpc">Chagua RPC</string>
+    <string name="rich_presence_active">Rich Presence iko hai</string>
+    <string name="stop_rpc">Simamisha RPC</string>
+    <string name="stop_rpc_toast">Huduma zote zimesimamishwa</string>
+    <string name="service_enabled">Huduma imewashwa</string>
+    <string name="hide_on_pause">Ficha RPC wakati wa kusitisha</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Utambuzi wa Programu RPC</string>
+    <string name="app_detection_rpc_details">Kizzy kuruhusu kushiriki shughuli yako ya sasa kwenye Discord kwa kutumia Utambuzi wa Programu RPC kwa kutambua programu unayotumia kwenye kifaa chako.</string>
+    <string name="enable_app_detection_rpc">Washa Utambuzi wa Programu RPC</string>
+    <string name="start_app_detection_rpc">Anza Kutambua Programu RPC</string>
+    <string name="start_app_detection_rpc_toast">Utambuzi wa Programu RPC umeanza</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC ya Media</string>
+    <string name="media_rpc_details">Inatumia mchanganyiko wako wa media wa sasa kwa Discord pamoja na Media RPC.</string>
+    <string name="enable_media_rpc">Washa Media RPC</string>
+    <string name="start_media_rpc">Anza Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC imeanza</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC Maalum</string>
+    <string name="custom_rpc_details">Kuruhusu kuunda Rich Presence Maalum pamoja na Custom RPC.</string>
+    <string name="enable_custom_rpc">Washa Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC imeanza</string>
+    <string name="custom_rpc_running">Custom RPC inafanya kazi</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Kuruhusu kuweka uwepo wako wa Discord kwa kutumia mipangilio iliyowekwa pamoja na Console RPC.</string>
+    <string name="enable_console_rpc">Washa Console RPC</string>
+    <string name="start_console_rpc_toast">Console RPC imeanza</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC ya Mikono</string>
+    <string name="manual_rpc_details">Badilisha kati ya Utambuzi wa Programu RPC na Media RPC.</string>
+    <string name="enable_manual_rpc">Washa Manual RPC</string>
+    <string name="start_manual_rpc">Anza Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC imeanza</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Anza programu sasa</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Jina: jina la mchezo au programu</string>
+    <string name="activity_type_label">Aina: mchezaji anachofanya (k.m. “Kucheza”, “Kutazama”, “Kusikiliza”)</string>
+    <string name="custom_activity_type_desc">Inaingilia kati aina ya shughuli chaguomsingi. Hufanya kazi kwa media
+        na RPC ya majaribio pekee</string>
+    <string name="activity_type_invalid">Ingiza aina halali ya shughuli (0-5, isipokuwa 4)</string>
+    <string name="activity_type_not_rich_presence">Hali Maalum (4) na Hang Status (6) hazionyeshwi kama kadi za Rich Presence</string>
+    <string name="activity_details_label">Maelezo: maelezo makuu</string>
+    <string name="enter_details">Weka maelezo</string>
+    <string name="activity_state_label">Hali: hali ya pili</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Inacheza mchezo</string>
+    <string name="activity_listening_title">Inasikiliza %1$s</string>
+    <string name="activity_watching_title">Inaona %1$s</string>
+    <string name="activity_competiting_title">Inashindana na %1$s</string>
+    <string name="activity_competitive">Ushindani</string>
+    <string name="activity_streaming_title">Inatirisha kwenye %1$s</string>
+    <string name="activity_type_playing">Kucheza</string>
+    <string name="activity_type_streaming">Matangazo</string>
+    <string name="activity_type_listening">Kusikiliza</string>
+    <string name="activity_type_watching">Kutazama</string>
+    <string name="activity_type_custom_status">Hali Maalum</string>
+    <string name="activity_type_competing">Ushindani</string>
+    <string name="activity_type_hang_status">Hali ya Hang</string>
+    <string name="activity_type_auto">Kiotomatiki</string>
+    <string name="activity_fallback_music">muziki</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Kiotomatiki · %1$s</string>
+    <string name="auto_detect_activity_type">Tambua kiotomatiki aina ya shughuli</string>
+    <string name="auto_detect_activity_type_desc">Programu za muziki hutambuliwa kama muziki na programu za video kama video, hivyo YouTube Music haionekani tena kama mchezo. Aina iliyochaguliwa kwa programu moja hushikilia kila wakati.</string>
+    <string name="activity_type_fallback_desc">Inatumika kwa programu haziotambuliwa, na kwa kila programu wakati utambuzi wa kiotomatiki umeshutwa.</string>
+    <string name="custom_activity_status">Hali ya shughuli maalum</string>
+    <string name="custom_activity_status_desc">Inaondoa hali chaguo-msingi ya shughuli</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Mtandaoni</string>
+    <string name="status_idle">Hakuna kitu…</string>
+    <string name="status_dnd">Usisumbue</string>
+    <string name="status_invisible_offline">Imefichwa na kuonyeshwa kama offline</string>
+    <string name="status_offline">Nje ya Mtandao</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Kundi: huonyesha ukubwa wa kundi na uwezo</string>
+    <string name="party_max">Ukubwa wa juu wa kundi</string>
+    <string name="user_profile_party">(%1$d kati ya %2$d)</string>
+    <string name="party_invalid_number">Ukubwa wa kundi lazima uwe nambari kamili</string>
+    <string name="party_less_than_zero">Ukubwa wa kundi lazima uwe mkubwa kuliko sifuri</string>
+    <string name="party_greater_than_max">Ukubwa wa sasa wa kundi hauwezi kuzidi ukubwa wa juu</string>
+    <string name="party_max_cannot_be_empty">Ukubwa wa juu wa kundi hauwezi kuwa tupu</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Washa muhuri</string>
+    <string name="activity_start_timestamps">Muda wa kuanza</string>
+    <string name="activity_stop_timestamps">Muda wa kumaliza</string>
+    <string name="start_timestamp_ms">Muhuri wa kuanza (kwa milisekunde)</string>
+    <string name="end_timestamp_ms">Muhuri wa mwisho (kwa milisekunde)</string>
+    <string name="timestamp_mode">Hali ya muhuri</string>
+    <string name="timestamp_mode_default">Media / Programu (msingi)</string>
+    <string name="timestamp_mode_current">Sawa na saa ya sasa ya siku</string>
+    <string name="timestamp_mode_custom">Maalum</string>
+    <string name="time_elapsed">%1$s zimepita</string>
+    <string name="time_left">%1$s zimebaki</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Jukwaa la shughuli</string>
+    <string name="platform_none_desktop">Hakuna (Desktop)</string>
+    <string name="platform_desktop">Kompyuta</string>
+    <string name="platform_web">Wavuti</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Vitufe vya RPC</string>
+    <string name="button1_label">Nenooti ya shughuli 1</string>
+    <string name="button1_url">URL ya kitufe 1</string>
+    <string name="button2_label">Nenooti ya shughuli 2</string>
+    <string name="button2_url">URL ya kitufe 2</string>
+    <string name="activity_button_max_character">Kikomoja cha kifurasi ni 31</string>
+    <string name="use_custom_buttons">Tumia vitufe vyako</string>
+    <string name="use_custom_buttons_desc">Tumia vitufe vilivyowekwa kuonyesha kwenye Media RPC na Utambuzi wa Programu RPC.</string>
+    <string name="stream_url">URL ya mtiririko</string>
+    <string name="stream_url_info">URL tu za https://twitch.tv/ na https://youtube.com/ ndizo zinazofanya kazi.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL ya Maelezo</string>
+    <string name="rpc_state_url">URL ya Hali</string>
+    <string name="rpc_large_url">URL ya Picha Kubwa</string>
+    <string name="rpc_small_url">URL ya Picha Ndogo</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Picha kubwa ya shughuli</string>
+    <string name="small_image">Picha ndogo ya shughuli</string>
+    <string name="large_text">Nenooti kubwa ya shughuli</string>
+    <string name="small_text">Nenooti ndogo ya shughuli</string>
+    <string name="browse_files">Vinjiri mafaili</string>
+    <string name="upload_image">Pakia picha</string>
+    <string name="show_cover_art">Onyesha jalada</string>
+    <string name="show_cover_art_desc">Onyesha jalada ya albamu kama picha kubwa</string>
+    <string name="rpc_hide_cover_art">Ficha Picha za Kizazi</string>
+    <string name="rpc_hide_cover_art_desc">Onyesha maandishi tu katika aina zote za RPC (Media, Maalum, Konsoli, Majaribio). Kizazi hakitaonekana kwenye Discord.</string>
+    <string name="rpc_default_cover_art_large">Kizazi Kubwa Chaguomsingi</string>
+    <string name="rpc_default_cover_art_large_desc">URL ya picha ya kutumia kama kizazi kikubwa wakati arifa haina kizazi</string>
+    <string name="rpc_default_cover_art_small">Kizazi Kidogo Chaguomsingi</string>
+    <string name="rpc_default_cover_art_small_desc">URL ya picha ya kutumia kama kizazi kidogo wakati arifa haina kizazi</string>
+    <string name="use_low_res_icon">Tumia picha za ufikiaji mdogo</string>
+    <string name="use_low_res_icon_desc">Tumia aikoni ya programu ya azmi ya chini kwa kuonyesha kwenye RPC (washia
+        hii ikiwa RPC inaanguka. Mipangilio hii pia itatumika kwa Programu.</string>
+    <string name="delete_saved_icon_urls">Futa viungo vya aikoni vilivyohifadhiwa</string>
+    <string name="delete_saved_icon_urls_desc">Futa URL za aikoni za programu zilizohifadhiwa katika faili za ndani (Tumia tu
+        hii inapohitajika kwa sababu itatuma picha kwa seva za Discord tena, ambazo zitatumia data zaidi)</string>
+    <string name="use_imgur_desc">Tumia Imgur kama kielelezo mbadala cha picha.</string>
+    <string name="set_imgur_client_id">Weka ID ya Mteja wa Imgur</string>
+    <string name="set_imgur_client_id_desc">Ikiwa picha hazionyeshi kwa Imgur, unaweza kujaribu
+        kuweka ID yako ya Mteja</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Onyesho la RPC</string>
+    <string name="config_name">Jina la usanidi</string>
+    <string name="config_name_empty">Jina la usanidi haliwezi kuwa tupu</string>
+    <string name="load_config">Pakia kutoka kwenye mafaili</string>
+    <string name="save_config">Hifadhi usanidi</string>
+    <string name="delete_configs">Futa usanidi</string>
+    <string name="share_config">Shiriki usanidi</string>
+    <string name="select_a_config">Chagua usanidi</string>
+    <string name="configs_directory">Katalogi ya usanidi</string>
+    <string name="custom_rpc_directory">Katalogi ya kuhifadhi usanidi wa Custom RPC</string>
+    <string name="select_directory">Chagua katalogi</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; imehifadhiwa kwa mafanikio</string>
+    <string name="error_saving_config_toast">Hitilafu katika kuhifadhi usanidi</string>
+    <string name="delete_config_successfully_toast">%1$s imefutwa kwa mafanikio</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Weka Mipangilio ya Uendeshaji wa Awali kwenye Sehemu za
+        RPC Maalum</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Weka kiotomatiki sehemu za RPC maalum
+        kutoka RPC ya mwisho iliyorushwa</string>
+    <string name="copy_to_custom_rpc">Nakili kwa RPC Maalum</string>
+    <string name="copy_to_custom_rpc_desc">Nakili uwepo wa media/mikono wa sasa kwenye kihariri cha RPC Maalum</string>
+    <string name="copied_to_custom_rpc">Imenakiliwa kwenye mipangilio ya RPC Maalum</string>
+    <string name="copy_to_custom_rpc_no_presence">Hakuna uwepo wa kunakili</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Bodi ya RPC Maalum</string>
+    <string name="custom_rpc_board_open">Fungua Bodi ya RPC Maalum</string>
+    <string name="custom_rpc_board_open_desc">Simamia na washa bodi za uwepo maalum</string>
+    <string name="custom_rpc_board_add">Ongeza Bodi</string>
+    <string name="custom_rpc_board_edit">Hariri Bodi</string>
+    <string name="custom_rpc_board_delete">Futa Bodi</string>
+    <string name="custom_rpc_board_activate">Washa</string>
+    <string name="custom_rpc_board_deactivate">Zima</string>
+    <string name="custom_rpc_board_label">Lebo ya Bodi</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC Maalum</string>
+    <string name="rpc_tab_console_presets">RPC ya Konsoli</string>
+    <string name="rpc_tab_console_presets_desc">Chagua mpreset ili kusanidi Console RPC haraka. Unaweza kurekebisha kila thamani baada ya katika tab ya Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">Rudi kwenye mipangilio ya Custom RPC</string>
+    <string name="console_options_title">Chaguo za RPC ya Konsoli</string>
+    <string name="console_presets_title">Mepya</string>
+    <string name="console_games_title">Michezo</string>
+    <string name="console_preset_games">Michezo iliyosariniwa</string>
+    <string name="console_detected">Imetambuliwa</string>
+    <string name="console_detected_in_game">Ndani ya mchezo</string>
+    <string name="console_detected_games">Michezo Iliyotambuliwa</string>
+    <string name="console_detected_hint">Gusa ili kutumia mchezo huu kwa Console RPC</string>
+    <string name="console_game_selected">%1$s imechaguliwa kwa RPC ya Konsoli</string>
+    <string name="console_auto_detect">Utambue kiotomatiki DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Jumuisha mizigo iliyobadilishwa</string>
+    <string name="console_preset_name">Jina la mipangilio</string>
+    <string name="console_preset_new">Mipangilio Mpya</string>
+    <string name="console_preset_edit">Hariri mipangilio</string>
+    <string name="console_preset_applied">Mipangilio imetumika</string>
+    <string name="console_preset_delete_title">Futa mipangilio?</string>
+    <string name="console_preset_delete_desc">Mipangilio itaondolewa kwenye orodha. Mepya za kujengwa hazitafutwa.</string>
+    <string name="console_preset_embedded">Imejengwa</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Uchaguzi wa programu</string>
+    <string name="app_preferences">Mapendeleo ya programu</string>
+    <string name="app_preferences_desc">Chagua programu zinazowezeshwa kwa Manual RPC</string>
+    <string name="turn_on_all_apps">Washa programu zote</string>
+    <string name="turn_on_all_apps_desc">Washa RPC ya Media kwa programu zote</string>
+    <string name="turn_off_all_apps">Zima programu zote</string>
+    <string name="turn_off_all_apps_desc">Zima RPC ya Media kwa programu zote</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Washa jina la mwanaisimu</string>
+    <string name="enable_album_name">Washa jina la albamu</string>
+    <string name="show_app_icon">Onyesha aikoni ya programu</string>
+    <string name="show_channel_icon">Onyesha Aikoni ya Kituo</string>
+    <string name="show_channel_icon_desc">Onyesha avatari ya video/kituo kama picha ndogo (video/nyimbo za kituo kimoja pekee)</string>
+    <string name="show_playback_state">Onyesha hali ya kucheza</string>
+    <string name="show_song_as_title">Onyesha wimbo kama kichwa</string>
+    <string name="show_app_name_in_details">Onyesha Jina la Programu kwenye Maelezo</string>
+    <string name="show_app_name_in_details_desc">Ongeza &quot; • jina la programu&quot; kwenye mstari wa maelezo (mstari 2) wa uwepo wa RPC ya Media</string>
+    <string name="media_rpc_use_apps_rpc">Onyesha Programu na Michezo</string>
+    <string name="media_rpc_use_apps_rpc_desc">Hakuna media inayochezwa, onyesha programu au mchezo uliofunguliwa sasa kama shughuli yako ya Discord</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Ongeza kitufe cha Media</string>
+    <string name="use_youtube_button_desc">Ongeza kiotomatiki kifufe kinachobofya (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) wakati wa kucheza media</string>
+    <string name="link_to_artist_channel">Kiungo kwenye kitufe cha mwanaisimu</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Ruhusu Manual RPC itambue programu zinazok running</string>
+    <string name="manual_rpc_detect_media">Ruhusu Manual RPC itambue kucheza media</string>
+    <string name="manual_rpc_detect_artist">Ruhusu RPC ya Mikono kuonyesha jina la msanii</string>
+    <string name="manual_rpc_detect_album">Ruhusu RPC ya Mikono kuonyesha jina la albamu</string>
+    <string name="manual_rpc_title_toggle">Kichwa</string>
+    <string name="manual_rpc_title_toggle_desc">Onyesha taarifa za wimbo kwenye kichwa cha shughuli
+        badala ya jina la programu</string>
+    <string name="title_source_song">Jina la wimbo</string>
+    <string name="title_source_artist">Mwanaisimu</string>
+    <string name="rpc_settings_button_configs">Usanidi wa vitufe kwa Media RPC na Utambuzi wa Programu RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Jina la Programu</string>
+    <string name="completion_app_name_detected">Jina la programu iliyochambuliwa</string>
+    <string name="completion_media_title">Kichwa cha wimbo/video</string>
+    <string name="completion_media_artist">Msanii mkuu</string>
+    <string name="completion_media_author">Mwandishi mkuu</string>
+    <string name="completion_media_album">Jina la albamu</string>
+    <string name="completion_media_album_artist">Msanii wa albamu</string>
+    <string name="completion_media_duration">Muda wangu wa wimbo</string>
+    <string name="completion_media_writer">Mwandishi wa maneno</string>
+    <string name="completion_media_composer">Mchanganyaji</string>
+    <string name="completion_battery">Kiwango cha betri</string>
+    <string name="completion_playback">Hali ya kucheza</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Ingia kwa Diskadi Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Ingia kwa programu ya Diskadi ya eneo</string>
+    <string name="paste_account_token">Bandika kwa mikono tokeni ya akaunti yako</string>
+    <string name="logged_in">Imeingia</string>
+    <string name="logout">Ondoka</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ID ya programu</string>
+    <string name="custom_application_id">ID maalum ya programu ya Discord</string>
+    <string name="custom_application_id_desc">Inaondoa ID chaguo-msingi ya programu ya Discord</string>
+    <string name="application_id_invalid">Tafadhali ingiza ID halali ya programu</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Njia ya kuunganisha</string>
+    <string name="rpc_connection_method_desc">Chagua jinsi Kizzy inavyounganisha na Discord</string>
+    <string name="currently_using">Inatumika sasa: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (akaunti yako ya Discord)</string>
+    <string name="rpc_connection_method_local">Programu ya Discord ya hapa (bila kuingia)</string>
+    <string name="discord_oauth2_authorize">Unganisha na Discord</string>
+    <string name="discord_oauth2_authorize_desc">Ruhusu Kizzy kuonyesha shughuli zako kwenye wasifu wako wa Discord</string>
+    <string name="discord_oauth2_client_id">ID ya Mteja wa Discord OAuth</string>
+    <string name="discord_oauth2_client_id_desc">Discord Application ID (Client ID) hiari kutoka https://discord.com/developers/applications. Acha wazi ili kutumia muunganisho wa Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">Programu ya RPC %1$s</string>
+    <string name="tap_to_authorize_app">Gusa ili kuidhinisha programu %1$s</string>
+    <string name="authorized_app">Imeidhinishwa • programu %1$s</string>
+    <string name="rpc_app_authorized_toast">Programu ya RPC %1$s imeidhinishwa</string>
+    <string name="authorization_failed">Uidhinishaji umeshindwa</string>
+    <string name="unexpected_error">Hitilafu isiyotarajiwa: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Wasifu wa mtumiaji</string>
+    <string name="go_to_profile">Nenda kwenye wasifu</string>
+    <string name="user_profile_bio">KIMBWANGU</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Hakuna wasifu bado.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Wasifu haupatikani kupitia Discord OAuth2. Ingia kwa tokeni ya akaunti kuonyesha.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Onyesha Wasifu Kamili</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Onyesha Kidogo</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Fungua Hakiki ya RPC</string>
+    <string name="user_profile_special_button">Kitufe maalum</string>
+    <string name="user_profile_error">Haikuweza kusasisha wasifu wa mtumiaji:</string>
+    <string name="no_internet_user_profile">Hakuna muunganisho wa mtandao. Jaribu tena baadaye.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Mandhari ya Giza</string>
+    <string name="amoled_theme">Mandhari ya AMOLED</string>
+    <string name="follow_system">Fuata mfumo</string>
+    <string name="dynamic_color">Rangi haiishi</string>
+    <string name="dynamic_color_desc">Tumia rangi za kuta</string>
+    <string name="primary_color">Rangi kuu</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Mtindo wa Mandhari</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Chagua mfumo wa muundo unaotumika katika programu nzima</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Kusanidi</string>
+    <string name="setup_desc">Kabla ya kuendelea inashauriwa kutekeleza hatua zinazohitajika
+        kuhakikisha vipengele vyote vya programu vinafanya kazi.</string>
+    <string name="discord_setup_title">Kabla ya kuanza</string>
+    <string name="discord_setup_desc">Uhakikishe kuwa Discord inaruhusu shughuli yako kuonyeshwa kwenye wasifu wako.</string>
+    <string name="discord_step1_title">Hatua ya 1: Fungua Mipangilio ya Faragha</string>
+    <string name="discord_step1_content">Fungua programu ya Discord → gusa aikoni yako "Wewe" (picha ya wasifu) → gusa Mipangilio (⚙️) → sogeza chini na gusa "Maudhui na Mtandao wa Kijamii" (au "Faragha ya Shughuli" kwenye toleo za zamani za programu).</string>
+    <string name="discord_step2_title">Hatua ya 2: Washa Shiriki Shughuli</string>
+    <string name="discord_step2_content">Tafuta "Shiriki shughuli yangu" na uiwashe. Chini ya "Mahali Ninashiriki Shughuli", chagua "Shiriki kwenye serveri zote". Sogeza hadi "Ma Serveri Yangu" na uwashe serveri unazotaka hali yako ionekane.</string>
+    <string name="discord_step3_title">Hatua ya 3: Angalia hali yako ya Mtandaoni</string>
+    <string name="discord_step3_content">Gusa Hali yako (chini ya jina la mtumiaji) na uchague Mtandaoni, Hakuna kitu au Usisumbue. ⚠️ Usitumie Isionekane — Discord huficha shughuli ya Kizzy unapokuwa Usionekane.</string>
+    <string name="discord_tip_title">Hawezi kupata "Shiriki shughuli yangu"?</string>
+    <string name="discord_tip_content">Baadhi ya toleo za simu za Discord huficha kiungo hiki. Fungua discord.com kwenye Chrome → washa tovuti ya Desktop → ingia → Mipangilio (⚙️) → Faragha ya Shughuli → washa "Shiriki shughuli yangu".</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Ruhusu inahitajika</string>
+    <string name="permission_granted">Imetolewa</string>
+    <string name="permission_not_granted">Haikutolewa, bonyeza ili kuruhusu</string>
+    <string name="grant_permission">Ruhusu</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Ufikiaji wa hifadhi</string>
+    <string name="request_for_storage_access">Ruhusa ya hifadhi inahitajika kwa vipengele vya mipangilio
+        kufanya kazi. Tafadhali kupa ruhusa.</string>
+    <string name="text_after_permission_denied">Kufikia hifadhi ni muhimu kwa programu hii kuhifadhi
+        mipangilio katika saraka za umma. Tafadhali kupa ruhusa.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Ruhusu ya arifa</string>
+    <string name="usage_access">Ufikiaji wa matumizi unahitajika</string>
+    <string name="usage_access_desc">Programu inahitaji ufikiaji wa matumizi ili kupata programu inayoendelea kwa sasa</string>
+    <string name="allow_usage_access">Ruhusu Kufikia Matumizi</string>
+    <string name="allow_usage_access_desc">Hatua 2: Fungua mipangilio ya Kufikia Matumizi na kuwashia Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Kufikia Matumizi linahitajika kwa Utambuzi wa Programu RPC. Tafadhali kupa katika Mipangilio.</string>
+    <string name="post_notification">Tuma arifa</string>
+    <string name="request_for_post_notification">Ruhusu kuonyesha arifa</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Uboreshaji wa Betri</string>
+    <string name="battery_optimization_desc">Wacha Kizzy ifanye kazi nyuma ili Discord Rich Presence isisimame baada ya muda</string>
+    <string name="battery_optimization_unrestricted">Bila Kikomo</string>
+    <string name="battery_optimization_restricted">Na Kikomo</string>
+    <string name="background_data_usage">Matumizi ya data ya usuli</string>
+    <string name="background_data_usage_desc">Ruhusu Kizzy itumie data ya mtandao wa simu chinichini ili Uwepo Mkubwa uendelee kufanya kazi programu imefungwa</string>
+    <string name="background_data_usage_allowed">Inaruhusiwa</string>
+    <string name="background_data_usage_restricted">Imezuiwa</string>
+    <string name="background_data_open_settings">Fungua mipangilio ya data</string>
+    <string name="background_data_settings_error">Haiwezi kufungua mipangilio ya data ya usuli kwenye kifaa hiki</string>
+    <string name="background_data_fallback_hint">Ikiwa kifaa chako kimefungua maelezo ya Programu, tafuta data ya Mandharinyuma, Matumizi ya Data au Kiokoa betri / Programu na uruhusu shughuli za chinichini.</string>
+    <string name="use_a_vpn_desc">Kuingia kwa Discord kunaweza kufanya kazi nchini kwako bila VPN/DPI.
+        Tafadhali tumia VPN/DPI kuendelea.</string>
+    <string name="user_data_policy">Programu hii haikusanyi data yoyote ya mtumiaji</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Kumbukumbu</string>
+    <string name="pause_logs">Simamisha kumbukumbu</string>
+    <string name="resume_logs">Endeleza kumbukumbu</string>
+    <string name="filter_logs">Chuja kumbukumbu</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Ruka juu</string>
+    <string name="jump_to_bottom">Ruka chini</string>
+    <string name="save_logs_to_file">Hifadhi kumbukumbu kwenye faili</string>
+    <string name="logs_saved_toast">Kumbukumbu zimehifadhiwa kwenye %1$s</string>
+    <string name="logs_save_error">Imeshindwa kuhifadhi kumbukumbu</string>
+    <string name="tap_to_collapse">Gusa ili kufunga</string>
+    <string name="app_crashed">Programu imeanguka</string>
+    <string name="share_crash_logs">SHIRIKI KUMBUKUMBU</string>
+    <string name="share_crash_logs_desc">Tafadhali tuma Kumbukumbu katika kituo cha Discord na stacktrace
+        ifuatayo :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Kumbukumbu ya mabadiliko</string>
+    <string name="update_check_for_update">Inaangaliaupdates…</string>
+    <string name="update_no_updates_available">Hakuna updates zinazopatikana</string>
+    <string name="update_installing">Inasakinisha…</string>
+    <string name="update_download_error">Upakuaji umeshindwa. Jaribu tena.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Inapakua Delta</string>
+    <string name="ota_stage_applying_delta">Inatekeleza Delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Inapakua Entry Bundle</string>
+    <string name="ota_stage_applying_entry_delta">Inatekeleza Entry Delta</string>
+    <string name="ota_stage_rebuilding_apk">Inajenga APK upya</string>
+    <string name="ota_stage_downloading_update">Inapakua sasisho</string>
+    <string name="ota_stage_verifying_checksum">Inathibitisha checksum</string>
+    <string name="ota_update_ready">Sasisho tayari</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) iko tayari kusakinishwa.</string>
+    <string name="ota_reconstructed_delta">Imejengwa upya kupitia patchi ya ABI delta &amp; imehakikiwa.</string>
+    <string name="ota_full_apk_verified">APK kamili imepakuliwa &amp; imehakikiwa.</string>
+    <string name="ota_install">Sakinisha</string>
+    <string name="ota_update_error">Hitilafu ya sasisho</string>
+    <string name="update_status_ready">Tayari</string>
+    <string name="update_status_preparing_delta">Inaandaa patchi ya Entry Delta...</string>
+    <string name="update_status_downloading_full">Inapakua APK kamili ya toleo...</string>
+    <string name="update_status_patched_ready">APK iliyopachwa iko tayari kusakinishwa</string>
+    <string name="update_status_full_ready">APK kamili iko tayari kusakinishwa</string>
+    <string name="update_status_update_ready">Sasisho tayari kusakinishwa</string>
+    <string name="update_status_installing">Inafungua kisakinishaji cha kifurushi...</string>
+    <string name="update_status_failed">Sasisho halikufanikiwa</string>
+    <string name="update_install_delta">Sakinisha Delta</string>
+    <string name="update_install_apk">Sakinisha APK</string>
+    <string name="update_unable_launch_installer">Haiwezi kuanzisha kisakinishaji</string>
+    <string name="update_prepare_failed">Imeshindwa kuandaa sasisho</string>
+    <string name="update_enable_unknown_apps">Tafadhali washia \'Kusakinisha programu zisizojulikana\' kwa Kizzy, kisha jaribu tena.</string>
+    <string name="update_entry_delta_fallback">Usakinishaji wa Entry Delta haujakamilika; inapakua APK kamili.</string>
+    <string name="apk_missing_or_unreadable">Faili la APK halipo au halitasomeka: %1$s</string>
+    <string name="apk_fileprovider_error">Hitilafu ya njia ya FileProvider: %1$s</string>
+    <string name="apk_no_installer">Hakuna kisakinishaji cha kifurushi cha Android kwenye kifaa hiki</string>
+    <string name="apk_permission_denied">Ruhusa imekataliwa wakati wa kuanzisha kisakinishaji cha APK</string>
+    <string name="apk_installer_launch_failed">Imeshindwa kuanzisha kisakinishaji cha APK</string>
+    <string name="apk_unknown_sources_error">Haiwezi kufungua mipangilio ya vyanzo visivyojulikana vya programu</string>
+    <string name="auto_check_update">Kagua sasisho kiotomatiki</string>
+    <string name="auto_check_update_desc">Kagua toleo jipya la programu kiotomatiki wakati wa kuanza.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Angalia hifadhi ya GitHub</string>
+    <string name="github_latest_release">&quot;Toleo jipya &quot;</string>
+    <string name="github_latest_release_desc">Tafuta toleo jipya na kumbukumbu ya mabadiliko</string>
+    <string name="github_discussions">Majadiliano ya GitHub</string>
+    <string name="github_discussions_desc">Uliza maswali, ripoti hitilafu, au shiriki maoni</string>
+    <string name="github_issue">Swali la GitHub</string>
+    <string name="github_issue_desc">Wasilisha swali kwa ripoti ya hitilafu au ombi la Kipengele</string>
+    <string name="privacy_policy">Sera ya Faragha</string>
+    <string name="privacy_policy_desc">Angalia sera ya faragha</string>
+    <string name="credits">Shukrani</string>
+    <string name="credits_desc">Shukrani kwa maktaba zilizotumika na wachangiaji</string>
+    <string name="design_credits">Shukrani za muundo</string>
+    <string name="contributors">Wachangiaji</string>
+    <string name="drawer_subtitle_help">MSAIDIANO</string>
+    <string name="drawer_faq">FAQ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Washa Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Jina la Mtumiaji</string>
+    <string name="lastfm_password">Nenosiri</string>
+    <string name="lastfm_login">Ingia</string>
+    <string name="lastfm_logout">Toka</string>
+    <string name="lastfm_get_token">Pata Tokeni</string>
+    <string name="lastfm_get_session">Pata Kipindi</string>
+    <string name="lastfm_authenticated">Imethibitishwa</string>
+    <string name="lastfm_not_authenticated">Haijathibitishwa</string>
+    <string name="lastfm_show_password">Onyesha nenosiri</string>
+    <string name="lastfm_hide_password">Ficha nenosiri</string>
+    <string name="login_with_username_password">Ingia kwa Jina la Mtumiaji/Nenosiri</string>
+    <string name="lastfm_authorize_toast">Idhinisha kwenye kivinjari, kisha bonyeza Pata Kipindi</string>
+    <string name="lastfm_enter_credentials">Ingiza jina la mtumiaji na nenosiri kwanza</string>
+    <string name="lastfm_get_session_failed">Kupata kipindi cha Last.fm kumeshindwa: %1$s</string>
+    <string name="lastfm_login_failed">Kuingia kwa Last.fm kumeshindwa</string>
+    <string name="lastfm_login_failed_detail">Kuingia kwa Last.fm kumeshindwa: %1$s</string>
+    <string name="lastfm_logged_in">Umeingia kwenye Last.fm</string>
+    <string name="lastfm_logged_in_as">Umeingia kwenye Last.fm kama %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Washa Libre.fm</string>
+    <string name="librefm_api_key">Ufunguo wa API wa Libre.fm</string>
+    <string name="librefm_secret">Siri ya API ya Libre.fm</string>
+    <string name="librefm_username">Jina la Mtumiaji la Libre.fm</string>
+    <string name="librefm_password">Nenosiri la Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Washa ListenBrainz</string>
+    <string name="listenbrainz_user_token">Tokeni ya Mtumiaji</string>
+    <string name="listenbrainz_user_token_desc">Pata tokeni yako kutoka https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Tokeni ya Mtumiaji ya ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Fungua wasifu wako wa ListenBrainz kupitia AuthTabIntent, nakili Tokeni yako ya Mtumiaji, kisha ibandike hapa chini.</string>
+    <string name="open_listenbrainz_profile">Fungua Wasifu wa ListenBrainz</string>
+    <string name="connected_as">Imeunganishwa kama %1$s</string>
+    <string name="verify_and_save">Thibitisha &amp; Hifadhi</string>
+    <string name="listenbrainz_enter_token_first">Ingiza Tokeni yako ya mtumiaji ya ListenBrainz kwanza</string>
+    <string name="listenbrainz_token_saved">Tokeni ya ListenBrainz imehifadhiwa</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Onyesha Ukubwa wa Sasa wa Kikundi</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Hadi ya Discord</string>
+    <string name="discord_leaderboard_desc">Chapisha hadi kwenye kituo cha Discord</string>
+    <string name="discord_leaderboard_enabled">Washa Hadi ya Discord</string>
+    <string name="discord_leaderboard_bot_token">Tokeni ya Boti</string>
+    <string name="discord_leaderboard_bot_token_desc">Tokeni ya boti ya Discord na ufikiaji wa kituo</string>
+    <string name="discord_leaderboard_channel_id">ID ya Kituo</string>
+    <string name="discord_leaderboard_channel_id_desc">ID ya kituo cha Discord kwa machapisho ya hadi</string>
+    <string name="discord_leaderboard_interval">Muda wa Kusasisha (dakika)</string>
+    <string name="discord_leaderboard_interval_desc">Ni mara ngapi kuchapisha masasisho ya hadi</string>
+    <string name="discord_leaderboard_max_entries">Wingi wa Juu wa Kuingia</string>
+    <string name="discord_leaderboard_max_entries_desc">Idadi ya juu ya kuingia kwa kila chapisho</string>
+    <string name="discord_leaderboard_title">Kichwa cha Hadi</string>
+    <string name="discord_leaderboard_title_desc">Kichwa cha kinaachwa</string>
+    <string name="discord_leaderboard_description">Maelezo</string>
+    <string name="discord_leaderboard_description_desc">Maelezo ya kinaachwa</string>
+    <string name="discord_leaderboard_submit_score">Wasilisha Alama</string>
+    <string name="discord_leaderboard_submit_score_desc">Wasilisha kwa mkono alama ya hadi</string>
+    <string name="discord_leaderboard_connection">Muunganisho</string>
+    <string name="discord_leaderboard_embed">Kinaachwa</string>
+    <string name="discord_leaderboard_updates">Masasisho</string>
+    <string name="discord_leaderboard_top_entries">Kuingia Bora</string>
+    <string name="discord_leaderboard_no_entries">Hakuna alama zilizowasilishwa bado.</string>
+    <string name="discord_leaderboard_post_now">Chapisha Sasa</string>
+    <string name="discord_leaderboard_post_now_desc">Tuma hadi ya sasa kwenye kituo kilichosanidiwa</string>
+    <string name="discord_leaderboard_post_success">Hadi imechapishwa</string>
+    <string name="discord_leaderboard_post_failed">Haiwezi kuchapisha hadi. Angalia tokeni ya boti, ID ya kituo na ruhusa.</string>
+    <string name="discord_leaderboard_no_scores">Hakuna alama za kuchapisha bado.</string>
+    <string name="discord_leaderboard_config_missing">Ongeza tokeni ya boti na ID ya kituo ili kuanza kuchapisha</string>
+    <string name="discord_leaderboard_invalid_value">Ingiza thamani halali</string>
+    <string name="discord_leaderboard_player_name">Jina la Mchezaji</string>
+    <string name="discord_leaderboard_score">Alama</string>
+    <string name="discord_leaderboard_game_id_optional">ID ya Mchezo (hiari)</string>
+    <string name="discord_leaderboard_score_saved">Alama imewasilishwa</string>
+    <string name="discord_leaderboard_entry_points">%1$d alama</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Kazi za Discord Gateway haitolewi; kuunganishia tena inawezekana.</string>
+    <string name="api_key">Ufunguo wa API</string>
+    <string name="api_secret">Siri ya API</string>
+    <string name="activity_details">Maelezo ya Kazi</string>
+    <string name="activity_large_image">Picha Kubwa za Kazi</string>
+    <string name="activity_large_text">Maneno Makubwa ya Kazi</string>
+    <string name="activity_name">Jina la Kazi</string>
+    <string name="activity_state">Halisi ya Kazi</string>
+    <string name="activity_type">Aina ya Kazi</string>
+    <string name="all_rpc_modes_off">Mifumo yote ya RPC imefungwa</string>
+    <string name="app_detection">Utuzi wa Programmi</string>
+    <string name="apply_custom_presence">Tumia Amani ya Kuweka</string>
+    <string name="artist_album">Mwanaimara · Albamu</string>
+    <string name="authorize">Ruhusu</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Ruhusu Music Presence kwenye browser yako, tafadhali sawa Finish sign-in.</string>
+    <string name="auto_detect">Tatuzi ya Kiotomati</string>
+    <string name="bot_gateway">Mfungu wa Boti</string>
+    <string name="bot_gateway_is_ready">Mfungu wa Boti umeingia.</string>
+    <string name="bot_activity_updated">Kazi ya Boti imesasishwa.</string>
+    <string name="bot_token">Tokeni ya Boti</string>
+    <string name="browser_tabs">Tabu za Browser</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Browser imetegemea. Kubali sign-in ya Discord...</string>
+    <string name="canceling_browser_sign_in">Kata sign-in kwenye browser...</string>
+    <string name="connect">Unganisha</string>
+    <string name="connected_to_discord_desktop">Umeunganishwa na desktop ya Discord</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Unakuunganisha kwenye Mfungu wa Discord kama boti...</string>
+    <string name="connecting_to_discord_desktop">Unakuunganisha kwenye desktop ya Discord...</string>
+    <string name="connecting">Unakuunganisha…</string>
+    <string name="custom_rpc_applied">RPC ya Kisasa imetumwa.</string>
+    <string name="dark">Giza</string>
+    <string name="desktop_rpc">RPC ya Desktop</string>
+    <string name="desktop_activity_updated">Kazi ya Desktop imesasishwa.</string>
+    <string name="detect_now">Tatu sasa</string>
+    <string name="detection">Tatuzi</string>
+    <string name="detection_sources">Vifaa vya Tatuzi</string>
+    <string name="disconnect">Toa Uunganisho</string>
+    <string name="disconnected">Umeondokwa</string>
+    <string name="disconnecting">Unaondoka...</string>
+    <string name="disconnecting_1">Unaondoka…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway ilifunga uhusiano; client itajaribu kuunganisha tena.</string>
+    <string name="discord_gateway_connection_ended">Uhusiano wa Discord Gateway uamuli.</string>
+    <string name="discord_login">Ingia kwa Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Sessioni ya OAuth ya Discord imemka; ingia tena.</string>
+    <string name="discord_oauth2_login_cancelled">Ingia OAuth2 ya Discord imebatiliwa.</string>
+    <string name="discord_oauth2_login_timed_out">Ingia OAuth2 ya Discord umekwisha muda.</string>
+    <string name="discord_bot_token">Tokeni ya botu ya Discord</string>
+    <string name="discord_dark">Tema giza ya Discord</string>
+    <string name="discord_light">Tema kirimu ya Discord</string>
+    <string name="discord_login_was_cancelled">Ingia ya Discord imebatiliwa.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Kila tombi RPC lazima iwe na laeni na URL.</string>
+    <string name="enable_app_detection">Iunguzi utabiri wa programu</string>
+    <string name="enter_a_discord_bot_token">Andika tokeni ya botu ya Discord.</string>
+    <string name="enter_a_listenbrainz_user_token">Andika tokeni ya mtumiaji ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Andika taarifa au hali ya shughili kabla ya kuunganisha.</string>
+    <string name="enter_an_activity_name">Andika jina la shughili.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Andika ID nambari ya Discord pekee.</string>
+    <string name="field_urls">Fields URL</string>
+    <string name="finish_sign_in">Okoa kuingia</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Okoa authorization browser-ya pekee.</string>
+    <string name="follow_system_language">Following lugha ya sistema</string>
+    <string name="idle_press_detect_now">Bubu — bonyeza Tambua sasa</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz haitaumia flow hii ya authorization.</string>
+    <string name="listenbrainz_token_saved_1">Tokeni ya ListenBrainz imehifadhiwa.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz haitaumia tokeni ya mtumiaji badala ya authorization ya browser.</string>
+    <string name="listening_to_music">Kimsingizi muziki</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Umeingia kama bot. Tokeni hifadhiwa ya asili katika duka la creden­shiali ya OS.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Umeondoka; ya hafifu ya bot uondokolewa.</string>
+    <string name="logging_out">Anaeondoka…</string>
+    <string name="login">Ingia</string>
+    <string name="login_with_discord">Ingia kwa Discord</string>
+    <string name="media_players">Wanya media</string>
+    <string name="media_detection">Utabiri wa media</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Mstari wa wakti wa media umekwisha kama za Discord.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktop reproduction Kizzy Enhanced.</string>
+    <string name="native_now_playing">Asili ujze</string>
+    <string name="no_about_me_text_is_set_on_this_account">Hakuna maelezo ya kuhusu mwenyewe yaliyopatikana akaunti hii.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Hakuna avatar au baneni ya profili inayosogezwa yaliyopatikana.</string>
+    <string name="no_media_detected_yet">Hakuna media yaliyopatikana tena.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Hakuna media yaliyopatikana. Tembeleza kitu kwenye programu au zuil ambayo inaidhinika.</string>
+    <string name="not_connected">Haijasumbuliwa</string>
+    <string name="not_connected_1">Haijasumbuliwa.</string>
+    <string name="not_logged_in">Huilogini</string>
+    <string name="not_signed_in">Huilogini</string>
+    <string name="numeric_application_id">ID ya nambari ya programu</string>
+    <string name="open">Fungua</string>
+    <string name="open_sign_in_link">Fungua kiungo cha kuingia</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Kiungo cha kuingia cha Discord kamefunguliwa kwenye zuilako.</string>
+    <string name="opening_browser">Kufungua zuili…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Saa ya kuangalia haipaswi kuonekana zaidi ya muda wa sauti.</string>
+    <string name="profile">Profil</string>
+    <string name="profile_artwork_loaded_from_discord">Sanaa ya profili imetoka kwenye Discord.</string>
+    <string name="rpc_settings">Mipangilio RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL za tumbo la RPC lazima utumie HTTP au HTTPS.</string>
+    <string name="remember_bot_token">Omboka tokeni ya bot</string>
+    <string name="reset_to_english">Rudiri kiingereza</string>
+    <string name="save_token">Hifadhi tokeni</string>
+    <string name="saving">Hufadhiliwa…</string>
+    <string name="scanning_for_media">Kusambaza media…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling hinaongelewi bila taarifa ya sauti na mtoa sauti.</string>
+    <string name="show_album_name">Onyesha jina la albamu</string>
+    <string name="show_artist_name">Onyesha jina la mtoa sauti</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Ingia tena ili kuona taarifa za profili za Discord.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Umetoka kwenye Discord; tokeni ya OAuth2 imechukuliwa.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Umetoka. Hakuna sehemu iliyohifadhiwa ya OAuth2 iliyopatikana.</string>
+    <string name="signing_out_of_discord">Kutoka kwenye Discord...</string>
+    <string name="signing_out">Kutoka…</string>
+    <string name="starting_discord_oauth2_login">Kuanza kuingia kwenye OAuth2 Discord...</string>
+    <string name="system_default">Mfumo kuu</string>
+    <string name="update_presence">Sasishu ubwenzeni</string>
+    <string name="user_token">Tokeni ya mtumiaji</string>
+    <string name="asset_key_or_url">kei ya aseti au URL</string>
+    <string name="hover_text">maelezo ya kuvuka</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings tokeni</string>
+</resources>

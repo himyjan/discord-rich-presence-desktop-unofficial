@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Vítejte</string>
+    <string name="features">Funkce</string>
+    <string name="account">Účet</string>
+    <string name="display">Zobrazit</string>
+    <string name="about">O aplikaci</string>
+    <string name="settings">Nastavení</string>
+    <string name="advanced_settings">Pokročilé nastavení</string>
+    <string name="general_settings">Obecné</string>
+    <string name="language">Jazyk</string>
+    <string name="version">Verze</string>
+    <string name="more">Více</string>
+    <string name="coming_soon">Brzy</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Zapnuto</string>
+    <string name="state_off">Vypnuto</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Ano</string>
+    <string name="cancel">Zrušit</string>
+    <string name="confirm">Potvrdit</string>
+    <string name="save">Uložit</string>
+    <string name="delete">Smazat</string>
+    <string name="clear">Vymazat</string>
+    <string name="clear_all_fields">Vymazat všechna pole</string>
+    <string name="copy">Kopírovat</string>
+    <string name="copied_to_clipboard">Zkopírováno do schránky</string>
+    <string name="paste">Vložit</string>
+    <string name="update">Aktualizovat</string>
+    <string name="restart">Restartovat</string>
+    <string name="stop">Zastavit</string>
+    <string name="exit">Ukončit</string>
+    <string name="skip">Přeskočit</string>
+    <string name="search">Hledat</string>
+    <string name="search_placeholder">Hledat…</string>
+    <string name="selected">Vybráno</string>
+    <string name="are_you_sure">Jste si jisti?</string>
+    <string name="retry">Zkusit znovu</string>
+    <string name="learn_more">Více informací</string>
+    <string name="mandatory">Povinné</string>
+    <string name="optional">Volitelné</string>
+    <string name="auto_scroll">Automatické rolování</string>
+    <string name="compact_mode">Kompaktní režim</string>
+    <string name="developer_mode">Vývojářský režim</string>
+    <string name="idling_notification">Nečinnost…</string>
+    <string name="no_internet_connection">Žádné připojení k internetu</string>
+    <string name="unknown_error">Došlo k neočekávané chybě</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Přidat RPC</string>
+    <string name="home_add_rpc_tooltip">Přidat novou instanci RPC (Mediální, Ruční nebo Vlastní)</string>
+    <string name="add_rpc_select_type">Vyberte typ RPC:</string>
+    <string name="choose_rpc">Vyberte RPC</string>
+    <string name="rich_presence_active">Rich Presence aktivní</string>
+    <string name="stop_rpc">Zastavit RPC</string>
+    <string name="stop_rpc_toast">Všechny služby byly zastaveny</string>
+    <string name="service_enabled">Služba povolena</string>
+    <string name="hide_on_pause">Skrýt RPC při pozastavení</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Detekce aplikací RPC</string>
+    <string name="app_detection_rpc_details">Kizzy vám umožňuje sdílet aktuální aktivitu na Discordu s detekcí aplikací RPC rozpoznáním aplikace, kterou na zařízení používáte.</string>
+    <string name="enable_app_detection_rpc">Povolit detekci aplikací RPC</string>
+    <string name="start_app_detection_rpc">Spustit rozpoznávání aplikací RPC</string>
+    <string name="start_app_detection_rpc_toast">Oznámení o spuštění rozpoznávání aplikací RPC</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Mediální RPC</string>
+    <string name="media_rpc_details">Používá vaši aktuální kombinaci médií pro Discord pomocí Media RPC.</string>
+    <string name="enable_media_rpc">Povolit Media RPC</string>
+    <string name="start_media_rpc">Spustit Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC spuštěno</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Vlastní RPC</string>
+    <string name="custom_rpc_details">Umožňuje vytvořit vlastní Rich Presence pomocí Custom RPC.</string>
+    <string name="enable_custom_rpc">Povolit Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC spuštěno</string>
+    <string name="custom_rpc_running">Vlastní RPC je spuštěn</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Umožňuje nastavit váš Discord stav pomocí předdefinovaných šablon a Console RPC.</string>
+    <string name="enable_console_rpc">Povolit konzolní RPC</string>
+    <string name="start_console_rpc_toast">Console RPC spuštěno</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Ruční RPC</string>
+    <string name="manual_rpc_details">Přepínání mezi detekcí aplikací a Media RPC.</string>
+    <string name="enable_manual_rpc">Povolit Manual RPC</string>
+    <string name="start_manual_rpc">Spustit Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC spuštěno</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Spustit aplikaci nyní</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Název: Název hry nebo aplikace</string>
+    <string name="activity_type_label">Typ: Co hráč dělá (např. “Hraje”, “Sleduje”, “Poslouchá”)</string>
+    <string name="custom_activity_type_desc">Přepsává výchozí typ aktivity. Funguje pouze pro Media a Manual RPC</string>
+    <string name="activity_type_invalid">Zadejte platný typ aktivity (0-5, kromě 4)</string>
+    <string name="activity_type_not_rich_presence">Vlastní stav (4) a stav Hang (6) se nezobrazují jako karty Rich Presence</string>
+    <string name="activity_details_label">Podrobnosti: Hlavní popis</string>
+    <string name="enter_details">Zadejte podrobnosti</string>
+    <string name="activity_state_label">Stav: Sekundární stav</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Hraje hru</string>
+    <string name="activity_listening_title">Poslouchá %1$s</string>
+    <string name="activity_watching_title">Sleduje %1$s</string>
+    <string name="activity_competiting_title">Soutěží v %1$s</string>
+    <string name="activity_competitive">Soutěžní</string>
+    <string name="activity_streaming_title">Vysílání na %1$s</string>
+    <string name="activity_type_playing">Hraje</string>
+    <string name="activity_type_streaming">Streamuje</string>
+    <string name="activity_type_listening">Poslouchá</string>
+    <string name="activity_type_watching">Sleduje</string>
+    <string name="activity_type_custom_status">Vlastní stav</string>
+    <string name="activity_type_competing">Soutěží</string>
+    <string name="activity_type_hang_status">Stav Hang</string>
+    <string name="activity_type_auto">Automaticky</string>
+    <string name="activity_fallback_music">hudba</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Automaticky · %1$s</string>
+    <string name="auto_detect_activity_type">Automatická detekce typu aktivity</string>
+    <string name="auto_detect_activity_type_desc">Hudební aplikace se detekují jako hudba a video aplikace jako video, takže YouTube Music se už nezobrazuje jako hra. Typ vybraný pro jednu aplikaci má vždy přednost.</string>
+    <string name="activity_type_fallback_desc">Používá se pro aplikace, které nejsou rozpoznány, a pro každou aplikaci, když je automatická detekce vypnutá.</string>
+    <string name="custom_activity_status">Vlastní stav aktivity</string>
+    <string name="custom_activity_status_desc">Přepsává výchozí stav aktivity</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Připojeno</string>
+    <string name="status_idle">Nečinný</string>
+    <string name="status_dnd">Nerušit</string>
+    <string name="status_invisible_offline">Neviditelný a zobrazen jako offline</string>
+    <string name="status_offline">Nepřipojeno</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Skupina: Zobrazuje velikost skupiny a kapacitu</string>
+    <string name="party_max">Maximální velikost skupiny</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">Velikost skupiny musí být celé číslo</string>
+    <string name="party_less_than_zero">Velikost skupiny musí být větší než nula</string>
+    <string name="party_greater_than_max">Aktuální velikost skupiny nesmí přesáhnout maximální velikost</string>
+    <string name="party_max_cannot_be_empty">Maximální velikost skupiny nemůže být prázdná</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Povolit časová razítka</string>
+    <string name="activity_start_timestamps">Časová razítka počátku</string>
+    <string name="activity_stop_timestamps">Konečné časové razítko</string>
+    <string name="start_timestamp_ms">Počáteční časové razítko (millisekundy)</string>
+    <string name="end_timestamp_ms">Konečné časové razítko (milisekundy)</string>
+    <string name="timestamp_mode">Režim časových razítek</string>
+    <string name="timestamp_mode_default">Média / Aplikace (výchozí)</string>
+    <string name="timestamp_mode_current">Stejné jako aktuální denní doba</string>
+    <string name="timestamp_mode_custom">Vlastní</string>
+    <string name="time_elapsed">%1$s uplynulo</string>
+    <string name="time_left">%1$s zbývá</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Platforma aktivity</string>
+    <string name="platform_none_desktop">Žádný (plocha)</string>
+    <string name="platform_desktop">Plocha</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Tlačítka RPC</string>
+    <string name="button1_label">Text tlačítka 1 aktivity</string>
+    <string name="button1_url">URL tlačítka 1</string>
+    <string name="button2_label">Text tlačítka 2 aktivity</string>
+    <string name="button2_url">URL tlačítka 2</string>
+    <string name="activity_button_max_character">Maximální počet znaků je 31</string>
+    <string name="use_custom_buttons">Používejte vlastní tlačítka</string>
+    <string name="use_custom_buttons_desc">Používejte předdefinovaná tlačítka pro zobrazení v Media RPC a AppDetection RPC.</string>
+    <string name="stream_url">URL streamu</string>
+    <string name="stream_url_info">Fungovat budou pouze URL https://twitch.tv/ a https://youtube.com/.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL podrobností</string>
+    <string name="rpc_state_url">URL stavu</string>
+    <string name="rpc_large_url">URL velkého obrázku</string>
+    <string name="rpc_small_url">URL malého obrázku</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Velký obrázek aktivity</string>
+    <string name="small_image">Malý obrázek aktivity</string>
+    <string name="large_text">Velký text aktivity</string>
+    <string name="small_text">Malý text aktivity</string>
+    <string name="browse_files">Procházet soubory</string>
+    <string name="upload_image">Nahrát obrázek</string>
+    <string name="show_cover_art">Zobrazit obálku alba</string>
+    <string name="show_cover_art_desc">Zobrazit obálku alba jako velký obrázek</string>
+    <string name="rpc_hide_cover_art">Skrýt obrázky obálky</string>
+    <string name="rpc_hide_cover_art_desc">Zobrazovat pouze text ve všech typech RPC (mediální, vlastní, konzolní, Manuální). Obálky se na Discordu nezobrazí.</string>
+    <string name="rpc_default_cover_art_large">Výchozí velká obálka alba</string>
+    <string name="rpc_default_cover_art_large_desc">URL obrázku, který se použije jako velká obálka, když oznámení nemá obálku</string>
+    <string name="rpc_default_cover_art_small">Výchozí malá obálka alba</string>
+    <string name="rpc_default_cover_art_small_desc">URL obrázku, který se použije jako malá obálka, když oznámení nemá obálku</string>
+    <string name="use_low_res_icon">Používejte obrázky s nízkým rozlišením</string>
+    <string name="use_low_res_icon_desc">Používejte ikonu aplikace s nízkým rozlišením pro zobrazení v RPC (povolte, pokud RPC padá). Toto nastavení se také uplatní pro aplikace.</string>
+    <string name="delete_saved_icon_urls">Smazat uložené URL ikon</string>
+    <string name="delete_saved_icon_urls_desc">Odstraňte uložené URL ikon aplikací v místních souborech (používejte pouze v případě potřeby, protože to opět odešle obrázky na servery Discord, což spotřebuje více dat)</string>
+    <string name="use_imgur_desc">Použít Imgur jako alternativní proxy pro obrázky.</string>
+    <string name="set_imgur_client_id">Nastavit ID klienta Imgur</string>
+    <string name="set_imgur_client_id_desc">Pokud obrázky přes Imgur nezobrazují, zkuste si nastavit vlastní ID klienta</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Náhled RPC</string>
+    <string name="config_name">Název konfigurace</string>
+    <string name="config_name_empty">Název konfigurace nemůže být prázdný</string>
+    <string name="load_config">Načíst z konfiguračního souboru</string>
+    <string name="save_config">Uložit konfiguraci</string>
+    <string name="delete_configs">Smazat konfiguraci</string>
+    <string name="share_config">Sdílet konfiguraci</string>
+    <string name="select_a_config">Vyberte konfiguraci</string>
+    <string name="configs_directory">Složka konfigurací</string>
+    <string name="custom_rpc_directory">Adresář pro ukládání konfigurací vlastního RPC</string>
+    <string name="select_directory">Vyberte složku</string>
+    <string name="saved_config_toast">&amp;quot;%1$s&amp;quot; úspěšně uloženo</string>
+    <string name="error_saving_config_toast">Chyba při ukládání konfigurace</string>
+    <string name="delete_config_successfully_toast">%1$s byl úspěšně odstraněn</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Vložit konfiguraci předchozího spuštění do polí
+        vlastního RPC</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Automaticky nastavit pole ve vlastním RPC
+        z posledního spuštění</string>
+    <string name="copy_to_custom_rpc">Kopírovat do vlastního RPC</string>
+    <string name="copy_to_custom_rpc_desc">Zkopírovat aktuální mediální/ruční stav do editoru vlastního RPC</string>
+    <string name="copied_to_custom_rpc">Zkopírováno do konfigurace vlastního RPC</string>
+    <string name="copy_to_custom_rpc_no_presence">Žádný stav ke kopírování</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Panel vlastního RPC</string>
+    <string name="custom_rpc_board_open">Otevřít panel vlastního RPC</string>
+    <string name="custom_rpc_board_open_desc">Spravujte a aktivujte panely vlastního stavu</string>
+    <string name="custom_rpc_board_add">Přidat panel</string>
+    <string name="custom_rpc_board_edit">Upravit panel</string>
+    <string name="custom_rpc_board_delete">Odstranit panel</string>
+    <string name="custom_rpc_board_activate">Aktivovat</string>
+    <string name="custom_rpc_board_deactivate">Deaktivovat</string>
+    <string name="custom_rpc_board_label">Popisek panelu</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Vlastní RPC</string>
+    <string name="rpc_tab_console_presets">Konzolové RPC</string>
+    <string name="rpc_tab_console_presets_desc">Vyberte předvolbu pro rychlé nastavení Console RPC. Každou hodnotu pak můžete upravit na kartě Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">Zpět na nastavení Custom RPC</string>
+    <string name="console_options_title">Možnosti Console RPC</string>
+    <string name="console_presets_title">Předvolby</string>
+    <string name="console_games_title">Hry</string>
+    <string name="console_preset_games">Přednastavené hry</string>
+    <string name="console_detected">Detekováno</string>
+    <string name="console_detected_in_game">Ve hře</string>
+    <string name="console_detected_games">Rozpoznané hry</string>
+    <string name="console_detected_hint">Klepnutím použijete tuto hru pro Console RPC</string>
+    <string name="console_game_selected">%1$s vybráno pro Konzolní RPC</string>
+    <string name="console_auto_detect">Automatická detekce DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Zahrnout podvržené sestavení</string>
+    <string name="console_preset_name">Název šablony</string>
+    <string name="console_preset_new">Nová šablona</string>
+    <string name="console_preset_edit">Upravit šablonu</string>
+    <string name="console_preset_applied">Předvolba byla použita</string>
+    <string name="console_preset_delete_title">Odstranit šablonu?</string>
+    <string name="console_preset_delete_desc">Šablona bude odebrána ze seznamu. Vestavěné šablony nelze odstranit.</string>
+    <string name="console_preset_embedded">Vložené</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Výběr aplikací</string>
+    <string name="app_preferences">Předvolby aplikací</string>
+    <string name="app_preferences_desc">Vyberte, jaké aplikace jsou povoleny pro Manual RPC</string>
+    <string name="turn_on_all_apps">Zapnout všechny aplikace</string>
+    <string name="turn_on_all_apps_desc">Zapnout mediální RPC pro všechny aplikace</string>
+    <string name="turn_off_all_apps">Vypnout všechny aplikace</string>
+    <string name="turn_off_all_apps_desc">Vypnout mediální RPC pro všechny aplikace</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Povolit jméno umělce</string>
+    <string name="enable_album_name">Povolit název alba</string>
+    <string name="show_app_icon">Zobrazit ikonu aplikace</string>
+    <string name="show_channel_icon">Zobrazit ikonu kanálu</string>
+    <string name="show_channel_icon_desc">Zobrazit avatar videa/kanálu jako malý obrázek (pouze pro video/hudbu z jednoho kanálu)</string>
+    <string name="show_playback_state">Zobrazit stav přehrávání</string>
+    <string name="show_song_as_title">Zobrazit skladbu jako název</string>
+    <string name="show_app_name_in_details">Zobrazit název aplikace v podrobnostech</string>
+    <string name="show_app_name_in_details_desc">Připojit \&quot; • název aplikace\&quot; k řádku podrobností (řádek 2) stavu mediálního RPC</string>
+    <string name="media_rpc_use_apps_rpc">Zobrazit aplikace a hry</string>
+    <string name="media_rpc_use_apps_rpc_desc">Když se nic nepřehrává, zobrazte aktuálně otevřenou aplikaci nebo hru jako svou Discord aktivitu</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Přidat tlačítko médií</string>
+    <string name="use_youtube_button_desc">Automaticky přidat klikací tlačítko (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) při přehrávání médií</string>
+    <string name="link_to_artist_channel">Odkaz na kanál interpreta</string>
+    <string name="link_to_artist_channel_desc">Přidává druhé tlačítko, které odkazuje na interpreta přehrávané skladby</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Povolit Manual RPC detekovat spuštěné aplikace</string>
+    <string name="manual_rpc_detect_media">Povolit Manual RPC detekovat přehrávání médií</string>
+    <string name="manual_rpc_detect_artist">Povolit ručnímu RPC zobrazovat název interpreta</string>
+    <string name="manual_rpc_detect_album">Povolit ručnímu RPC zobrazovat název alba</string>
+    <string name="manual_rpc_title_toggle">Titulky</string>
+    <string name="manual_rpc_title_toggle_desc">Zobrazit informace o písni v titulku aktivity místo názvu aplikace</string>
+    <string name="title_source_song">Název písně</string>
+    <string name="title_source_artist">Umělec</string>
+    <string name="rpc_settings_button_configs">Konfigurace tlačítek pro Media RPC a AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Název detekované aplikace</string>
+    <string name="completion_app_name_detected">Název rozpoznané aplikace</string>
+    <string name="completion_media_title">Název písně/videa</string>
+    <string name="completion_media_artist">Hlavní umělec</string>
+    <string name="completion_media_author">Hlavní autor</string>
+    <string name="completion_media_album">Název alba</string>
+    <string name="completion_media_album_artist">Interpret alba</string>
+    <string name="completion_media_duration">Doba trvání stopy</string>
+    <string name="completion_media_writer">Autoři</string>
+    <string name="completion_media_composer">Skladatel</string>
+    <string name="completion_battery">Úroveň baterie</string>
+    <string name="completion_playback">Stav přehrávání</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Přihlásit se přes Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Přihlásit se přes místní aplikaci Discord</string>
+    <string name="paste_account_token">Vložte svůj token účtu ručně</string>
+    <string name="logged_in">Přihlášen</string>
+    <string name="logout">Odhlásit</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ID aplikace</string>
+    <string name="custom_application_id">Vlastní identifikátor aplikace aktivity</string>
+    <string name="custom_application_id_desc">Přepsává výchozí identifikátor aplikace Discord</string>
+    <string name="application_id_invalid">Zadejte platné ID aplikace</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Způsob připojení</string>
+    <string name="rpc_connection_method_desc">Vyberte, jak se Kizzy připojí k Discordu</string>
+    <string name="currently_using">Aktuálně používáno: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (váš Discord účet)</string>
+    <string name="rpc_connection_method_local">Místní aplikace Discord (bez přihlášení)</string>
+    <string name="discord_oauth2_authorize">Připojit k Discordu</string>
+    <string name="discord_oauth2_authorize_desc">Povolte Kizzy zobrazovat vaši aktivitu na vašem profilu Discordu</string>
+    <string name="discord_oauth2_client_id">Discord OAuth ID klienta</string>
+    <string name="discord_oauth2_client_id_desc">Volitelné ID aplikace Discord (Client ID) z https://discord.com/developers/applications. Nechte prázdné, pokud chcete použít připojení přes Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC aplikace %1$s</string>
+    <string name="tap_to_authorize_app">Klepnutím autorizujete aplikaci %1$s</string>
+    <string name="authorized_app">Autorizováno • aplikace %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC aplikace %1$s autorizována</string>
+    <string name="authorization_failed">Autorizace selhala</string>
+    <string name="unexpected_error">Neočekávaná chyba: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Uživatelský profil</string>
+    <string name="go_to_profile">Jít na profil</string>
+    <string name="user_profile_bio">O MNE</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Zatím žádný životopis.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Životopis není dostupný přes Discord OAuth2. Přihlaste se pomocí tokenu účtu, aby se zobrazil.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Zobrazit celý životopis</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Zobrazit méně</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Otevřít náhled RPC</string>
+    <string name="user_profile_special_button">Speciální tlačítko</string>
+    <string name="user_profile_error">Nelze aktualizovat uživatelský profil:</string>
+    <string name="no_internet_user_profile">Žádné připojení k internetu. Zkuste to později.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Tmavé téma</string>
+    <string name="amoled_theme">AMOLED téma</string>
+    <string name="follow_system">Řídit se systémem</string>
+    <string name="dynamic_color">Dynamická barva</string>
+    <string name="dynamic_color_desc">Použijte barvy z tapety</string>
+    <string name="primary_color">Primární barva</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Styl motivu</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Vyberte systém designu použitý v celé aplikaci</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Nastavení</string>
+    <string name="setup_desc">Než budete pokračovat, doporučuje se provést potřebné kroky
+        aby všechny funkce aplikace fungovaly.</string>
+    <string name="discord_setup_title">Než začnete</string>
+    <string name="discord_setup_desc">Ujistěte se, že Discord umožňuje zobrazit vaši aktivitu na vašem profilu.</string>
+    <string name="discord_step1_title">Krok 1: Otevřete nastavení soukromí</string>
+    <string name="discord_step1_content">Otevřete aplikaci Discord → klepněte na svou ikonu „Vy“ (fotka profilu) → klepněte na „Nastavení“ (⚙️) → poscouvejte dolů a klepněte na „Obsah a sociální sítě“ (nebo „Soukromí aktivity“ ve starších verzích aplikace).</string>
+    <string name="discord_step2_title">Krok 2: Zapněte sdílení aktivity</string>
+    <string name="discord_step2_content">Najděte „Sdílet moji aktivitu“ a zapněte ji. V části „Kde sdílim aktivitu“ vyberte „Sdílet na všech serverech“. Přejděte na „Moje servery“ a zapněte servery, na kterých chcete vidět svůj stav.</string>
+    <string name="discord_step3_title">Krok 3: Zkontrolujte svůj stav online</string>
+    <string name="discord_step3_content">Klepněte na svůj Status (pod uživatelským jménem) a vyberte Online, Nečinné nebo Nerušit mě. ⚠️ Nepoužívejte Neviditelný — Discord skryje aktivitu Kizzy, když jste Neviditelný.</string>
+    <string name="discord_tip_title">Nenajděte „Sdílet moji aktivitu“?</string>
+    <string name="discord_tip_content">Některé mobilní verze Discordu tento přepínač skrývají. Otevřete discord.com v Chromu → zapněte „Návrh na plochu“ → přihlaste se → Nastavení (⚙️) → Soukromí aktivity → zapněte „Sdílet moji aktivitu“.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Oprávnění vyžadováno</string>
+    <string name="permission_granted">Uděleno</string>
+    <string name="permission_not_granted">Neuděleno, klikněte pro povolení</string>
+    <string name="grant_permission">Udělte oprávnění</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Přístup k úložišti</string>
+    <string name="request_for_storage_access">Přístup k úložišti je vyžadován pro fungování konfiguračních funkcí. Udělte prosím oprávnění.</string>
+    <string name="text_after_permission_denied">Přístup k úložišti je důležitý pro tuto aplikaci, aby mohla ukládat konfigurace do veřejných adresářů. Udělte prosím oprávnění.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Přístup k oznámením</string>
+    <string name="usage_access">Přístup k použití je vyžadován</string>
+    <string name="usage_access_desc">Přístup k použití je vyžadován pro aplikaci, aby získala aktuálně spuštěnou aplikaci</string>
+    <string name="allow_usage_access">Povolit přístup k využití</string>
+    <string name="allow_usage_access_desc">Krok 2: Otevřete nastavení přístupu k využití a zapněte Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Pro rozpoznávání aplikací RPC je vyžadován přístup k využití. Udělte ho v nastavení.</string>
+    <string name="post_notification">Zveřejnit oznámení</string>
+    <string name="request_for_post_notification">Udělit oprávnění k zobrazování oznámení</string>
+    <string name="request_for_notification_access">Aplikace potřebuje přístup k oznámením pro získání informací o médiích. V otevřeném seznamu nastavení najděte a klepněte na \&quot;Kizzy-Enhanced\&quot;, poté zapněte přepínač.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Optimalizace baterie</string>
+    <string name="battery_optimization_desc">Nechte Kizzy běžet na pozadí, aby se Discord Rich Presence po chvíli nezastavil</string>
+    <string name="battery_optimization_unrestricted">Neomezené</string>
+    <string name="battery_optimization_restricted">Omezené</string>
+    <string name="background_data_usage">Využití dat na pozadí</string>
+    <string name="background_data_usage_desc">Povolte Kizzy používat mobilní data na pozadí, aby funkce Rich Presence fungovala, i když je aplikace zavřená</string>
+    <string name="background_data_usage_allowed">Povoleno</string>
+    <string name="background_data_usage_restricted">Omezeno</string>
+    <string name="background_data_open_settings">Otevřete nastavení dat</string>
+    <string name="background_data_settings_error">Na tomto zařízení nelze otevřít nastavení dat na pozadí</string>
+    <string name="background_data_fallback_hint">Pokud vaše zařízení otevřelo Informace o aplikaci, vyhledejte Data na pozadí, Využití dat nebo Baterie / Spořič baterie aplikace a povolte aktivitu na pozadí</string>
+    <string name="use_a_vpn_desc">Přihlášení k Discordu ve vaší zemi možná nebude fungovat bez VPN/DPI.
+        K pokračování použijte VPN/DPI.</string>
+    <string name="user_data_policy">Tato aplikace neshromažďuje žádné uživatelské údaje</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Logy</string>
+    <string name="pause_logs">Pozastavit logy</string>
+    <string name="resume_logs">Obnovit logy</string>
+    <string name="filter_logs">Filtrovat logy</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Přejít nahoru</string>
+    <string name="jump_to_bottom">Přejít dolů</string>
+    <string name="save_logs_to_file">Uložit protokoly do souboru</string>
+    <string name="logs_saved_toast">Protokoly byly uloženy do %1$s</string>
+    <string name="logs_save_error">Nepodařilo se uložit protokoly</string>
+    <string name="tap_to_collapse">Klepnutím sbalit</string>
+    <string name="app_crashed">Aplikace spadla</string>
+    <string name="share_crash_logs">Sdílet protokoly</string>
+    <string name="share_crash_logs_desc">Pošlete prosím protokoly do kanálu Discord s následujícím
+        výpisem zásobníku:</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Protokol změn</string>
+    <string name="update_check_for_update">Kontrola aktualizací…</string>
+    <string name="update_no_updates_available">Žádné dostupné aktualizace</string>
+    <string name="update_installing">Instaluje se…</string>
+    <string name="update_download_error">Stahování selhalo. Zkuste to znovu.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Stahování delty</string>
+    <string name="ota_stage_applying_delta">Použití delty</string>
+    <string name="ota_stage_downloading_entry_bundle">Stahování vstupního balíčku</string>
+    <string name="ota_stage_applying_entry_delta">Použití vstupní delty</string>
+    <string name="ota_stage_rebuilding_apk">Sestavení APK</string>
+    <string name="ota_stage_downloading_update">Stahování aktualizace</string>
+    <string name="ota_stage_verifying_checksum">Ověřování kontrolního součtu</string>
+    <string name="ota_update_ready">Aktualizace připravena</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) je připraveno k instalaci.</string>
+    <string name="ota_reconstructed_delta">Rekonstruováno pomocí ABI delta patch &amp; ověřeno.</string>
+    <string name="ota_full_apk_verified">Plné APK staženo &amp; ověřeno.</string>
+    <string name="ota_install">Instalovat</string>
+    <string name="ota_update_error">Chyba aktualizace</string>
+    <string name="update_status_ready">Připraveno</string>
+    <string name="update_status_preparing_delta">Příprava záplaty vstupní delty...</string>
+    <string name="update_status_downloading_full">Stahování kompletního APK...</string>
+    <string name="update_status_patched_ready">Záplatované APK je připraveno k instalaci</string>
+    <string name="update_status_full_ready">Plné APK je připraveno k instalaci</string>
+    <string name="update_status_update_ready">Aktualizace je připravena k instalaci</string>
+    <string name="update_status_installing">Otevírání instalačního programu...</string>
+    <string name="update_status_failed">Aktualizace selhala</string>
+    <string name="update_install_delta">Instalovat delta</string>
+    <string name="update_install_apk">Instalovat APK</string>
+    <string name="update_unable_launch_installer">Nelze spustit instalační program</string>
+    <string name="update_prepare_failed">Příprava aktualizace se nezdařila</string>
+    <string name="update_enable_unknown_apps">Povolte prosím pro Kizzy \'Instalovat neznámé aplikace\' a pak to zkuste znovu.</string>
+    <string name="update_entry_delta_fallback">Instalace vstupní delty se nedokončila; stahuje se kompletní APK.</string>
+    <string name="apk_missing_or_unreadable">Soubor APK chybí nebo jej nelze přečíst: %1$s</string>
+    <string name="apk_fileprovider_error">Chyba cesty FileProvider: %1$s</string>
+    <string name="apk_no_installer">Na tomto zařízení není k dispozici žádný instalátor balíčků Android</string>
+    <string name="apk_permission_denied">Při spouštění instalátoru APK bylo oprávnění zamítnuto</string>
+    <string name="apk_installer_launch_failed">Nepodařilo se spustit instalátor APK</string>
+    <string name="apk_unknown_sources_error">Nelze otevřít nastavení neznámých zdrojů</string>
+    <string name="auto_check_update">Automatická kontrola aktualizací</string>
+    <string name="auto_check_update_desc">Automaticky kontrolovat nové verze aplikace při spuštění.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Zobrazit úložiště GitHubu</string>
+    <string name="github_latest_release">&amp;quot;Nejnovější verze &amp;quot;</string>
+    <string name="github_latest_release_desc">Najít novou verzi a changelog</string>
+    <string name="github_discussions">Diskuze na GitHubu</string>
+    <string name="github_discussions_desc">Klaďte otázky, hlaste chyby nebo sdílejte zpětnou vazbu</string>
+    <string name="github_issue">Problém s GitHubem</string>
+    <string name="github_issue_desc">Odešlete problém pro hlášení chyby nebo požadavek na funkci</string>
+    <string name="privacy_policy">Zásady ochrany osobních údajů</string>
+    <string name="privacy_policy_desc">Zobrazit zásady ochrany osobních údajů</string>
+    <string name="credits">Kredity</string>
+    <string name="credits_desc">Poděkování použitým knihovnám a přispěvatelům</string>
+    <string name="design_credits">Kredity návrhu</string>
+    <string name="contributors">Přispěvatelé</string>
+    <string name="drawer_subtitle_help">NÁPOVĚDA</string>
+    <string name="drawer_faq">Časté otázky</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Povolit Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Uživatelské jméno</string>
+    <string name="lastfm_password">Heslo</string>
+    <string name="lastfm_login">Přihlásit se</string>
+    <string name="lastfm_logout">Odhlásit se</string>
+    <string name="lastfm_get_token">Získat token</string>
+    <string name="lastfm_get_session">Získat relaci</string>
+    <string name="lastfm_authenticated">Ověřeno</string>
+    <string name="lastfm_not_authenticated">Neověřeno</string>
+    <string name="lastfm_show_password">Zobrazit heslo</string>
+    <string name="lastfm_hide_password">Skrýt heslo</string>
+    <string name="login_with_username_password">Přihlásit se pomocí uživatelského jména a hesla</string>
+    <string name="lastfm_authorize_toast">Autorizujte se v prohlížeči a poté klikněte na Získat relaci</string>
+    <string name="lastfm_enter_credentials">Nejprve zadejte uživatelské jméno a heslo</string>
+    <string name="lastfm_get_session_failed">Získání relace Last.fm se nezdařilo: %1$s</string>
+    <string name="lastfm_login_failed">Přihlášení k Last.fm se nezdařilo</string>
+    <string name="lastfm_login_failed_detail">Přihlášení k Last.fm se nezdařilo: %1$s</string>
+    <string name="lastfm_logged_in">Přihlášeno k Last.fm</string>
+    <string name="lastfm_logged_in_as">Přihlášeno k Last.fm jako %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Povolit Libre.fm</string>
+    <string name="librefm_api_key">Klíč API pro Libre.fm</string>
+    <string name="librefm_secret">Tajný klíč API pro Libre.fm</string>
+    <string name="librefm_username">Uživatelské jméno Libre.fm</string>
+    <string name="librefm_password">Heslo Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Povolit ListenBrainz</string>
+    <string name="listenbrainz_user_token">Uživatelský token</string>
+    <string name="listenbrainz_user_token_desc">Získejte svůj token z https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Uživatelský token ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Otevřete svůj profil ListenBrainz přes AuthTabIntent, zkopírujte svůj uživatelský token a poté jej vložte níže.</string>
+    <string name="open_listenbrainz_profile">Otevřít profil ListenBrainz</string>
+    <string name="connected_as">Připojeno jako %1$s</string>
+    <string name="verify_and_save">Ověřit &amp; uložit</string>
+    <string name="listenbrainz_enter_token_first">Nejprve zadejte svůj uživatelský token ListenBrainz</string>
+    <string name="listenbrainz_token_saved">Token ListenBrainz uložen</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Zobrazit aktuální velikost skupiny</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord žebříček</string>
+    <string name="discord_leaderboard_desc">Odeslat žebříček do Discord kanálu</string>
+    <string name="discord_leaderboard_enabled">Povolit Discord žebříček</string>
+    <string name="discord_leaderboard_bot_token">Token bota</string>
+    <string name="discord_leaderboard_bot_token_desc">Token bota Discord s přístupem ke kanálu</string>
+    <string name="discord_leaderboard_channel_id">ID kanálu</string>
+    <string name="discord_leaderboard_channel_id_desc">ID Discord kanálu pro příspěvky žebříčku</string>
+    <string name="discord_leaderboard_interval">Interval aktualizace (minuty)</string>
+    <string name="discord_leaderboard_interval_desc">Jak často odesílat aktualizace žebříčku</string>
+    <string name="discord_leaderboard_max_entries">Maximální počet položek</string>
+    <string name="discord_leaderboard_max_entries_desc">Maximální počet položek na příspěvek</string>
+    <string name="discord_leaderboard_title">Název žebříčku</string>
+    <string name="discord_leaderboard_title_desc">Název vložené zprávy</string>
+    <string name="discord_leaderboard_description">Popis</string>
+    <string name="discord_leaderboard_description_desc">Popis vložené zprávy</string>
+    <string name="discord_leaderboard_submit_score">Odeslat skóre</string>
+    <string name="discord_leaderboard_submit_score_desc">Ručně odeslat skóre do žebříčku</string>
+    <string name="discord_leaderboard_connection">Připojení</string>
+    <string name="discord_leaderboard_embed">Vložené</string>
+    <string name="discord_leaderboard_updates">Aktualizace</string>
+    <string name="discord_leaderboard_top_entries">Nejlepší položky</string>
+    <string name="discord_leaderboard_no_entries">Zatím nebylo odesláno žádné skóre.</string>
+    <string name="discord_leaderboard_post_now">Odeslat nyní</string>
+    <string name="discord_leaderboard_post_now_desc">Odešlete aktuální žebříček do nastaveného kanálu</string>
+    <string name="discord_leaderboard_post_success">Žebříček odeslán</string>
+    <string name="discord_leaderboard_post_failed">Nelze odeslat žebříček. Zkontrolujte token bota, ID kanálu a oprávnění.</string>
+    <string name="discord_leaderboard_no_scores">Zatím žádné skóre k odeslání.</string>
+    <string name="discord_leaderboard_config_missing">Přidejte token bota a ID kanálu pro zahájení odesílání</string>
+    <string name="discord_leaderboard_invalid_value">Zadejte platnou hodnotu</string>
+    <string name="discord_leaderboard_player_name">Jméno hráče</string>
+    <string name="discord_leaderboard_score">Skóre</string>
+    <string name="discord_leaderboard_game_id_optional">ID hry (nepovinné)</string>
+    <string name="discord_leaderboard_score_saved">Skóre odesláno</string>
+    <string name="discord_leaderboard_entry_points">%1$d bodů</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Událost Discord Gateway se nepodařilo načíst; připojení se obnoví, pokud je to možné.</string>
+    <string name="api_key">Klíč API</string>
+    <string name="api_secret">Tajný klíč API</string>
+    <string name="activity_details">Podrobnosti aktivity</string>
+    <string name="activity_large_image">Velký obrázek aktivity</string>
+    <string name="activity_large_text">Velký text aktivity</string>
+    <string name="activity_name">Název aktivity</string>
+    <string name="activity_state">Stav aktivity</string>
+    <string name="activity_type">Typ aktivity</string>
+    <string name="all_rpc_modes_off">Všechny režimy RPC vypnuty</string>
+    <string name="app_detection">Detekce aplikací</string>
+    <string name="apply_custom_presence">Použít vlastní přítomnost</string>
+    <string name="artist_album">Umělec · Album</string>
+    <string name="authorize">Autorizovat</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizujte Music Presence ve svém prohlížeči, pak klikněte na 'Dokončit přihlášení'.</string>
+    <string name="auto_detect">Automatická detekce</string>
+    <string name="bot_gateway_is_ready">Bot Gateway je připraven.</string>
+    <string name="bot_activity_updated">Aktivita bota aktualizována.</string>
+    <string name="bot_token">Token bota</string>
+    <string name="browser_tabs">Karty prohlížeče</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Prohlížeč otevřen. Čeká se na autorizaci Discord...</string>
+    <string name="canceling_browser_sign_in">Zrušení přihlášení v prohlížeči...</string>
+    <string name="channel">Kanál</string>
+    <string name="connect">Připojit</string>
+    <string name="connected_to_discord_desktop">Připojeno k ploše Discord.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Připojování k Discord Gateway jako bota...</string>
+    <string name="connecting_to_discord_desktop">Připojování k ploše Discord...</string>
+    <string name="connecting">Připojování…</string>
+    <string name="custom_rpc_applied">Vlastní RPC použito.</string>
+    <string name="dark">Tmavý</string>
+    <string name="desktop_rpc">RPC plochy</string>
+    <string name="desktop_activity_updated">Aktivita plochy aktualizována.</string>
+    <string name="detect_now">Detekovat nyní</string>
+    <string name="detection">Detekce</string>
+    <string name="detection_sources">Zdroje detekce</string>
+    <string name="disconnect">Odpojit</string>
+    <string name="disconnected">Odpojeno.</string>
+    <string name="disconnecting">Odpojování...</string>
+    <string name="disconnecting_1">Odpojování…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway uzavřel připojení; klient se pokusí připojit znovu.</string>
+    <string name="discord_gateway_connection_ended">Připojení k Discord Gateway skončilo.</string>
+    <string name="discord_login">Přihlášení k Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Relace Discord OAuth vypršela; přihlaste se znovu.</string>
+    <string name="discord_oauth2_login_cancelled">Přihlášení přes Discord OAuth2 zrušeno.</string>
+    <string name="discord_oauth2_login_timed_out">Vypršel časový limit pro přihlášení přes Discord OAuth2.</string>
+    <string name="discord_bot_token">Token bota Discord</string>
+    <string name="discord_dark">Tmavý motiv Discordu</string>
+    <string name="discord_light">Světlý motiv Discordu</string>
+    <string name="discord_login_was_cancelled">Přihlášení k Discordu bylo zrušeno.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Každé tlačítko RPC potřebuje název a URL.</string>
+    <string name="enable_app_detection">Povolit detekci aplikací</string>
+    <string name="enter_a_discord_bot_token">Zadejte token bota Discord.</string>
+    <string name="enter_a_listenbrainz_user_token">Zadejte uživatelský token ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Před připojením zadejte podrobnosti nebo stav aktivity.</string>
+    <string name="enter_an_activity_name">Zadejte název aktivity.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Nejprve zadejte číselné ID aplikace Discord.</string>
+    <string name="field_urls">Pole URL</string>
+    <string name="finish_sign_in">Dokončit přihlášení</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Nejprve dokončete autorizaci otevřenou ve vašem prohlížeči.</string>
+    <string name="follow_system_language">Řídit se jazykem systému</string>
+    <string name="idle_press_detect_now">Nečinný — stiskněte Detect nyní</string>
+    <string name="last_fm_api_key">Klíč API Last.fm</string>
+    <string name="last_fm_api_secret">Tajný klíč API Last.fm</string>
+    <string name="libre_fm_api_key">Klíč API Libre.fm</string>
+    <string name="libre_fm_api_secret">Tajný klíč API Libre.fm</string>
+    <string name="light">Světlo</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz nepoužívá tento tok autorizace.</string>
+    <string name="listenbrainz_token_saved_1">Token ListenBrainz uložen.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz používá uživatelský token místo autorizace prohlížeče.</string>
+    <string name="listening_to_music">Poslouchání hudby</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Přihlášeno jako bot. Token je uložen šifrované v úložišti přihlašovacích údajů OS.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Odhlášeno; uložené údaje bota byly odstraněny.</string>
+    <string name="logging_out">Odhlašování…</string>
+    <string name="login">Přihlášení</string>
+    <string name="login_with_discord">Přihlásit se přes Discord</string>
+    <string name="media_players">Přehrávače médií</string>
+    <string name="media_detection">Detekce médií</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Časová osa médií překračuje limity časových razítek Discordu.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktopová verze Kizzy Enhanced.</string>
+    <string name="native_now_playing">Nativní přehrávání nyní</string>
+    <string name="no_about_me_text_is_set_on_this_account">V tomto účtu není nastaven text O mně.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Není nastaven vlastní avatar ani banner profilu.</string>
+    <string name="no_media_detected_yet">Žádná média zatím nebyla detekována.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Žádná média nejsou detekována. Přehrávejte něco v podporované aplikaci nebo prohlížeči.</string>
+    <string name="not_connected">Nepřipojeno</string>
+    <string name="not_connected_1">Nepřipojeno.</string>
+    <string name="not_logged_in">Není přihlášeno</string>
+    <string name="not_signed_in">Nejsou přihlášeni</string>
+    <string name="numeric_application_id">Numerické ID aplikace</string>
+    <string name="open">Otevřít</string>
+    <string name="open_sign_in_link">Otevřít odkaz pro přihlášení</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Odkaz pro přihlášení k Discordu byl otevřen ve vašem prohlížeči.</string>
+    <string name="opening_browser">Otevírání prohlížeče…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Pozice přehrávání nemůže přesáhnout délku stopy.</string>
+    <string name="profile">Profil</string>
+    <string name="profile_artwork_loaded_from_discord">Grafika profilu byla načtena z Discordu.</string>
+    <string name="rpc_settings">Nastavení RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL tlačítek RPC musí používat HTTP nebo HTTPS.</string>
+    <string name="remember_bot_token">Zapamatovat token bota</string>
+    <string name="reset_to_english">Resetovat do angličtiny</string>
+    <string name="save_token">Uložit token</string>
+    <string name="saving">Ukládání…</string>
+    <string name="scanning_for_media">Skenování médií…</string>
+    <string name="scrobbling">Scrobbování</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbování vyžaduje název a interpreta stopy.</string>
+    <string name="show_album_name">Zobrazit název alba</string>
+    <string name="show_artist_name">Zobrazit jméno interpreta</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Přihlaste se znovu pro načtení detailů profilu Discordu.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Byli jste odhlášeni z Discordu; token OAuth2 byl odvolán.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Byli jste odhlášeni. Nebyla nalezena žádná uložená relace OAuth2.</string>
+    <string name="signing_out_of_discord">Odhlašování z Discorda...</string>
+    <string name="signing_out">Odhlašování…</string>
+    <string name="starting_discord_oauth2_login">Spouštění přihlášení OAuth2 k Discordu...</string>
+    <string name="system_default">Výchozí nastavení systému</string>
+    <string name="update_presence">Aktualizovat přítomnost</string>
+    <string name="user_token">Token uživatele</string>
+    <string name="asset_key_or_url">klíč assetu nebo URL</string>
+    <string name="hover_text">text při najetí myší</string>
+</resources>

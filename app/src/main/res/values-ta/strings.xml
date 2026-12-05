@@ -1,0 +1,760 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">உள்ளே</string>
+    <string name="features">வisait</string>
+    <string name="account">கைக்கு</string>
+    <string name="display">டிஸ்ப்ளே</string>
+    <string name="about">பற்றி</string>
+    <string name="settings">அமைப்புகள்</string>
+    <string name="advanced_settings">மேம்பட்ட அமைப்புகள்</string>
+    <string name="general_settings">சாதாரண</string>
+    <string name="language">மொழி</string>
+    <string name="version">வெசன்</string>
+    <string name="more">மேலும்</string>
+    <string name="coming_soon">விரைவில் வருகிறது</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">இயக்கம்</string>
+    <string name="state_off">முடக்கம்</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">ஹ</string>
+    <string name="cancel">ரத்து</string>
+    <string name="confirm">ஓ</string>
+    <string name="save">சேவ் செய்து</string>
+    <string name="delete">கழிக்க</string>
+    <string name="clear">Klar 劇場版</string>
+    <string name="clear_all_fields">அனைத்து புலங்களையும் அழிக்கவும்</string>
+    <string name="copy">நகலெடு</string>
+    <string name="copied_to_clipboard">கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது</string>
+    <string name="paste">ஒட்டு</string>
+    <string name="update">அப்டேட் செய்ய</string>
+    <string name="restart">ஓடி</string>
+    <string name="stop">நிறுத்து</string>
+    <string name="exit">வெளியேறு</string>
+    <string name="skip">ஸ்கிப் செய்ய</string>
+    <string name="search">தேடுக</string>
+    <string name="search_placeholder">தேடுக…</string>
+    <string name="selected">தேர்ந்தெடுக்கப்பட்டது</string>
+    <string name="are_you_sure">நீங்கள் chennai?</string>
+    <string name="retry">மீண்டும் முயற்சி</string>
+    <string name="learn_more">மேலும் தெரிந்து கொள்ள</string>
+    <string name="mandatory">பத்திரம்</string>
+    <string name="optional">விருப்பம்</string>
+    <string name="auto_scroll">ஆட்டோமேட்டிக் ஸ்ரோல்கள்</string>
+    <string name="compact_mode">கோம்பெக்ட் மோட்</string>
+    <string name="developer_mode">உருவாக்குநர் பயன்முறை</string>
+    <string name="idling_notification">செயலற்ற நிலை…</string>
+    <string name="no_internet_connection">இணைய இணைப்பு இல்லை</string>
+    <string name="unknown_error">தெரியாத தவறு</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC சேர்</string>
+    <string name="home_add_rpc_tooltip">புதிய RPC-ஐச் சேர்க்கவும் (மீடியா, கைமுறை அல்லது தனிப்பயன்)</string>
+    <string name="add_rpc_select_type">RPC வகையைத் தேர்ந்தெடுக்கவும்:</string>
+    <string name="choose_rpc">ஒரு RPC தேர்ந்தெடுக்க</string>
+    <string name="rich_presence_active">Rich Presence செயல்படுகிறது</string>
+    <string name="stop_rpc">RPC நிறுத்து</string>
+    <string name="stop_rpc_toast">அனைத்து சேவைகளும் நிறுத்தப்பட்டன</string>
+    <string name="service_enabled">சேவை இயக்கப்பட்டது</string>
+    <string name="hide_on_pause">இடைநிறுத்தத்தில் RPC-ஐ மறை</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">ஆப் கண்டறிதல் RPC</string>
+    <string name="app_detection_rpc_details">Kizzy உங்கள் சாதனத்தில் நீங்கள் பயன்படுத்தும் செயலியைக் கண்டறிந்து Discord-இல் ஆப் கண்டறிதல் RPC மூலம் உங்கள் தற்போதைய செயல்பாட்டைப் பகிர அனுமதிக்கிறது.</string>
+    <string name="enable_app_detection_rpc">ஏப் Discovery RPC இயக்க</string>
+    <string name="start_app_detection_rpc">செயலி கண்டறிதல் RPC தொடங்கு</string>
+    <string name="start_app_detection_rpc_toast">செயலி கண்டறிதல் RPC தொடக்க அறிவிப்பு</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">மீடியா RPC</string>
+    <string name="media_rpc_details">Discord-க்கான உங்கள் தற்போதைய மீடியாக் கலவையைப் Media RPC பயன்படுத்துகிறது.</string>
+    <string name="enable_media_rpc">மீடியா RPC இயக்க</string>
+    <string name="start_media_rpc">மீடியா RPC தொடங்கு</string>
+    <string name="start_media_rpc_toast">மீடியா RPC தொடங்கியது</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">தனிப்பயன் RPC</string>
+    <string name="custom_rpc_details">தனிப்பயன் Rich Presence-ஐ Custom RPC பயன்படுத்தி உருவாக்க அனுமதிக்கிறது.</string>
+    <string name="enable_custom_rpc">சநுருதி RPC இயக்க</string>
+    <string name="start_custom_rpc_toast">கஸ்டம் RPC தொடங்கியது</string>
+    <string name="custom_rpc_running">தனிப்பயன் RPC இயங்குகிறது</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">முன்கூட்டியே வரையறுக்கப்பட்ட முன்னமைவுகளைப் பயன்படுத்தி உங்கள் Discord இருப்பை Console RPC பயன்படுத்தி அமைக்க அனுமதிக்கிறது.</string>
+    <string name="enable_console_rpc">கன்சோல் RPC-ஐ இயக்கு</string>
+    <string name="start_console_rpc_toast">கன்சோல் RPC தொடங்கியது</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">கைமுறை RPC</string>
+    <string name="manual_rpc_details">ஆப் கண்டறிதல் RPC மற்றும் மீடியா RPC இடையே மாற்றவும்.</string>
+    <string name="enable_manual_rpc">எக்ஸ்பீரிமெண்டல் RPC இயக்க</string>
+    <string name="start_manual_rpc">எக்ஸ்பெரிமெண்டல் RPC தொடங்கு</string>
+    <string name="start_manual_rpc_toast">கைமுறை RPC தொடங்கியது</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">செயலியை இப்போது தொடங்கு</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">பெயர்: விளையாட்டு அல்லது செயலியின் பெயர்</string>
+    <string name="activity_type_label">வகை: வீரர் என்ன செய்கிறார் (எ.கா., “விளையாடுகிறது”, “பார்க்கிறது”, “கேட்கிறது”)</string>
+    <string name="custom_activity_type_desc">இந்தக் கேரியட் posture எшна deletionஶ</string>
+    <string name="activity_type_invalid">செல்லுபடியாகும் செயல்பாட்டு வகையை உள்ளிடவும் (0-5, 4 தவிர)</string>
+    <string name="activity_type_not_rich_presence">தனிப்பயன் நிலை (4) மற்றும் Hang Status (6) Rich Presence அட்டைகளாகக் காட்டப்படுவதில்லை</string>
+    <string name="activity_details_label">விவரங்கள்: முதன்மை விளக்கம்</string>
+    <string name="enter_details">விவரங்களை உள்ளிடவும்</string>
+    <string name="activity_state_label">நிலை: துணை நிலை</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">விளையாட்டு விளையாடுகிறது</string>
+    <string name="activity_listening_title">%1$s-ஐக் கேட்கிறது</string>
+    <string name="activity_watching_title">%1$s-ஐப் பார்க்கிறது</string>
+    <string name="activity_competiting_title">%1$s-இல் போட்டியிடுகிறது</string>
+    <string name="activity_competitive">போட்டி</string>
+    <string name="activity_streaming_title">%1$s-இல் நேரலை</string>
+    <string name="activity_type_playing">விளையாட்டு</string>
+    <string name="activity_type_streaming">நேரலை</string>
+    <string name="activity_type_listening">கேட்டல்</string>
+    <string name="activity_type_watching">பார்த்தல்</string>
+    <string name="activity_type_custom_status">தனிப்பயன் நிலை</string>
+    <string name="activity_type_competing">போட்டி</string>
+    <string name="activity_type_hang_status">ஹேங் நிலை</string>
+    <string name="activity_type_auto">தானியங்கி</string>
+    <string name="activity_fallback_music">இசை</string>
+    <string name="activity_fallback_video">வீடியோ</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">தானியங்கி · %1$s</string>
+    <string name="auto_detect_activity_type">செயல்பாட்டு வகையைத் தானியங்கி கண்டறியவும்</string>
+    <string name="auto_detect_activity_type_desc">இசைப் பயன்பாடுகள் இசையாகவும், வீடியோ பயன்பாடுகள் வீடியோவாகவும் கண்டறியப்படுகின்றன, எனவே YouTube Music இனிமே கலாமாகக் காட்டப்படுவதில்லை. ஒரே பயன்பாட்டிற்காகத் தேர்ந்தெடுக்கப்பட்ட வகை எப்போதும் முதன்மையானது.</string>
+    <string name="activity_type_fallback_desc">அறியப்படாத பயன்பாடுகளுக்கும், தானியங்கி கண்டறிதல் முடக்கப்பட்ட போது ஒவ்வொரு பயன்பாட்டிற்கும் பயன்படுகிறது.</string>
+    <string name="custom_activity_status">கஸ்டம் செயல்பாடு நிலை</string>
+    <string name="custom_activity_status_desc">சமீபத்திய செயல்பாடு நிலை blir போForest</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">ஆன்லைன்</string>
+    <string name="status_idle">அய்டில்</string>
+    <string name="status_dnd">டூ நாட்டு டிஸ்டர்ப்</string>
+    <string name="status_invisible_offline">அட்ரூஷனில் ஆஃப்லைன்</string>
+    <string name="status_offline">ஃபலைன்</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">குழு: குழுவின் அளவு மற்றும் கொள்ளளவைக் காட்டும்</string>
+    <string name="party_max">பார்ட்டி சைஸ் அதிக ezzel</string>
+    <string name="user_profile_party">(%1$d-ல் %2$d)</string>
+    <string name="party_invalid_number">குழு அளவு முழு எண்ணாக இருக்க வேண்டும்</string>
+    <string name="party_less_than_zero">குழு அளவு பூஜ்யத்தை விட அதிகமாக இருக்க வேண்டும்</string>
+    <string name="party_greater_than_max">தற்போதைய குழு அளவு அதிகபட்சத்தை மீறக்கூடாது</string>
+    <string name="party_max_cannot_be_empty">அதிகபட்ச குழு அளவு காலியாக இருக்கக்கூடாது</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">நேர சேமிப்பு இயக்கவும்</string>
+    <string name="activity_start_timestamps">தொடங்கும் நேர சேமிப்பு</string>
+    <string name="activity_stop_timestamps">நிறுத்தும் நேர சேமிப்பு</string>
+    <string name="start_timestamp_ms">தொடக்க நேர சேமிப்பு (மில்லி விநாடி)</string>
+    <string name="end_timestamp_ms">முடிவுரை நேர சேமிப்பு (மில்லி விநாடி)</string>
+    <string name="timestamp_mode">நேர சேமிப்பு MODE</string>
+    <string name="timestamp_mode_default">மீடியா / ஏப் (டெப்ஃபல்ட்)</string>
+    <string name="timestamp_mode_current">தற்போதைய நேரத்துடன் ஒத்திருக்கிறது</string>
+    <string name="timestamp_mode_custom">கஸ்டம்</string>
+    <string name="time_elapsed">%1$s shattered</string>
+    <string name="time_left">%1$s remaining</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">செயல்பாட்டின் தளம்</string>
+    <string name="platform_none_desktop">மேலும்</string>
+    <string name="platform_desktop">டெக்ஸ்டெப்த்</string>
+    <string name="platform_web">வெப்</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC பட்டன்</string>
+    <string name="button1_label">செயல்பாடுplaats 1 உரை</string>
+    <string name="button1_url">பட்டன் 1 URL</string>
+    <string name="button2_label">செயல்பாடுplaats 2 உரை</string>
+    <string name="button2_url">பட்டன் 2 URL</string>
+    <string name="activity_button_max_character">அதிகபட்ச எழுத்து வரம்பு 31</string>
+    <string name="use_custom_buttons">கஸ்டம் பட்டன் பயன்படுத்து</string>
+    <string name="use_custom_buttons_desc">Media RPC மற்றும் ஆப் கண்டறிதல் RPC-க்கு முன்கூட்டியே வரையறுக்கப்பட்ட பொத்தான்களைப் பயன்படுத்து.</string>
+    <string name="stream_url">ஸ்ட்ரீம் URL</string>
+    <string name="stream_url_info">https://twitch.tv/ மற்றும் https://youtube.com/ URL-கள் மட்டுமே செயல்படும்.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">விவரங்கள் URL</string>
+    <string name="rpc_state_url">நிலை URL</string>
+    <string name="rpc_large_url">பெரிய பட URL</string>
+    <string name="rpc_small_url">சிறிய பட URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">செயல்பாட்டின் பெரிய படம்</string>
+    <string name="small_image">செயல்பாட்டின் சிறிய படம்</string>
+    <string name="large_text">செயல்பாட்டு பெரிய உரை</string>
+    <string name="small_text">செயல்பாட்டு சிறிய உரை</string>
+    <string name="browse_files">கோப்பு வீடுவோம்</string>
+    <string name="upload_image">படத்தை அப்லோட் செய்ய</string>
+    <string name="show_cover_art">அட்டைப் படத்தைக் காட்டு</string>
+    <string name="show_cover_art_desc">ஆல்பம் அட்டைப் படத்தை பெரிய படமாகக் காட்டு</string>
+    <string name="rpc_hide_cover_art">அட்டைப் படங்களை மறை</string>
+    <string name="rpc_hide_cover_art_desc">அனைத்து RPC வகைகளிலும் (மீடியா, தனிப்பயன், கன்சோல், சோதனை) உரை மட்டும் காட்டு. அட்டைப்படங்கள் Discord-இல் தோன்றாது.</string>
+    <string name="rpc_default_cover_art_large">இயல்புநிலை பெரிய அட்டைப் படம்</string>
+    <string name="rpc_default_cover_art_large_desc">அறிவிப்புக்கு அட்டைப் படம் இல்லாதபோது பெரிய அட்டைப் படமாகப் பயன்படுத்த URL படம்</string>
+    <string name="rpc_default_cover_art_small">இயல்புநிலை சிறிய அட்டைப் படம்</string>
+    <string name="rpc_default_cover_art_small_desc">அறிவிப்புக்கு அட்டைப் படம் இல்லாதபோது சிறிய அட்டைப் படமாகப் பயன்படுத்த URL படம்</string>
+    <string name="use_low_res_icon">குறைந்த resolution படம் பயன்படுத்து</string>
+    <string name="use_low_res_icon_desc">RPC žádat application ஐகான் காட்ட стране comisiónهзвание福岡даДуồng</string>
+    <string name="delete_saved_icon_urls">சேமித்த பட ஐக்கன் இணைப்புகளை நீக்கு</string>
+    <string name="delete_saved_icon_urls_desc">க்ஷேAdministration capture imagesձ remnants hodnoty Gdańsk</string>
+    <string name="use_imgur_desc">மாற்று பட ப்ராக்ஸியாக Imgur-ஐப் பயன்படுத்து.</string>
+    <string name="set_imgur_client_id">இமுர் கிளைண்ட் ஐடி környezet</string>
+    <string name="set_imgur_client_id_desc">இமுர் சுரேஷ் லேட்டண்ட் ஐடிರಿಸी</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC முன்னோட்டம்</string>
+    <string name="config_name">கான்ஃபிகரேஷன் பெயர்</string>
+    <string name="config_name_empty">கட்டமைப்புப் பெயர் காலியாக இருக்கக்கூடாது</string>
+    <string name="load_config">கோப்பு மூலம் ஏற்றவும்</string>
+    <string name="save_config">கவர்ஜிகரஷன் சேமிக்கவும்</string>
+    <string name="delete_configs">கட்டமைப்பை நீக்கு</string>
+    <string name="share_config">கன்ஃபிகரேஷன் ஷேர் செய்ய</string>
+    <string name="select_a_config">ஒரு கவர்ஜிகரஷன் தேர்ந்தெடுக்கவும்</string>
+    <string name="configs_directory">கான்ஃபிகரேஷன் டைரக்டரி</string>
+    <string name="custom_rpc_directory">தனிப்பயன் RPC கட்டமைப்புகளைச் சேமிக்கும் கோப்பகம்</string>
+    <string name="select_directory">டைரக்டரி தேர்வு செய்ய</string>
+    <string name="saved_config_toast">&amp;quot;%1$s&amp;quot; சேமிக்கப்பட்டது</string>
+    <string name="error_saving_config_toast">கட்டமைப்பைச் சேமிப்பதில் பிழை</string>
+    <string name="delete_config_successfully_toast">%1$s வெற்றிகரமாக நீக்கப்பட்டது</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">முந்தைய இயக்க கட்டமைப்பை தனிப்பயன் RPC புலங்களுக்கு அமைக்கவும்</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">கடைசி இயக்க RPC-இலிருந்து தனிப்பயன் RPC புலங்களை தானாக அமைக்கவும்</string>
+    <string name="copy_to_custom_rpc">தனிப்பயன் RPC-க்கு நகலெடு</string>
+    <string name="copy_to_custom_rpc_desc">தற்போதைய மீடியா/கைமுறை இருப்பை தனிப்பயன் RPC எடிட்டருக்கு நகலெடு</string>
+    <string name="copied_to_custom_rpc">தனிப்பயன் RPC கட்டமைப்புக்கு நகலெடுக்கப்பட்டது</string>
+    <string name="copy_to_custom_rpc_no_presence">நகலெடுக்க இருப்பு இல்லை</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">தனிப்பயன் RPC பலகை</string>
+    <string name="custom_rpc_board_open">தனிப்பயன் RPC பலகையைத் திற</string>
+    <string name="custom_rpc_board_open_desc">தனிப்பயன் இருப்புப் பலகைகளை நிர்வகித்து இயக்கு</string>
+    <string name="custom_rpc_board_add">பலகை சேர்</string>
+    <string name="custom_rpc_board_edit">பலகையைத் திருத்து</string>
+    <string name="custom_rpc_board_delete">பலகையை நீக்கு</string>
+    <string name="custom_rpc_board_activate">இயக்கு</string>
+    <string name="custom_rpc_board_deactivate">முடக்கு</string>
+    <string name="custom_rpc_board_label">பலகை லேபிள்</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">கஸ்டம் RPC</string>
+    <string name="rpc_tab_console_presets">கன்சோல் RPC</string>
+    <string name="rpc_tab_console_presets_desc">Console RPC-ஐ விரைவாக அமைக்க ஒரு preset-ஐத் தேர்ந்தெடுக்கவும். பின்னர் Custom RPC தாவலில் ஒவ்வொரு மதிப்பையும் மாற்றலாம்.</string>
+    <string name="rpc_tab_back_to_settings">Custom RPC அமைப்புகளுக்குத் திரும்புக</string>
+    <string name="console_options_title">கன்சோல் RPC விருப்பங்கள்</string>
+    <string name="console_presets_title">முன்னமைவுகள்</string>
+    <string name="console_games_title">விளையாட்டுகள்</string>
+    <string name="console_preset_games">முன்னர்ப்புக் கேம்கள்</string>
+    <string name="console_detected">கண்டறியப்பட்டது</string>
+    <string name="console_detected_in_game">விளையாட்டினுள்</string>
+    <string name="console_detected_games">கண்டறியப்பட்ட விளையாட்டுகள்</string>
+    <string name="console_detected_hint">Console RPC-க்கு இந்த விளையாட்டைப் பயன்படுத்த தொடுக்கவும்</string>
+    <string name="console_game_selected">கன்சோல் RPC-க்கு %1$s தேர்ந்தெடுக்கப்பட்டது</string>
+    <string name="console_auto_detect">DroidDeck / Eden ஐ தானியங்கி கண்டறியவும்</string>
+    <string name="console_include_spoofed">போலியான பில்டுகளை சேர்க்கவும்</string>
+    <string name="console_preset_name">முன்னமைவுப் பெயர்</string>
+    <string name="console_preset_new">புதிய முன்னமைவு</string>
+    <string name="console_preset_edit">முன்னமைவைத் திருத்து</string>
+    <string name="console_preset_applied">முன்னமைவு பயன்படுத்தப்பட்டது</string>
+    <string name="console_preset_delete_title">முன்னமைவை நீக்கவா?</string>
+    <string name="console_preset_delete_desc">முன்னமைவு பட்டியலிலிருந்து நீக்கப்படும். உள்ளமைந்த முன்னமைவுகளை நீக்க முடியாது.</string>
+    <string name="console_preset_embedded">உள்ளமைந்தது</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">எப் சேallic</string>
+    <string name="app_preferences">ஆப் ப்ரெஃப்ரென்ஸ்</string>
+    <string name="app_preferences_desc">ஏkreis அறுதி செய்ய</string>
+    <string name="turn_on_all_apps">அனைத்து செயலிகளையும் இயக்கு</string>
+    <string name="turn_on_all_apps_desc">அனைத்து செயலிகளுக்கும் மீடியா RPC-ஐ இயக்கு</string>
+    <string name="turn_off_all_apps">அனைத்து செயலிகளையும் முடக்கு</string>
+    <string name="turn_off_all_apps_desc">அனைத்து செயலிகளுக்கும் மீடியா RPC-ஐ முடக்கு</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">கல nascita பெயர் இயக்கவும்</string>
+    <string name="enable_album_name">ஆல்பம் பெயர் இயக்கவும்</string>
+    <string name="show_app_icon">ஏப் ஐகான் காட்டவும்</string>
+    <string name="show_channel_icon">சேனல் ஐகானைக் காட்டு</string>
+    <string name="show_channel_icon_desc">காணொளி/சேனல் அவதாரத்தை சிறிய படமாகக் காட்டு (ஒற்றை-சேனல் காணொளி/இசை மட்டும்)</string>
+    <string name="show_playback_state">இசையோட்ட நிலையைக் காட்டு</string>
+    <string name="show_song_as_title">பாடலைத் தலைப்பாகக் காட்டு</string>
+    <string name="show_app_name_in_details">விவரங்களில் செயலிப் பெயரைக் காட்டு</string>
+    <string name="show_app_name_in_details_desc">மீடியா RPC இருப்பின் விவர வரியில் (வரி 2) &quot; • செயலிப் பெயர்&quot;-ஐ இணைக்கவும்</string>
+    <string name="media_rpc_use_apps_rpc">செயலிகள் மற்றும் விளையாட்டுகளைக் காட்டு</string>
+    <string name="media_rpc_use_apps_rpc_desc">எந்த மீடியாவும் இயங்கவில்லை என்றால், தற்போது திறந்துள்ள செயலி அல்லது விளையாட்டை உங்கள் Discord செயல்பாடாகக் காட்டு</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">மீடியாப் பொத்தானைச் சேர்</string>
+    <string name="use_youtube_button_desc">மீடியா இயங்கும்போது கிளிக் செய்யக்கூடிய பொத்தானை (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) தானாகச் சேர்</string>
+    <string name="link_to_artist_channel">கலைஞர் சேனலுக்கான இணைப்பு</string>
+    <string name="link_to_artist_channel_desc">இயங்கும் மீடியாவின் கலைஞரை இணைக்கும் இரண்டாவது பொத்தானைச் சேர்க்கிறது</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">இயங்கும் செயலிகளைக் கண்டறிய கைமுறை RPC-ஐ அனுமதி</string>
+    <string name="manual_rpc_detect_media">எக்ஸ்பீரிமெண்டல் RPC மீடியா</string>
+    <string name="manual_rpc_detect_artist">கலைஞர் பெயரைக் காட்ட கைமுறை RPC-ஐ அனுமதி</string>
+    <string name="manual_rpc_detect_album">ஆல்பம் பெயரைக் காட்ட கைமுறை RPC-ஐ அனுமதி</string>
+    <string name="manual_rpc_title_toggle">சீர்திருத்து</string>
+    <string name="manual_rpc_title_toggle_desc">செயலிப் பெயருக்குப் பதிலாக செயல்பாட்டுத் தலைப்பில் பாடல் தகவலைக் காட்டு</string>
+    <string name="title_source_song">பாட்டின் பெயர்</string>
+    <string name="title_source_artist">கலாச்சாரம்</string>
+    <string name="rpc_settings_button_configs">Media RPC மற்றும் ஆப் கண்டறிதல் RPC-க்கான பொத்தான் அமைவு</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">டெகெக்ஷன் செய்யப்பட்ட ஏப் பெயர்</string>
+    <string name="completion_app_name_detected">கண்டறியப்பட்ட செயலிப் பெயர்</string>
+    <string name="completion_media_title">பாடல்/வீடியோ தீங்குகள்</string>
+    <string name="completion_media_artist">முதன்மை கலைஞர்</string>
+    <string name="completion_media_author">முதன்மை ஆசிரியர்</string>
+    <string name="completion_media_album">அல்பாம் பெயர்</string>
+    <string name="completion_media_album_artist">ஆல்பம் கலைஞர்</string>
+    <string name="completion_media_duration">பாட்டின் நீளம்</string>
+    <string name="completion_media_writer">லெடன்</string>
+    <string name="completion_media_composer">சயினா</string>
+    <string name="completion_battery">பேட்டரி லெவல்</string>
+    <string name="completion_playback">பிளேபேக் நிலை</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">டிஸ்கார்ட் گیட்வே வழி லாக் இன் பண்ணுங்க</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">ஊரேன் டிஸ்கார்ட் ऍப்பை வழி லாக் இன் பண்ணுங்க</string>
+    <string name="paste_account_token">உங்கள் கணக்கு டோக்கன் கைமுறையில் ஒட்டுங்கள்</string>
+    <string name="logged_in">உள்ளே நுழைந்தது</string>
+    <string name="logout">லாக்ஔட்டே</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">பயன்பாட்டு ID</string>
+    <string name="custom_application_id">கஸ்டம் செயல்பாடு அப்ளிகேஷன் ஆectomy</string>
+    <string name="custom_application_id_desc">டிஃபால்ட் டிஸ்கார்டு அப்ளிகேஷன் ஆemblyதாக வைக்கிறது</string>
+    <string name="application_id_invalid">செல்லுபடியாகும் பயன்பாட்டு ID-ஐ உள்ளிடவும்</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">இணைப்பு முறை</string>
+    <string name="rpc_connection_method_desc">Kizzy எப்படி Discord-உடன் இணைகிறது என்பதைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="currently_using">தற்போது பயன்படுத்தப்படுவது: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (உங்கள் Discord கணக்கு)</string>
+    <string name="rpc_connection_method_local">உள்ளூர் Discord ஆப் (உள்நுழைவு இல்லை)</string>
+    <string name="discord_oauth2_authorize">Discord-உடன் இணைக்கவும்</string>
+    <string name="discord_oauth2_authorize_desc">உங்கள் Discord சுயவிவரத்தில் உங்கள் செயல்பாட்டைக் காட்ட Kizzy-க்கு அனுமதியுங்கள்</string>
+    <string name="discord_oauth2_client_id">Discord OAuth கிளையன்ட் ID</string>
+    <string name="discord_oauth2_client_id_desc">https://discord.com/developers/applications இலிருந்து விருப்ப Discord Application ID (Client ID). Gateway இணைப்பைப் பயன்படுத்த காலியாக விடவும்.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC செயலி %1$s</string>
+    <string name="tap_to_authorize_app">செயலி %1$s-ஐ அங்கீகரிக்கத் தொடுக்கவும்</string>
+    <string name="authorized_app">அங்கீகரிக்கப்பட்டது • செயலி %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC செயலி %1$s அங்கீகரிக்கப்பட்டது</string>
+    <string name="authorization_failed">அங்கீகாரம் தோல்வியடைந்தது</string>
+    <string name="unexpected_error">எதிர்பாராத பிழை: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">யூசர்ர் ப்ரோஃபைல்</string>
+    <string name="go_to_profile">ப்ரோஃபைலுக்கு சென்று</string>
+    <string name="user_profile_bio">எனது பற்றி</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">இன்னும் சுயவிவரம் இல்லை.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Discord OAuth2 வழியாக சுயவிவரம் கிடைக்காது. காண்பிக்க கணக்கு டோக்கனுடன் உள்ளே நுழையவும்.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">முழு சுயவிவரத்தையும் காண்பி</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">குறைவாகக் காட்டு</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">RPC முன்னோட்டத்தைத் திற</string>
+    <string name="user_profile_special_button">சிறப்புப் பொத்தான்</string>
+    <string name="user_profile_error">பயனர் சுயவிவரத்தைப் புதுப்பிக்க முடியவில்லை:</string>
+    <string name="no_internet_user_profile">இணைய இணைப்பு இல்லை. பின்னர் மீண்டும் முயற்சிக்கவும்.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">டார்க் També</string>
+    <string name="amoled_theme">AMOLED தீம்</string>
+    <string name="follow_system">சிஸ்டம் பின்பற்று</string>
+    <string name="dynamic_color">டைனமிக் வண்ணம்</string>
+    <string name="dynamic_color_desc">சுவரேட்டில் Ramva</string>
+    <string name="primary_color">முதன்மை நிறம்</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">தீம் பாணி</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">செயலி முழுவதும் பயன்படுத்தப்படும் வடிவமைப்பு அமைப்பைத் தேர்ந்தெடுக்கவும்</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">அமைப்பு</string>
+    <string name="setup_desc">தொடர்வதற்கு முன், செயலியின் அனைத்து அம்சங்களும் செயல்படுவதை உறுதிசெய்ய தேவையான நடவடிக்கைகளை மேற்கொள்ள பரிந்துரைக்கப்படுகிறது.</string>
+    <string name="discord_setup_title">தொடங்குவதற்கு முன்</string>
+    <string name="discord_setup_desc">Discord உங்கள் செயல்பாட்டை உங்கள் சுயவிவரத்தில் காட்ட அனுமதிக்கிறது என்பதை உறுதிசெய்யவும்.</string>
+    <string name="discord_step1_title">படி 1: தனியுரிமை அமைப்புகளைத் திற</string>
+    <string name="discord_step1_content">Discord பயன்பாட்டைத் திற → உங்கள் &quot;நீங்கள்&quot; (சுயவிவரப் படம்) சின்னத்தைத் தொடுக்கவும் → அமைப்புகள் (⚙️) தொடுக்கவும் → கீழே செல்லவும், &quot;உள்ளடக்கம் &amp;amp; சமூகம்&quot; (அல்லது பழைய பயன்பாட்டுப் பதிப்புகளில் &quot;செயல்பாட்டு தனியுரிமை&quot;) என்பதைத் தொடுக்கவும்.</string>
+    <string name="discord_step2_title">படி 2: செயல்பாட்டுப் பகிர்வை இயக்கு</string>
+    <string name="discord_step2_content">&quot;என் செயல்பாட்டைப் பகிர்&quot; என்பதைக் கண்டு அதை இயக்கவும். &quot;என் செயல்பாட்டை எங்கே பகிர்கிறேன்&quot; என்பதின் கீழ் &quot;அனைத்து சர்வர்களிலும் பகிர்&quot; என்பதைத் தேர்ந்தெடுக்கவும். &quot;என் சர்வர்கள்&quot; வரை செல்லவும், உங்கள் நிலை காட்சிக்க வேண்டிய சர்வர்களை இயக்கவும்.</string>
+    <string name="discord_step3_title">படி 3: உங்கள் இணைய நிலையைச் சரிபார்க்கவும்</string>
+    <string name="discord_step3_content">உங்கள் நிலையை (உங்கள் பயனர்பெயரின் கீழே) தொடுவும் இணையாக இருக்கவும், இல்லாமலோ, தொந்திருக்கவும் என்பதைத் தேர்ந்தெடுக்கவும். ⚠️ காணப்படாததைப் பயன்படுத்த வேண்டாம் — காணப்படாத நிலையில் இருக்கும்போது Discord Kizzy செயல்பாட்டை மறைக்கும்.</string>
+    <string name="discord_tip_title">&quot;என் செயல்பாட்டைப் பகிர்&quot; கிடைக்கவில்லையா?</string>
+    <string name="discord_tip_content">Discord இன் சில மொபைல் பதிப்புகள் இந்த நிலையை மறைக்கின்றன. Chrome இல் discord.com ஐத் திறந்து → டெஸ்க்டாப் தளத்தை இயக்கவும் → உள்நுழைவும் → அமைப்புகள் (⚙️) → செயல்பாட்டு தனியுரிமை → &quot;என் செயல்பாட்டைப் பகிர்&quot; என்பதை இயக்கவும்.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">வத்வா தேவை</string>
+    <string name="permission_granted">வழங்கப்பட்டது</string>
+    <string name="permission_not_granted">வழங்கப்படவில்லை, அனுமதிக்க கிளிக் செய்யவும்</string>
+    <string name="grant_permission">பரவன அளிக்க</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">ஸ்டோரேஜ் எக்செஸ்</string>
+    <string name="request_for_storage_access">கொன்ஃபிகரேஷன் சுவந்தன usagesக்கு storage.permission தேவை. Kāraṇ.</string>
+    <string name="text_after_permission_denied">இந்தச் செயலியின் பொதுத் directory-லில் configuration சேமிக்க storage access தேவை. மனதாக உதவுங்கள்.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">நோட்டிஃபிகேஷன் பெறுதல்</string>
+    <string name="usage_access">ஒரே Access தேவை</string>
+    <string name="usage_access_desc">செயல்பாட்டை அறிய Aiut</string>
+    <string name="allow_usage_access">பயன்பாட்டு அணுகலை அனுமதி</string>
+    <string name="allow_usage_access_desc">படி 2: பயன்பாட்டு அணுகல் அமைப்புகளைத் திறந்து Kizzy-Enhanced-ஐ இயக்கவும்.</string>
+    <string name="usage_access_required_for_app_detection_rpc">செயலிக் கண்டறிதல் RPC-க்கு பயன்பாட்டு அணுகல் தேவை. அமைப்புகளில் அதை வழங்கவும்.</string>
+    <string name="post_notification">நோட்டிஃபிகேஷன் பதிவு செய்ய</string>
+    <string name="request_for_post_notification">அறிவிப்பைக் காட்ட அனுமதி வழங்கு</string>
+    <string name="request_for_notification_access">செயலி மீடியா தகவலைப் பிரித்தெடுக்க அறிவிப்பு அணுகல் தேவை. திறக்கும் அமைப்புப் பட்டியலில், &quot;Kizzy-Enhanced&quot;-ஐக் கண்டுபிடித்துத் தட்டவும், பின்னர் சுவிட்சை இயக்கவும்.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">பேட்டரி மேம்பாடு</string>
+    <string name="battery_optimization_desc">Discord Rich Presence சிறிது நேரத்திற்குப் பிறகு நிற்காமல் இருக்க Kizzy-ஐ பின்னணியில் இயக்கத்தில் வைத்திருக்கவும்</string>
+    <string name="battery_optimization_unrestricted">கட்டுப்பாடற்றது</string>
+    <string name="battery_optimization_restricted">கட்டுப்படுத்தப்பட்டது</string>
+    <string name="background_data_usage">பின்னணி தரவு பயன்பாடு</string>
+    <string name="background_data_usage_desc">பின்னணியில் மொபைல் டேட்டாவைப் பயன்படுத்த Kizzyஐ அனுமதிக்கவும், அதனால் ஆப்ஸ் மூடப்பட்டிருக்கும் போது ரிச் பிரசன்ஸ் தொடர்ந்து வேலை செய்யும்</string>
+    <string name="background_data_usage_allowed">அனுமதிக்கப்பட்டது</string>
+    <string name="background_data_usage_restricted">கட்டுப்படுத்தப்பட்டது</string>
+    <string name="background_data_open_settings">தரவு அமைப்புகளைத் திறக்கவும்</string>
+    <string name="background_data_settings_error">இந்தச் சாதனத்தில் பின்னணி தரவு அமைப்புகளைத் திறக்க முடியவில்லை</string>
+    <string name="background_data_fallback_hint">உங்கள் சாதனம் ஆப்ஸ் தகவலைத் திறந்தால், பின்னணித் தரவு, டேட்டா உபயோகம் அல்லது பேட்டரி / ஆப் பேட்டரி சேமிப்பான் ஆகியவற்றைப் பார்த்து பின்புல செயல்பாட்டை அனுமதிக்கவும்</string>
+    <string name="use_a_vpn_desc">VPN/DPI இல்லாமல் உங்கள் நாட்டில் Discord உள்நுழைவு செயல்படாமல் போகலாம். தொடர VPN/DPI-ஐப் பயன்படுத்தவும்.</string>
+    <string name="user_data_policy">இந்த செயலி எந்தப் பயனர் தரவையும் சேகரிப்பதில்லை</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">லாக்</string>
+    <string name="pause_logs">லாக்கை இடைநிறுத்தவும்</string>
+    <string name="resume_logs">லாக்கைத் தொடரவும்</string>
+    <string name="filter_logs">லாக்கை வடிகட்டவும்</string>
+    <string name="log_level_verbose">விரிவான</string>
+    <string name="log_level_debug">டீபக்</string>
+    <string name="log_level_info">தகவல்</string>
+    <string name="log_level_warn">எச்சரிக்கை</string>
+    <string name="log_level_error">பிழை</string>
+    <string name="jump_to_top">மேலே செல்லவும்</string>
+    <string name="jump_to_bottom">கீழே செல்லவும்</string>
+    <string name="save_logs_to_file">பதிவுகளை கோப்பில் சேமிக்கவும்</string>
+    <string name="logs_saved_toast">பதிவுகள் %1$s அல் சேமிக்கப்பட்டன</string>
+    <string name="logs_save_error">பதிவுகளைச் சேமிக்க முடியவில்லை</string>
+    <string name="tap_to_collapse">தட்டி சுருக்கவும்</string>
+    <string name="app_crashed">கிரேஷ்</string>
+    <string name="share_crash_logs">லாக் ஷேர்</string>
+    <string name="share_crash_logs_desc">பின்வரும் ஸ்டாக்ட்ரேஸ் உடன் Discord சேனலில் பதிவுகளை அனுப்பவும்:</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">சேஞ்ச் லாக்</string>
+    <string name="update_check_for_update">புதுப்பிப்புக்காகச் சரிபார்க்கிறது…</string>
+    <string name="update_no_updates_available">புதுப்பிப்புகள் எதுவும் இல்லை</string>
+    <string name="update_installing">இன்ஸ்டால்ams</string>
+    <string name="update_download_error">பதிவிறக்கம் தோல்வியடைந்தது. மீண்டும் முயற்சிக்கவும்.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">டெல்டா பதிவிறக்கம் செய்யப்படுகிறது</string>
+    <string name="ota_stage_applying_delta">டெல்டா பயன்படுத்தப்படுகிறது</string>
+    <string name="ota_stage_downloading_entry_bundle">என்ட்ரி பண்டில் பதிவிறக்கம் செய்யப்படுகிறது</string>
+    <string name="ota_stage_applying_entry_delta">என்ட்ரி டெல்டா பயன்படுத்தப்படுகிறது</string>
+    <string name="ota_stage_rebuilding_apk">APK மீண்டும் உருவாக்கப்படுகிறது</string>
+    <string name="ota_stage_downloading_update">புதுப்பிப்பு பதிவிறக்கம் செய்யப்படுகிறது</string>
+    <string name="ota_stage_verifying_checksum">செக்சம் சரிபார்க்கப்படுகிறது</string>
+    <string name="ota_update_ready">புதுப்பிப்பு தயார்</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) நிறுவ தயாராக உள்ளது.</string>
+    <string name="ota_reconstructed_delta">ABI டெல்டா பேட்ச் மூலம் மீண்டும் உருவாக்கப்பட்டு &amp; சரிபார்க்கப்பட்டது.</string>
+    <string name="ota_full_apk_verified">முழு APK பதிவிறக்கம் செய்யப்பட்டு &amp; சரிபார்க்கப்பட்டது.</string>
+    <string name="ota_install">நிறுவு</string>
+    <string name="ota_update_error">புதுப்பிப்பு பிழை</string>
+    <string name="update_status_ready">தயார்</string>
+    <string name="update_status_preparing_delta">என்ட்ரி-டெல்டா பேட்ச் தயார்படுத்தப்படுகிறது...</string>
+    <string name="update_status_downloading_full">முழு வெளியீடு APK பதிவிறக்கம் செய்யப்படுகிறது...</string>
+    <string name="update_status_patched_ready">பேட்ச் செய்யப்பட்ட APK நிறுவ தயார்</string>
+    <string name="update_status_full_ready">முழு APK நிறுவ தயார்</string>
+    <string name="update_status_update_ready">புதுப்பிப்பு நிறுவ தயார்</string>
+    <string name="update_status_installing">பேக்கேஜ் நிறுவி திறக்கப்படுகிறது...</string>
+    <string name="update_status_failed">புதுப்பிப்பு தோல்வியடைந்தது</string>
+    <string name="update_install_delta">டெல்டாவை நிறுவு</string>
+    <string name="update_install_apk">APK-ஐ நிறுவு</string>
+    <string name="update_unable_launch_installer">நிறுவியைத் தொடங்க முடியவில்லை</string>
+    <string name="update_prepare_failed">புதுப்பிப்பைத் தயார்படுத்த முடியவில்லை</string>
+    <string name="update_enable_unknown_apps">Kizzy-க்காக \'அறியாத செயலிகளை நிறுவுதல்\' என்பதை இயக்கவும், பின்னர் மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="update_entry_delta_fallback">என்ட்ரி-டெல்டா நிறுவு முடியவில்லை; முழு APK பதிவிறக்கம் செய்யப்படுகிறது.</string>
+    <string name="apk_missing_or_unreadable">APK கோப்பு இல்லை அல்லது படிக்க முடியவில்லை: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider பாதை பிழை: %1$s</string>
+    <string name="apk_no_installer">இந்தச் சாதனத்தில் Android பேக்கேஜ் நிறுவி இல்லை</string>
+    <string name="apk_permission_denied">APK நிறுவியைத் தொடங்கும்போது அனுமதி மறுக்கப்பட்டது</string>
+    <string name="apk_installer_launch_failed">APK நிறுவியைத் தொடங்க முடியவில்லை</string>
+    <string name="apk_unknown_sources_error">அறியாத செயலி மூலங்கள் அமைப்புகளைத் திறக்க முடியவில்லை</string>
+    <string name="auto_check_update">புதுப்பிப்புக்குத் தானாகச் சரிபார்க்கவும்</string>
+    <string name="auto_check_update_desc">தொடக்கத்தில் புதிய செயலி பதிப்புகளைத் தானாகச் சரிபார்க்கும்.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">GitHub கிளgoritham பார்க்கவும்</string>
+    <string name="github_latest_release">&amp;quot;புதிய பதிப்பு &amp;quot;</string>
+    <string name="github_latest_release_desc">புதிய பதிப்பு மற்றும் மாற்ற விவரம் தேடவும்</string>
+    <string name="github_discussions">GitHub விவாதங்கள்</string>
+    <string name="github_discussions_desc">கேள்விகளைக் கேளுங்கள், பிழைகளைப் புகாரளிக்கவும் அல்லது கருத்துப் பகிர்ந்துகொள்ளுங்கள்</string>
+    <string name="github_issue">GitHub பிரச்சினை</string>
+    <string name="github_issue_desc">போக்குறுதி அறிக்கை அல்லது அம்சக் கோரிக்கை ஒப்படைக்கவும்</string>
+    <string name="privacy_policy">Operations</string>
+    <string name="privacy_policy_desc">காப்பேர்</string>
+    <string name="credits">கிரெடிட்</string>
+    <string name="credits_desc">பயன்படுத்தப்பட்ட நூலகங்களுக்கும் பங்களிப்பாளர்களுக்கும் நன்றி</string>
+    <string name="design_credits">டிசைன் கிரெடிட்</string>
+    <string name="contributors">நல்லவர்கள்</string>
+    <string name="drawer_subtitle_help">உதவி</string>
+    <string name="drawer_faq">FAQ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm-ஐ இயக்கு</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">பயனர்ப்பெயர்</string>
+    <string name="lastfm_password">கடவுச்சொல்</string>
+    <string name="lastfm_login">உள்ளே நுழை</string>
+    <string name="lastfm_logout">வெளியேறு</string>
+    <string name="lastfm_get_token">டோக்கனைப் பெறு</string>
+    <string name="lastfm_get_session">அமர்வைப் பெறு</string>
+    <string name="lastfm_authenticated">சரிபார்க்கப்பட்டது</string>
+    <string name="lastfm_not_authenticated">சரிபார்க்கப்படவில்லை</string>
+    <string name="lastfm_show_password">கடவுச்சொல்லைக் காட்டு</string>
+    <string name="lastfm_hide_password">கடவுச்சொல்லை மறை</string>
+    <string name="login_with_username_password">பயனர்ப்பெயர்/கடவுச்சொல்லுடன் உள்நுழை</string>
+    <string name="lastfm_authorize_toast">உலாவியில் அங்கீகரித்து, பின்னர் அமர்வைப் பெறு என்பதைக் கிளிக் செய்யவும்</string>
+    <string name="lastfm_enter_credentials">முதலில் பயனர்ப்பெயர் மற்றும் கடவுச்சொல்லை உள்ளிடவும்</string>
+    <string name="lastfm_get_session_failed">Last.fm அமர்வைப் பெறுதல் தோல்வியடைந்தது: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm உள்நுழைவு தோல்வியடைந்தது</string>
+    <string name="lastfm_login_failed_detail">Last.fm உள்நுழைவு தோல்வியடைந்தது: %1$s</string>
+    <string name="lastfm_logged_in">Last.fm-இல் உள்நுழைந்தது</string>
+    <string name="lastfm_logged_in_as">Last.fm-இல் %1$s ஆக உள்நுழைந்தது</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm-ஐ இயக்கு</string>
+    <string name="librefm_api_key">Libre.fm API விசை</string>
+    <string name="librefm_secret">Libre.fm API ரகசியம்</string>
+    <string name="librefm_username">Libre.fm பயனர்ப்பெயர்</string>
+    <string name="librefm_password">Libre.fm கடவுச்சொல்</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz-ஐ இயக்கு</string>
+    <string name="listenbrainz_user_token">பயனர் டோக்கன்</string>
+    <string name="listenbrainz_user_token_desc">உங்கள் டோக்கனை https://listenbrainz.org/profile/ இலிருந்து பெறவும்.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz பயனர் டோக்கன்</string>
+    <string name="listenbrainz_setup_desc">AuthTabIntent மூலம் உங்கள் ListenBrainz சுயவிவரத்தைத் திறந்து, உங்கள் பயனர் டோக்கனை நகலெடுத்து, பின்னர் கீழே ஒட்டவும்.</string>
+    <string name="open_listenbrainz_profile">ListenBrainz சுயவிவரத்தைத் திற</string>
+    <string name="connected_as">%1$s ஆக இணைக்கப்பட்டது</string>
+    <string name="verify_and_save">சரிபார்த்து &amp; சேமி</string>
+    <string name="listenbrainz_enter_token_first">முதலில் உங்கள் ListenBrainz பயனர் டோக்கனை உள்ளிடவும்</string>
+    <string name="listenbrainz_token_saved">ListenBrainz டோக்கன் சேமிக்கப்பட்டது</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">தற்போதைய குழு அளவைக் காட்டு</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord தரவரிசை</string>
+    <string name="discord_leaderboard_desc">Discord சேனலில் தரவரிசையை இடு</string>
+    <string name="discord_leaderboard_enabled">Discord தரவரிசையை இயக்கு</string>
+    <string name="discord_leaderboard_bot_token">பாட் டோக்கன்</string>
+    <string name="discord_leaderboard_bot_token_desc">சேனல் அணுகல் கொண்ட Discord பாட் டோக்கன்</string>
+    <string name="discord_leaderboard_channel_id">சேனல் ID</string>
+    <string name="discord_leaderboard_channel_id_desc">தரவரிசை இடுகைகளுக்கான Discord சேனல் ID</string>
+    <string name="discord_leaderboard_interval">புதுப்பிப்பு இடைவெளி (நிமிடங்கள்)</string>
+    <string name="discord_leaderboard_interval_desc">தரவரிசைப் புதுப்பிப்புகளை எத்தனை முறை இட வேண்டும்</string>
+    <string name="discord_leaderboard_max_entries">அதிகபட்ச உள்ளீடுகள்</string>
+    <string name="discord_leaderboard_max_entries_desc">ஒவ்வொரு இடுகைக்கும் அதிகபட்ச உள்ளீடுகள்</string>
+    <string name="discord_leaderboard_title">தரவரிசைத் தலைப்பு</string>
+    <string name="discord_leaderboard_title_desc">உட்பொதிந்த தலைப்பு</string>
+    <string name="discord_leaderboard_description">விளக்கம்</string>
+    <string name="discord_leaderboard_description_desc">உட்பொதிந்த விளக்கம்</string>
+    <string name="discord_leaderboard_submit_score">மதிப்பெண் சமர்ப்பி</string>
+    <string name="discord_leaderboard_submit_score_desc">தரவரிசை மதிப்பெண்ணை கைமுறையாகச் சமர்ப்பி</string>
+    <string name="discord_leaderboard_connection">இணைப்பு</string>
+    <string name="discord_leaderboard_embed">உட்பொதிவு</string>
+    <string name="discord_leaderboard_updates">புதுப்பிப்புகள்</string>
+    <string name="discord_leaderboard_top_entries">முதன்மை உள்ளீடுகள்</string>
+    <string name="discord_leaderboard_no_entries">இன்னும் மதிப்பெண்கள் சமர்ப்பிக்கப்படவில்லை.</string>
+    <string name="discord_leaderboard_post_now">இப்போது இடு</string>
+    <string name="discord_leaderboard_post_now_desc">கட்டமைக்கப்பட்ட சேனலுக்கு தற்போதைய தரவரிசையை அனுப்பு</string>
+    <string name="discord_leaderboard_post_success">தரவரிசை இடப்பட்டது</string>
+    <string name="discord_leaderboard_post_failed">தரவரிசையை இட முடியவில்லை. பாட் டோக்கன், சேனல் ID மற்றும் அனுமதிகளைச் சரிபார்க்கவும்.</string>
+    <string name="discord_leaderboard_no_scores">இன்னும் இட மதிப்பெண்கள் இல்லை.</string>
+    <string name="discord_leaderboard_config_missing">இடத் தொடங்க பாட் டோக்கன் மற்றும் சேனல் ID சேர்</string>
+    <string name="discord_leaderboard_invalid_value">செல்லுபடியாகும் மதிப்பை உள்ளிடு</string>
+    <string name="discord_leaderboard_player_name">வீரர் பெயர்</string>
+    <string name="discord_leaderboard_score">மதிப்பெண்</string>
+    <string name="discord_leaderboard_game_id_optional">விளையாட்டு ID (விருப்பம்)</string>
+    <string name="discord_leaderboard_score_saved">மதிப்பெண் சமர்ப்பிக்கப்பட்டது</string>
+    <string name="discord_leaderboard_entry_points">%1$d புள்ளிகள்</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway நிகழ்வை படிக்க முடியாது; மீண்டும் இணைக்க முடிந்தால்.</string>
+    <string name="api_key">API குறி</string>
+    <string name="api_secret">API ரகசியம்</string>
+    <string name="activity_details">செயல்பாடு விவரங்கள்</string>
+    <string name="activity_large_image">செயல்பாடு பெரிய பிம்பம்</string>
+    <string name="activity_large_text">செயல்பாடு பெரிய உரை</string>
+    <string name="activity_name">செயல்பாட்டுப் பெயர்</string>
+    <string name="activity_state">செயல்பாட்டு நிலை</string>
+    <string name="activity_type">செயல்பாட்டு வகை</string>
+    <string name="all_rpc_modes_off">அனைத்து RPC முறைகளும் முடக்கப்பட்டது</string>
+    <string name="app_detection">பிரோகிராம் கண்டறிதல்</string>
+    <string name="apply_custom_presence">தனிப்பிரபல் நிலை அமைக்கவும்</string>
+    <string name="artist_album">கலைஞர் · ஆல்பம்</string>
+    <string name="authorize">அனுமதி அளிக்க</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">உங்கள் பிரவுசரில் Music Presence ni அனுமதி அளிக்கவும், பின்னர் 'பூர்த்தி உள்நுழைவு' பொத்தானை அழைக்கவும்.</string>
+    <string name="auto_detect">தானாகக் கண்டறிதல்</string>
+    <string name="bio">சுயவிவரம்</string>
+    <string name="bot_gateway">ரோபோ கேட்ட்வே</string>
+    <string name="bot_gateway_is_ready">ரோபோ கேட்ட்வே தயாராக உள்ளது.</string>
+    <string name="bot_activity_updated">ரோபோ செயல்பாடு புதுப்பிக்கப்பட்டது.</string>
+    <string name="bot_token">ரோபோ டோக்கேன்</string>
+    <string name="browser_tabs">பிரவுசர் டேப்கள்</string>
+    <string name="browser_opened_waiting_for_discord_authorization">பிரவுசர் திறக்கப்பட்டது. Discord அனுமதி காதுக்கிடக்கிறது...</string>
+    <string name="canceling_browser_sign_in">பிரவுசர் உள்நுழைவு ரத்தாக்கப்பட...</string>
+    <string name="channel">செனல்</string>
+    <string name="connect">இணைக்க</string>
+    <string name="connected_to_discord_desktop">Discord டெஸ்க்டாப்புடன் இணைக்கப்பட்டது</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Discord Gateway-யுடன் ரோபோவாக இணைக்க...</string>
+    <string name="connecting_to_discord_desktop">Discord டெஸ்க்டாபுடன் இணைக்க...</string>
+    <string name="connecting">இணைக்கப்படுகிறது…</string>
+    <string name="custom_rpc_applied">தனிப்பிரபல் RPC செயல்படுத்தப்பட்டது.</string>
+    <string name="dark">இருமு</string>
+    <string name="desktop_rpc">டெஸ்க்டாப் RPC</string>
+    <string name="desktop_activity_updated">டெஸ்க்டாப் செயல்பாடு புதுப்பிக்கப்பட்டது.</string>
+    <string name="detect_now">இப்போது கண்டறியவும்</string>
+    <string name="detection">கண்டறிதல்</string>
+    <string name="detection_sources">கண்டறிதல் மூலங்கள்</string>
+    <string name="disconnect">இணைப்பை நிறுத்து</string>
+    <string name="disconnected">இணைப்பு நிறுத்தப்பட்டது</string>
+    <string name="disconnecting">இணைப்பை நிறுத்துதல்...</string>
+    <string name="disconnecting_1">இணைப்பை நிறுத்துதல்…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway இணையை மூடியது; வாடிக்கையாளர் மீண்டும் இணைக்க முயற்சிக்கிறார்.</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway இணை முடிவடைந்தது.</string>
+    <string name="discord_login">Discord உடன் உள்வு</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth_session நாள் கடந்து விட்டது; மீண்டும் உள்வு.</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 உள்வு ரத்து செய்யப்பட்டது.</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 உள்வு காலம் முடிந்து விட்டது.</string>
+    <string name="discord_bot_token">Discord bot டோகன்</string>
+    <string name="discord_dark">Discord இருண்டு தலைப்பு</string>
+    <string name="discord_light">Discord ஒளி தலைப்பு</string>
+    <string name="discord_login_was_cancelled">Discord உள்வு ரத்து செய்யப்பட்டது.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">ஒவ்வொரு RPC பட்டனுக்கும் تصنيف labels iyo URL தேவை.</string>
+    <string name="enable_app_detection">Application detekti enable செய்.</string>
+    <string name="enter_a_discord_bot_token">ஒரு Discord bot டோகனை உள்ளிடவும்.</string>
+    <string name="enter_a_listenbrainz_user_token">ஒரு ListenBrainz பயனர் டோகனை உள்ளிடவும்.</string>
+    <string name="enter_activity_details_or_state_before_connecting">இணைப்பிற்கு முன்பு செயல்பாட்டு விவரங்கள் அல்லது நிலையை உள்ளிடவும்.</string>
+    <string name="enter_an_activity_name">செயல்பாட்டுப் பெயரை உள்ளிடவும்.</string>
+    <string name="enter_the_numeric_discord_application_id_first">முதலில் எண் Discord Application ID-ஐ உள்ளிடவும்.</string>
+    <string name="field_urls">கள URL</string>
+    <string name="finish_sign_in">உள்வ골을 முடிய Vend</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">உங்கள் உல browser திறக்கப்பட்ட அனுமதியை முதலில் முடிய Vend.</string>
+    <string name="follow_system_language">சமூ 모ழியைப் pinthuyar</string>
+    <string name="idle_press_detect_now">Idle — Detect ippo nduthu</string>
+    <string name="last_fm_api_key">Last.fm API சாவி</string>
+    <string name="last_fm_api_secret">Last.fm API ரகசியம்</string>
+    <string name="libre_fm_api_key">Libre.fm API சாவி</string>
+    <string name="libre_fm_api_secret">Libre.fm API ரகசியம்</string>
+    <string name="light">ஒளி</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz இப்ப authorized flow-வைப் பயன்படுத்தவில்லை.</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz டோகன் சேமிக்கப்பட்டது.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz brauzer authorization-க்கு பதிலடி பயனர் டோகனை பயன்படுத்துகிறது.</string>
+    <string name="listening_to_music">இசை கேட்கிறது</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">போட் হিসেবে உள்வு. டோகன் OS credential store-இல் encoded-ஆக சேமிக்கப்பட்டது.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">உள்வு ஒழிவLiu; saved bot credentials removed.</string>
+    <string name="logging_out">உள்வு eliminating…</string>
+    <string name="login">உள்வு</string>
+    <string name="login_with_discord">Discord உடன் உள்வு</string>
+    <string name="media_players">மீடியா வீடியோ Player</string>
+    <string name="media_detection">மீடியா இனtha?</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">மீடியா timeline Discord time limits-க்கு மீறியது.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — desktop reproduction Kizzy Enhanced.</string>
+    <string name="no_about_me_text_is_set_on_this_account">இந்த கணக்கில் பற்றி உரை அமைக்கப்படவில்லை.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">சுயசித்திரம் அல்லது சுயவிவர தகடு அமைக்கப்படவில்லை.</string>
+    <string name="no_media_detected_yet">இன்னும் ஊடகம் கண்டுபிடிக்கப்படவில்லை.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">ஊடகம் கண்டுபிடிக்கப்படவில்லை. ஆதரிக்கப்படும் செயலி அல்லது உலாவியில் ஏதேனும் ஒன்றை ஓடுங்கள்.</string>
+    <string name="not_connected">இணைக்கப்படவில்லை</string>
+    <string name="not_connected_1">இணைக்கப்படவில்லை.</string>
+    <string name="not_logged_in">உள்நுழையப்படவில்லை</string>
+    <string name="not_signed_in">உள்நுழையப்படவில்லை</string>
+    <string name="numeric_application_id">எண் பயன்பாட்டு ID</string>
+    <string name="open">திறை</string>
+    <string name="open_sign_in_link">உள்நுழைப்பு இணைப்பை திறை</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord உள்நுழைப்பு இணைப்பு உங்கள் உலாவியில் திறக்கப்பட்டது.</string>
+    <string name="opening_browser">உலாவி திறக்கப்படுகிறது…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">இணைப்பு நிலை track காலத்திற்கு அதிகமாக இருக்கக்கூடாது.</string>
+    <string name="profile">சுயவிவரம்</string>
+    <string name="profile_artwork_loaded_from_discord">சுயவிவர கலைப்பொருள் Discord-லிருந்து ஏற்றுக்கொள்ளப்பட்டது.</string>
+    <string name="rpc_settings">RPC அமைவுகள்</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC ச plaat URL-க்கள் HTTP அல்லது HTTPS-ஐ பயன்படுத்த வேண்டும்.</string>
+    <string name="remember_bot_token">பாட்டு டோக்கனை நினைவு கொள்ளுங்கள்</string>
+    <string name="reset_to_english">English-க்கு ரீசெட் செய்யவும்</string>
+    <string name="save_token">டோக்கனை சேமிக்கவும்</string>
+    <string name="saving">சேமிக்கப்படுகிறது…</string>
+    <string name="scanning_for_media">ஊடகம் ஸ்கேன் செய்யப்படுகிறது…</string>
+    <string name="scrobbling">ஸ்க்ரொப்ளிங்</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">ஸ்க்ரொப்ளிங்க்கு track தலைப்பு மற்றும் artist itu both irukka vendum.</string>
+    <string name="show_album_name">அல்ஃபம் பெயரை காட்டுங்கள்</string>
+    <string name="show_artist_name">அர்டிஸ்ட் பெயரை காட்டுங்கள்</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Discord சுயவிவர விபரங்கள் ஏற்றக்கூடியதாக repeat sign in panunga.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Discord-லிருந்து வெளியேறப்பட்டது; OAuth2 டோக்கினை ரத்து செய்யப்பட்டது.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">வெளியேறப்பட்டது. ஏதுமೂ கிடைக்கவில்லை.</string>
+    <string name="signing_out_of_discord">Discord-லிருந்து வெளியேறுவதের...</string>
+    <string name="signing_out">வெளியேறுவதের…</string>
+    <string name="starting_discord_oauth2_login">Discord OAuth2 sign-in mundas pada...</string>
+    <string name="system_default">சிஸ்டம் டிஃபால்ட்</string>
+    <string name="update_presence">Presence-ni update panunga.</string>
+    <string name="user_token">பயனாளர் டோக்கன்</string>
+    <string name="asset_key_or_url">சுயவிவர சாவி அல்லது URL</string>
+    <string name="hover_text">ஹோவர் உரை</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings டோக்கன்</string>
+</resources>

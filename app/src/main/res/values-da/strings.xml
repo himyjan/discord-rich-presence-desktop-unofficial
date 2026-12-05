@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Hurtigvalg</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Velkommen</string>
+    <string name="features">Funktioner</string>
+    <string name="account">Konto</string>
+    <string name="display">Skærm</string>
+    <string name="about">Om</string>
+    <string name="settings">Indstillinger</string>
+    <string name="advanced_settings">Avancerede indstillinger</string>
+    <string name="general_settings">Generelt</string>
+    <string name="language">Sprog</string>
+    <string name="version">Version</string>
+    <string name="more">Mere</string>
+    <string name="coming_soon">Kommer snart</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Til</string>
+    <string name="state_off">Fra</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Ja</string>
+    <string name="cancel">Annuller</string>
+    <string name="confirm">Bekræft</string>
+    <string name="save">Gem</string>
+    <string name="delete">Slet</string>
+    <string name="clear">Ryd</string>
+    <string name="clear_all_fields">Ryd alle felter</string>
+    <string name="copy">Kopier</string>
+    <string name="copied_to_clipboard">Kopieret til udklipsholder</string>
+    <string name="paste">Indsæt</string>
+    <string name="update">Opdater</string>
+    <string name="restart">Genstart</string>
+    <string name="stop">Stop</string>
+    <string name="exit">Afslut</string>
+    <string name="skip">Spring over</string>
+    <string name="search">Søg</string>
+    <string name="search_placeholder">Søg…</string>
+    <string name="selected">Valgt</string>
+    <string name="are_you_sure">Er du sikker?</string>
+    <string name="retry">Prøv igen</string>
+    <string name="learn_more">Lær mere</string>
+    <string name="mandatory">Obligatorisk</string>
+    <string name="optional">Valgfri</string>
+    <string name="auto_scroll">Automatisk rulning</string>
+    <string name="compact_mode">Kompakt tilstand</string>
+    <string name="developer_mode">Udviklertilstand</string>
+    <string name="idling_notification">Dvale…</string>
+    <string name="no_internet_connection">Ingen internetforbindelse</string>
+    <string name="unknown_error">Der opstod en uventet fejl</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Tilføj RPC</string>
+    <string name="home_add_rpc_tooltip">Tilføj en ny RPC-instans (medie, manuel eller brugerdefineret)</string>
+    <string name="add_rpc_select_type">Vælg RPC-type:</string>
+    <string name="choose_rpc">Vælg en RPC</string>
+    <string name="rich_presence_active">Rich Presence aktiv</string>
+    <string name="stop_rpc">Afbryd RPC</string>
+    <string name="stop_rpc_toast">Alle tjenester stoppet</string>
+    <string name="service_enabled">Tjeneste aktiveret</string>
+    <string name="hide_on_pause">Skjul RPC ved pause</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">App-detektion RPC</string>
+    <string name="app_detection_rpc_details">Kizzy giver dig mulighed for at dele din nuværende aktivitet på Discord med app-detektion RPC ved at registrere, hvilken app du bruger på din enhed.</string>
+    <string name="enable_app_detection_rpc">Aktiver app-detektion RPC</string>
+    <string name="start_app_detection_rpc">Start app-genkendelse RPC</string>
+    <string name="start_app_detection_rpc_toast">App-genkendelse RPC startet</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Medie-RPC</string>
+    <string name="media_rpc_details">Bruger din aktuelle mediekombination til Discord med Media RPC.</string>
+    <string name="enable_media_rpc">Aktiver Media RPC</string>
+    <string name="start_media_rpc">Start Medie-RPC</string>
+    <string name="start_media_rpc_toast">Media RPC startet</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Brugerdefineret RPC</string>
+    <string name="custom_rpc_details">Giver mulighed for at oprette brugerdefineret Rich Presence med Custom RPC.</string>
+    <string name="enable_custom_rpc">Aktiver Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC startet</string>
+    <string name="custom_rpc_running">Brugerdefineret RPC kører</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Giver mulighed for at angive din Discord-tilstedeværelse med foruddefinerede presets og Console RPC.</string>
+    <string name="enable_console_rpc">Aktivér konsol-RPC</string>
+    <string name="start_console_rpc_toast">Console RPC startet</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Manuel RPC</string>
+    <string name="manual_rpc_details">Skift mellem app-genkendelse RPC og Media RPC.</string>
+    <string name="enable_manual_rpc">Aktiver Manual RPC</string>
+    <string name="start_manual_rpc">Start Eksperimentel RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC startet</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Start app nu</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Navn: Spillets eller appens navn</string>
+    <string name="activity_type_label">Type: Hvad spilleren laver (f.eks. “Spiller”, “Ser”, “Lytter”)</string>
+    <string name="custom_activity_type_desc">Overskriver standardaktivitetstypen. Virker kun for media- og Manual RPC</string>
+    <string name="activity_type_invalid">Indtast en gyldig aktivitetstype (0-5, undtagen 4)</string>
+    <string name="activity_type_not_rich_presence">Custom Status (4) og Hang Status (6) vises ikke som Rich Presence-kort</string>
+    <string name="activity_details_label">Detaljer: Hovedbeskrivelse</string>
+    <string name="enter_details">Indtast detaljer</string>
+    <string name="activity_state_label">Tilstand: Sekundær status</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Spiller et spil</string>
+    <string name="activity_listening_title">Lytter til %1$s</string>
+    <string name="activity_watching_title">Ser %1$s</string>
+    <string name="activity_competiting_title">Deltager i %1$s</string>
+    <string name="activity_competitive">Kompetitiv</string>
+    <string name="activity_streaming_title">Streamer fra %1$s</string>
+    <string name="activity_type_playing">Spiller</string>
+    <string name="activity_type_streaming">Streamer</string>
+    <string name="activity_type_listening">Lytter</string>
+    <string name="activity_type_watching">Ser</string>
+    <string name="activity_type_custom_status">Brugerdefineret status</string>
+    <string name="activity_type_competing">Konkurrerer</string>
+    <string name="activity_type_hang_status">Hang-status</string>
+    <string name="activity_type_auto">Automatisk</string>
+    <string name="activity_fallback_music">musik</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Automatisk · %1$s</string>
+    <string name="auto_detect_activity_type">Registrer aktivitetstype automatisk</string>
+    <string name="auto_detect_activity_type_desc">Musikapps registreres som musik, og videoapps som video, så YouTube Music vises ikke længere som et spil. Den type, der vælges til en enkelt app, har altid prioritet.</string>
+    <string name="activity_type_fallback_desc">Bruges til apps, der ikke genkendes, og til alle apps, når automatisk registrering er slået fra.</string>
+    <string name="custom_activity_status">Brugerdefineret aktivitetstilstand</string>
+    <string name="custom_activity_status_desc">Overskriver standardaktivitetsstatus</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Online</string>
+    <string name="status_idle">Inaktiv</string>
+    <string name="status_dnd">Ikke forstyr</string>
+    <string name="status_invisible_offline">Usynlig og vist som offline</string>
+    <string name="status_offline">Offline</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Gruppe: Viser gruppens størrelse og kapacitet</string>
+    <string name="party_max">Maksimal gruppestørrelse</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">Gruppestørrelse skal være et heltal</string>
+    <string name="party_less_than_zero">Gruppestørrelse skal være større end nul</string>
+    <string name="party_greater_than_max">Aktuel gruppestørrelse må ikke overstige maks. gruppestørrelse</string>
+    <string name="party_max_cannot_be_empty">Maks. gruppestørrelse må ikke være tom</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Aktiver tidsstempler</string>
+    <string name="activity_start_timestamps">Starttidstempler</string>
+    <string name="activity_stop_timestamps">Stoppetidstempler</string>
+    <string name="start_timestamp_ms">Starttidsstempel (millisekunder)</string>
+    <string name="end_timestamp_ms">Sluttidstempel (millisekunder)</string>
+    <string name="timestamp_mode">Tidsstempler-tilstand</string>
+    <string name="timestamp_mode_default">Medier / App (standard)</string>
+    <string name="timestamp_mode_current">Samme som aktuelt klokkeslæt</string>
+    <string name="timestamp_mode_custom">Brugerdefineret</string>
+    <string name="time_elapsed">%1$s gået</string>
+    <string name="time_left">%1$s tilbage</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Aktivitetsplatform</string>
+    <string name="platform_none_desktop">Ingen (skrivebord)</string>
+    <string name="platform_desktop">Skrivebord</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC-knapper</string>
+    <string name="button1_label">Aktivitets knap 1 tekst</string>
+    <string name="button1_url">URL for knap 1</string>
+    <string name="button2_label">Aktivitets knap 2 tekst</string>
+    <string name="button2_url">URL for knap 2</string>
+    <string name="activity_button_max_character">Maks. 31 tegn</string>
+    <string name="use_custom_buttons">Brug brugerdefinerede knapper</string>
+    <string name="use_custom_buttons_desc">Brug foruddefinerede knapper til at vise i Media RPC og AppDetection RPC.</string>
+    <string name="stream_url">Stream-URL</string>
+    <string name="stream_url_info">"\"Kun URL'er fra https://twitch.tv/ og https://youtube.com/ virker.\""</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">Detaljer-URL</string>
+    <string name="rpc_state_url">Status-URL</string>
+    <string name="rpc_large_url">Stort billede-URL</string>
+    <string name="rpc_small_url">Lille billede-URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Stort aktivitetsbillede</string>
+    <string name="small_image">Lille aktivitetsbillede</string>
+    <string name="large_text">Aktivitet – stor tekst</string>
+    <string name="small_text">Aktivitet – lille tekst</string>
+    <string name="browse_files">Gennemse filer</string>
+    <string name="upload_image">Upload billede</string>
+    <string name="show_cover_art">Vis cover-billede</string>
+    <string name="show_cover_art_desc">Vis albumcover som stort billede</string>
+    <string name="rpc_hide_cover_art">Skjul cover-billeder</string>
+    <string name="rpc_hide_cover_art_desc">Vis kun tekst i alle RPC-typer (medie, brugerdefineret, konsol, Manuel). Covers vises ikke på Discord.</string>
+    <string name="rpc_default_cover_art_large">Standard stort cover-billede</string>
+    <string name="rpc_default_cover_art_large_desc">Billed-URL til brug som stort cover-billede, når notifikationen ikke har et cover</string>
+    <string name="rpc_default_cover_art_small">Standard lille cover-billede</string>
+    <string name="rpc_default_cover_art_small_desc">Billed-URL til brug som lille cover-billede, når notifikationen ikke har et cover</string>
+    <string name="use_low_res_icon">Brug billeder med lav opløsning</string>
+    <string name="use_low_res_icon_desc">Brug et ikon med lav opløsning til appen i RPC (aktiver hvis RPC crasher). Denne indstilling gælder også for apps.</string>
+    <string name="delete_saved_icon_urls">Slet gemte ikon-URLapos;er</string>
+    <string name="delete_saved_icon_urls_desc">Slet gemte URLapos;er til app-ikoner i lokale filer (brug kun ved behov, da dette sender billeder til Discord-servere igen, hvilket bruger mere data)</string>
+    <string name="use_imgur_desc">Brug Imgur som alternativ billedproxy.</string>
+    <string name="set_imgur_client_id">Indstil Imgur-klient-ID</string>
+    <string name="set_imgur_client_id_desc">Hvis billeder ikke vises med Imgur, kan du prøve at indstille dit eget klient-ID</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC forhåndsvisning</string>
+    <string name="config_name">Konfigurationsnavn</string>
+    <string name="config_name_empty">Konfigurationsnavn må ikke være tomt</string>
+    <string name="load_config">Indlæs fra filer</string>
+    <string name="save_config">Gem konfiguration</string>
+    <string name="delete_configs">Slet konfiguration</string>
+    <string name="share_config">Del konfiguration</string>
+    <string name="select_a_config">Vælg en konfiguration</string>
+    <string name="configs_directory">Konfigurationsmappe</string>
+    <string name="custom_rpc_directory">Mappe til lagring af brugerdefinerede RPC-konfigurationer</string>
+    <string name="select_directory">Vælg mappe</string>
+    <string name="saved_config_toast">&amp;amp;quot;%1$s&amp;amp;quot; gemt succesfuldt</string>
+    <string name="error_saving_config_toast">Fejl ved gem af konfiguration</string>
+    <string name="delete_config_successfully_toast">%1$s blev slettet</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Sæt konfigurationen fra forrige kørsel i felterne
+        for brugerdefineret RPC</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Udfyld automatisk felter i brugerdefineret RPC
+        fra den sidst kørte RPC</string>
+    <string name="copy_to_custom_rpc">Kopier til brugerdefineret RPC</string>
+    <string name="copy_to_custom_rpc_desc">Kopier den aktuelle medie-/manuelle tilstedeværelse til editoren for brugerdefineret RPC</string>
+    <string name="copied_to_custom_rpc">Kopieret til konfiguration for brugerdefineret RPC</string>
+    <string name="copy_to_custom_rpc_no_presence">Ingen tilstedeværelse at kopiere</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Brugerdefineret RPC-tavle</string>
+    <string name="custom_rpc_board_open">Åbn brugerdefineret RPC-tavle</string>
+    <string name="custom_rpc_board_open_desc">Administrer og aktivér brugerdefinerede tilstedeværelsetavler</string>
+    <string name="custom_rpc_board_add">Tilføj tavle</string>
+    <string name="custom_rpc_board_edit">Rediger tavle</string>
+    <string name="custom_rpc_board_delete">Slet tavle</string>
+    <string name="custom_rpc_board_activate">Aktivér</string>
+    <string name="custom_rpc_board_deactivate">Deaktivér</string>
+    <string name="custom_rpc_board_label">Tavle-etiket</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Brugerdefineret RPC</string>
+    <string name="rpc_tab_console_presets">Konsol-RPC</string>
+    <string name="rpc_tab_console_presets_desc">Vælg en forudindstilling for hurtigt at opsætte Console RPC. Du kan finjustere hver værdi i Custom RPC-fanen senere.</string>
+    <string name="rpc_tab_back_to_settings">Tilbage til Custom RPC-indstillinger</string>
+    <string name="console_options_title">Console RPC-indstillinger</string>
+    <string name="console_presets_title">Forudindstillinger</string>
+    <string name="console_games_title">Spil</string>
+    <string name="console_preset_games">Forudindstillede spil</string>
+    <string name="console_detected">Registreret</string>
+    <string name="console_detected_in_game">I spillet</string>
+    <string name="console_detected_games">Genkendte spil</string>
+    <string name="console_detected_hint">Tryk for at bruge dette spil til Console RPC</string>
+    <string name="console_game_selected">%1$s valgt til konsol-RPC</string>
+    <string name="console_auto_detect">Automatisk registrering af DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Inkludér falske builds</string>
+    <string name="console_preset_name">Preset-navn</string>
+    <string name="console_preset_new">Nyt preset</string>
+    <string name="console_preset_edit">Rediger preset</string>
+    <string name="console_preset_applied">Forudindstillingen blev anvendt</string>
+    <string name="console_preset_delete_title">Slette preset?</string>
+    <string name="console_preset_delete_desc">Presetet fjernes fra listen. Indbyggede presets kan ikke slettes.</string>
+    <string name="console_preset_embedded">Indlejret</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">App-valg</string>
+    <string name="app_preferences">App-præferencer</string>
+    <string name="app_preferences_desc">Vælg hvilke apps der er aktiveret for Manual RPC</string>
+    <string name="turn_on_all_apps">Slå alle apps til</string>
+    <string name="turn_on_all_apps_desc">Slå Media RPC til for alle apps</string>
+    <string name="turn_off_all_apps">Slå alle apps fra</string>
+    <string name="turn_off_all_apps_desc">Slå Media RPC fra for alle apps</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Aktiver kunstnernavn</string>
+    <string name="enable_album_name">Aktiver albumnavn</string>
+    <string name="show_app_icon">Vis app-ikon</string>
+    <string name="show_channel_icon">Vis kanalikon</string>
+    <string name="show_channel_icon_desc">Vis video-/kanalavatar som det lille billede (kun video/musik fra én kanal)</string>
+    <string name="show_playback_state">Vis afspilningsstatus</string>
+    <string name="show_song_as_title">Vis sang som titel</string>
+    <string name="show_app_name_in_details">Vis app-navn i detaljer</string>
+    <string name="show_app_name_in_details_desc">Føj \&amp;quot; • app-navn\&amp;quot; til detaljelinjen (linje 2) i medie-RPC-tilstedeværelse</string>
+    <string name="media_rpc_use_apps_rpc">Vis apps &amp;amp; spil</string>
+    <string name="media_rpc_use_apps_rpc_desc">Når der ikke afspilles medier, vises den åbne app eller det åbne spil som din Discord-aktivitet</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Tilføj medieknap</string>
+    <string name="use_youtube_button_desc">Tilføj automatisk en klikbar knap (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) under medieafspilning</string>
+    <string name="link_to_artist_channel">Link til kunstnerens kanal</string>
+    <string name="link_to_artist_channel_desc">Tilføjer en anden knap, der linker til kunstneren bag det afspillede medie</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Tillad Manual RPC at opdage kørende apps</string>
+    <string name="manual_rpc_detect_media">Tillad Manual RPC at opdage medieafspilning</string>
+    <string name="manual_rpc_detect_artist">Tillad manuel RPC at vise kunstnernavn</string>
+    <string name="manual_rpc_detect_album">Tillad manuel RPC at vise album-navn</string>
+    <string name="manual_rpc_title_toggle">Titel</string>
+    <string name="manual_rpc_title_toggle_desc">Vis sanginformation i aktivitetstitel i stedet for appnavn</string>
+    <string name="title_source_song">Sangtitel</string>
+    <string name="title_source_artist">Kunstner</string>
+    <string name="rpc_settings_button_configs">Konfiguration af knapper til Media RPC og AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Opdaget app-navn</string>
+    <string name="completion_app_name_detected">Genkendt app-navn</string>
+    <string name="completion_media_title">Sangtitel/videotitel</string>
+    <string name="completion_media_artist">Hovedkunstner</string>
+    <string name="completion_media_author">Hovedforfatter</string>
+    <string name="completion_media_album">Albumnavn</string>
+    <string name="completion_media_album_artist">Albumkunstner</string>
+    <string name="completion_media_duration">Sporlængde</string>
+    <string name="completion_media_writer">Forfatter</string>
+    <string name="completion_media_composer">Komponist</string>
+    <string name="completion_battery">Batteriniveau</string>
+    <string name="completion_playback">Afspilningsstatus</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Log ind med Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Log ind med lokal Discord-app</string>
+    <string name="paste_account_token">Indsæt din kontotoken manuelt</string>
+    <string name="logged_in">Logget ind</string>
+    <string name="logout">Log ud</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Applikations-ID</string>
+    <string name="custom_application_id">Brugerdefineret applikations-ID</string>
+    <string name="custom_application_id_desc">Overskriver standard Discord-applikations-ID</string>
+    <string name="application_id_invalid">Indtast venligst et gyldigt applikations-ID</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Forbindelsesmetode</string>
+    <string name="rpc_connection_method_desc">Vælg, hvordan Kizzy forbinder til Discord</string>
+    <string name="currently_using">Bruger i øjeblikket: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (din Discord-konto)</string>
+    <string name="rpc_connection_method_local">Lokal Discord-app (ingen login)</string>
+    <string name="discord_oauth2_authorize">Forbind til Discord</string>
+    <string name="discord_oauth2_authorize_desc">Tillad Kizzy at vise din aktivitet på din Discord-profil</string>
+    <string name="discord_oauth2_client_id">Discord OAuth Client ID</string>
+    <string name="discord_oauth2_client_id_desc">Valgfrit Discord Application ID (Client ID) fra https://discord.com/developers/applications. Lad feltet stå tomt for at bruge Gateway-forbindelsen.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC-app %1$s</string>
+    <string name="tap_to_authorize_app">Tryk for at godkende app %1$s</string>
+    <string name="authorized_app">Godkendt • app %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC-app %1$s godkendt</string>
+    <string name="authorization_failed">Godkendelse mislykkedes</string>
+    <string name="unexpected_error">Uventet fejl: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Brugerprofil</string>
+    <string name="go_to_profile">Gå til profil</string>
+    <string name="user_profile_bio">OM MIG</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Ingen biografi endnu.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Biografien er ikke tilgængelig via Discord OAuth2. Log ind med en kontotoken for at vise den.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Se fuld biografi</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Vis mindre</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Åbn RPC-forhåndsvisning</string>
+    <string name="user_profile_special_button">Speciel knap</string>
+    <string name="user_profile_error">Kunne ikke opdatere brugerprofilen:</string>
+    <string name="no_internet_user_profile">Ingen internetforbindelse. Prøv igen senere.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Mørkt tema</string>
+    <string name="amoled_theme">AMOLED-tema</string>
+    <string name="follow_system">Følg systemet</string>
+    <string name="dynamic_color">Dynamisk farve</string>
+    <string name="dynamic_color_desc">Brug farver fra baggrundsbilledet</string>
+    <string name="primary_color">Primærfarve</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Temastil</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Vælg det designsystem, der bruges i hele appen</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Opsætning</string>
+    <string name="setup_desc">Før du går videre, anbefales det at udføre de nødvendige handlinger
+        for at sikre, at alle appens funktioner virker.</string>
+    <string name="discord_setup_title">Før du begynder</string>
+    <string name="discord_setup_desc">Sørg for, at Discord tillader, at din aktivitet vises på din profil.</string>
+    <string name="discord_step1_title">Trin 1: Åbn privatlivsindstillinger</string>
+    <string name="discord_step1_content">Åbn Discord-appen → tryk på dit &amp;quot;Du&amp;quot;-ikon (profilbillede) → tryk på Indstillinger (⚙️) → rul ned og tryk på &amp;quot;Indhold og sociale medier&amp;quot; (eller &amp;quot;Aktivitetsprivatliv&amp;quot; på ældre appversioner).</string>
+    <string name="discord_step2_title">Trin 2: Slå aktivitetsdeling til</string>
+    <string name="discord_step2_content">Find &amp;quot;Del min aktivitet&amp;quot;, og slå den til. Under &amp;quot;Hvor jeg deler aktivitet&amp;quot; vælger du &amp;quot;Del på alle servere&amp;quot;. Rul ned til &amp;quot;Mine servere&amp;quot;, og slå de servere til, hvor du vil have din status vist.</string>
+    <string name="discord_step3_title">Trin 3: Kontrollér din online-status</string>
+    <string name="discord_step3_content">Tryk på din Status (under dit brugernavn), og vælg Online, Ledig eller Vil ikke forstyrres. ⚠️ Brug ikke Usynlig — Discord skjuler Kizzy-aktivitet, når du er Usynlig.</string>
+    <string name="discord_tip_title">Kan du ikke finde &amp;quot;Del min aktivitet&amp;quot;?</string>
+    <string name="discord_tip_content">Nogle mobile versioner af Discord skjuler denne kontakt. Åbn discord.com i Chrome → aktivér Desktop-websted → log ind → Indstillinger (⚙️) → Aktivitetsprivatliv → slå &amp;quot;Del min aktivitet&amp;quot; til.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Tilladelse krævet</string>
+    <string name="permission_granted">Givet</string>
+    <string name="permission_not_granted">Ikke givet – klik for at tillade</string>
+    <string name="grant_permission">Giv tilladelse</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Lageradgang</string>
+    <string name="request_for_storage_access">Lageradgang er nødvendig for at konfigurationsfunktionerne kan fungere. Giv venligst tilladelse.</string>
+    <string name="text_after_permission_denied">Lageradgang er vigtig for denne app for at kunne gemme konfigurationer i offentlige mapper. Giv venligst tilladelse.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Meddelelsetilgang</string>
+    <string name="usage_access">Brugstilladelse krævet</string>
+    <string name="usage_access_desc">Brugstilladelse er nødvendig for at appen kan hente den aktuelle app der kører</string>
+    <string name="allow_usage_access">Tillad brugsadgang</string>
+    <string name="allow_usage_access_desc">Trin 2: Åbn indstillingerne for brugsadgang, og slå Kizzy-Enhanced TIL.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Brugsadgang er påkrævet for app-genkendelse RPC. Giv adgang i Indstillinger.</string>
+    <string name="post_notification">Offentliggør meddelelse</string>
+    <string name="request_for_post_notification">Giv tilladelse til at vise notifikationer</string>
+    <string name="request_for_notification_access">Der kræves notifikationsadgang for at appen kan udtrække medieoplysninger. Find og tryk på \&amp;quot;Kizzy-Enhanced\&amp;quot; i den åbnede indstillingsliste, og slå kontakten til.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Batterioptimering</string>
+    <string name="battery_optimization_desc">Hold Kizzy kørende i baggrunden, så Discord Rich Presence ikke stopper efter et stykke tid</string>
+    <string name="battery_optimization_unrestricted">Ubegrænset</string>
+    <string name="battery_optimization_restricted">Begrænset</string>
+    <string name="background_data_usage">Brug af baggrundsdata</string>
+    <string name="background_data_usage_desc">Tillad Kizzy at bruge mobildata i baggrunden, så Rich Presence bliver ved med at arbejde, mens appen er lukket</string>
+    <string name="background_data_usage_allowed">Tilladt</string>
+    <string name="background_data_usage_restricted">Begrænset</string>
+    <string name="background_data_open_settings">Åbn dataindstillinger</string>
+    <string name="background_data_settings_error">Kan ikke åbne baggrundsdataindstillinger på denne enhed</string>
+    <string name="background_data_fallback_hint">Hvis din enhed åbnede appoplysninger, skal du kigge efter baggrundsdata, dataforbrug eller batteri-/appbatterisparer og tillade baggrundsaktivitet</string>
+    <string name="use_a_vpn_desc">Discord-login virker muligvis ikke i dit land uden VPN/DPI.
+        Brug venligst VPN/DPI for at fortsætte.</string>
+    <string name="user_data_policy">Denne app indsamler ikke brugerdata</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Logfiler</string>
+    <string name="pause_logs">Sæt logfiler på pause</string>
+    <string name="resume_logs">Genoptag logfiler</string>
+    <string name="filter_logs">Filtrer logfiler</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Gå til toppen</string>
+    <string name="jump_to_bottom">Gå til bunden</string>
+    <string name="save_logs_to_file">Gem logfiler i en fil</string>
+    <string name="logs_saved_toast">Logfilerne blev gemt i %1$s</string>
+    <string name="logs_save_error">Kunne ikke gemme logfiler</string>
+    <string name="tap_to_collapse">Tryk for at folde sammen</string>
+    <string name="app_crashed">App crashede</string>
+    <string name="share_crash_logs">Del logfiler</string>
+    <string name="share_crash_logs_desc">Send venligst loggene i Discord-kanalen med følgende
+        stacktrace :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Ændringslog</string>
+    <string name="update_check_for_update">Tjekker for opdatering…</string>
+    <string name="update_no_updates_available">Ingen opdateringer tilgængelige</string>
+    <string name="update_installing">Installerer…</string>
+    <string name="update_download_error">Download fejlede. Prøv igen.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Downloader Delta</string>
+    <string name="ota_stage_applying_delta">Anvender Delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Downloader Entry Bundle</string>
+    <string name="ota_stage_applying_entry_delta">Anvender Entry Delta</string>
+    <string name="ota_stage_rebuilding_apk">Genopbygger APK</string>
+    <string name="ota_stage_downloading_update">Downloader opdatering</string>
+    <string name="ota_stage_verifying_checksum">Verificerer checksum</string>
+    <string name="ota_update_ready">Opdatering klar</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) er klar til installation.</string>
+    <string name="ota_reconstructed_delta">Genopbygget via ABI-delta-patch &amp; verificeret.</string>
+    <string name="ota_full_apk_verified">Fuldt APK downloadet &amp; verificeret.</string>
+    <string name="ota_install">Installer</string>
+    <string name="ota_update_error">Opdateringsfejl</string>
+    <string name="update_status_ready">Klar</string>
+    <string name="update_status_preparing_delta">Forbereder Entry Delta-patch...</string>
+    <string name="update_status_downloading_full">Downloader fuld release-APK...</string>
+    <string name="update_status_patched_ready">Patchet APK klar til installation</string>
+    <string name="update_status_full_ready">Fuldt APK klar til installation</string>
+    <string name="update_status_update_ready">Opdatering klar til installation</string>
+    <string name="update_status_installing">Åbner installationsprogrammet...</string>
+    <string name="update_status_failed">Opdatering mislykkedes</string>
+    <string name="update_install_delta">Installer Delta</string>
+    <string name="update_install_apk">Installer APK</string>
+    <string name="update_unable_launch_installer">Kunne ikke starte installationsprogrammet</string>
+    <string name="update_prepare_failed">Kunne ikke forberede opdateringen</string>
+    <string name="update_enable_unknown_apps">Aktivér venligst \'Installer ukendte apps\' for Kizzy, og prøv igen.</string>
+    <string name="update_entry_delta_fallback">Installation af Entry Delta blev ikke fuldført; downloader fuldt APK.</string>
+    <string name="apk_missing_or_unreadable">APK-filen mangler eller kan ikke læses: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider-stifejl: %1$s</string>
+    <string name="apk_no_installer">Intet Android-pakkeinstallationsprogram tilgængeligt på denne enhed</string>
+    <string name="apk_permission_denied">Tilladelse nægtet ved start af APK-installationsprogram</string>
+    <string name="apk_installer_launch_failed">Kunne ikke starte APK-installationsprogrammet</string>
+    <string name="apk_unknown_sources_error">Kunne ikke åbne indstillingerne for ukendte apps</string>
+    <string name="auto_check_update">Tjek automatisk for opdateringer</string>
+    <string name="auto_check_update_desc">Tjek automatisk for nye app-versioner ved start.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Se GitHub-lageret</string>
+    <string name="github_latest_release">&amp;amp;quot;Seneste version &amp;amp;quot;</string>
+    <string name="github_latest_release_desc">Find ny version og ændringslog</string>
+    <string name="github_discussions">GitHub-discussioner</string>
+    <string name="github_discussions_desc">Stil spørgsmål, rapporter fejl, eller del feedback</string>
+    <string name="github_issue">GitHub-problem</string>
+    <string name="github_issue_desc">Indsend en sag om en fejlrapport eller funktionsanmodning</string>
+    <string name="privacy_policy">Privatlivspolitik</string>
+    <string name="privacy_policy_desc">Se privatlivspolitikken</string>
+    <string name="credits">Bidragyder</string>
+    <string name="credits_desc">Tak til anvendte biblioteker og bidragydere</string>
+    <string name="design_credits">Designkreditter</string>
+    <string name="contributors">Bidragsydere</string>
+    <string name="drawer_subtitle_help">HJÆLP</string>
+    <string name="drawer_faq">OFQ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Aktivér Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Brugernavn</string>
+    <string name="lastfm_password">Adgangskode</string>
+    <string name="lastfm_login">Log ind</string>
+    <string name="lastfm_logout">Log ud</string>
+    <string name="lastfm_get_token">Hent token</string>
+    <string name="lastfm_get_session">Hent session</string>
+    <string name="lastfm_authenticated">Godkendt</string>
+    <string name="lastfm_not_authenticated">Ikke godkendt</string>
+    <string name="lastfm_show_password">Vis adgangskode</string>
+    <string name="lastfm_hide_password">Skjul adgangskode</string>
+    <string name="login_with_username_password">Log ind med brugernavn/adgangskode</string>
+    <string name="lastfm_authorize_toast">Godkend i browseren, og klik derefter på Hent session</string>
+    <string name="lastfm_enter_credentials">Indtast først brugernavn og adgangskode</string>
+    <string name="lastfm_get_session_failed">Hentning af session hos Last.fm mislykkedes: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm-login mislykkedes</string>
+    <string name="lastfm_login_failed_detail">Last.fm-login mislykkedes: %1$s</string>
+    <string name="lastfm_logged_in">Logget ind på Last.fm</string>
+    <string name="lastfm_logged_in_as">Logget ind på Last.fm som %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Aktivér Libre.fm</string>
+    <string name="librefm_api_key">Libre.fm API-nøgle</string>
+    <string name="librefm_secret">Libre.fm API-hemmelighed</string>
+    <string name="librefm_username">Libre.fm-brugernavn</string>
+    <string name="librefm_password">Libre.fm-adgangskode</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Aktivér ListenBrainz</string>
+    <string name="listenbrainz_user_token">Bruger-token</string>
+    <string name="listenbrainz_user_token_desc">Hent dit token fra https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz bruger-token</string>
+    <string name="listenbrainz_setup_desc">Åbn din ListenBrainz-profil via AuthTabIntent, kopier dit bruger-token, og indsæt det nedenfor.</string>
+    <string name="open_listenbrainz_profile">Åbn ListenBrainz-profil</string>
+    <string name="connected_as">Forbundet som %1$s</string>
+    <string name="verify_and_save">Verificer &amp; Gem</string>
+    <string name="listenbrainz_enter_token_first">Indtast først dit ListenBrainz-bruger-token</string>
+    <string name="listenbrainz_token_saved">ListenBrainz-token gemt</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Vis aktuel gruppestørrelse</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord-ledertavle</string>
+    <string name="discord_leaderboard_desc">Send ledertavlen til en Discord-kanal</string>
+    <string name="discord_leaderboard_enabled">Aktivér Discord-ledertavle</string>
+    <string name="discord_leaderboard_bot_token">Bot-token</string>
+    <string name="discord_leaderboard_bot_token_desc">Discord-bot-token med kanaladgang</string>
+    <string name="discord_leaderboard_channel_id">Kanal-ID</string>
+    <string name="discord_leaderboard_channel_id_desc">Discord-kanal-ID til ledertavleindlæg</string>
+    <string name="discord_leaderboard_interval">Opdateringsinterval (minutter)</string>
+    <string name="discord_leaderboard_interval_desc">Hvor ofte der sendes opdateringer af ledertavlen</string>
+    <string name="discord_leaderboard_max_entries">Maks. antal poster</string>
+    <string name="discord_leaderboard_max_entries_desc">Maksimalt antal poster pr. indlæg</string>
+    <string name="discord_leaderboard_title">Ledertavle-titel</string>
+    <string name="discord_leaderboard_title_desc">Titel på embed</string>
+    <string name="discord_leaderboard_description">Beskrivelse</string>
+    <string name="discord_leaderboard_description_desc">Beskrivelse i embed</string>
+    <string name="discord_leaderboard_submit_score">Indsend score</string>
+    <string name="discord_leaderboard_submit_score_desc">Indsend en score til ledertavlen manuelt</string>
+    <string name="discord_leaderboard_connection">Forbindelse</string>
+    <string name="discord_leaderboard_embed">Embed</string>
+    <string name="discord_leaderboard_updates">Opdateringer</string>
+    <string name="discord_leaderboard_top_entries">Bedste poster</string>
+    <string name="discord_leaderboard_no_entries">Der er endnu ikke indsendt nogen scores.</string>
+    <string name="discord_leaderboard_post_now">Send nu</string>
+    <string name="discord_leaderboard_post_now_desc">Send den aktuelle ledertavle til den konfigurerede kanal</string>
+    <string name="discord_leaderboard_post_success">Ledertavlen blev sendt</string>
+    <string name="discord_leaderboard_post_failed">Kunne ikke sende ledertavlen. Tjek bot-token, kanal-ID og tilladelser.</string>
+    <string name="discord_leaderboard_no_scores">Der er endnu ingen scores at sende.</string>
+    <string name="discord_leaderboard_config_missing">Tilføj en bot-token og et kanal-ID for at begynde at sende</string>
+    <string name="discord_leaderboard_invalid_value">Indtast en gyldig værdi</string>
+    <string name="discord_leaderboard_player_name">Spillernavn</string>
+    <string name="discord_leaderboard_score">Point</string>
+    <string name="discord_leaderboard_game_id_optional">Spil-ID (valgfrit)</string>
+    <string name="discord_leaderboard_score_saved">Score indsendt</string>
+    <string name="discord_leaderboard_entry_points">%1$d point</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway-hændelse kunne ikke læses; genopret forbindelse, hvis muligt.</string>
+    <string name="api_key">API-nøgle</string>
+    <string name="api_secret">API-hemmelighed</string>
+    <string name="activity_details">Aktivitetsdetaljer</string>
+    <string name="activity_large_image">Stort aktivitetsbillede</string>
+    <string name="activity_large_text">Stor aktivitetstekst</string>
+    <string name="activity_name">Aktivitetsnavn</string>
+    <string name="activity_state">Aktivitetstilstand</string>
+    <string name="activity_type">Aktivitetstype</string>
+    <string name="all_rpc_modes_off">Alle RPC-tilstande slået fra</string>
+    <string name="app_detection">App-detektion</string>
+    <string name="apply_custom_presence">Anvend brugerdefineret status</string>
+    <string name="artist_album">Kunstner · Album</string>
+    <string name="authorize">Godkend</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Godkend Music Presence i din browser, og klik derefter på 'Afslut login'.</string>
+    <string name="auto_detect">Automatisk detektion</string>
+    <string name="bot_gateway_is_ready">Bot Gateway er klar.</string>
+    <string name="bot_activity_updated">Bot-aktivitet opdateret.</string>
+    <string name="bot_token">Bot-token</string>
+    <string name="browser_tabs">Browser-faner</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Browser åbnet. Venter på Discord-godkendelse...</string>
+    <string name="canceling_browser_sign_in">Annullerer browser-login...</string>
+    <string name="channel">Kanal</string>
+    <string name="connect">Opret forbindelse</string>
+    <string name="connected_to_discord_desktop">Forbundet til Discord-skrivebord.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Forbindelse til Discord Gateway som bot...</string>
+    <string name="connecting_to_discord_desktop">Forbindelse til Discord-skrivebord...</string>
+    <string name="connecting">Opretter forbindelse…</string>
+    <string name="custom_rpc_applied">Brugerdefineret RPC anvendt.</string>
+    <string name="dark">Mørk</string>
+    <string name="desktop_rpc">Skrivebord RPC</string>
+    <string name="desktop_activity_updated">Skrivebordsaktivitet opdateret.</string>
+    <string name="detect_now">Registrer nu</string>
+    <string name="detection">Detektion</string>
+    <string name="detection_sources">Detektionskilder</string>
+    <string name="disconnect">Afbryd forbindelse</string>
+    <string name="disconnected">Forbindelse afbrudt.</string>
+    <string name="disconnecting">Afbryder forbindelse...</string>
+    <string name="disconnecting_1">Afbryder forbindelse…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway lukkede forbindelsen; klienten vil forsøge at oprette forbindelse igen.</string>
+    <string name="discord_gateway_connection_ended">Forbindelsen til Discord Gateway er afsluttet.</string>
+    <string name="discord_login">Log ind på Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Din Discord OAuth-session er udløbet; log ind igen.</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2-login annulleret.</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2-login udløb.</string>
+    <string name="discord_bot_token">Discord bot-token</string>
+    <string name="discord_dark">Discord mørk tilstand</string>
+    <string name="discord_light">Discord lys tilstand</string>
+    <string name="discord_login_was_cancelled">Discord-login blev annulleret.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Hver RPC-knap skal have både et label og en URL.</string>
+    <string name="enable_app_detection">Aktiver app-detektion</string>
+    <string name="enter_a_discord_bot_token">Indtast en Discord bot-token.</string>
+    <string name="enter_a_listenbrainz_user_token">Indtast en ListenBrainz-brugertoken.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Indtast aktivitetsdetaljer eller -tilstand før forbindelse.</string>
+    <string name="enter_an_activity_name">Indtast et aktivitetsnavn.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Indtast det numeriske Discord-applikations-ID først.</string>
+    <string name="field_urls">Felt-URL'er</string>
+    <string name="finish_sign_in">Afslut login</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Afslut først den godkendelse, der er åben i din browser.</string>
+    <string name="follow_system_language">Følg systemets sprog</string>
+    <string name="idle_press_detect_now">Inaktiv — tryk på Detect nu</string>
+    <string name="last_fm_api_key">Last.fm API-nøgle</string>
+    <string name="last_fm_api_secret">Last.fm API-hemmelighed</string>
+    <string name="libre_fm_api_key">Libre.fm API-nøgle</string>
+    <string name="libre_fm_api_secret">Libre.fm API-hemmelighed</string>
+    <string name="light">Lys</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz bruger ikke denne godkendelsesflow.</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz-token gemt.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz bruger en brugertoken i stedet for browsergodkendelse.</string>
+    <string name="listening_to_music">Lytter til musik</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Logget ind som bot. Tokenen er gemt krypteret i OS' legitimationslager.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Logget ud; gemte bot-legitimationsoplysninger blev fjernet.</string>
+    <string name="logging_out">Logger ud…</string>
+    <string name="login">Log ind</string>
+    <string name="login_with_discord">Log ind med Discord</string>
+    <string name="media_players">Medieafspillere</string>
+    <string name="media_detection">Mediedetektion</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Medietidslinjen overskrider Discords tidsstemplingsgrænser.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — en desktop-version af Kizzy Enhanced.</string>
+    <string name="native_now_playing">Native afspilning nu</string>
+    <string name="no_about_me_text_is_set_on_this_account">Der er ingen om-mig-tekst angivet på denne konto.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Der er ikke angivet et brugerdefineret avatar eller profilbanner.</string>
+    <string name="no_media_detected_yet">Intet medie fundet endnu.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Intet medie fundet. Afspil noget i en understøttet app eller browser.</string>
+    <string name="not_connected">Ikke forbundet</string>
+    <string name="not_connected_1">Ikke forbundet.</string>
+    <string name="not_logged_in">Ikke logget ind</string>
+    <string name="not_signed_in">Ingen gemt session</string>
+    <string name="numeric_application_id">Numerisk program-ID</string>
+    <string name="open">Åbn</string>
+    <string name="open_sign_in_link">Åbn login-link</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord-login-linket er åbnet i din browser.</string>
+    <string name="opening_browser">Åbner browser…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Afspilningsposition kan ikke overstige sporets varighed.</string>
+    <string name="profile">Profil</string>
+    <string name="profile_artwork_loaded_from_discord">Profilgrafik indlæst fra Discord.</string>
+    <string name="rpc_settings">RPC-indstillinger</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC-knap-URL'er skal bruge HTTP eller HTTPS.</string>
+    <string name="remember_bot_token">Husk bot-token</string>
+    <string name="reset_to_english">Nulstil til engelsk</string>
+    <string name="save_token">Gem token</string>
+    <string name="saving">Gemmer…</string>
+    <string name="scanning_for_media">Scanner medier…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling kræver både spor-titel og kunstner.</string>
+    <string name="show_album_name">Vis albumnavn</string>
+    <string name="show_artist_name">Vis kunstnernavn</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Log ind igen for at indlæse Discord-profildetaljer.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Du er logget ud af Discord; OAuth2-tokenet blev tilbagekaldt.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Du er logget ud. Ingen gemt OAuth2-session blev fundet.</string>
+    <string name="signing_out_of_discord">Logger ud af Discord...</string>
+    <string name="signing_out">Logger ud…</string>
+    <string name="starting_discord_oauth2_login">Starter Discord OAuth2-login...</string>
+    <string name="system_default">Systemstandard</string>
+    <string name="update_presence">Opdater tilstedeværelse</string>
+    <string name="user_token">Bruger-token</string>
+    <string name="asset_key_or_url">asset-nøgle eller URL</string>
+    <string name="hover_text">hover-tekst</string>
+</resources>

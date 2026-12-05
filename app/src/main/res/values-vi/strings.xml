@@ -1,0 +1,764 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Chào mừng</string>
+    <string name="features">Tính năng</string>
+    <string name="account">Tài khoản</string>
+    <string name="display">Hiển thị</string>
+    <string name="about">Về chúng tôi</string>
+    <string name="settings">Cài đặt</string>
+    <string name="advanced_settings">Cài đặt nâng cao</string>
+    <string name="general_settings">Chung</string>
+    <string name="language">Ngôn ngữ</string>
+    <string name="version">Phiên bản</string>
+    <string name="more">Thêm</string>
+    <string name="coming_soon">Sắp ra mắt</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Bật</string>
+    <string name="state_off">Tắt</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Có</string>
+    <string name="cancel">Hủy bỏ</string>
+    <string name="confirm">Xác nhận</string>
+    <string name="save">Lưu</string>
+    <string name="delete">Xóa</string>
+    <string name="clear">Xóa</string>
+    <string name="clear_all_fields">Xóa tất cả trường</string>
+    <string name="copy">Sao chép</string>
+    <string name="copied_to_clipboard">Đã sao chép vào bộ nhớ tạm</string>
+    <string name="paste">Dán</string>
+    <string name="update">Cập nhật</string>
+    <string name="restart">Khởi động lại</string>
+    <string name="stop">Dừng</string>
+    <string name="exit">Thoát</string>
+    <string name="skip">Bỏ qua</string>
+    <string name="search">Tìm kiếm</string>
+    <string name="search_placeholder">Tìm kiếm…</string>
+    <string name="selected">Đã chọn</string>
+    <string name="are_you_sure">Bạn có chắc không?</string>
+    <string name="retry">Thử lại</string>
+    <string name="learn_more">Tìm hiểu thêm</string>
+    <string name="mandatory">Bắt buộc</string>
+    <string name="optional">Tùy chọn</string>
+    <string name="auto_scroll">Cuộn tự động</string>
+    <string name="compact_mode">Chế độ gọn</string>
+    <string name="developer_mode">Chế độ nhà phát triển</string>
+    <string name="idling_notification">Đang hình đình…</string>
+    <string name="no_internet_connection">Không có kết nối internet</string>
+    <string name="unknown_error">Có lỗi không mong muốn xảy ra</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Thêm RPC</string>
+    <string name="home_add_rpc_tooltip">Thêm RPC mới (Đa phương tiện, Thủ công hoặc Tùy chỉnh)</string>
+    <string name="add_rpc_select_type">Chọn loại RPC:</string>
+    <string name="choose_rpc">Chọn một RPC</string>
+    <string name="rich_presence_active">Rich Presence đang bật</string>
+    <string name="stop_rpc">Dừng RPC</string>
+    <string name="stop_rpc_toast">Tất cả dịch vụ đã dừng</string>
+    <string name="service_enabled">Dịch vụ đã được kích hoạt</string>
+    <string name="hide_on_pause">Ẩn RPC khi tạm dừng</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Phát hiện ứng dụng RPC</string>
+    <string name="app_detection_rpc_details">Kizzy cho phép bạn chia sẻ hoạt động hiện tại trên Discord bằng cách nhận diện ứng dụng bạn đang dùng trên thiết bị với Phát hiện ứng dụng RPC.</string>
+    <string name="enable_app_detection_rpc">Kích hoạt phát hiện ứng dụng RPC</string>
+    <string name="start_app_detection_rpc">Bắt đầu nhận diện ứng dụng RPC</string>
+    <string name="start_app_detection_rpc_toast">Đã bắt đầu nhận diện ứng dụng RPC</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC đa phương tiện</string>
+    <string name="media_rpc_details">Dùng tổ hợp phương tiện hiện tại của bạn cho Discord với Media RPC.</string>
+    <string name="enable_media_rpc">Kích hoạt Media RPC</string>
+    <string name="start_media_rpc">Khởi động Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC đã khởi động</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC tùy chỉnh</string>
+    <string name="custom_rpc_details">Cho phép tạo Rich Presence tùy chỉnh với Custom RPC.</string>
+    <string name="enable_custom_rpc">Kích hoạt Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC đã khởi động</string>
+    <string name="custom_rpc_running">RPC tùy chỉnh đang chạy</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Cho phép thiết lập hiển thị Discord bằng các mẫu có sẵn với Console RPC.</string>
+    <string name="enable_console_rpc">Bật Console RPC</string>
+    <string name="start_console_rpc_toast">Console RPC đã khởi động</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC thủ công</string>
+    <string name="manual_rpc_details">Chuyển đổi giữa Phát hiện ứng dụng RPC và Media RPC.</string>
+    <string name="enable_manual_rpc">Kích hoạt Manual RPC</string>
+    <string name="start_manual_rpc">Khởi động Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC đã khởi động</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Khởi chạy ứng dụng ngay</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Tên: Tên trò chơi hoặc ứng dụng</string>
+    <string name="activity_type_label">Loại: Người chơi đang làm gì (ví dụ “Đang chơi”, “Đang xem”, “Đang nghe”)</string>
+    <string name="custom_activity_type_desc">Ghi đè loại hoạt động mặc định. Chỉ hoạt động cho Media và Manual RPC</string>
+    <string name="activity_type_invalid">Nhập loại hoạt động hợp lệ (0-5, loại trừ 4)</string>
+    <string name="activity_type_not_rich_presence">Trạng thái tùy chỉnh (4) và Trạng thái Hang (6) không được hiển thị dưới dạng thẻ Rich Presence</string>
+    <string name="activity_details_label">Chi tiết: Mô tả chính</string>
+    <string name="enter_details">Nhập chi tiết</string>
+    <string name="activity_state_label">Trạng thái: Trạng thái phụ</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Đang chơi trò chơi</string>
+    <string name="activity_listening_title">Đang nghe %1$s</string>
+    <string name="activity_watching_title">Đang xem %1$s</string>
+    <string name="activity_competiting_title">Đang thi đấu %1$s</string>
+    <string name="activity_competitive">Thi đấu</string>
+    <string name="activity_streaming_title">Đang phát trực tiếp %1$s</string>
+    <string name="activity_type_playing">Đang chơi</string>
+    <string name="activity_type_streaming">Phát trực tiếp</string>
+    <string name="activity_type_listening">Đang nghe</string>
+    <string name="activity_type_watching">Đang xem</string>
+    <string name="activity_type_custom_status">Trạng thái tùy chỉnh</string>
+    <string name="activity_type_competing">Thi đấu</string>
+    <string name="activity_type_hang_status">Trạng thái Hang</string>
+    <string name="activity_type_auto">Tự động</string>
+    <string name="activity_fallback_music">nhạc</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Tự động · %1$s</string>
+    <string name="auto_detect_activity_type">Tự động nhận diện loại hoạt động</string>
+    <string name="auto_detect_activity_type_desc">Các ứng dụng nhạc được nhận diện là nhạc và các ứng dụng video là video, nên YouTube Music không còn hiển thị như một trò chơi. Loại được chọn cho một ứng dụng đơn lẻ luôn được ưu tiên.</string>
+    <string name="activity_type_fallback_desc">Dùng cho các ứng dụng không được nhận diện và cho mọi ứng dụng khi tắt phát hiện tự động.</string>
+    <string name="custom_activity_status">Trạng thái hoạt động tùy chỉnh</string>
+    <string name="custom_activity_status_desc">Ghi đè trạng thái hoạt động mặc định</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Trực tuyến</string>
+    <string name="status_idle">Bình tĩnh</string>
+    <string name="status_dnd">Không cần thiết</string>
+    <string name="status_invisible_offline">Ẩn danh và hiển thị là ngoại tuyến</string>
+    <string name="status_offline">Ngoại tuyến</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Nhóm: Hiển thị kích thước và sức chứa của nhóm</string>
+    <string name="party_max">Kích thước nhóm tối đa</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">Quy mô đội phải là số nguyên</string>
+    <string name="party_less_than_zero">Quy mô đội phải lớn hơn không</string>
+    <string name="party_greater_than_max">Quy mô đội hiện tại không được vượt quá quy mô tối đa</string>
+    <string name="party_max_cannot_be_empty">Quy mô tối đa không được để trống</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Kích hoạt dấu thời gian</string>
+    <string name="activity_start_timestamps">Thời gian bắt đầu</string>
+    <string name="activity_stop_timestamps">Thời gian kết thúc</string>
+    <string name="start_timestamp_ms">Dấu thời gian bắt đầu (mili giây)</string>
+    <string name="end_timestamp_ms">Dấu thời gian kết thúc (mili giây)</string>
+    <string name="timestamp_mode">Chế độ dấu thời gian</string>
+    <string name="timestamp_mode_default">Phương tiện / Ứng dụng (mặc định)</string>
+    <string name="timestamp_mode_current">Giống giờ hiện tại trong ngày</string>
+    <string name="timestamp_mode_custom">Tùy chỉnh</string>
+    <string name="time_elapsed">%1$s đã trôi qua</string>
+    <string name="time_left">%1$s còn lại</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Nền tảng hoạt động</string>
+    <string name="platform_none_desktop">Không có (máy tính để bàn)</string>
+    <string name="platform_desktop">Máy tính để bàn</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Nút RPC</string>
+    <string name="button1_label">Nội dung nút 1 hoạt động</string>
+    <string name="button1_url">URL nút 1</string>
+    <string name="button2_label">Nội dung nút 2 hoạt động</string>
+    <string name="button2_url">URL nút 2</string>
+    <string name="activity_button_max_character">Giới hạn tối đa 31 ký tự</string>
+    <string name="use_custom_buttons">Sử dụng nút tùy chỉnh</string>
+    <string name="use_custom_buttons_desc">Sử dụng các nút được định sẵn để hiển thị trong Media và AppDetection RPC</string>
+    <string name="stream_url">URL luồng</string>
+    <string name="stream_url_info">Chỉ https://twitch.tv/ và https://youtube.com/ mới hoạt động.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL chi tiết</string>
+    <string name="rpc_state_url">URL trạng thái</string>
+    <string name="rpc_large_url">URL ảnh lớn</string>
+    <string name="rpc_small_url">URL ảnh nhỏ</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Ảnh lớn hoạt động</string>
+    <string name="small_image">Ảnh nhỏ hoạt động</string>
+    <string name="large_text">Văn bản lớn hoạt động</string>
+    <string name="small_text">Văn bản nhỏ hoạt động</string>
+    <string name="browse_files">Duyệt tệp</string>
+    <string name="upload_image">Tải ảnh lên</string>
+    <string name="show_cover_art">Hiện ảnh bìa</string>
+    <string name="show_cover_art_desc">Hiện ảnh bìa album làm ảnh lớn</string>
+    <string name="rpc_hide_cover_art">Ẩn ảnh bìa</string>
+    <string name="rpc_hide_cover_art_desc">Chỉ hiện văn bản cho mọi loại RPC (Media, Tùy chỉnh, Console, Thử nghiệm). Ảnh bìa sẽ không xuất hiện trên Discord.</string>
+    <string name="rpc_default_cover_art_large">Ảnh bìa lớn mặc định</string>
+    <string name="rpc_default_cover_art_large_desc">URL ảnh dùng làm bìa lớn khi thông báo không có ảnh bìa</string>
+    <string name="rpc_default_cover_art_small">Ảnh bìa nhỏ mặc định</string>
+    <string name="rpc_default_cover_art_small_desc">URL ảnh dùng làm bìa nhỏ khi thông báo không có ảnh bìa</string>
+    <string name="use_low_res_icon">Sử dụng ảnh độ phân giải thấp</string>
+    <string name="use_low_res_icon_desc">Sử dụng biểu tượng ứng dụng độ phân giải thấp để hiển thị trong RPC (bật nếu RPC bị sập). Cài đặt này cũng áp dụng cho ứng dụng.</string>
+    <string name="delete_saved_icon_urls">Xóa URL biểu tượng đã lưu</string>
+    <string name="delete_saved_icon_urls_desc">Xóa URL biểu tượng ứng dụng đã lưu trong tệp cục bộ (chỉ sử dụng khi cần thiết vì nó sẽ gửi ảnh đến máy chủ Discord một lần nữa, tốn thêm dữ liệu)</string>
+    <string name="use_imgur_desc">Dùng Imgur làm proxy ảnh thay thế.</string>
+    <string name="set_imgur_client_id">Đặt mã khách hàng Imgur</string>
+    <string name="set_imgur_client_id_desc">Nếu hình ảnh không hiển thị bằng Imgur, bạn có thể thử thiết lập mã khách hàng của riêng bạn</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Xem trước RPC</string>
+    <string name="config_name">Tên cấu hình</string>
+    <string name="config_name_empty">Tên cấu hình không được để trống</string>
+    <string name="load_config">Tải từ tệp</string>
+    <string name="save_config">Lưu cấu hình</string>
+    <string name="delete_configs">Xóa cấu hình</string>
+    <string name="share_config">Chia sẻ cấu hình</string>
+    <string name="select_a_config">Chọn một cấu hình</string>
+    <string name="configs_directory">Thư mục cấu hình</string>
+    <string name="custom_rpc_directory">Thư mục lưu cấu hình RPC tùy chỉnh</string>
+    <string name="select_directory">Chọn thư mục</string>
+    <string name="saved_config_toast">&amp;quot;%1$s&amp;quot; đã lưu thành công</string>
+    <string name="error_saving_config_toast">Lỗi khi lưu cấu hình</string>
+    <string name="delete_config_successfully_toast">Đã xóa %1$s thành công</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Đặt cấu hình lần chạy trước vào các trường
+        RPC tùy chỉnh</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Tự động đặt các trường trong RPC tùy chỉnh
+        từ lần chạy RPC trước</string>
+    <string name="copy_to_custom_rpc">Sao chép vào RPC tùy chỉnh</string>
+    <string name="copy_to_custom_rpc_desc">Sao chép hiển thị media/thủ công hiện tại vào trình sửa RPC tùy chỉnh</string>
+    <string name="copied_to_custom_rpc">Đã sao chép vào cấu hình RPC tùy chỉnh</string>
+    <string name="copy_to_custom_rpc_no_presence">Không có hiển thị để sao chép</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Bảng RPC tùy chỉnh</string>
+    <string name="custom_rpc_board_open">Mở bảng RPC tùy chỉnh</string>
+    <string name="custom_rpc_board_open_desc">Quản lý và kích hoạt các bảng hiển thị tùy chỉnh</string>
+    <string name="custom_rpc_board_add">Thêm bảng</string>
+    <string name="custom_rpc_board_edit">Sửa bảng</string>
+    <string name="custom_rpc_board_delete">Xóa bảng</string>
+    <string name="custom_rpc_board_activate">Kích hoạt</string>
+    <string name="custom_rpc_board_deactivate">Vô hiệu hóa</string>
+    <string name="custom_rpc_board_label">Nhãn bảng</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC tùy chỉnh</string>
+    <string name="rpc_tab_console_presets">RPC bảng điều khiển</string>
+    <string name="rpc_tab_console_presets_desc">Chọn một cài đặt trước để thiết lập Console RPC nhanh chóng. Bạn có thể tinh chỉnh từng giá trị sau trong tab Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">Quay lại cài đặt Custom RPC</string>
+    <string name="console_options_title">Tùy chọn Console RPC</string>
+    <string name="console_presets_title">Mẫu</string>
+    <string name="console_games_title">Trò chơi</string>
+    <string name="console_preset_games">Trò chơi đã định sẵn</string>
+    <string name="console_detected">Đã phát hiện</string>
+    <string name="console_detected_in_game">Trong trò chơi</string>
+    <string name="console_detected_games">Trò chơi được nhận diện</string>
+    <string name="console_detected_hint">Nhấn để dùng trò chơi này cho Console RPC</string>
+    <string name="console_game_selected">Đã chọn %1$s cho Console RPC</string>
+    <string name="console_auto_detect">Tự động phát hiện DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Bao gồm các bản dựng giả</string>
+    <string name="console_preset_name">Tên mẫu</string>
+    <string name="console_preset_new">Mẫu mới</string>
+    <string name="console_preset_edit">Sửa mẫu</string>
+    <string name="console_preset_applied">Đã áp dụng mẫu</string>
+    <string name="console_preset_delete_title">Xóa mẫu?</string>
+    <string name="console_preset_delete_desc">Mẫu sẽ bị xóa khỏi danh sách. Các mẫu tích hợp không thể xóa.</string>
+    <string name="console_preset_embedded">Tích hợp</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Chọn ứng dụng</string>
+    <string name="app_preferences">Tùy chọn ứng dụng</string>
+    <string name="app_preferences_desc">Chọn các ứng dụng nào được kích hoạt cho Manual RPC</string>
+    <string name="turn_on_all_apps">Bật tất cả ứng dụng</string>
+    <string name="turn_on_all_apps_desc">Bật Media RPC cho tất cả ứng dụng</string>
+    <string name="turn_off_all_apps">Tắt tất cả ứng dụng</string>
+    <string name="turn_off_all_apps_desc">Tắt Media RPC cho tất cả ứng dụng</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Kích hoạt tên nghệ sĩ</string>
+    <string name="enable_album_name">Kích hoạt tên album</string>
+    <string name="show_app_icon">Hiển thị biểu tượng ứng dụng</string>
+    <string name="show_channel_icon">Hiện biểu tượng kênh</string>
+    <string name="show_channel_icon_desc">Hiện ảnh đại diện video/kênh làm ảnh nhỏ (chỉ áp dụng cho video/nhạc một kênh)</string>
+    <string name="show_playback_state">Hiện trạng thái phát</string>
+    <string name="show_song_as_title">Hiện bài hát làm tiêu đề</string>
+    <string name="show_app_name_in_details">Hiện tên ứng dụng trong chi tiết</string>
+    <string name="show_app_name_in_details_desc">Thêm \&quot; • tên ứng dụng\&quot; vào dòng chi tiết (dòng 2) của hiển thị media RPC</string>
+    <string name="media_rpc_use_apps_rpc">Hiện ứng dụng và trò chơi</string>
+    <string name="media_rpc_use_apps_rpc_desc">Khi không phát phương tiện nào, hiện ứng dụng hoặc trò chơi đang mở làm hoạt động Discord của bạn</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Thêm nút phương tiện</string>
+    <string name="use_youtube_button_desc">Tự động thêm nút có thể bấm (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) khi phát phương tiện</string>
+    <string name="link_to_artist_channel">Liên kết đến kênh nghệ sĩ</string>
+    <string name="link_to_artist_channel_desc">Thêm nút thứ hai liên kết đến nghệ sĩ của phương tiện đang phát</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Cho phép Manual RPC phát hiện các ứng dụng đang chạy</string>
+    <string name="manual_rpc_detect_media">Cho phép Manual RPC phát hiện phương tiện đang phát</string>
+    <string name="manual_rpc_detect_artist">Cho phép RPC thủ công hiện tên nghệ sĩ</string>
+    <string name="manual_rpc_detect_album">Cho phép RPC thủ công hiện tên album</string>
+    <string name="manual_rpc_title_toggle">Tiêu đề</string>
+    <string name="manual_rpc_title_toggle_desc">Hiển thị thông tin bài hát dưới dạng tiêu đề hoạt động thay vì tên ứng dụng</string>
+    <string name="title_source_song">Tên bài hát</string>
+    <string name="title_source_artist">Nghệ sĩ</string>
+    <string name="rpc_settings_button_configs">Cấu hình nút cho Media và AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Tên ứng dụng đã phát hiện</string>
+    <string name="completion_app_name_detected">Tên ứng dụng được nhận diện</string>
+    <string name="completion_media_title">Tiêu đề bài hát/Video</string>
+    <string name="completion_media_artist">Nghệ sĩ chính</string>
+    <string name="completion_media_author">Tác giả chính</string>
+    <string name="completion_media_album">Tên album</string>
+    <string name="completion_media_album_artist">Nghệ sĩ album</string>
+    <string name="completion_media_duration">Thời lượng bài hát</string>
+    <string name="completion_media_writer">Tác giả</string>
+    <string name="completion_media_composer">Nhà soạn nhạc</string>
+    <string name="completion_battery">Mức pin</string>
+    <string name="completion_playback">Trạng thái phát lại</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Đăng nhập bằng Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Đăng nhập bằng ứng dụng Discord cục bộ</string>
+    <string name="paste_account_token">Dán mã thông báo tài khoản của bạn thủ công</string>
+    <string name="logged_in">Đã đăng nhập</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Mã ứng dụng</string>
+    <string name="custom_application_id">Mã ứng dụng hoạt động tùy chỉnh</string>
+    <string name="custom_application_id_desc">Ghi đè mã ứng dụng Discord mặc định</string>
+    <string name="application_id_invalid">Vui lòng nhập Mã ứng dụng hợp lệ</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Phương thức kết nối</string>
+    <string name="rpc_connection_method_desc">Chọn cách Kizzy kết nối với Discord</string>
+    <string name="currently_using">Đang sử dụng: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (tài khoản Discord của bạn)</string>
+    <string name="rpc_connection_method_local">Ứng dụng Discord cục bộ (không đăng nhập)</string>
+    <string name="discord_oauth2_authorize">Kết nối với Discord</string>
+    <string name="discord_oauth2_authorize_desc">Cho phép Kizzy hiển thị hoạt động của bạn trên hồ sơ Discord</string>
+    <string name="discord_oauth2_client_id">ID khách hàng Discord OAuth</string>
+    <string name="discord_oauth2_client_id_desc">Mã ứng dụng Discord tùy chọn (Client ID) từ https://discord.com/developers/applications. Để trống để dùng kết nối Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">Ứng dụng RPC %1$s</string>
+    <string name="tap_to_authorize_app">Nhấn để cấp quyền cho ứng dụng %1$s</string>
+    <string name="authorized_app">Đã cấp quyền • ứng dụng %1$s</string>
+    <string name="rpc_app_authorized_toast">Ứng dụng RPC %1$s đã được cấp quyền</string>
+    <string name="authorization_failed">Cấp quyền thất bại</string>
+    <string name="unexpected_error">Lỗi không mong muốn: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Hồ sơ người dùng</string>
+    <string name="go_to_profile">Đi đến hồ sơ</string>
+    <string name="user_profile_bio">VỀ TÔI</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Chưa có tiểu sử.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Tiểu sử không khả dụng qua Discord OAuth2. Đăng nhập bằng mã thông báo tài khoản để hiển thị.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Xem tiểu sử đầy đủ</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Hiện ít hơn</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Mở xem trước RPC</string>
+    <string name="user_profile_special_button">Nút đặc biệt</string>
+    <string name="user_profile_error">Không thể cập nhật hồ sơ người dùng:</string>
+    <string name="no_internet_user_profile">Không có kết nối Internet. Thử lại sau.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Chế độ tối</string>
+    <string name="amoled_theme">Chế độ AMOLED</string>
+    <string name="follow_system">Theo dõi hệ thống</string>
+    <string name="dynamic_color">Màu động</string>
+    <string name="dynamic_color_desc">Áp dụng màu từ tường máy</string>
+    <string name="primary_color">Màu chính</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Kiểu chủ đề</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Chọn hệ thống thiết kế dùng trong toàn ứng dụng</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Thiết lập</string>
+    <string name="setup_desc">Trước khi tiếp tục, bạn nên thực hiện các bước cần thiết
+        để đảm bảo mọi tính năng của ứng dụng hoạt động.</string>
+    <string name="discord_setup_title">Trước khi bắt đầu</string>
+    <string name="discord_setup_desc">Hãy đảm bảo Discord cho phép hiển thị hoạt động của bạn trên hồ sơ của bạn.</string>
+    <string name="discord_step1_title">Bước 1: Mở cài đặt quyền riêng tư</string>
+    <string name="discord_step1_content">Mở ứng dụng Discord → nhấn vào biểu tượng &quot;Bạn&quot; (ảnh hồ sơ) → nhấn Cài đặt (⚙️) → cuộn xuống và nhấn &quot;Nội dung và Mạng xã hội&quot; (hoặc &quot;Quyền riêng tư hoạt động&quot; ở các phiên bản ứng dụng cũ).</string>
+    <string name="discord_step2_title">Bước 2: Bật chia sẻ hoạt động</string>
+    <string name="discord_step2_content">Tìm &quot;Chia sẻ hoạt động của tôi&quot; và bật nó. Ở mục &quot;Chia sẻ hoạt động ở đâu&quot;, chọn &quot;Chia sẻ với mọi máy chủ&quot;. Cuộn xuống &quot;Máy chủ của tôi&quot; và bật những máy chủ mà bạn muốn trạng thái của mình hiển thị.</string>
+    <string name="discord_step3_title">Bước 3: Kiểm tra trạng thái trực tuyến của bạn</string>
+    <string name="discord_step3_content">Nhấn vào Trạng thái của bạn (bên dưới tên người dùng) và chọn Trực tuyến, Rảnh rỗi hoặc Không làm phiền. ⚠️ Đừng dùng Ẩn danh — Discord ẩn hoạt động của Kizzy khi bạn Ẩn danh.</string>
+    <string name="discord_tip_title">Không tìm thấy &quot;Chia sẻ hoạt động của tôi&quot;?</string>
+    <string name="discord_tip_content">Một số phiên bản di động của Discord ẩn nút này. Mở discord.com trong Chrome → bật &quot;Trang web máy tính&quot; → đăng nhập → Cài đặt (⚙️) → Quyền riêng tư hoạt động → bật &quot;Chia sẻ hoạt động của tôi&quot;.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Quyền là bắt buộc</string>
+    <string name="permission_granted">Đã cấp</string>
+    <string name="permission_not_granted">Chưa cấp, nhấn để cho phép</string>
+    <string name="grant_permission">Cấp quyền</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Quyền truy cập bộ nhớ</string>
+    <string name="request_for_storage_access">Quyền truy cập lưu trữ là cần thiết để các tính năng cấu hình hoạt động. Vui lòng cấp quyền.</string>
+    <string name="text_after_permission_denied">Quyền truy cập lưu trữ là bắt buộc để ứng dụng này lưu cấu hình vào thư mục công khai. Vui lòng cấp quyền.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Quyền truy cập thông báo</string>
+    <string name="usage_access">Quyền truy cập sử dụng là bắt buộc</string>
+    <string name="usage_access_desc">Quyền truy cập sử dụng là cần thiết để ứng dụng lấy ứng dụng đang chạy hiện tại</string>
+    <string name="allow_usage_access">Cho phép truy cập sử dụng</string>
+    <string name="allow_usage_access_desc">Bước 2: Mở cài đặt Truy cập sử dụng và bật Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Cần có quyền truy cập sử dụng cho tính năng nhận diện ứng dụng RPC. Vui lòng cấp trong Cài đặt.</string>
+    <string name="post_notification">Đăng thông báo</string>
+    <string name="request_for_post_notification">Cấp quyền để hiển thị thông báo</string>
+    <string name="request_for_notification_access">Ứng dụng cần quyền truy cập thông báo để trích xuất thông tin phương tiện. Trong danh sách cài đặt mở ra, tìm và nhấn \&quot;Kizzy-Enhanced\&quot;, rồi bật công tắc.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Tối ưu hóa pin</string>
+    <string name="battery_optimization_desc">Giữ Kizzy chạy nền để Discord Rich Presence không dừng sau một lúc</string>
+    <string name="battery_optimization_unrestricted">Không giới hạn</string>
+    <string name="battery_optimization_restricted">Bị giới hạn</string>
+    <string name="background_data_usage">Sử dụng dữ liệu nền</string>
+    <string name="background_data_usage_desc">Cho phép Kizzy sử dụng dữ liệu di động ở chế độ nền để Rich Presence tiếp tục hoạt động khi đóng ứng dụng</string>
+    <string name="background_data_usage_allowed">Được phép</string>
+    <string name="background_data_usage_restricted">Bị hạn chế</string>
+    <string name="background_data_open_settings">Mở cài đặt dữ liệu</string>
+    <string name="background_data_settings_error">Không thể mở cài đặt dữ liệu nền trên thiết bị này</string>
+    <string name="background_data_fallback_hint">Nếu thiết bị của bạn mở Thông tin ứng dụng, hãy tìm Dữ liệu nền, Sử dụng dữ liệu hoặc Trình tiết kiệm pin / Ứng dụng và cho phép hoạt động trong nền</string>
+    <string name="use_a_vpn_desc">Đăng nhập Discord có thể không hoạt động ở quốc gia của bạn nếu không có VPN/DPI.
+        Vui lòng dùng VPN/DPI để tiếp tục.</string>
+    <string name="user_data_policy">Ứng dụng này không thu thập bất kỳ dữ liệu người dùng nào</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Nhật ký</string>
+    <string name="pause_logs">Tạm dừng nhật ký</string>
+    <string name="resume_logs">Tiếp tục nhật ký</string>
+    <string name="filter_logs">Lọc nhật ký</string>
+    <string name="log_level_verbose">CHI TIẾT</string>
+    <string name="log_level_debug">GỠ LỖI</string>
+    <string name="log_level_info">THÔNG TIN</string>
+    <string name="log_level_warn">CẢNH BÁO</string>
+    <string name="log_level_error">LỖI</string>
+    <string name="jump_to_top">Nhảy đến đầu</string>
+    <string name="jump_to_bottom">Nhảy đến cuối</string>
+    <string name="save_logs_to_file">Lưu nhật ký vào tệp</string>
+    <string name="logs_saved_toast">Đã lưu nhật ký vào %1$s</string>
+    <string name="logs_save_error">Không thể lưu nhật ký</string>
+    <string name="tap_to_collapse">Nhấn để thu gọn</string>
+    <string name="app_crashed">Ứng dụng bị sập</string>
+    <string name="share_crash_logs">Chia sẻ nhật ký</string>
+    <string name="share_crash_logs_desc">Vui lòng gửi Nhật ký vào kênh Discord cùng stacktrace sau :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Lịch sử thay đổi</string>
+    <string name="update_check_for_update">Đang kiểm tra cập nhật…</string>
+    <string name="update_no_updates_available">Không có bản cập nhật</string>
+    <string name="update_installing">Đang cài đặt…</string>
+    <string name="update_download_error">Tải xuống thất bại. Vui lòng thử lại.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Đang tải xuống Delta</string>
+    <string name="ota_stage_applying_delta">Đang áp dụng Delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Đang tải xuống Entry Bundle</string>
+    <string name="ota_stage_applying_entry_delta">Đang áp dụng Entry Delta</string>
+    <string name="ota_stage_rebuilding_apk">Đang xây dựng lại APK</string>
+    <string name="ota_stage_downloading_update">Đang tải xuống bản cập nhật</string>
+    <string name="ota_stage_verifying_checksum">Đang xác minh checksum</string>
+    <string name="ota_update_ready">Bản cập nhật đã sẵn sàng</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) đã sẵn sàng để cài đặt.</string>
+    <string name="ota_reconstructed_delta">Đã xây dựng lại qua bản vá delta ABI &amp; đã xác minh.</string>
+    <string name="ota_full_apk_verified">Đã tải xuống APK đầy đủ &amp; xác minh.</string>
+    <string name="ota_install">Cài đặt</string>
+    <string name="ota_update_error">Lỗi cập nhật</string>
+    <string name="update_status_ready">Sẵn sàng</string>
+    <string name="update_status_preparing_delta">Đang chuẩn bị bản vá entry-delta...</string>
+    <string name="update_status_downloading_full">Đang tải xuống APK bản phát hành đầy đủ...</string>
+    <string name="update_status_patched_ready">APK đã vá sẵn sàng để cài đặt</string>
+    <string name="update_status_full_ready">APK đầy đủ sẵn sàng để cài đặt</string>
+    <string name="update_status_update_ready">Bản cập nhật sẵn sàng để cài đặt</string>
+    <string name="update_status_installing">Đang mở trình cài đặt gói...</string>
+    <string name="update_status_failed">Cập nhật thất bại</string>
+    <string name="update_install_delta">Cài đặt Delta</string>
+    <string name="update_install_apk">Cài đặt APK</string>
+    <string name="update_unable_launch_installer">Không thể khởi chạy trình cài đặt</string>
+    <string name="update_prepare_failed">Không thể chuẩn bị bản cập nhật</string>
+    <string name="update_enable_unknown_apps">Vui lòng bật \'Cài đặt ứng dụng không rõ nguồn gốc\' cho Kizzy, rồi thử lại.</string>
+    <string name="update_entry_delta_fallback">Cài đặt entry-delta chưa hoàn tất; đang tải xuống APK đầy đủ.</string>
+    <string name="apk_missing_or_unreadable">Tệp APK bị thiếu hoặc không đọc được: %1$s</string>
+    <string name="apk_fileprovider_error">Lỗi đường dẫn FileProvider: %1$s</string>
+    <string name="apk_no_installer">Không có trình cài đặt gói Android trên thiết bị này</string>
+    <string name="apk_permission_denied">Bị từ chối quyền khi khởi chạy trình cài đặt APK</string>
+    <string name="apk_installer_launch_failed">Không thể khởi chạy trình cài đặt APK</string>
+    <string name="apk_unknown_sources_error">Không thể mở cài đặt ứng dụng không rõ nguồn gốc</string>
+    <string name="auto_check_update">Tự động kiểm tra cập nhật</string>
+    <string name="auto_check_update_desc">Tự động kiểm tra phiên bản ứng dụng mới khi khởi động.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Xem kho lưu trữ GitHub</string>
+    <string name="github_latest_release">&amp;quot;Phiên bản mới nhất &amp;quot;</string>
+    <string name="github_latest_release_desc">Tìm phiên bản mới nhất và nhật ký thay đổi</string>
+    <string name="github_discussions">Thảo luận GitHub</string>
+    <string name="github_discussions_desc">Đặt câu hỏi, báo lỗi hoặc chia sẻ phản hồi</string>
+    <string name="github_issue">Vấn đề GitHub</string>
+    <string name="github_issue_desc">Gửi báo cáo lỗi hoặc yêu cầu tính năng</string>
+    <string name="privacy_policy">Chính sách bảo mật</string>
+    <string name="privacy_policy_desc">Xem chính sách bảo mật</string>
+    <string name="credits">Công nhận</string>
+    <string name="credits_desc">Ghi công các thư viện đã sử dụng và những người đóng góp</string>
+    <string name="design_credits">Công nhận thiết kế</string>
+    <string name="contributors">Người đóng góp</string>
+    <string name="drawer_subtitle_help">TRỢ GIÚP</string>
+    <string name="drawer_faq">Câu hỏi thường gặp</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Bật Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Tên người dùng</string>
+    <string name="lastfm_password">Mật khẩu</string>
+    <string name="lastfm_login">Đăng nhập</string>
+    <string name="lastfm_logout">Đăng xuất</string>
+    <string name="lastfm_get_token">Lấy mã thông báo</string>
+    <string name="lastfm_get_session">Lấy phiên</string>
+    <string name="lastfm_authenticated">Đã xác thực</string>
+    <string name="lastfm_not_authenticated">Chưa xác thực</string>
+    <string name="lastfm_show_password">Hiện mật khẩu</string>
+    <string name="lastfm_hide_password">Ẩn mật khẩu</string>
+    <string name="login_with_username_password">Đăng nhập bằng Tên người dùng/Mật khẩu</string>
+    <string name="lastfm_authorize_toast">Cấp quyền trong trình duyệt, rồi bấm Lấy phiên</string>
+    <string name="lastfm_enter_credentials">Hãy nhập tên người dùng và mật khẩu trước</string>
+    <string name="lastfm_get_session_failed">Lấy phiên Last.fm thất bại: %1$s</string>
+    <string name="lastfm_login_failed">Đăng nhập Last.fm thất bại</string>
+    <string name="lastfm_login_failed_detail">Đăng nhập Last.fm thất bại: %1$s</string>
+    <string name="lastfm_logged_in">Đã đăng nhập Last.fm</string>
+    <string name="lastfm_logged_in_as">Đã đăng nhập Last.fm với tư cách %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Bật Libre.fm</string>
+    <string name="librefm_api_key">Khóa API Libre.fm</string>
+    <string name="librefm_secret">Bí mật API Libre.fm</string>
+    <string name="librefm_username">Tên người dùng Libre.fm</string>
+    <string name="librefm_password">Mật khẩu Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Bật ListenBrainz</string>
+    <string name="listenbrainz_user_token">Mã thông báo người dùng</string>
+    <string name="listenbrainz_user_token_desc">Lấy mã thông báo của bạn từ https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Mã thông báo người dùng ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Mở hồ sơ ListenBrainz của bạn qua AuthTabIntent, sao chép Mã thông báo người dùng, rồi dán vào bên dưới.</string>
+    <string name="open_listenbrainz_profile">Mở hồ sơ ListenBrainz</string>
+    <string name="connected_as">Đã kết nối với tư cách %1$s</string>
+    <string name="verify_and_save">Xác minh &amp; Lưu</string>
+    <string name="listenbrainz_enter_token_first">Hãy nhập mã thông báo người dùng ListenBrainz trước</string>
+    <string name="listenbrainz_token_saved">Đã lưu mã thông báo ListenBrainz</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Hiện quy mô đội hiện tại</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Bảng xếp hạng Discord</string>
+    <string name="discord_leaderboard_desc">Đăng bảng xếp hạng vào kênh Discord</string>
+    <string name="discord_leaderboard_enabled">Bật bảng xếp hạng Discord</string>
+    <string name="discord_leaderboard_bot_token">Mã thông báo bot</string>
+    <string name="discord_leaderboard_bot_token_desc">Mã thông báo bot Discord có quyền truy cập kênh</string>
+    <string name="discord_leaderboard_channel_id">ID kênh</string>
+    <string name="discord_leaderboard_channel_id_desc">ID kênh Discord cho các bài đăng bảng xếp hạng</string>
+    <string name="discord_leaderboard_interval">Khoảng cập nhật (phút)</string>
+    <string name="discord_leaderboard_interval_desc">Tần suất đăng cập nhật bảng xếp hạng</string>
+    <string name="discord_leaderboard_max_entries">Số mục tối đa</string>
+    <string name="discord_leaderboard_max_entries_desc">Số mục tối đa mỗi bài đăng</string>
+    <string name="discord_leaderboard_title">Tiêu đề bảng xếp hạng</string>
+    <string name="discord_leaderboard_title_desc">Tiêu đề nhúng</string>
+    <string name="discord_leaderboard_description">Mô tả</string>
+    <string name="discord_leaderboard_description_desc">Mô tả nhúng</string>
+    <string name="discord_leaderboard_submit_score">Gửi điểm</string>
+    <string name="discord_leaderboard_submit_score_desc">Gửi điểm bảng xếp hạng thủ công</string>
+    <string name="discord_leaderboard_connection">Kết nối</string>
+    <string name="discord_leaderboard_embed">Nhúng</string>
+    <string name="discord_leaderboard_updates">Cập nhật</string>
+    <string name="discord_leaderboard_top_entries">Mục hàng đầu</string>
+    <string name="discord_leaderboard_no_entries">Chưa có điểm nào được gửi.</string>
+    <string name="discord_leaderboard_post_now">Đăng ngay</string>
+    <string name="discord_leaderboard_post_now_desc">Gửi bảng xếp hạng hiện tại đến kênh đã cấu hình</string>
+    <string name="discord_leaderboard_post_success">Đã đăng bảng xếp hạng</string>
+    <string name="discord_leaderboard_post_failed">Không thể đăng bảng xếp hạng. Kiểm tra mã thông báo bot, ID kênh và quyền.</string>
+    <string name="discord_leaderboard_no_scores">Chưa có điểm nào để đăng.</string>
+    <string name="discord_leaderboard_config_missing">Thêm mã thông báo bot và ID kênh để bắt đầu đăng</string>
+    <string name="discord_leaderboard_invalid_value">Nhập giá trị hợp lệ</string>
+    <string name="discord_leaderboard_player_name">Tên người chơi</string>
+    <string name="discord_leaderboard_score">Điểm</string>
+    <string name="discord_leaderboard_game_id_optional">ID trò chơi (tùy chọn)</string>
+    <string name="discord_leaderboard_score_saved">Đã gửi điểm</string>
+    <string name="discord_leaderboard_entry_points">%1$d điểm</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Không thể đọc sự kiện Gateway của Discord; kết nối lại nếu có thể.</string>
+    <string name="api_key">Khóa API</string>
+    <string name="api_secret">Bí mật API</string>
+    <string name="activity_details">Chi tiết hoạt động</string>
+    <string name="activity_large_image">Hình ảnh lớn hoạt động</string>
+    <string name="activity_large_text">Văn bản lớn hoạt động</string>
+    <string name="activity_name">Tên hoạt động</string>
+    <string name="activity_state">Trạng thái hoạt động</string>
+    <string name="activity_type">Loại hoạt động</string>
+    <string name="all_rpc_modes_off">Tất cả chế độ RPC đã tắt</string>
+    <string name="app_detection">Phát hiện ứng dụng</string>
+    <string name="apply_custom_presence">Áp dụng hiện diện tùy chỉnh</string>
+    <string name="artist_album">Nghệ sĩ · Album</string>
+    <string name="authorize">Xác thực</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Xác thực Music Presence trên trình duyệt của bạn, sau đó nhấn Complete sign-in.</string>
+    <string name="auto_detect">Tự động phát hiện</string>
+    <string name="bot_gateway">Cổng bot</string>
+    <string name="bot_gateway_is_ready">Cổng bot đã sẵn sàng.</string>
+    <string name="bot_activity_updated">Hoạt động bot đã cập nhật.</string>
+    <string name="bot_token">Token bot</string>
+    <string name="browser_tabs">Tab trình duyệt</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Trình duyệt đã mở. Đang chờ quyền Discord...</string>
+    <string name="canceling_browser_sign_in">Đang hủy đăng nhập qua trình duyệt...</string>
+    <string name="channel">Kênh</string>
+    <string name="connect">Kết nối</string>
+    <string name="connected_to_discord_desktop">Đã kết nối với Discord máy tính</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Đang kết nối với Gateway Discord dưới dạng bot...</string>
+    <string name="connecting_to_discord_desktop">Đang kết nối với máy tính Discord...</string>
+    <string name="connecting">Đang kết nối…</string>
+    <string name="custom_rpc_applied">RPC tùy chỉnh đã áp dụng.</string>
+    <string name="dark">Tối</string>
+    <string name="desktop_rpc">RPC máy tính</string>
+    <string name="desktop_activity_updated">Hoạt động máy tính đã cập nhật.</string>
+    <string name="detect_now">Phát hiện ngay</string>
+    <string name="detection">Phát hiện</string>
+    <string name="detection_sources">Nguồn phát hiện</string>
+    <string name="disconnect">Ngắt kết nối</string>
+    <string name="disconnected">Đã ngắt kết nối</string>
+    <string name="disconnecting">Đang ngắt kết nối...</string>
+    <string name="disconnecting_1">Đang ngắt kết nối…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway đã đóng kết nối; máy khách sẽ cố kết nối lại.</string>
+    <string name="discord_gateway_connection_ended">Kết nối Discord Gateway đã kết thúc.</string>
+    <string name="discord_login">Đăng nhập với Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Phiên OAuth của Discord đã hết hạn; vui lòng đăng nhập lại.</string>
+    <string name="discord_oauth2_login_cancelled">Đăng nhập OAuth2 Discord đã bị hủy.</string>
+    <string name="discord_oauth2_login_timed_out">Đăng nhập OAuth2 Discord đã hết thời gian chờ.</string>
+    <string name="discord_bot_token">Token bot Discord</string>
+    <string name="discord_dark">Chủ đề tối Discord</string>
+    <string name="discord_light">Chủ đề sáng Discord</string>
+    <string name="discord_login_was_cancelled">Đăng nhập Discord đã bị hủy.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Mỗi nút RPC cần cả nhãn và URL.</string>
+    <string name="enable_app_detection">Bật phát hiện ứng dụng</string>
+    <string name="enter_a_discord_bot_token">Nhập token bot Discord.</string>
+    <string name="enter_a_listenbrainz_user_token">Nhập token người dùng ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Nhập chi tiết hoặc trạng thái hoạt động trước khi kết nối.</string>
+    <string name="enter_an_activity_name">Nhập tên hoạt động.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Nhập trước ID ứng dụng Discord dạng số.</string>
+    <string name="field_urls">Trường URL</string>
+    <string name="finish_sign_in">Hoàn tất đăng nhập</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Hoàn tất quyền hạn đang mở trên trình duyệt trước.</string>
+    <string name="follow_system_language">Theo dõi ngôn ngữ hệ thống</string>
+    <string name="idle_press_detect_now">Bảo trì — nhấn Phát hiện ngay</string>
+    <string name="last_fm_api_key">Khóa API Last.fm</string>
+    <string name="last_fm_api_secret">Bí mật API Last.fm</string>
+    <string name="libre_fm_api_key">Khóa API Libre.fm</string>
+    <string name="libre_fm_api_secret">Bí mật API Libre.fm</string>
+    <string name="light">Sáng</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz không sử dụng luồng ủy quyền này.</string>
+    <string name="listenbrainz_token_saved_1">Token ListenBrainz đã được lưu.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz sử dụng token người dùng thay vì ủy quyền qua trình duyệt.</string>
+    <string name="listening_to_music">Đang nghe nhạc</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Đã đăng nhập dưới dạng bot. Token được lưu mã hóa trong kho lưu trữ thông tin xác thực của hệ điều hành.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Đã đăng xuất; thông tin xác thực bot đã lưu đã bị xóa.</string>
+    <string name="logging_out">Đang đăng xuất…</string>
+    <string name="login">Đăng nhập</string>
+    <string name="login_with_discord">Đăng nhập với Discord</string>
+    <string name="media_players">Trình phát đa phương tiện</string>
+    <string name="media_detection">Phát hiện đa phương tiện</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Thời gian đa phương tiện vượt quá giới hạn thời gian của Discord.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — bản mô phỏng máy tính để bàn của Kizzy Enhanced.</string>
+    <string name="native_now_playing">Đang phát bản địa</string>
+    <string name="no_about_me_text_is_set_on_this_account">Không có văn bản về bản thân nào được đặt trên tài khoản này.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Không có avatar hoặc biểu tượng hồ sơ tùy chỉnh nào được đặt.</string>
+    <string name="no_media_detected_yet">Chưa phát hiện phương tiện nào.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Không phát hiện phương tiện nào. Phát điều gì đó trong ứng dụng hoặc trình duyệt được hỗ trợ.</string>
+    <string name="not_connected">Chưa kết nối</string>
+    <string name="not_connected_1">Chưa kết nối.</string>
+    <string name="not_logged_in">Chưa đăng nhập</string>
+    <string name="not_signed_in">Chưa đăng nhập</string>
+    <string name="numeric_application_id">ID ứng dụng số</string>
+    <string name="open">Mở</string>
+    <string name="open_sign_in_link">Mở liên kết đăng nhập</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Liên kết đăng nhập Discord đã được mở trong trình duyệt của bạn.</string>
+    <string name="opening_browser">Đang mở trình duyệt…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Vị trí phát không thể vượt quá độ dài bài hát.</string>
+    <string name="profile">Hồ sơ</string>
+    <string name="profile_artwork_loaded_from_discord">Hình ảnh hồ sơ đã được tải từ Discord.</string>
+    <string name="rpc_settings">Cài đặt RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL nút RPC phải sử dụng HTTP hoặc HTTPS.</string>
+    <string name="remember_bot_token">Ghi nhớ mã thông báo bot</string>
+    <string name="reset_to_english">Đặt lại sang tiếng Anh</string>
+    <string name="save_token">Lưu mã thông báo</string>
+    <string name="saving">Đang lưu…</string>
+    <string name="scanning_for_media">Đang quét phương tiện…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling cần cả tiêu đề bài hát và nghệ sĩ.</string>
+    <string name="show_album_name">Hiển thị tên album</string>
+    <string name="show_artist_name">Hiển thị tên nghệ sĩ</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Đăng nhập lại để tải chi tiết hồ sơ Discord.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Đã đăng xuất khỏi Discord; mã thông báo OAuth2 đã bị thu hồi.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Đã đăng xuất. Không tìm thấy phiên OAuth2 đã lưu.</string>
+    <string name="signing_out_of_discord">Đang đăng xuất khỏi Discord...</string>
+    <string name="signing_out">Đang đăng xuất…</string>
+    <string name="starting_discord_oauth2_login">Đang bắt đầu đăng nhập OAuth2 của Discord...</string>
+    <string name="system_default">Mặc định hệ thống</string>
+    <string name="update_presence">Cập nhật trạng thái</string>
+    <string name="user_token">Mã thông báo người dùng</string>
+    <string name="asset_key_or_url">khóa tài sản hoặc URL</string>
+    <string name="hover_text">văn bản khi rê chuột</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings mã thông báo</string>
+</resources>

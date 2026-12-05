@@ -1,0 +1,772 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Rapida</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Bonvenon</string>
+    <string name="features">Trajtoj</string>
+    <string name="account">Konto</string>
+    <string name="display">Montrilo</string>
+    <string name="about">Pri</string>
+    <string name="settings">Agordoj</string>
+    <string name="advanced_settings">Altnivelaj agordoj</string>
+    <string name="general_settings">Ĝenerala</string>
+    <string name="language">Lingvo</string>
+    <string name="version">Versio</string>
+    <string name="more">Pli</string>
+    <string name="coming_soon">Baldaŭ havebla</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Ŝaltita</string>
+    <string name="state_off">Malŝaltita</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Jes</string>
+    <string name="cancel">Nuligi</string>
+    <string name="confirm">Konfirmi</string>
+    <string name="save">Konservi</string>
+    <string name="delete">Forigi</string>
+    <string name="clear">Vakigi</string>
+    <string name="clear_all_fields">Vakigi ĉiujn kampojn</string>
+    <string name="copy">Kopii</string>
+    <string name="copied_to_clipboard">Kopiita al tondejo</string>
+    <string name="paste">Alglui</string>
+    <string name="update">Ĝisdatigo</string>
+    <string name="restart">Rekomenci</string>
+    <string name="stop">Halti</string>
+    <string name="exit">Eliri</string>
+    <string name="skip">Preterlasi</string>
+    <string name="search">Serĉi</string>
+    <string name="search_placeholder">Serĉi…</string>
+    <string name="selected">Elektita</string>
+    <string name="are_you_sure">Ĉu vi certas?</string>
+    <string name="retry">Reprovi</string>
+    <string name="learn_more">Lerni pli</string>
+    <string name="mandatory">Deviga</string>
+    <string name="optional">Laŭvola</string>
+    <string name="auto_scroll">Aŭtomata rulumo</string>
+    <string name="compact_mode">Kompakta reĝimo</string>
+    <string name="developer_mode">Disvolva modo</string>
+    <string name="idling_notification">Neaktiva…</string>
+    <string name="no_internet_connection">Neniu interreta konekto</string>
+    <string name="unknown_error">Okazis neatendita eraro</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Aldoni RPC</string>
+    <string name="home_add_rpc_tooltip">Aldoni novan RPC-instancon (Amaskomunikila, Mana aŭ Propra)</string>
+    <string name="add_rpc_select_type">Elekti tipon de RPC:</string>
+    <string name="choose_rpc">Elekti RPC</string>
+    <string name="rich_presence_active">Rich Presence aktiva</string>
+    <string name="stop_rpc">Haltigi RPC</string>
+    <string name="stop_rpc_toast">Ĉiuj servoj haltigitaj</string>
+    <string name="service_enabled">Servo ebligita</string>
+    <string name="hide_on_pause">Kaŝi RPC dum paŭzo</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Detekto de aplikaĵoj RPC</string>
+    <string name="app_detection_rpc_details">Kizzy permesas al vi kunhavigi vian nunan aktivecon en Discord per detekto de aplikaĵoj RPC detektante, kiun aplikaĵon vi uzas sur via aparato.</string>
+    <string name="enable_app_detection_rpc">Ebligi detekton de aplikaĵoj RPC</string>
+    <string name="start_app_detection_rpc">Starti detekton de aplikaĵoj RPC</string>
+    <string name="start_app_detection_rpc_toast">Detekto de aplikaĵoj RPC komenciĝis</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Amaskomunikila RPC</string>
+    <string name="media_rpc_details">Uzas vian nunan kombinaĵon de amaskomunikiloj por Discord per Media RPC.</string>
+    <string name="enable_media_rpc">Ebligi Media RPC</string>
+    <string name="start_media_rpc">Starti Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC komenciĝis</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Propra RPC</string>
+    <string name="custom_rpc_details">Permesas krei propran riĉan ĉeeston per Custom RPC.</string>
+    <string name="enable_custom_rpc">Ebligi propran RPC</string>
+    <string name="start_custom_rpc_toast">Propra RPC startita</string>
+    <string name="custom_rpc_running">Propra RPC funkcias</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Permesas difini vian Discord-ĉeeston per antaŭdifinitaj agordoj per Console RPC.</string>
+    <string name="enable_console_rpc">Ebligi RPC de konzolo</string>
+    <string name="start_console_rpc_toast">Konzola RPC startita</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Mana RPC</string>
+    <string name="manual_rpc_details">Rotacias inter detekto de aplikaĵoj RPC kaj Media RPC.</string>
+    <string name="enable_manual_rpc">Ebligi manan RPC</string>
+    <string name="start_manual_rpc">Starti manan RPC</string>
+    <string name="start_manual_rpc_toast">Mana RPC komenciĝis</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Starti aplikaĵon nun</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Nomo: Nomo de ludo aŭ aplikaĵo</string>
+    <string name="activity_type_label">Tipo: Kion faras la ludanto (ekz. “Ludi”, “Spekti”, “Aŭskulti”)</string>
+    <string name="custom_activity_type_desc">Anstataŭas la defaŭltan agadtipon. Funkcias nur por
+        amaskomunikiloj kaj eksperimenta RPC.</string>
+    <string name="activity_type_invalid">Enigu validan agadtipon (0-5, ekskludante 4)</string>
+    <string name="activity_type_not_rich_presence">Propra stato (4) kaj Hang-stato (6) ne estas montrataj kiel kartoj de Rich Presence</string>
+    <string name="activity_details_label">Detaloj: Ĉefa priskribo</string>
+    <string name="enter_details">Enigi detalojn</string>
+    <string name="activity_state_label">Stato: Sekundara stato</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Ludas ludon</string>
+    <string name="activity_listening_title">Aŭskultas %1$s</string>
+    <string name="activity_watching_title">Spektas %1$s</string>
+    <string name="activity_competiting_title">Konkuras en %1$s</string>
+    <string name="activity_competitive">Konkurenciva</string>
+    <string name="activity_streaming_title">Fluigas ĉe %1$s</string>
+    <string name="activity_type_playing">Ludas</string>
+    <string name="activity_type_streaming">Fluigado</string>
+    <string name="activity_type_listening">Aŭskultas</string>
+    <string name="activity_type_watching">Spektas</string>
+    <string name="activity_type_custom_status">Propra stato</string>
+    <string name="activity_type_competing">Konkuras</string>
+    <string name="activity_type_hang_status">Hang-stato</string>
+    <string name="activity_type_auto">Aŭtomate</string>
+    <string name="activity_fallback_music">muziko</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Aŭtomata · %1$s</string>
+    <string name="auto_detect_activity_type">Aŭtomate detekti la tipon de agado</string>
+    <string name="auto_detect_activity_type_desc">Muzikaj aplikaĵoj estas detektataj kiel muziko kaj videoaplikaĵoj kiel video, do YouTube Music plu ne aperas kiel ludo. La tipo elektita por unu sola aplikaĵo ĉiam havas prioriton.</string>
+    <string name="activity_type_fallback_desc">Uzata por aplikaĵoj ne rekonataj kaj por ĉiu aplikaĵo kiam aŭtomata detekto estas malŝaltita.</string>
+    <string name="custom_activity_status">Propra agadstato</string>
+    <string name="custom_activity_status_desc">Anstataŭas la defaŭltan agadstaton</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Enreta</string>
+    <string name="status_idle">Neaktiva</string>
+    <string name="status_dnd">Ne ĝeni</string>
+    <string name="status_invisible_offline">Nevidebla kaj montrata kiel eksterreta</string>
+    <string name="status_offline">Eksterreta</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Grupo: Montras la grupgrandecen kaj kapaciton</string>
+    <string name="party_max">Maksimuma grandeco de grupo</string>
+    <string name="user_profile_party">(%1$d el %2$d)</string>
+    <string name="party_invalid_number">La grandeco de grupo devas esti entjero</string>
+    <string name="party_less_than_zero">La grandeco de grupo devas esti pli granda ol nulo</string>
+    <string name="party_greater_than_max">La nuna grandeco de grupo ne devas superi la maksimuman</string>
+    <string name="party_max_cannot_be_empty">La maksimuma grandeco de grupo ne povas esti malplena</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Ebligi tempstampojn</string>
+    <string name="activity_start_timestamps">Komencaj tempstampoj</string>
+    <string name="activity_stop_timestamps">Finaj tempstampoj</string>
+    <string name="start_timestamp_ms">Komenca tempstampo (en milisekundoj)</string>
+    <string name="end_timestamp_ms">Fina tempstampo (en milisekundoj)</string>
+    <string name="timestamp_mode">Reĝimo de tempstampo</string>
+    <string name="timestamp_mode_default">Amaskomunikiloj / Aplikaĵo (defaŭlta)</string>
+    <string name="timestamp_mode_current">Sama kiel la nuna horo de la tago</string>
+    <string name="timestamp_mode_custom">Propra</string>
+    <string name="time_elapsed">%1$s pasis</string>
+    <string name="time_left">%1$s restas</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Platformo de aktiveco</string>
+    <string name="platform_none_desktop">Nenio (Labortablo)</string>
+    <string name="platform_desktop">Labortablo</string>
+    <string name="platform_web">Reto</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Butonoj de RPC</string>
+    <string name="button1_label">Teksto de butono 1 de aktiveco</string>
+    <string name="button1_url">URL de butono 1</string>
+    <string name="button2_label">Teksto de butono 2 de aktiveco</string>
+    <string name="button2_url">URL de butono 2</string>
+    <string name="activity_button_max_character">Maksimuma nombro da signoj estas 31</string>
+    <string name="use_custom_buttons">Uzi proprajn butonojn</string>
+    <string name="use_custom_buttons_desc">Uzi antaŭdifinitajn butonojn por montri en Media RPC kaj detekto de aplikaĵoj RPC.</string>
+    <string name="stream_url">Fluo-URL</string>
+    <string name="stream_url_info">Nur URL-oj de https://twitch.tv/ kaj https://youtube.com/ funkcios.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL de detaloj</string>
+    <string name="rpc_state_url">URL de stato</string>
+    <string name="rpc_large_url">URL de granda bildo</string>
+    <string name="rpc_small_url">URL de malgranda bildo</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Granda bildo de aktiveco</string>
+    <string name="small_image">Malgranda bildo de aktiveco</string>
+    <string name="large_text">Granda teksto de aktiveco</string>
+    <string name="small_text">Malgranda teksto de aktiveco</string>
+    <string name="browse_files">Foliumi dosierojn</string>
+    <string name="upload_image">Alŝuti bildon</string>
+    <string name="show_cover_art">Montri kovrilan bildon</string>
+    <string name="show_cover_art_desc">Montri kovrilan bildon de albumo kiel grandan bildon</string>
+    <string name="rpc_hide_cover_art">Kaŝi kovrilajn bildojn</string>
+    <string name="rpc_hide_cover_art_desc">Montri nur tekston en ĉiuj tipoj de RPC (amaskomunikiloj, propra, konzolo, Mana). Kovriloj ne aperos en Discord.</string>
+    <string name="rpc_default_cover_art_large">Defaŭlta granda kovrila bildo</string>
+    <string name="rpc_default_cover_art_large_desc">URL de bildo uzota kiel granda kovrila bildo, kiam la sciigo havas neniun kovrilon</string>
+    <string name="rpc_default_cover_art_small">Defaŭlta malgranda kovrila bildo</string>
+    <string name="rpc_default_cover_art_small_desc">URL de bildo uzota kiel malgranda kovrila bildo, kiam la sciigo havas neniun kovrilon</string>
+    <string name="use_low_res_icon">Uzi bildojn kun malalta rezolucio</string>
+    <string name="use_low_res_icon_desc">Uzi aplikaĵan ikonon kun pli malalta rezolucio por montri en RPC
+        (ŝaltu tion, se la RPC kraŝas). Tiu agordo ankaŭ aplikiĝos al aplikaĵoj.</string>
+    <string name="delete_saved_icon_urls">Forigi konservitajn ligilojn de ikonoj</string>
+    <string name="delete_saved_icon_urls_desc">Forigi URL-ojn de aplikaĵaj ikonoj konservitajn en lokaj dosieroj (Uzu tion nur
+        laŭbezone, ĉar ĝi denove sendos bildojn al Discord-serviloj, kio konsumos pli da
+        datumoj)</string>
+    <string name="use_imgur_desc">Uzi Imgur kiel alternativan bildprokurilon.</string>
+    <string name="set_imgur_client_id">Agordi Imgur Client ID</string>
+    <string name="set_imgur_client_id_desc">Se bildoj ne montriĝas uzante Imgur, vi povas provi
+        agordi vian propran Client ID</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Antaŭrigardi RPC</string>
+    <string name="config_name">Nomo de agordo</string>
+    <string name="config_name_empty">La nomo de agordo ne povas esti malplena</string>
+    <string name="load_config">Ŝargi el dosieroj</string>
+    <string name="save_config">Konservi agordon</string>
+    <string name="delete_configs">Forigi agordon</string>
+    <string name="share_config">Kunhavigi agordon</string>
+    <string name="select_a_config">Elekti agordon</string>
+    <string name="configs_directory">Dosierujo de agordoj</string>
+    <string name="custom_rpc_directory">Dosierujo por konservi agordojn de propra RPC</string>
+    <string name="select_directory">Elekti dosierujon</string>
+    <string name="saved_config_toast">Sukcese konservita &quot;%1$s&quot;</string>
+    <string name="error_saving_config_toast">Eraro dum konservado de agordo</string>
+    <string name="delete_config_successfully_toast">%1$s estis sukcese forigita</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Agordi la konfiguron de la antaŭa rulo en kampojn de
+        propra RPC</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Aŭtomate agordi kampojn en propra RPC
+        el la lasta rulo de RPC</string>
+    <string name="copy_to_custom_rpc">Kopii al propra RPC</string>
+    <string name="copy_to_custom_rpc_desc">Kopii la nunan amaskomunikilan/manan ĉeeston al la redaktilo de propra RPC</string>
+    <string name="copied_to_custom_rpc">Kopiita al agordo de propra RPC</string>
+    <string name="copy_to_custom_rpc_no_presence">Nenia ĉeesto por kopii</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Tabulo de propra RPC</string>
+    <string name="custom_rpc_board_open">Malfermi tabulon de propra RPC</string>
+    <string name="custom_rpc_board_open_desc">Administri kaj aktivigi proprajn tabulojn de ĉeesto</string>
+    <string name="custom_rpc_board_add">Aldoni tabulon</string>
+    <string name="custom_rpc_board_edit">Redakti tabulon</string>
+    <string name="custom_rpc_board_delete">Forigi tabulon</string>
+    <string name="custom_rpc_board_activate">Aktivigi</string>
+    <string name="custom_rpc_board_deactivate">Malaktivigi</string>
+    <string name="custom_rpc_board_label">Etikedo de tabulo</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Propra RPC</string>
+    <string name="rpc_tab_console_presets">Konzola RPC</string>
+    <string name="rpc_tab_console_presets_desc">Elektu antaŭkontrolon por rapide agordi Console RPC. Vi povas fikti ĉiun valoron poste en la langeto Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">Reen al al agordoj de Custom RPC</string>
+    <string name="console_options_title">Opcioj de RPC de konzolo</string>
+    <string name="console_presets_title">Antaŭagordoj</string>
+    <string name="console_games_title">Ludoj</string>
+    <string name="console_preset_games">Antaŭagorditaj ludoj</string>
+    <string name="console_detected">Detektita</string>
+    <string name="console_detected_in_game">En la ludo</string>
+    <string name="console_detected_games">Detektitaj ludoj</string>
+    <string name="console_detected_hint">Klaku por uzi ĉi tiun ludon por Console RPC</string>
+    <string name="console_game_selected">%1$s elektita por RPC de konzolo</string>
+    <string name="console_auto_detect">Aŭtomata detekto de DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Inkluzigi falsajnajn konstruebilojn</string>
+    <string name="console_preset_name">Nomo de antaŭagordo</string>
+    <string name="console_preset_new">Nova antaŭagordo</string>
+    <string name="console_preset_edit">Redakti antaŭagordon</string>
+    <string name="console_preset_applied">Antaŭagordo aplikita</string>
+    <string name="console_preset_delete_title">Forigi antaŭagordon?</string>
+    <string name="console_preset_delete_desc">La antaŭagordo estos forigita el la listo. Enkonstruitaj antaŭagordoj ne povas esti forigitaj.</string>
+    <string name="console_preset_embedded">Enkonstruita</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Elekto de aplikaĵo</string>
+    <string name="app_preferences">Aplikaĵaj preferoj</string>
+    <string name="app_preferences_desc">Elekti, kiuj aplikaĵoj estas ebligitaj por mana RPC</string>
+    <string name="turn_on_all_apps">Ŝalti ĉiujn aplikaĵojn</string>
+    <string name="turn_on_all_apps_desc">Ŝalti Media RPC por ĉiuj aplikaĵoj</string>
+    <string name="turn_off_all_apps">Malŝalti ĉiujn aplikaĵojn</string>
+    <string name="turn_off_all_apps_desc">Malŝalti Media RPC por ĉiuj aplikaĵoj</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Ebligi nomon de artisto</string>
+    <string name="enable_album_name">Ebligi nomon de albumo</string>
+    <string name="show_app_icon">Montri aplikaĵan ikonon</string>
+    <string name="show_channel_icon">Montri kanalan ikonon</string>
+    <string name="show_channel_icon_desc">Montri la avataron de video/kanalo kiel malgrandan bildon (nur por video/muziko de ununura kanalo)</string>
+    <string name="show_playback_state">Montri ludstaton</string>
+    <string name="show_song_as_title">Montri kanton kiel titolon</string>
+    <string name="show_app_name_in_details">Montri nomon de aplikaĵo en detaloj</string>
+    <string name="show_app_name_in_details_desc">Aldoni \&quot; • nomo de aplikaĵo\&quot; al la linio de detaloj (linio 2) de la ĉeesto de Media RPC</string>
+    <string name="media_rpc_use_apps_rpc">Montri aplikaĵojn &amp; ludojn</string>
+    <string name="media_rpc_use_apps_rpc_desc">Kiam nenio ludas, montri la nun malfermitan aplikaĵon aŭ ludon kiel vian Discord-agadon</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Aldoni butonon por amaskomunikiloj</string>
+    <string name="use_youtube_button_desc">Aŭtomate aldoni klakeblan butonon (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) dum ludado de amaskomunikiloj</string>
+    <string name="link_to_artist_channel">Ligo al kanalo de artisto</string>
+    <string name="link_to_artist_channel_desc">Aldonas duan butonon, kiu ligas al la artisto de la ludata amaskomunikilo</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Permesi al mana RPC detekti funkciantajn aplikaĵojn</string>
+    <string name="manual_rpc_detect_media">Permesi al mana RPC detekti amaskomunikilan ludadon</string>
+    <string name="manual_rpc_detect_artist">Permesi al mana RPC montri nomon de artisto</string>
+    <string name="manual_rpc_detect_album">Permesi al mana RPC montri nomon de albumo</string>
+    <string name="manual_rpc_title_toggle">Titolo</string>
+    <string name="manual_rpc_title_toggle_desc">Montri informojn pri kanto en la titolo de aktiveco
+        anstataŭ la nomo de aplikaĵo</string>
+    <string name="title_source_song">Nomo de kanto</string>
+    <string name="title_source_artist">Artisto</string>
+    <string name="rpc_settings_button_configs">Agordo de butonoj por Media RPC kaj detekto de aplikaĵoj RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Nomo de aplikaĵo</string>
+    <string name="completion_app_name_detected">Detektita nomo de aplikaĵo</string>
+    <string name="completion_media_title">Titolo de kanto/video</string>
+    <string name="completion_media_artist">Ĉefa artisto</string>
+    <string name="completion_media_author">Ĉefa aŭtoro</string>
+    <string name="completion_media_album">Nomo de albumo</string>
+    <string name="completion_media_album_artist">Artisto de albumo</string>
+    <string name="completion_media_duration">Daŭro de trako</string>
+    <string name="completion_media_writer">Verkisto</string>
+    <string name="completion_media_composer">Komponisto</string>
+    <string name="completion_battery">Nivelo de baterio</string>
+    <string name="completion_playback">Stato de ludado</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Enkonuri per Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Enkonuri per loka Discord-aplikacio</string>
+    <string name="paste_account_token">Algluu manue vian kontan ĵetonon</string>
+    <string name="logged_in">Ensalutinta</string>
+    <string name="logout">Elsaluti</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Aplikaĵa ID</string>
+    <string name="custom_application_id">Aplikaĵa ID de propra agado</string>
+    <string name="custom_application_id_desc">Anstataŭas la defaŭltan Discord Application ID</string>
+    <string name="application_id_invalid">Bonvolu enigi validan Aplikaĵan ID</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Metodo de konekto</string>
+    <string name="rpc_connection_method_desc">Elektu kiel Kizzy konektas al Discord</string>
+    <string name="currently_using">Nune uzata: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (via Discord-konto)</string>
+    <string name="rpc_connection_method_local">Loka aplikaĵo Discord (sen ensaluto)</string>
+    <string name="discord_oauth2_authorize">Konekti al Discord</string>
+    <string name="discord_oauth2_authorize_desc">Permesu al Kizzy montri vian aktivecon en via Discord-profilo</string>
+    <string name="discord_oauth2_client_id">Discord OAuth Client ID</string>
+    <string name="discord_oauth2_client_id_desc">Laŭvola Discord Application ID (Client ID) el https://discord.com/developers/applications. Lasu malplena por uzi la Gateway-konekton.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC-aplikaĵo %1$s</string>
+    <string name="tap_to_authorize_app">Tuŝetu por aŭtorizi la aplikaĵon %1$s</string>
+    <string name="authorized_app">Aŭtorizita • aplikaĵo %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC-aplikaĵo %1$s aŭtorizita</string>
+    <string name="authorization_failed">Aŭtorizado malsukcesis</string>
+    <string name="unexpected_error">Neatendita eraro: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Uzantprofilo</string>
+    <string name="go_to_profile">Iri al profilo</string>
+    <string name="user_profile_bio">Biografio</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Ankoraŭ nenia biografio.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">La biografio ne haveblas per Discord OAuth2. Ensalutu per konta ĵetono por montri ĝin.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Vidi plenan biografion</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Montri malpli</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Malfermi antaŭvidon de RPC</string>
+    <string name="user_profile_special_button">Speciala butono</string>
+    <string name="user_profile_error">Ne eblis ĝisdatigi la uzantprofilo:</string>
+    <string name="no_internet_user_profile">Neniu interreta konekto. Provu denove poste.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Malhela etoso</string>
+    <string name="amoled_theme">AMOLED-temo</string>
+    <string name="follow_system">Sekvi sistemon</string>
+    <string name="dynamic_color">Dinamika koloro</string>
+    <string name="dynamic_color_desc">Apliki kolorojn de tapetoj</string>
+    <string name="primary_color">Ĉefa koloro</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Stilo de temo</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Elekti la dezajnsistemon uzatan en la tuta aplikaĵo</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Aranĝo</string>
+    <string name="setup_desc">Antaŭ ol daŭrigi, rekomendas plenumi la necesajn agojn
+        por certigi, ke ĉiuj funkcioj de la aplikaĵo funkcias.</string>
+    <string name="discord_setup_title">Antaŭ ol komenci</string>
+    <string name="discord_setup_desc">Certiĝu, ke Discord permesas montri vian agadon en via profilo.</string>
+    <string name="discord_step1_title">Paŝo 1: Malfermi privatecajn agordojn</string>
+    <string name="discord_step1_content">Malfermu la aplikaĵon Discord → klaku vian „Vi“-piktogramon (profilfoto) → klaku Agordoj (⚙️) → ruluĝu malsupren kaj klaku „Enhavo kaj sociaj retoj“ (aŭ „Privateco de agado“ en pli malnovaj versioj de la aplikaĵo).</string>
+    <string name="discord_step2_title">Paŝo 2: Ŝalti agadon kunhavigon</string>
+    <string name="discord_step2_content">Trovu „Kunhavigi mian agadon“ kaj ŝaltu ĝin. Sub „Kie mi kunhavigas agon“, elektu „Kunhavigi ĉe ĉiuj serviloj“. Ruluĝu al „Miaj serviloj“ kaj ŝaltu la servilojn, kie vi volas vidi vian staton.</string>
+    <string name="discord_step3_title">Paŝo 3: Kontroli vian retan staton</string>
+    <string name="discord_step3_content">Tuŝu vian Staton (sub via uzantnomo) kaj elektu Enreta, Senokupa aŭ Ne ĝenu. ⚠️ Ne uzu Kaŝebla — Discord kaŝas la agadon de Kizzy kiam vi estas Kaŝebla.</string>
+    <string name="discord_tip_title">Ĉu vi ne trovas „Kunhavigi mian agadon“?</string>
+    <string name="discord_tip_content">Kelkaj mobilaj versioj de Discord kaŝas ĉi tiun ŝaltilon. Malfermu discord.com en Chrome → eŝaltu „Labortabla retejo“ → )-&gt; aligu → Agordoj (⚙️) → Privateco de agado → ŝaltu „Kunhavigi mian agadon“.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Permeso necesas</string>
+    <string name="permission_granted">Donita</string>
+    <string name="permission_not_granted">Ne donita – klaku por permesi</string>
+    <string name="grant_permission">Doni permeson</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Aliro al stokado</string>
+    <string name="request_for_storage_access">Permeso pri stokado necesas por ke la agordaj funkcioj
+        funkciu. Bonvolu doni la permeson.</string>
+    <string name="text_after_permission_denied">Aliro al stokado gravas por ke tiu aplikaĵo konservu
+        agordojn en publikaj dosierujoj. Bonvolu doni la permeson.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Permeso pri aliro al sciigoj</string>
+    <string name="usage_access">Necesas aliro al uzado</string>
+    <string name="usage_access_desc">Paŝo 1: Malfermu informojn pri la aplikaĵo (⋮ → Permesi limigitajn agordojn), poste paŝo 2: ŝaltu aliron al uzado.</string>
+    <string name="allow_usage_access">Permesi aliron al uzado</string>
+    <string name="allow_usage_access_desc">Paŝo 2: Malfermu la agordojn pri aliro al uzado kaj ŝaltu Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Aliro al uzado necesas por detekto de aplikaĵoj RPC. Bonvolu doni ĝin en Agordoj.</string>
+    <string name="post_notification">Sendi sciigon</string>
+    <string name="request_for_post_notification">Doni permeson montri sciigon</string>
+    <string name="request_for_notification_access">Aliro al sciigoj necesas por ke la aplikaĵo eltirou informojn pri amaskomunikiloj. En la malfermita listo de agordoj, trovu kaj frapetu \&quot;Kizzy-Enhanced\&quot;, poste ŝaltu la ŝaltilon.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Baterioptimigo</string>
+    <string name="battery_optimization_desc">Tenir Kizzy funkcianta fone por ke Discord Rich Presence ne haltu post iom da tempo</string>
+    <string name="battery_optimization_unrestricted">Senlimigita</string>
+    <string name="battery_optimization_restricted">Limigita</string>
+    <string name="background_data_usage">Fona uzado de datumoj</string>
+    <string name="background_data_usage_desc">Permesu al Kizzy uzi moveblajn datumojn en la fono, por ke Rich Presence daŭre funkcias dum la aplikaĵo estas fermita</string>
+    <string name="background_data_usage_allowed">Permesita</string>
+    <string name="background_data_usage_restricted">Restriktita</string>
+    <string name="background_data_open_settings">Malfermu datumajn agordojn</string>
+    <string name="background_data_settings_error">Ne eblas malfermi fonajn datumajn agordojn sur ĉi tiu aparato</string>
+    <string name="background_data_fallback_hint">Se via aparato malfermis informojn pri Apliko, serĉu Fonajn datumojn, Datuman uzadon aŭ Baterion/Apon-baterioŝparilon kaj permesu fonan agadon</string>
+    <string name="use_a_vpn_desc">La ensaluto en Discord eble ne funkcios en via lando sen VPN/DPI.
+        Bonvolu uzi VPN/DPI por daŭrigi.</string>
+    <string name="user_data_policy">Tiu aplikaĵo ne kolektas uzantajn datumojn</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Protokoloj (Logs)</string>
+    <string name="pause_logs">Pausigi protokolojn</string>
+    <string name="resume_logs">Daŭrigi protokolojn</string>
+    <string name="filter_logs">Filttri protokolojn</string>
+    <string name="log_level_verbose">VORTEMA</string>
+    <string name="log_level_debug">SENCIMIGA</string>
+    <string name="log_level_info">INFORMO</string>
+    <string name="log_level_warn">AVERTO</string>
+    <string name="log_level_error">ERARO</string>
+    <string name="jump_to_top">Salti supren</string>
+    <string name="jump_to_bottom">Salti malsupren</string>
+    <string name="save_logs_to_file">Konservi registrojn en dosiero</string>
+    <string name="logs_saved_toast">Registroj konserviĝis en %1$s</string>
+    <string name="logs_save_error">Malsukcesis konservi registrojn</string>
+    <string name="tap_to_collapse">Tuŝetu por kunfaldi</string>
+    <string name="app_crashed">Aplikaĵo kraŝis</string>
+    <string name="share_crash_logs">KUNHAVIGI PROTOKOLOJN</string>
+    <string name="share_crash_logs_desc">Bonvolu sendi la protokolojn en Discord-kanalo kun la jena
+        stacktrace :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Ŝanĝprotokolo</string>
+    <string name="update_check_for_update">Kontrolado de ĝisdatigo…</string>
+    <string name="update_no_updates_available">Neniuj ĝisdatigoj disponeblas</string>
+    <string name="update_installing">Instalado…</string>
+    <string name="update_download_error">Elŝuto malsukcesis. Provu denove.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Elŝutas deltaon</string>
+    <string name="ota_stage_applying_delta">Aplikas deltaon</string>
+    <string name="ota_stage_downloading_entry_bundle">Elŝutas la eniran pakon</string>
+    <string name="ota_stage_applying_entry_delta">Aplikas la eniran deltaon</string>
+    <string name="ota_stage_rebuilding_apk">Rekonstruas la APK</string>
+    <string name="ota_stage_downloading_update">Elŝutas ĝisdatigon</string>
+    <string name="ota_stage_verifying_checksum">Kontrolas la kontrolsumon</string>
+    <string name="ota_update_ready">Ĝisdatigo pretas</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) pretas por instali.</string>
+    <string name="ota_reconstructed_delta">Rekonstruita per ABI-delta-paĉo &amp; kontrolita.</string>
+    <string name="ota_full_apk_verified">Plena APK elŝutita &amp; kontrolita.</string>
+    <string name="ota_install">Instali</string>
+    <string name="ota_update_error">Eraro de ĝisdatigo</string>
+    <string name="update_status_ready">Preta</string>
+    <string name="update_status_preparing_delta">Preparas la eniran delta-paĉon...</string>
+    <string name="update_status_downloading_full">Elŝutas la plenan eldonan APK...</string>
+    <string name="update_status_patched_ready">Flikita APK pretas por instali</string>
+    <string name="update_status_full_ready">Plena APK pretas por instali</string>
+    <string name="update_status_update_ready">Ĝisdatigo pretas por instali</string>
+    <string name="update_status_installing">Malfermas la pak-instalilon...</string>
+    <string name="update_status_failed">Ĝisdatigo malsukcesis</string>
+    <string name="update_install_delta">Instali deltaon</string>
+    <string name="update_install_apk">Instali APK</string>
+    <string name="update_unable_launch_installer">Ne eblas lanĉi la instalilon</string>
+    <string name="update_prepare_failed">Malsukcesis prepari la ĝisdatigon</string>
+    <string name="update_enable_unknown_apps">Bonvolu ebligi \'Instali nekonatajn aplikaĵojn\' por Kizzy, poste reprovu.</string>
+    <string name="update_entry_delta_fallback">La enira delta-instalo ne finiĝis; elŝutas la plenan APK.</string>
+    <string name="apk_missing_or_unreadable">APK-dosiero mankas aŭ ne legeblas: %1$s</string>
+    <string name="apk_fileprovider_error">Eraro de la vojo de FileProvider: %1$s</string>
+    <string name="apk_no_installer">Neniu Android-paka instalilo haveblas sur ĉi tiu aparato</string>
+    <string name="apk_permission_denied">Permeso ne donita dum lanĉo de la APK-instalilo</string>
+    <string name="apk_installer_launch_failed">Malsukcesis lanĉi la APK-instalilon</string>
+    <string name="apk_unknown_sources_error">Ne eblas malfermi la agordojn de Nekonataj aplikaĵoj</string>
+    <string name="auto_check_update">Aŭtomate kontroli ĝisdatigon</string>
+    <string name="auto_check_update_desc">Aŭtomate kontroli novajn versiojn de la aplikaĵo dum lanĉo.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">LEGINMIN (README)</string>
+    <string name="github_readme_desc">Kontroli la GitHub-deponejon</string>
+    <string name="github_latest_release">&quot;Plej nova eldono &quot;</string>
+    <string name="github_latest_release_desc">Serĉi novan version kaj ŝanĝprotokolon</string>
+    <string name="github_discussions">GitHub-discutoj</string>
+    <string name="github_discussions_desc">Petu demandojn, raportu erarojn aŭ kunhavigu rimarkojn</string>
+    <string name="github_issue">GitHub-problemo</string>
+    <string name="github_issue_desc">Sendi problemon por raporto pri eraro aŭ peto pri funkcio</string>
+    <string name="privacy_policy">Privateca politiko</string>
+    <string name="privacy_policy_desc">Kontroli la privatecan politikon</string>
+    <string name="credits">Kreditoj</string>
+    <string name="credits_desc">Danko al uzitaj bibliotekoj kaj kontribuantoj</string>
+    <string name="design_credits">Dankoj pri dezajno</string>
+    <string name="contributors">Kontribuantoj</string>
+    <string name="drawer_subtitle_help">HELPO</string>
+    <string name="drawer_faq">Oftaj demandoj</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Ebligi Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Uzantnomo</string>
+    <string name="lastfm_password">Pasvorto</string>
+    <string name="lastfm_login">Ensaluti</string>
+    <string name="lastfm_logout">Elsaluti</string>
+    <string name="lastfm_get_token">Akiri ĵetonon</string>
+    <string name="lastfm_get_session">Akiri sesion</string>
+    <string name="lastfm_authenticated">Aŭtentikigita</string>
+    <string name="lastfm_not_authenticated">Ne aŭtentikigita</string>
+    <string name="lastfm_show_password">Montri pasvorton</string>
+    <string name="lastfm_hide_password">Kaŝi pasvorton</string>
+    <string name="login_with_username_password">Ensaluti per Uzantnomo/Pasvorto</string>
+    <string name="lastfm_authorize_toast">Aŭtorizu en la retumilo, poste alklaku Akiri sesion</string>
+    <string name="lastfm_enter_credentials">Unue enigu uzantnomon kaj pasvorton</string>
+    <string name="lastfm_get_session_failed">Akiro de sesio de Last.fm malsukcesis: %1$s</string>
+    <string name="lastfm_login_failed">Ensaluto ĉe Last.fm malsukcesis</string>
+    <string name="lastfm_login_failed_detail">Ensaluto ĉe Last.fm malsukcesis: %1$s</string>
+    <string name="lastfm_logged_in">Ensalutinta ĉe Last.fm</string>
+    <string name="lastfm_logged_in_as">Ensalutinta ĉe Last.fm kiel %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Ebligi Libre.fm</string>
+    <string name="librefm_api_key">API-ŝlosilo de Libre.fm</string>
+    <string name="librefm_secret">API-sekreto de Libre.fm</string>
+    <string name="librefm_username">Uzantnomo de Libre.fm</string>
+    <string name="librefm_password">Pasvorto de Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Ebligi ListenBrainz</string>
+    <string name="listenbrainz_user_token">Uzanta ĵetono</string>
+    <string name="listenbrainz_user_token_desc">Ricevu vian ĵetonon el https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Uzanta ĵetono de ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Malfermu vian ListenBrainz-profilon per AuthTabIntent, kopiu vian Uzan ĵetonon, poste alglu ĝin malsupre.</string>
+    <string name="open_listenbrainz_profile">Malfermi ListenBrainz-profilon</string>
+    <string name="connected_as">Konektita kiel %1$s</string>
+    <string name="verify_and_save">Kontroli &amp; Konservi</string>
+    <string name="listenbrainz_enter_token_first">Unue enigu vian uzantan ĵetonon de ListenBrainz</string>
+    <string name="listenbrainz_token_saved">Ĵetono de ListenBrainz konservita</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Montri nunan grandecon de grupo</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Ranglisto de Discord</string>
+    <string name="discord_leaderboard_desc">Afiŝi rangliston en Discord-kanalon</string>
+    <string name="discord_leaderboard_enabled">Ebligi rangliston de Discord</string>
+    <string name="discord_leaderboard_bot_token">Ĵetono de roboto</string>
+    <string name="discord_leaderboard_bot_token_desc">Discord-bot-ĵetono kun kanalaliro</string>
+    <string name="discord_leaderboard_channel_id">ID de kanalo</string>
+    <string name="discord_leaderboard_channel_id_desc">ID de Discord-kanalo por afiŝoj de ranglisto</string>
+    <string name="discord_leaderboard_interval">Intervalo de ĝisdatigo (minutoj)</string>
+    <string name="discord_leaderboard_interval_desc">Kiom ofte afiŝi ĝisdatigojn de ranglisto</string>
+    <string name="discord_leaderboard_max_entries">Maksimumo da eniroj</string>
+    <string name="discord_leaderboard_max_entries_desc">Maksimuma nombro da eniroj por afiŝo</string>
+    <string name="discord_leaderboard_title">Titolo de ranglisto</string>
+    <string name="discord_leaderboard_title_desc">Titolo de enkonstruita mesaĝo</string>
+    <string name="discord_leaderboard_description">Priskribo</string>
+    <string name="discord_leaderboard_description_desc">Priskribo de enkonstruita mesaĝo</string>
+    <string name="discord_leaderboard_submit_score">Sendi poentaron</string>
+    <string name="discord_leaderboard_submit_score_desc">Mane sendi poentaron al ranglisto</string>
+    <string name="discord_leaderboard_connection">Konekto</string>
+    <string name="discord_leaderboard_embed">Enkonstruita mesaĝo</string>
+    <string name="discord_leaderboard_updates">Ĝisdatigoj</string>
+    <string name="discord_leaderboard_top_entries">Plej bonaj eniroj</string>
+    <string name="discord_leaderboard_no_entries">Ankoraŭ neniuj poentaroj senditaj.</string>
+    <string name="discord_leaderboard_post_now">Afiŝi nun</string>
+    <string name="discord_leaderboard_post_now_desc">Sendi la nunan rangliston al la agordita kanalo</string>
+    <string name="discord_leaderboard_post_success">Ranglisto afiŝita</string>
+    <string name="discord_leaderboard_post_failed">Ne eblis afiŝi la rangliston. Kontrolu la bot-ĵetonon, kanal-ID-on kaj permesojn.</string>
+    <string name="discord_leaderboard_no_scores">Ankoraŭ neniuj poentaroj por afiŝi.</string>
+    <string name="discord_leaderboard_config_missing">Aldonu bot-ĵetonon kaj kanal-ID-on por komenci afiŝi</string>
+    <string name="discord_leaderboard_invalid_value">Enigu validan valoron</string>
+    <string name="discord_leaderboard_player_name">Nomo de ludanto</string>
+    <string name="discord_leaderboard_score">Poentaro</string>
+    <string name="discord_leaderboard_game_id_optional">ID de ludo (laŭvola)</string>
+    <string name="discord_leaderboard_score_saved">Poentaro sendita</string>
+    <string name="discord_leaderboard_entry_points">%1$d poentoj</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Ni povis legi Discord Gateway-okazon; rekonakti se eble.</string>
+    <string name="api_key">API-ŝlosilo</string>
+    <string name="api_secret">API-sekreto</string>
+    <string name="activity_details">Aktivaj detaloj</string>
+    <string name="activity_large_image">Granda aktivaj bildo</string>
+    <string name="activity_large_text">Granda aktivaj teksto</string>
+    <string name="activity_name">Aktivaj nomo</string>
+    <string name="activity_state">Aktivaj estado</string>
+    <string name="activity_type">Aktivaj tipo</string>
+    <string name="all_rpc_modes_off">Ĉiuj RPC-modejoj malaktivaj</string>
+    <string name="app_detection">Aplikaciodetekto</string>
+    <string name="apply_custom_presence">Apliki personigitan ĉeeston</string>
+    <string name="artist_album">Arto · Albumo</string>
+    <string name="authorize">Autorizoj</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizu Music Presence en via retumilo, post kliku 'Finigi ensaluton'.</string>
+    <string name="auto_detect">Aŭtoma detektado</string>
+    <string name="bot_gateway_is_ready">Bot Gateway estas preta.</string>
+    <string name="bot_activity_updated">Bot-aktivaj aktualiĝis.</string>
+    <string name="bot_token">Bot-token</string>
+    <string name="browser_tabs">Retumil-fojloj</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Retumilo malfermiĝis. Atendo de Discord-akcepto...</string>
+    <string name="canceling_browser_sign_in">Nuligo de ensaluto en retumilo...</string>
+    <string name="channel">Kanalo</string>
+    <string name="connect">Konektiĝu</string>
+    <string name="connected_to_discord_desktop">Konektiĝita al Discord-komputero.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Konektiĝo al Discord Gateway kiel boto...</string>
+    <string name="connecting_to_discord_desktop">Konektiĝo al Discord-komputero...</string>
+    <string name="connecting">Konektiĝo…</string>
+    <string name="custom_rpc_applied">Personigita RPC aplikiĝis.</string>
+    <string name="dark">Maldekta</string>
+    <string name="desktop_rpc">Komputera RPC</string>
+    <string name="desktop_activity_updated">Komputera aktivaj aktualiĝis.</string>
+    <string name="detect_now">Detektu nun</string>
+    <string name="detection">Detektado</string>
+    <string name="detection_sources">Fontoj de detektado</string>
+    <string name="disconnect">Malkonekti</string>
+    <string name="disconnected">Malkonektiĝite.</string>
+    <string name="disconnecting">Malkonektiĝo...</string>
+    <string name="disconnecting_1">Malkonektiĝo…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway fermis la konekton; la kliento provos rekonectiĝi.</string>
+    <string name="discord_gateway_connection_ended">La Discord Gateway-konekto finiĝis.</string>
+    <string name="discord_login">Ensaluti al Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">La Discord OAuth-sesiio finiĝis; ensalutu denove.</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2-ensaluto malestis.</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2-ensaluto elpasigis tempon.</string>
+    <string name="discord_bot_token">Discord-boto-tokena</string>
+    <string name="discord_dark">Discord malhela</string>
+    <string name="discord_light">Discord hela</string>
+    <string name="discord_login_was_cancelled">La Discord-ensaluto estis malestis.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">CXiu RPC-butono bezonas etikedon kaj URL-on.</string>
+    <string name="enable_app_detection">Ebligi detektadon de aplikoj</string>
+    <string name="enter_a_discord_bot_token">Envenu Discord-boto-tokena.</string>
+    <string name="enter_a_listenbrainz_user_token">Envenu uzanto-tokena de ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Envenu aktivtron detalojn aŭ staĵon antaŭ konektiĝo.</string>
+    <string name="enter_an_activity_name">Envenu aktivtron nomon.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Envenu la numeran Discord-aplikacion ID-un unue.</string>
+    <string name="field_urls">Kampaj URL-oj</string>
+    <string name="finish_sign_in">Fini ensaluti</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Finiu unue la aŭtorizadon malfermitan en via foliumilo.</string>
+    <string name="follow_system_language">Sisteman lingvon sekvu</string>
+    <string name="idle_press_detect_now">Neaktiva — premu Detect nun</string>
+    <string name="last_fm_api_key">Last.fm API-schlüssel</string>
+    <string name="last_fm_api_secret">Last.fm API-sekreta</string>
+    <string name="libre_fm_api_key">Libre.fm API-schlüssel</string>
+    <string name="libre_fm_api_secret">Libre.fm API-sekreta</string>
+    <string name="light">Hela</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz ne uzas tiun aŭtorizadon.</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz-tokena konservita.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz uzas uzanto-tokena anstataŭ foliumila aŭtorizado.</string>
+    <string name="listening_to_music">Aŭskultant muzikon</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Ensalutita kiel boto. La tokena estas konservita cifrita en la OS-akordemagazenino.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Forensalutita; konservitaj boto-kredencialoj forhas.</string>
+    <string name="logging_out">Forensaluti…</string>
+    <string name="login">Ensaluti</string>
+    <string name="login_with_discord">Ensaluti kun Discord</string>
+    <string name="media_players">Media-ludiloj</string>
+    <string name="media_detection">Media-detektado</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">La media-tempo-lineo superas Discord-temparko-limitaron.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — klarigitejo de Kizzy Enhanced.</string>
+    <string name="native_now_playing">Nativa ludo nun</string>
+    <string name="no_about_me_text_is_set_on_this_account">Neniu pri-mia teksto estas agordita por ĉi tiu kontro.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Neniu propra avataro aŭ profil-bandero estas agordita.</string>
+    <string name="no_media_detected_yet">Neniu medio ankoraŭ detektita.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Neniu medio detektita. Ludu ion en subtenata apliko aŭ foliumilo.</string>
+    <string name="not_connected">Ne kunekta</string>
+    <string name="not_connected_1">Ne kunekta.</string>
+    <string name="not_logged_in">Ne ensalutinta</string>
+    <string name="not_signed_in">Ne estas konservita sesio</string>
+    <string name="numeric_application_id">Numera ID de la aplikaĵo</string>
+    <string name="open">Malfermi</string>
+    <string name="open_sign_in_link">Malfermi ensalutigon ligilon</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">La Discord ensalutigon ligilo estas malfermita en via foliumilo.</string>
+    <string name="opening_browser">Malfermi foliumilon…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">La ludo pozicio ne povas superi daŭron de trako.</string>
+    <string name="profile">Profilo</string>
+    <string name="profile_artwork_loaded_from_discord">Profil bildo ŝargita el Discord.</string>
+    <string name="rpc_settings">Agordoj de RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL-oj de butonoj de RPC devus uzi HTTP aŭ HTTPS.</string>
+    <string name="remember_bot_token">Rememoru token de robo</string>
+    <string name="reset_to_english">Resetti al angla</string>
+    <string name="save_token">Konservi token</string>
+    <string name="saving">Konservi…</string>
+    <string name="scanning_for_media">Skani por medioj…</string>
+    <string name="scrobbling">Scrobling</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobling bezonas trakon nomon kaj artikoliston.</string>
+    <string name="show_album_name">Montri albon nomon</string>
+    <string name="show_artist_name">Montri artikoliston nomon</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Ensalutu denove por ŝargi profilon detalojn de Discord.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Vi estas elsalutinta el Discord; la token de OAuth2 estas rektebligita.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Vi estas elsalutinta. Neniu konservita sesio de OAuth2 trovebla.</string>
+    <string name="signing_out_of_discord">Elsalutinta el Discord...</string>
+    <string name="signing_out">Elsalutinta…</string>
+    <string name="starting_discord_oauth2_login">Komenci Discord OAuth2 ensalutigon...</string>
+    <string name="system_default">Sistematika defaŭlta valoro</string>
+    <string name="update_presence">Ataliĝi ĉeeston</string>
+    <string name="user_token">Token de uzanto</string>
+    <string name="asset_key_or_url">aŝa ŝlosilo aŭ URL</string>
+    <string name="hover_text">hover-teksto</string>
+</resources>

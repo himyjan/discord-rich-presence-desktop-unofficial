@@ -1,0 +1,773 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">ཕེབས་པ་ལེགས།</string>
+    <string name="features">ནང་མཁན་།</string>
+    <string name="account">མིང་ཐོག</string>
+    <string name="display">མཚོགས།</string>
+    <string name="about">དོན་ལས</string>
+    <string name="settings">སྒྲ་གཞི།</string>
+    <string name="advanced_settings">མཐོང་འཕྲི་མཚོལ།</string>
+    <string name="general_settings">སྤྱི་དོགས།</string>
+    <string name="language">སྐད་ཡིག</string>
+    <string name="version">མཚན་སྤྱི།</string>
+    <string name="more">འཕར་མ།</string>
+    <string name="coming_soon">སྔོན་འགྲིམ།</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">སྦྱོང</string>
+    <string name="state_off">བཀག</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">ཡིན</string>
+    <string name="cancel">འདོར་བ།</string>
+    <string name="confirm">ངེས་འཛིན་བྱེད།</string>
+    <string name="save">ཉེན།</string>
+    <string name="delete">འཇིག</string>
+    <string name="clear">སྒྲ་སྐྱེད།</string>
+    <string name="clear_all_fields">ཁྱད་ཐོན་ཚང་སྒྲ་སྐྱེད།</string>
+    <string name="copy">བཤུས།</string>
+    <string name="copied_to_clipboard">ཀེར་བཤུག་ལས་བུད་ཡོད།</string>
+    <string name="paste">སྦྱར</string>
+    <string name="update">གསར་བྱོད།</string>
+    <string name="restart">གསར་བྱོད།</string>
+    <string name="stop">བཀག</string>
+    <string name="exit">འགྱོད</string>
+    <string name="skip">འདའིང་།</string>
+    <string name="search">བསྟོད།</string>
+    <string name="search_placeholder">བསྟོད…</string>
+    <string name="selected">འདེམས་ཟིན།</string>
+    <string name="are_you_sure">ཁྱེད་ངེས་བདེན་པ་ཡིན་ནམ།</string>
+    <string name="retry">ཡང་བསྐྱོང་།</string>
+    <string name="learn_more">དེ་ལྟར་ཤེས་པའི་ཕྱི་རྟོག</string>
+    <string name="mandatory">ངེས་དགོས་པ།</string>
+    <string name="optional">དགོས་ཀྱང་གིས་ལྟ</string>
+    <string name="auto_scroll">རང་འདོད་འཁོར་བ།</string>
+    <string name="compact_mode">བསྡུས་པའི་རྣམ་གཞི།</string>
+    <string name="developer_mode">བཟོ་སྐྲུན་པའི་ལམ་སྲོལ།</string>
+    <string name="idling_notification">ཐོག་མེད་པ…</string>
+    <string name="no_internet_connection">དབྱིངས་མེད།</string>
+    <string name="unknown_error">མིན་འབྱུང་བའི་འཁྲུ་བྱུང་བཞུགས།</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC་བསྣན་པ།</string>
+    <string name="home_add_rpc_tooltip">RPC་གསར་པ་ཞིག་བསྣན། (མེ་ཌི་ཡ། ལག་བཟོ། རང་བཟོ།)</string>
+    <string name="add_rpc_select_type">RPC་རྣམ་གྲངས་འདེམས་རོགས།</string>
+    <string name="choose_rpc">RPC གང་བསྟོད།</string>
+    <string name="rich_presence_active">Rich Presence སྤྲོད</string>
+    <string name="stop_rpc">RPC བཀག</string>
+    <string name="stop_rpc_toast">ཞིབ་ཏོག་ཚང་བཀག</string>
+    <string name="service_enabled">ཞིབ་ཏོག་འཇུག</string>
+    <string name="hide_on_pause">ཆུང་བསྟེན་གྱི་སྐབས RPC བསྦྲུབ</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">ཡིགེ་ངོས་འཛིན། RPC</string>
+    <string name="app_detection_rpc_details">Kizzyཁྱེད་ཀྱི་ད་ལྟའི་བྱེད་སྒོ་དབྱིངས་ཁང་གི་ Discord་དུ་ཡིགེ་ངོས་འཛིན་ RPCགིས་མཉམ་སྤྱོད་བྱེད་དུ་འཇུག་གི་ཡོད། ཁྱེད་ཀྱི་འཕྲུལ་ཆས་ནང་རྒྱུགས་མེད་ག་རེ་བཀོལ་ཡོད་པ་མཐོང་རྟགས་བྱས་ནས།</string>
+    <string name="enable_app_detection_rpc">ཡིགེ་ངོས་འཛིན་ RPCའཇུག</string>
+    <string name="start_app_detection_rpc">རྒྱུགས་མེད་མཐོང་རྟགས་ RPCའགོ་འཛུགས།</string>
+    <string name="start_app_detection_rpc_toast">རྒྱུགས་མེད་མཐོང་རྟགས་ RPCའགོ་འཛུགས་ཀྱི་བརྡ་ཐོར།</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">མེ་ཌི་ཡའི་ RPC</string>
+    <string name="media_rpc_details">ཁྱེད་ཀྱི་ད་ལྟའི་མེ་ཌི་ཡ་ཟུང་འབྲེལ་དེ་Media RPC་གིས་Discord་ཡི་ཆེད་དུ་བཀོལ་གྱི་ཡོད།</string>
+    <string name="enable_media_rpc">Media RPC འཇུག</string>
+    <string name="start_media_rpc">Media RPC འགོ་བྱེད།</string>
+    <string name="start_media_rpc_toast">Media RPC འགོ་བྱུང་བཞུགས།</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">རང་བཟོའི་ RPC</string>
+    <string name="custom_rpc_details">རང་བཟོའི་ Rich Presence་དེ་Custom RPC་གིས་བཟོ་བར་ཆོག་པ་བྱེད་ཀྱི་ཡོད།</string>
+    <string name="enable_custom_rpc">Custom RPC འཇུག</string>
+    <string name="start_custom_rpc_toast">Custom RPC འགོ་བྱུང་བཞུགས།</string>
+    <string name="custom_rpc_running">Custom RPC ལྟ་བྱུང་བཞུགས།</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">སྔོན་གྱིས་བཟོས་པའི་རང་བཞིན་གྱི་ཕྱོགས་བསྡུས་བཀོལ་ནས་Console RPC་གིས་ཁྱེད་ཀྱི་ Discord་གནས་སྟངས་འདུག་གནས་བཟོ་བར་ཆོག་པ་བྱེད་ཀྱི་ཡོད།</string>
+    <string name="enable_console_rpc">Console RPC འཇུག</string>
+    <string name="start_console_rpc_toast">Console RPC འགོ་བྱུང་བཞུགས།</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">ལག་བཟོའི་ RPC</string>
+    <string name="manual_rpc_details">ཡིགེ་ངོས་འཛིན་ RPCདང་མེ་ཌི་ཡ་ RPCབར་བསྒྱུར་བ།</string>
+    <string name="enable_manual_rpc">Manual RPC འཇུག</string>
+    <string name="start_manual_rpc">Manual RPC འགོ་བྱེད།</string>
+    <string name="start_manual_rpc_toast">Manual RPC འགོ་བྱུང་བཞུགས།</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">ཡིགེ་ད་ལྟར་འགོ་བྱེད།</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">མིང: རྩེད་མོའི་མིང་དང་མཉེན་ཆས་ཀྱི་མིང།</string>
+    <string name="activity_type_label">རིགས: རྩེ་མཁན་གྱིས་བྱེད་པ (དཔེར་ན་ “རྩེ་བཞིག”, “ལྟ་བལྟ”, “ཉན་པ”)</string>
+    <string name="custom_activity_type_desc">ཐོག་མའི་བྱེད་སྒོའི་རྣམ་གྲངས་ལ་བརྟེན་བསྒྱུར་བྱེད་པ། མེ་ཌི་ཡ་དང་
+        བརྟག་དཔྱད་ཀྱི་ RPC་ཁོ་ནར་འགྲིག་གི་ཡོད།</string>
+    <string name="activity_type_invalid">བྱེད་སྒོའི་རྣམ་གྲངས་ཚད་ལྡན་ཞིག་འཇུག་རོགས། (0-5, 4་དོར་ནས།)</string>
+    <string name="activity_type_not_rich_presence">Custom Status (4)་དང་ Hang Status (6)་ནི་ Rich Presence་ཀྱག་ཀྱོག་གི་རྣམ་པར་མཐོང་གི་མེད།</string>
+    <string name="activity_details_label">ཞིབ་ཏོན: གཙོ་བོའི་བརྗོད་དོན།</string>
+    <string name="enter_details">ཞིབ་ཏོན་ཕུག</string>
+    <string name="activity_state_label">གནས་ཚུལ: སྲིད་ཕྲན་གནས་སྟངས།</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">རྩེ་བཞིག</string>
+    <string name="activity_listening_title">%1$s ལྟ་དགའི་གནས།</string>
+    <string name="activity_watching_title">%1$s ལྟ་བལྟ།</string>
+    <string name="activity_competiting_title">%1$s དང་འདུས་པ།</string>
+    <string name="activity_competitive">འགྲན་རྩོད་ཅན་གྱི།</string>
+    <string name="activity_streaming_title">%1$s ལ་བཀོད་བཞུགས།</string>
+    <string name="activity_type_playing">རྩེ་བ།</string>
+    <string name="activity_type_streaming">བཀོད་བཞུགས།</string>
+    <string name="activity_type_listening">ཉན་པ།</string>
+    <string name="activity_type_watching">ལྟ་བ།</string>
+    <string name="activity_type_custom_status">རང་གི་གནས་ཚུལ།</string>
+    <string name="activity_type_competing">འགྲན་རྩོད།</string>
+    <string name="activity_type_hang_status">ཧང་གི་གནས་ཚུལ།</string>
+    <string name="activity_type_auto">རང་འདོད།</string>
+    <string name="activity_fallback_music">གླུ་དབྱངས་</string>
+    <string name="activity_fallback_video">བརྙན་རིས་</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">རང་འདོད་ · %1$s</string>
+    <string name="auto_detect_activity_type">ལས་སྤྱོད་ཀྱི་རིགས་རང་འདོད་ངོས་འཛིན</string>
+    <string name="auto_detect_activity_type_desc">སྒྲོག་ཡིག་ཀྱི་ཁ་དྲག་རྒྱན་སྒྲོག་ཡིག་ལྟར་འདོད་དག, ཝི་དེའོ་ཁ་དྲག་རྒྱན་ཝི་དེར་འདོད་དག, དེའི་ཕྱིར YouTube Music ནས་གྲོགས་པ་སྟེན་མི་མངོན། ཆེད་ཕྱིར་ཁ་གཅིག་ལ་བསྟོས་པའི་རིགས་མེད་ཀྱིས་གདོད་གཞོལ།</string>
+    <string name="activity_type_fallback_desc">ངོས་མི་འཛིན་པའི་ཁ་དྲག་རྒྱན་ལ་དེ་བཞིན་འོས། དེ་མིན་རང་འདོད་ངོས་འཛིན་སྟོང་བའི་སྐབས་སུ་ཁ་དྲག་རྒྱན་ཡོད་མི་ཚང་བའི་ཆ་སོང་ལ་བྱེད།</string>
+    <string name="custom_activity_status">ལས་ཀྱི་ཚུལ་བཟོད་པ།</string>
+    <string name="custom_activity_status_desc">སྒྲ་སྒྲིལ་གྱི་ལས་ཀྱི་ཚུལ་གཙོར།</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">དབྱིངས་ཡོད</string>
+    <string name="status_idle">ཐོག་མེད་པ…</string>
+    <string name="status_dnd">དེ་བསྟོད་མི་གནོད།</string>
+    <string name="status_invisible_offline">མི་མངོན་པར་གཙོད་ཀྱིས་ཕྱི་ཚད་འདུས།</string>
+    <string name="status_offline">དབྱིངས་མེད</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">ཚོགས་མཚོགས: ཚོགས་མཚོགས་ཀྱི་ཆེ་ཚད་དང་ནུས་ཚད་སྟོན།</string>
+    <string name="party_max">མང་ཤར་གྱི་ཚོགས་མཚོགས་ཀྱི་ཆེན་ཚད།</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">ཚོགས་མཚོགས་ཀྱི་ཆེན་ཚད་ཚང་གྲངས་མཚོགས་དགོས།</string>
+    <string name="party_less_than_zero">ཚོགས་མཚོགས་ཀྱི་ཆེན་ཚད་གཅིག་ལས་འདུས་དགོས།</string>
+    <string name="party_greater_than_max">ཚོགས་མཚོགས་ཀྱི་ཆེན་ཚད་མངོན་ཚད་ལ་འདུས་མི་ཐུག</string>
+    <string name="party_max_cannot_be_empty">མང་ཤར་གྱི་ཚོགས་མཚོགས་ཀྱི་ཆེན་ཚད་སྒྲ་མེད་མི་ཐུག</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">དུས་བྲང་ཐོག་འཇུག</string>
+    <string name="activity_start_timestamps">འགོ་ཚུལ་དུས་བྲང་ཐོག</string>
+    <string name="activity_stop_timestamps">བཀག་ཚུལ་དུས་བྲང་ཐོག</string>
+    <string name="start_timestamp_ms">འགོ་ཚུལ་དུས་བྲང་ཐོག (མིལིང་སྀར)།</string>
+    <string name="end_timestamp_ms">མཐའ་སྐར་དུས་བྲང་ཐོག (མིལིང་སྀར)།</string>
+    <string name="timestamp_mode">དུས་བྲང་ཐོགའི་རྣམ་གཞི།</string>
+    <string name="timestamp_mode_default">མེད་/ཡིགེ (ཕྱིར)།</string>
+    <string name="timestamp_mode_current">ད་ལྟའི་ཆ་ཚོད་དང་མཉམ།</string>
+    <string name="timestamp_mode_custom">བཟོད་པ།</string>
+    <string name="time_elapsed">%1$s འགྲོལ་བསྡུས</string>
+    <string name="time_left">%1$s ཀྱི་བསྡུས་ཆ།</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">ལས་ཀྱི་དྲང་རྫས།</string>
+    <string name="platform_none_desktop">མེད། (ཀུན་པུཊོ)</string>
+    <string name="platform_desktop">ཀུན་པུཊོ</string>
+    <string name="platform_web">ཝེབ</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC བརྡ་བརྡ།</string>
+    <string name="button1_label">ལས་ཀྱི་མིང་བརྡ། ༡</string>
+    <string name="button1_url">བརྡ། ༡ དྲིན་ཚིག</string>
+    <string name="button2_label">ལས་ཀྱི་མིང་བརྡ། ༢</string>
+    <string name="button2_url">བརྡ། ༢ དྲིན་ཚིག</string>
+    <string name="activity_button_max_character">ཡིག་གི་མང་ཉིན་ ༣༡ ལ་འདུས།</string>
+    <string name="use_custom_buttons">ཁྱེད་ཀྱི་བརྡ་བརྡ་བེད།</string>
+    <string name="use_custom_buttons_desc">མེ་ཌི་ཡ་ RPCདང་རྒྱུགས་མེད་མཐོང་རྟགས་ཀྱི་ RPCནང་སྔོན་གྱིས་བཟོས་པའི་གནོན་རྟགས་མཐོང་དུ་འཇུག་པར་བཀོལ་པ།</string>
+    <string name="stream_url">སྒྲ་འབྲེལ་དྲིན་ཚིག</string>
+    <string name="stream_url_info">https://twitch.tv/ དང་ https://youtube.com/ གི་དྲིན་ཚིག་ཙམ་ཡིན་ལ་ལས་སྐྱེད།</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">རྒྱས་འགྲེལ་གྱི་ URL</string>
+    <string name="rpc_state_url">གནས་སྟངས་ཀྱི་ URL</string>
+    <string name="rpc_large_url">ཆེན་པོའི་པར་རིས་ཀྱི་ URL</string>
+    <string name="rpc_small_url">ཆུང་ཆུང་པར་རིས་ཀྱི་ URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">ལས་ཀྱི་ཆེ་ཤོག་པའི་མདོན།</string>
+    <string name="small_image">ལས་ཀྱི་ཕྱུག་ཤོག་པའི་མདོན།</string>
+    <string name="large_text">ལས་ཀྱི་ཆེ་ཡིག</string>
+    <string name="small_text">ལས་ཀྱི་ཕྱུག་ཡིག</string>
+    <string name="browse_files">ཡིགེ་དང་ལྟ་བ།</string>
+    <string name="upload_image">མདོན་ཤོག་བཤུག</string>
+    <string name="show_cover_art">དཔལ་མའི་མདོན་སྟེན།</string>
+    <string name="show_cover_art_desc">དཔལ་མའི་མདོན་ཆེ་ཤོག་པའི་མདོན་ཏུ་སྟོན།</string>
+    <string name="rpc_hide_cover_art">གཡོག་རིས་པར་རིས་སྦེད་པ།</string>
+    <string name="rpc_hide_cover_art_desc">RPC་རྣམ་གྲངས་ཡོངས་(མེ་ཌི་ཡ་། རང་བཟོ་། ཀོན་སོལ། བརྟག་དཔྱད་)ནང་ཡིག་ཆ་ཁོ་ན་མཐོང་དུ་འཇུག་པ། གཡོག་རིས་དག་Discord་དུ་མི་འཆར།</string>
+    <string name="rpc_default_cover_art_large">ཐོག་མའི་ཆེན་པོའི་གཡོག་རིས།</string>
+    <string name="rpc_default_cover_art_large_desc">བརྡ་ཐོར་ནང་གཡོག་རིས་མེད་སྐབས་ཆེན་པོའི་གཡོག་རིས་བཟོ་བའི་པར་རིས་ཀྱི་ URL</string>
+    <string name="rpc_default_cover_art_small">ཐོག་མའི་ཆུང་ཆུང་གཡོག་རིས།</string>
+    <string name="rpc_default_cover_art_small_desc">བརྡ་ཐོར་ནང་གཡོག་རིས་མེད་སྐབས་ཆུང་ཆུང་གཡོག་རིས་བཟོ་བའི་པར་རིས་ཀྱི་ URL</string>
+    <string name="use_low_res_icon">མངོན་ཟེན་མིང་ལྟའི་མདོན་བེད།</string>
+    <string name="use_low_res_icon_desc">RPC་ནང་མཐོང་དུ་འཇུག་པའི་ཆེད་དུ་མཐོ་ཚད་དམའ་བའི་རྒྱུགས་མེད་རྣམ་འགྲེལ་བཀོལ་པ། (RPC་འཁྲལ་ན་འདི་
+        ཤུགས་ཡོད་བྱེད་རོགས།) གནས་སྒྲིག་འདི་རྒྱུགས་མེད་དག་ལའང་བཀོལ་ཡོང་།</string>
+    <string name="delete_saved_icon_urls">ཉེན་ཟིན་བཀོག་པའི་སྒྲ་དྲགས་ཐོག་འཇིག</string>
+    <string name="delete_saved_icon_urls_desc">ཉར་ཚགས་ཡིག་ཆ་ནང་དུ་བསྡུ་ཡོད་པའི་རྒྱུགས་མེད་རྣམ་འགྲེལ་གྱི་ URL་དག་བསུབ་པ། (དགོས་མཁོ་ཡོད་སྐབས་ཙམ་བཀོལ།
+       གང་ཡིན་ཟེར་ན་པར་རིས་དག་Discord་མཆོད་ལྡན་དུ་སླར་ཡང་སྐུར་ཡོང་ཞིང་དེས་མང་ཤུགས་ཀྱི་གཞི་འཛད་བྱེད་རྒྱུ་རེད།
+       )</string>
+    <string name="use_imgur_desc">མདོན་ཀྱི་མཛེས་སྤྱོད་མཛེས་ཆ་དང་Imgur བེད།</string>
+    <string name="set_imgur_client_id">Imgur ཀླུང་ཆེན་གི་ངོ་མཚོང་བཟོད།</string>
+    <string name="set_imgur_client_id_desc">"Imgur\'་བཀོལ་ནའང་པར་རིས་མ་མཐོང་ན་ཁྱེད་རང་གི་ Client ID་བཞག་ནས་བརྟག་ཆོག།"</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC མདོན་སྟོན་།</string>
+    <string name="config_name">སྒྲ་གཞིའི་མིང་།</string>
+    <string name="config_name_empty">སྒྲ་གཞིའི་མིང་སྒྲ་མེད་མི་ཐུག</string>
+    <string name="load_config">ཡིགེ་དང་ནས་ནང་།</string>
+    <string name="save_config">སྒྲ་གཞི་ཉེན།</string>
+    <string name="delete_configs">སྒྲ་གཞི་འཇིག</string>
+    <string name="share_config">སྒྲ་གཞི་མཉེན་སྟེན།</string>
+    <string name="select_a_config">སྒྲ་གཞི་གང་བསྟོད།</string>
+    <string name="configs_directory">སྒྲ་གཞིའི་ཉིན་ཁང་།</string>
+    <string name="custom_rpc_directory">Custom RPC སྒྲ་གཞིའི་ཉིན་ཁང་།</string>
+    <string name="select_directory">ཉིན་ཁང་གང་བསྟོད།</string>
+    <string name="saved_config_toast">&quot;%1$s&quot;་ཡོངས་སུ་ཉར་ཟིན།</string>
+    <string name="error_saving_config_toast">སྒྲ་གཞི་ཉེན་སློག་མིན།</string>
+    <string name="delete_config_successfully_toast">%1$s ཡོང་སྒྲ་འཇིག་བྱུང་།</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">ཐོན་མའི་འཁོར་བཞུགས་ཀྱི་སྒྲིག་ཆས་རང་བཟོའི་ RPC་ཡི་
+        ཁ་གཏད་དག་ནང་བཞག་པ།</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">རང་བཟོའི་ RPC་ཁ་གཏད་དག་མཐའ་མའི་ RPC་འཁོར་བཞུགས་ནས་
+        རང་འགུལ་གྱིས་བཞག་པ།</string>
+    <string name="copy_to_custom_rpc">རང་བཟོའི་ RPC་དུ་བསྐུར་རོགས།</string>
+    <string name="copy_to_custom_rpc_desc">ད་ལྟའི་མེ་ཌི་ཡ་/ལག་བཟོའི་གནས་སྟངས་རང་བཟོའི་ RPC་བཟོ་རྩལ་ཁང་དུ་བསྐུར་རོགས།</string>
+    <string name="copied_to_custom_rpc">རང་བཟོའི་ RPC་སྒྲིག་ཆས་ནང་དུ་བསྐུར་ཟིན།</string>
+    <string name="copy_to_custom_rpc_no_presence">བསྐུར་རྒྱུའི་གནས་སྟངས་མི་འདུག</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">རང་བཟོའི་ RPC་བརྡ་པང་།</string>
+    <string name="custom_rpc_board_open">རང་བཟོའི་ RPC་བརྡ་པང་ཁ་ཕྱེ་རོགས།</string>
+    <string name="custom_rpc_board_open_desc">རང་བཟོའི་གནས་སྟངས་བརྡ་པང་དག་བཅོས་སྐྱོང་དང་འགུག་པ།</string>
+    <string name="custom_rpc_board_add">བརྡ་པང་བསྣན་པ།</string>
+    <string name="custom_rpc_board_edit">བརྡ་པང་བཟོ་བཅོས་བྱེད་པ།</string>
+    <string name="custom_rpc_board_delete">བརྡ་པང་བསུབ་པ།</string>
+    <string name="custom_rpc_board_activate">འགུག་པ།</string>
+    <string name="custom_rpc_board_deactivate">འགོག་པ།</string>
+    <string name="custom_rpc_board_label">བརྡ་པང་གི་མཚོན་མིང་།</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">རང་བཟོའི་ RPC</string>
+    <string name="rpc_tab_console_presets">ཀོན་སོལ་ RPC</string>
+    <string name="rpc_tab_console_presets_desc">ཁྲོམ་མེད་རིགས་ཤིག་འདེད་ནས་Console RPC་མེད་དུ་བསྒྲུབ། Custom RPCའདུས་ནང་གི་ཚངས་ཚངས་ཞིག་རྗེད་ནས་བསྒྱུར་བྱེད་ཐུབ།</string>
+    <string name="rpc_tab_back_to_settings">Custom RPC སྒྲོག་གཞིའི་སྟེར་ལོར་ལོག</string>
+    <string name="console_options_title">ཀོན་སོལ་ RPC་འདེམས་ག་</string>
+    <string name="console_presets_title">ཕྱོགས་བསྡུས།</string>
+    <string name="console_games_title">རྩེད་རྩལ།</string>
+    <string name="console_preset_games">སྔོན་འགྲོའི་རྩེད་པའི་རྩེད་གཏོང་།</string>
+    <string name="console_detected">ངོས་འཛིན་ཟིན</string>
+    <string name="console_detected_in_game">གྲོགས་ཀྱི་ནང་</string>
+    <string name="console_detected_games">མཐོང་རྟགས་རྩེད་རྩལ།</string>
+    <string name="console_detected_hint">Console RPC ཆེད་དུ་འདི་གྲོགས་པ་བྱེད་པར་བཤད་ནས</string>
+    <string name="console_game_selected">ཀོན་སོལ་ RPC-ཡི་ཆེད་དུ་ %1$s་འདེམས་པ་ཟིན།</string>
+    <string name="console_auto_detect">DroidDeck / Eden རང་འདོད་ངོས་འཛིན</string>
+    <string name="console_include_spoofed">ཁྱེད་ཚོགས་བསྒྱུར་བྱས་པའི་སྒྲིག་འབྱེད་བསྣ་བཞག</string>
+    <string name="console_preset_name">ཕྱོགས་བསྡུས་ཀྱི་མིང་།</string>
+    <string name="console_preset_new">ཕྱོགས་བསྡུས་གསར་པ།</string>
+    <string name="console_preset_edit">ཕྱོགས་བསྡུས་བཟོ་བཅོས་བྱེད་པ།</string>
+    <string name="console_preset_applied">ཕྱོགས་བསྡུས་བཀོལ་ཟིན།</string>
+    <string name="console_preset_delete_title">ཕྱོགས་བསྡུས་བསུབ་རྒྱུ་ཡིན་ནམ།</string>
+    <string name="console_preset_delete_desc">ཕྱོགས་བསྡུས་དེ་ཐོ་གཞུང་ནས་བསུབ་ཡོང་། ནང་འདུག་གི་ཕྱོགས་བསྡུས་བསུབ་མི་ཐུབ།</string>
+    <string name="console_preset_embedded">ནང་འཇུག་བྱས་པ།</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">ཡིགེའི་འདེ་བསྟོད།</string>
+    <string name="app_preferences">ཡིགེའི་དོགས་ཅན།</string>
+    <string name="app_preferences_desc">Manual RPC ཀྱི་ཡིགེའི་དོགས་ཅན་གང་ཡིན་བཀག་པ་གཙོ།</string>
+    <string name="turn_on_all_apps">རྒྱུགས་མེད་ཡོངས་ཤུགས་ཡོད་བྱེད་པ།</string>
+    <string name="turn_on_all_apps_desc">རྒྱུགས་མེད་ཡོངས་ཀྱི་མེ་ཌི་ཡའི་ RPC་ཤུགས་ཡོད་བྱེད་པ།</string>
+    <string name="turn_off_all_apps">རྒྱུགས་མེད་ཡོངས་ཤུགས་མེད་བྱེད་པ།</string>
+    <string name="turn_off_all_apps_desc">རྒྱུགས་མེད་ཡོངས་ཀྱི་མེ་ཌི་ཡའི་ RPC་ཤུགས་མེད་བྱེད་པ།</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">སྤྱོད་པའི་མིང་འཇུག</string>
+    <string name="enable_album_name">དཔལ་མའི་མིང་འཇུག</string>
+    <string name="show_app_icon">ཡིགེའི་མཛེས་སྟེན།</string>
+    <string name="show_channel_icon">ཁ་ལོང་རྣམ་འགྲེལ་མཐོང་དུ་འཇུག་པ།</string>
+    <string name="show_channel_icon_desc">བེད་རིས་/ཁ་ལོང་གི་ངོ་གདོང་ཆུང་ཆུང་གི་པར་རིས་བཞིན་མཐོང་དུ་འཇུག་པ། (ཁ་ལོང་གཅིག་པུའི་བེད་རིས་/གླུ་དབྱངས་ཁོ་ན།)</string>
+    <string name="show_playback_state">བཀོད་པའི་གནས་ཚུལ་སྟོན།</string>
+    <string name="show_song_as_title">གྲངས་ཀྱི་མིང་དྲ་སྟོན།</string>
+    <string name="show_app_name_in_details">རྒྱས་འགྲེལ་ནང་རྒྱུགས་མེད་ཀྱི་མིང་མཐོང་དུ་འཇུག་པ།</string>
+    <string name="show_app_name_in_details_desc">མེ་ཌི་ཡའི་ RPC་གནས་སྟངས་ཀྱི་རྒྱས་འགྲེལ་ཐིག་(ཐིག་གཉིས་པ་)ར་ \&quot; • རྒྱུགས་མེད་ཀྱི་མིང་\&quot;་བསྣན་པ།</string>
+    <string name="media_rpc_use_apps_rpc">རྒྱུགས་མེད་དང་རྩེད་རྩལ་མཐོང་དུ་འཇུག་པ།</string>
+    <string name="media_rpc_use_apps_rpc_desc">མེ་ཌི་ཡ་འཁྲོལ་མེད་སྐབས་ད་ལྟ་ཁ་ཕྱེ་ཡོད་པའི་རྒྱུགས་མེད་འམ་རྩེད་རྩལ་དེ་ཁྱེད་ཀྱི་Discord་བྱེད་སྒོ་བཞིན་མཐོང་དུ་འཇུག་པ།</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">མེད་ཡིགེའི་བརྡ་བརྡ་འདིག</string>
+    <string name="use_youtube_button_desc">མེ་ཌི་ཡ་འཁྲོལ་སྐབས་འདེམས་ནུས་པའི་གནོན་རྟགས་ཤིག་རང་འགུལ་གྱིས་བསྣན་པ། (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic)</string>
+    <string name="link_to_artist_channel">སྤྱོད་པའི་ཁ་སྟེང་སྟེང་ལ་འདེ་བ།</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Manual RPC ལྟ་བྱུང་གི་ཡིགེ་ངོས་འཛིན་ཆེན་པོ་ཡོད་ཅིག</string>
+    <string name="manual_rpc_detect_media">Manual RPC ལྟ་བྱུང་གི་མེད་ཀ་བཀོད་འཛིན་ཆེན་པོ་ཡོད་ཅིག</string>
+    <string name="manual_rpc_detect_artist">ལག་བཟོའི་ RPC-ས་གླུ་བའི་མིང་མཐོང་དུ་འཇུག་པར་ཆོག་པ་བྱེད་རོགས།</string>
+    <string name="manual_rpc_detect_album">ལག་བཟོའི་ RPC-ས་ཚོགས་དེབ་ཀྱི་མིང་མཐོང་དུ་འཇུག་པར་ཆོག་པ་བྱེད་རོགས།</string>
+    <string name="manual_rpc_title_toggle">མིང་།</string>
+    <string name="manual_rpc_title_toggle_desc">རྒྱུགས་མེད་ཀྱི་མིང་ལྟག་ཏུ་བཀོལ་བའི་བྱེད་སྒོའི་ཆ་མཚོན་ནང་
+        གླུའི་ཆ་འགྲེལ་མཐོང་དུ་འཇུག་པ།</string>
+    <string name="title_source_song">གྲངས་ཀྱི་མིང་།</string>
+    <string name="title_source_artist">སྤྱོད་པ།</string>
+    <string name="rpc_settings_button_configs">Media RPCདང་ AppDetection RPC ཀྱི་བརྡ་སྒྲ་གཞི།</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">རྒྱུགས་མེད་ཀྱི་མིང་།</string>
+    <string name="completion_app_name_detected">ངོས་འཛིན་པའི་ཡིགེའི་མིང་།</string>
+    <string name="completion_media_title">གྲངས་/ལན་གྱི་མིང་།</string>
+    <string name="completion_media_artist">གཙོ་མའི་སྤྱོད་པ།</string>
+    <string name="completion_media_author">གཙོ་མའི་མཛད་པ།</string>
+    <string name="completion_media_album">དཔལ་མའི་མིང་།</string>
+    <string name="completion_media_album_artist">དཔལ་མའི་སྤྱོད་པ།</string>
+    <string name="completion_media_duration">གྲངས་ཀྱི་ཚད་ཆ།</string>
+    <string name="completion_media_writer">ཡིག་མཛད་པ།</string>
+    <string name="completion_media_composer">གསུམ་པ།</string>
+    <string name="completion_battery">བདུག་ཤོགའི་ཚད་ལམ།</string>
+    <string name="completion_playback">བཀོད་པའི་གནས་ཚུལ།</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">དིསྐོར་དེ་སྐྱེན་གཞི་ནས་འགྱུར་འགྲོ</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">ས་ཁུལ་དིསྐོར་དེ་འགྱུར་འགྲོ</string>
+    <string name="paste_account_token">ཁྱེད་ཀྱི་ཐགས་ལས་བསྐོར་པ་རང་བྱེད།</string>
+    <string name="logged_in">དབང་འཛུལ་ཟིན།</string>
+    <string name="logout">ལས་འཕྲེང་།</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ཡིགེའི་ངོ་མཚོང་།</string>
+    <string name="custom_application_id">Discord ཡིགེའི་ངོ་མཚོང་བཟོད་པ།</string>
+    <string name="custom_application_id_desc">སྒྲ་སྒྲིལ་གྱི་ Discord ཡིགེའི་ངོ་མཚོང་གཙོར།</string>
+    <string name="application_id_invalid">ཚད་ལྡན་པའི་ཡིགེའི་ངོ་མཚོང་ཞིག་འཇུག་རོགས</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">སྒྲ་བཅོས་ཐབས།</string>
+    <string name="rpc_connection_method_desc">Kizzy ཀ Discord ལ་ཇི་ལྟར་སྒྲ་བཅོས་པ་མོས་རེད་གདམ།</string>
+    <string name="currently_using">ད་ལྟ་བཀོལ་སྤྱོད་བྱེད་བཞུགས: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (ཁྱོད་ཀྱི་Discord བོད།)</string>
+    <string name="rpc_connection_method_local">དེ་བའི་ Discord འཕྲུལ་སྒྲིག (དུས་འཇུག་མེད)</string>
+    <string name="discord_oauth2_authorize">Discord ལ་སྒྲ་བཅོས་བྱེད།</string>
+    <string name="discord_oauth2_authorize_desc">Kizzy ལ་ཁྱོད་ཀྱི་ལས་རིགས་དེ་ Discord བརྡའི་པོ་སྟེར་འཚོགས་པའི་ཁི་བཅོས་སྟོན།</string>
+    <string name="discord_oauth2_client_id">Discord OAuth་ཁ་དེབ་ཨང་རྟགས།</string>
+    <string name="discord_oauth2_client_id_desc">ཐོག་མའི་ Discord ཡིགེའི་ངོ་མཚོང (Client ID) https://discord.com/developers/applications་ནས། Gateway འབྲེལ་ཡོད་བེད་སྤྱོད་དོན་དུ་སྟོང་བར་འཇོག།</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC ཡིགེ %1$s</string>
+    <string name="tap_to_authorize_app">ཡིགེ %1$sལ་དབང་འཛུལ་བྱེད་པར་ཐེབས་གནོན།</string>
+    <string name="authorized_app">དབང་འཛུལ་ཟིན • ཡིགེ %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC ཡིགེ %1$sདབང་འཛུལ་ཟིན</string>
+    <string name="authorization_failed">དབང་འཛུལ་མ་གྲུབ</string>
+    <string name="unexpected_error">མིན་འབྱུང་བའི་འཁྲུ་བྱུང: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">ཡིགེ་སྤྱོད་མཚོན།</string>
+    <string name="go_to_profile">དཔལ་བཤུས་ལ་འཕྲེང་།</string>
+    <string name="user_profile_bio">ངང་གི་དོན་ལས།</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">ད་དུང་ངོ་སྤྲོད་ཐུང་ཐུང་མི་འདུག།</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">ངོ་སྤྲོད་ཐུང་ཐུང་འདི་ Discord OAuth2་བརྒྱུད་མི་འདུག། འདི་མཐོང་དགོས་ན་མི་ངོའི་མཆན་རྟགས་བཀོལ་ནས་དབང་འཛུལ་བྱེད་རོགས།</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">ངོ་སྤྲོད་ཡོངས་སུ་མཐོང་རོགས།</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">ཉུང་ཟད་མཐོང་དུ་འཇུག་པ།</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">RPC་མཐོང་སྣང་ཁ་ཕྱེ་རོགས།</string>
+    <string name="user_profile_special_button">ཆེད་ཐུབ་བརྡ་།</string>
+    <string name="user_profile_error">ཡིགེ་སྤྱོད་མཚོན་གསར་བྱོད་མི་ཐུག།</string>
+    <string name="no_internet_user_profile">དབྱིངས་མེད། རྗེས་སང་དྲག་བསྐྱོད་ནས་བསྐྱོད་གྱི་དྲག་ལྟ།</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">མཛེས་མདོགས།</string>
+    <string name="amoled_theme">AMOLED མདོགས།</string>
+    <string name="follow_system">ལྷུང་སྒྲོམ་ལ་བཟུང་།</string>
+    <string name="dynamic_color">རྟོགས་འཕྲུགས་སྐར།</string>
+    <string name="dynamic_color_desc">ཕྱི་རྟེན་ཀྱི་སྐར་བེད།</string>
+    <string name="primary_color">གཙོ་རྡོས།</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">ཆ་ལུགས་ཀྱི་རྣམ་པ།</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">རྒྱུགས་མེད་ཡོངས་ཀྱི་བཀོལ་བའི་བཟོ་དབྱིངས་ལམ་ལུགས་འདེམས་རོགས།</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">སྒྲ་འཇུག་བསྐྱེད།</string>
+    <string name="setup_desc">མདུན་དུ་འགྲོ་དགོས་གནང་གི་སྔོན་དུ་རྒྱུགས་མེད་ཀྱི་ལག་རྩལ་ཡོངས་རྫོགས་འཁྲུལ་མེད་པར་འཇོག་པའི་ཆེད་དུ་
+        དགོས་མཁོའི་བྱ་སྤྱོད་དག་བྱེད་དགོས་པ་ནི་གྲོས་འདེམས་ཡིན།</string>
+    <string name="discord_setup_title">མཐོང་འགྲོའི་གནང་སྔོན་ནས</string>
+    <string name="discord_setup_desc">ཀླད་གསལ་དུ་བཤད། Discord ཀྱིས་ཁྱེད་ཀྱི་ལས་སྤྱོད་ཁྱེད་ཀྱི་ནང་ཁུག་ནས་སྟོན་མི་ཐུབ་པར་བཤད།</string>
+    <string name="discord_step1_title">གནས་ཚིག་ 1: མངོན་བཏང་གི་སྒྲིག་གཞི་བཀོད་པ</string>
+    <string name="discord_step1_content">Discord ཁ་དྲག་རྒྱན་བཀོད་པའི་ནས་→ ཁྱེད་ཀྱི་ངང་ (ནང་ཁུག་པའི་མདོན) མཚོན་སྟེང་ལ་བཤད་པའི་ནས་→ སྒྲུབ་སྒྲིག (⚙️) ལ་བཤད་ནས་→ གྲོལ་དུ་ཉལ་ནས་དངོས་གྲོགས་དང་སྤྱོད་ཚོགས (ཡང་ན་གནས་ཚིག་ཟད་པའི་ཁ་དྲག་རྒྱན་ནས་ལས་སྤྱོད་ཀྱི་མངོན་བཏང་སྤྲོད) ལ་བཤད།</string>
+    <string name="discord_step2_title">གནས་ཚིག་ 2: ལས་སྤྱོད་མཉམ་སྤྱོད་སྟེ་འཇུག</string>
+    <string name="discord_step2_content">"ངའི་ལས་སྤྱོད་མཉམ་སྤྱོད" མཐའས་ནས་འཛུལ་ནས་ ON གང་འདང་བསྟེན། "ངའི་ལས་སྤྱོད་དེ་ས་དེ་མཉམ་མིན" ནང་ "སེར་གྲྭ་ཡོད་སོ་མང་ལ་སྤྱོད" འཛུལ། ངའི་སེར་གྲྭ་ལ་ཉལ་ནས་དེ་སེར་གྲྭ་སྟེ་ངའི་གནས་ཡོད་མི་དགོས་པའི་སེར་གྲྭ་སྟེ་ ON གང་འདང་བསྟེན།</string>
+    <string name="discord_step3_title">གནས་ཚིག་ 3: ཁྱེད་ཀྱི་གནས་ཡིག་སྟོང་དུ་བལྟས</string>
+    <string name="discord_step3_content">ཁྱེད་ཀྱི་གནས་ཡིག (གཡོད་མིང་གི་འོད་མུར) ལ་བཤད་ནས་གསར་འགྱུར་གང་ལ་འཛུལ་དང་ལས་ནོར་བུའམ། ⚠️ མི་སྣང་བ་མི་བྱེད་པའི་ཕྱིར — ཁྱེད་མི་སྣང་བ་ཡོད་སྐབས Discord ཀ Kizzy གྱི་ལས་སྒྲིག་བསྡུས་པ་མི་ནང་མིན།</string>
+    <string name="discord_tip_title">"ངའི་ལས་སྤྱོད་མཉམ་སྤྱོད" མ་རྙེད་པ་ཡིན་ནམ།</string>
+    <string name="discord_tip_content">Discord ཀྱི་ཁ་མཐའ་ཡིག་གི་མིག་ཅན་འགྲགས་མིག་གིས་འདི་བཤད་པ་སྦས་བྱེད། Chrome ནང་ discord.com བཀོད་པའི་ནས་→ Desktop སྨྲིག སྟེ་འཇུག → ལྗོངས་སྤྱོད → སྒྲུབ་སྒྲིག (⚙️) → ལས་སྤྱོད་གི་མངོན་བཏང་སྤྲོད → "ངའི་ལས་སྤྱོད་མཉམ་སྤྱོད" ON གང་འདང་བསྟེན།</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">ཁི་རོག་དགོས།</string>
+    <string name="permission_granted">སྤུད་ཟིན</string>
+    <string name="permission_not_granted">སྤུད་མ་བྱས། སྤུད་རྒྱུར་གྱི་ཕུག</string>
+    <string name="grant_permission">ཁི་རོག་སྤིོད།</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">ཉེན་ཁང་ཕྱིར་ཁི་རོག</string>
+    <string name="request_for_storage_access">སྒྲིག་ཆས་ལག་རྩལ་འཁྲུལ་བའི་ཆེད་དུ་
+        ཉར་ཚགས་དབང་ཚད་དགོས་པ་རེད། དབང་ཚད་སྤྲད་རོགས།</string>
+    <string name="text_after_permission_denied">རྒྱུགས་མེད་གྱིས་སྤྱི་སྤྱོད་གནས་སྒམ་དུ་སྒྲིག་ཆས་ཉར་ཚགས་བྱེད་པའི་ཆེད་དུ་ཉར་ཚགས་དབང་ཚད་གལ་ཆེན་རེད།
+        དབང་ཚད་སྤྲད་རོགས།</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">བརྡ་འདུས་ཀྱི་ཁི་རོག།</string>
+    <string name="usage_access">བེད་སྤྱོད་ཁི་རོག་དགོས།</string>
+    <string name="usage_access_desc">ད་ལྟའི་ཡིགེ་ངོས་འཛིན་པའི་ཕྱི་དགོས་བེད་ཡོད་དེ་ཡིན་ལ་བེད་དགོས་འདུས།</string>
+    <string name="allow_usage_access">བཀོལ་སྤྱོད་ཁ་ཕྱེ་འཇུག་ཆོག་པ་བྱེད་རོགས།</string>
+    <string name="allow_usage_access_desc">གོ་རིམ་༢། བཀོལ་སྤྱོད་དབང་ཚད་ཀྱི་སྒྲིག་ཆས་ཁ་ཕྱེ་ནས་ Kizzy-Enhanced་ཤུགས་ཡོད་དུ་བསྒྱུར་རོགས།</string>
+    <string name="usage_access_required_for_app_detection_rpc">རྒྱུགས་མེད་མཐོང་རྟགས་ཀྱི་ RPCཆེད་དུ་བཀོལ་སྤྱོད་དབང་ཚད་དགོས་པ་རེད། སྒྲིག་ཆས་ནང་དེ་སྤྲད་རོགས།</string>
+    <string name="post_notification">བརྡ་འདུས་འཕྲོད།</string>
+    <string name="request_for_post_notification">བརྡ་འདུས་མཚོགས་པའི་ཁི་རོག་སྤུད།</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">གློག་རྫས་ལེགས་སྒྱུར།</string>
+    <string name="battery_optimization_desc">"Discord Rich Presence\'་ལ་ཅུང་ཙམ་འདས་རྗེས་མི་འགོག་པའི་ཆེད་དུ་ Kizzy་རྒྱབ་ལྗོངས་སུ་འཁྲུལ་བཞིན་འཇོག་རོགས།"</string>
+    <string name="battery_optimization_unrestricted">དོ་དམ་མ་བྱས་པ།</string>
+    <string name="battery_optimization_restricted">དོ་དམ་བྱས་པ།</string>
+    <string name="background_data_usage">རྒྱབ་ལྗོངས་གཞི་གྲངས་བེད་སྤྱོད།</string>
+    <string name="background_data_usage_desc">ཀི་ཛི་ལ་རྒྱབ་ལྗོངས་སུ་ཁ་པར་གྱི་གཞི་གྲངས་བེད་སྤྱོད་གཏོང་དུ་འཇུག་རོགས།</string>
+    <string name="background_data_usage_allowed">ཆོག་པ།</string>
+    <string name="background_data_usage_restricted">བཀག་རྒྱ།</string>
+    <string name="background_data_open_settings">གཞི་གྲངས་སྒྲིག་སྟངས་ཁ་ཕྱེ་བ།</string>
+    <string name="background_data_settings_error">སྒྲིག་ཆས་འདིའི་རྒྱབ་ལྗོངས་གཞི་གྲངས་སྒྲིག་སྟངས་ཁ་ཕྱེ་མི་ཐུབ།</string>
+    <string name="background_data_fallback_hint">གལ་ཏེ་ཁྱེད་ཀྱི་ཐབས་འཕྲུལ་གྱིས་མཉེན་ཆས་ཀྱི་གནས་ཚུལ་ཁ་ཕྱེ་ཡོད་ན། རྒྱབ་ལྗོངས་ཀྱི་གནས་ཚུལ་དང་། གཞི་གྲངས་བེད་སྤྱོད། ཡང་ན་གློག་རྫས་/མཉེན་ཆས་ཀྱི་གློག་རྫས་གསོག་འཇོག་བྱེད་མཁན་འཚོལ་ནས་རྒྱབ་ལྗོངས་ཀྱི་བྱེད་སྒོ་སྤེལ་ཆོག</string>
+    <string name="use_a_vpn_desc">ཁྱེད་ཀྱི་རྒྱལ་ཁབ་དུ་ VPN/DPI་མེད་ན་Discord་དབང་འཛུལ་འགྲིག་མི་སྲིད།
+        འགྲོ་དགོས་ན་VPN/DPI་བཀོལ་རོགས།</string>
+    <string name="user_data_policy">འདི་ཡིགེ་འདི་ཡིགེས་ལ་ཡིགེ་བརྡ་ཁྱད་པའི་དོན་མི་འཇུག།</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">ཐོན་ཐང་།</string>
+    <string name="pause_logs">ཐོན་ཐང་བཀག།</string>
+    <string name="resume_logs">ཐོན་ཐང་སླར་གསོ།</string>
+    <string name="filter_logs">ཐོན་ཐང་འཚགས།</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">རྩེ་མོར་མཆོང།</string>
+    <string name="jump_to_bottom">འོག་ཏུ་མཆོང།</string>
+    <string name="save_logs_to_file">ཐོན་ཐང་ཡིག་ཆའི་ནང་ཞུགས</string>
+    <string name="logs_saved_toast">ཐོན་ཐང་ %1$s ལ་སློག་ཟིན</string>
+    <string name="logs_save_error">ཐོན་ཐང་ཉེན་སློག་མི་ཐུབ</string>
+    <string name="tap_to_collapse">བསྡུ་ཆེད་ཐེབས་གནོན།</string>
+    <string name="app_crashed">ཡིགེའི་མིང་བཀག</string>
+    <string name="share_crash_logs">ཐོན་ཐང་མཉེན་སྟེན།</string>
+    <string name="share_crash_logs_desc">འདི་གཞག་གི་སྟང་རྟེན་ལྟ་རྟགས་དང་བཅས་
+        བརྡ་དེབ་དག་Discord་ཁ་ལོང་དུ་སྐུར་རོགས། :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">དེ་སྟངས་ཀྱི་ཐོན་ཐང་།</string>
+    <string name="update_check_for_update">གསར་བྱོད་བསྟོན་བཞུགས…</string>
+    <string name="update_no_updates_available">གསར་བྱོད་མེད།</string>
+    <string name="update_installing">བཅོས་འཇུག་བྱུང་བཞུགས།</string>
+    <string name="update_download_error">བེད་ཐོང་མ་གསོང་བཞུགས། ཡང་བསྐྱོང་།</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Delta ཕབ་ལེན་བྱེད་བཞུགས</string>
+    <string name="ota_stage_applying_delta">Delta བཀོལ་སྤྱོད་བྱེད་བཞུགས</string>
+    <string name="ota_stage_downloading_entry_bundle">Entry Bundle ཕབ་ལེན་བྱེད་བཞུགས</string>
+    <string name="ota_stage_applying_entry_delta">Entry Delta བཀོལ་སྤྱོད་བྱེད་བཞུགས</string>
+    <string name="ota_stage_rebuilding_apk">APK བསྐྱར་བཟོ་བྱེད་བཞུགས</string>
+    <string name="ota_stage_downloading_update">གསར་བྱོད་ཕབ་ལེན་བྱེད་བཞུགས</string>
+    <string name="ota_stage_verifying_checksum">Checksum ཞིབ་བཤེར་བྱེད་བཞུགས</string>
+    <string name="ota_update_ready">གསར་བྱོད་གྲ་སྒྲིག་ཟིན</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) བཅོས་འཇུག་བྱེད་པར་གྲ་སྒྲིག་ཟིན།</string>
+    <string name="ota_reconstructed_delta">ABI delta patch བརྒྱུད་ནས་བསྐྱར་བཟོ་བྱས་ &amp; ཞིབ་བཤེར་བྱས།</string>
+    <string name="ota_full_apk_verified">APK ཆ་ཚང་ཕབ་ལེན་བྱས་ &amp; ཞིབ་བཤེར་བྱས།</string>
+    <string name="ota_install">བཅོས་འཇུག་བྱེད</string>
+    <string name="ota_update_error">གསར་བྱོད་ནོར་འཁྱུར</string>
+    <string name="update_status_ready">གྲ་སྒྲིག་ཟིན</string>
+    <string name="update_status_preparing_delta">Entry-delta patch གྲ་སྒྲིག་བྱེད་བཞུགས...</string>
+    <string name="update_status_downloading_full">ཐོན་སྤེལ་ APK ཆ་ཚང་ཕབ་ལེན་བྱེད་བཞུགས...</string>
+    <string name="update_status_patched_ready">Patchབྱས་པའི་ APK བཅོས་འཇུག་བྱེད་པར་གྲ་སྒྲིག་ཟིན</string>
+    <string name="update_status_full_ready">APK ཆ་ཚང་བཅོས་འཇུག་བྱེད་པར་གྲ་སྒྲིག་ཟིན</string>
+    <string name="update_status_update_ready">གསར་བྱོད་བཅོས་འཇུག་བྱེད་པར་གྲ་སྒྲིག་ཟིན</string>
+    <string name="update_status_installing">བཅོས་འཇུག་བེད་སྤྱོད་པ་ཁ་ཕྱེ་བཞུགས...</string>
+    <string name="update_status_failed">གསར་བྱོད་མ་གྲུབ</string>
+    <string name="update_install_delta">Delta བཅོས་འཇུག་བྱེད</string>
+    <string name="update_install_apk">APK བཅོས་འཇུག་བྱེད</string>
+    <string name="update_unable_launch_installer">བཅོས་འཇུག་བེད་སྤྱོད་པ་འགོ་མི་ཐུབ</string>
+    <string name="update_prepare_failed">གསར་བྱོད་གྲ་སྒྲིག་བྱེད་མ་ཐུབ</string>
+    <string name="update_enable_unknown_apps">Kizzy-ཡི་ཆེད་དུ་ \'Install unknown apps\' བཀོལ་སྤྱོད་བྱེད་རོགས། དེ་ནས་ཡང་བསྐྱོང་།</string>
+    <string name="update_entry_delta_fallback">Entry-delta བཅོས་འཇུག་མ་ཚང་བྱུང་། APK ཆ་ཚང་ཕབ་ལེན་བྱེད་བཞུགས།</string>
+    <string name="apk_missing_or_unreadable">APK ཡིག་ཆ་མེད་པའམ་མི་འབྲིན་པ: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider ལམ་གྱི་ནོར་འཁྱུར: %1$s</string>
+    <string name="apk_no_installer">འཕྲུལ་འདིར་ Android གཞུང་གི་བཅོས་འཇུག་པ་མེད</string>
+    <string name="apk_permission_denied">APK བཅོས་འཇུག་པ་འགོ་འཛུགས་སྐབས་དབང་ཚད་མ་བཏང</string>
+    <string name="apk_installer_launch_failed">APK བཅོས་འཇུག་པ་འགོ་མི་ཐུབ</string>
+    <string name="apk_unknown_sources_error">མི་ཤེས་པའི་ཡིགེའི་ཁུངས་ཀྱི་སྒྲིག་སྟངས་ཁ་ཕྱེ་མི་ཐུབ</string>
+    <string name="auto_check_update">རང་འགུལ་གསར་བྱོད་བསྟོན།</string>
+    <string name="auto_check_update_desc">མཉེན་ཆས་འགོ་འཛུགས་སྐབས་སུ་པོད་གསར་པ་རང་འགུལ་གྱིས་བསྟོན།</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">GitHub ཀླུང་གཞིའི་ཉིན་ཁང་ལྟ་བ།</string>
+    <string name="github_latest_release">ཐོན་མའི་ཐོན་སྤེལ </string>
+    <string name="github_latest_release_desc">གསར་བཟོའི་དངུལ་དང་དེ་སྟངས་ཀྱི་ཐོན་ཐང་ལྟ་བ།</string>
+    <string name="github_discussions">GitHub གྲོས་མོལ</string>
+    <string name="github_discussions_desc">དྲི་བ་འདྲི། ནོར་འཁྱུར་ཞུས་པ། ཡང་ན་བསམ་འཆར་མཉམ་སྤྱོད་བྱེད།</string>
+    <string name="github_issue">GitHub་ནོར་འཁྲུལ་མཆན།</string>
+    <string name="github_issue_desc">ནོར་འཁྱུར་སྒྲོལ་བསྒྲུབ་ཆེན་པོ་ཡོད་ཅིག</string>
+    <string name="privacy_policy">ཉིད་ཀྱི་བསྡུས་བཅོས།</string>
+    <string name="privacy_policy_desc">ཉིད་ཀྱི་བསྡུས་བཅོས་ལྟ་བ།</string>
+    <string name="credits">བསྟོད་པ།</string>
+    <string name="credits_desc">བེད་སྤྱོད་ཟས་དང་མཛེས་ཤུག་པ་ལ་བསྟོད་པ།</string>
+    <string name="design_credits">རྒྱལ་དངོས་དཔལ་སྤྱོད་པ།</string>
+    <string name="contributors">མཛེས་ཤུག་པ།</string>
+    <string name="drawer_subtitle_help">ཕན་ཐོག</string>
+    <string name="drawer_faq">ཡོངས་གྲགས་དྲི་བ་དང་ལན།</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm་འཕར་སྤེལ་བྱེད་པ།</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">མིང་འཛིན།</string>
+    <string name="lastfm_password">གསང་ཚིག</string>
+    <string name="lastfm_login">དབང་འཛུལ།</string>
+    <string name="lastfm_logout">དབང་ཕྱིར།</string>
+    <string name="lastfm_get_token">མཆན་རྟགས་ལེན་པ།</string>
+    <string name="lastfm_get_session">ཚོགས་འདུ་ལེན་པ།</string>
+    <string name="lastfm_authenticated">ཡིད་ཆེས་བླངས་ཟིན།</string>
+    <string name="lastfm_not_authenticated">ཡིད་ཆེས་མ་བླངས།</string>
+    <string name="lastfm_show_password">གསང་ཚིག་མཐོང་དུ་འཇུག་པ།</string>
+    <string name="lastfm_hide_password">གསང་ཚིག་སྦེད་པ།</string>
+    <string name="login_with_username_password">མིང་འཛིན་དང་གསང་ཚིག་གིས་དབང་འཛུལ</string>
+    <string name="lastfm_authorize_toast">ལག་རྩལ་ཁང་དུ་དབང་འཛུལ་བྱས་ནས་ཚོགས་འདུ་ལེན་པ་ལ་རྗེས་ཐེབས་གནོན</string>
+    <string name="lastfm_enter_credentials">ཐོག་མར་མིང་འཛིན་དང་གསང་ཚིག་འཇུག་རོགས</string>
+    <string name="lastfm_get_session_failed">Last.fm ཚོགས་འདུ་ལེན་མ་གྲུབ: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm དབང་འཛུལ་མ་གྲུབ</string>
+    <string name="lastfm_login_failed_detail">Last.fm དབང་འཛུལ་མ་གྲུབ: %1$s</string>
+    <string name="lastfm_logged_in">Last.fm་ལ་དབང་འཛུལ་ཟིན</string>
+    <string name="lastfm_logged_in_as">Last.fm་ལ་%1$s་ཡིན་པར་དབང་འཛུལ་ཟིན</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm་འཕར་སྤེལ་བྱེད་པ།</string>
+    <string name="librefm_api_key">Libre.fm API་ལྡེ་ཚད།</string>
+    <string name="librefm_secret">Libre.fm API་གསང་མཆན།</string>
+    <string name="librefm_username">Libre.fm་མིང་འཛིན།</string>
+    <string name="librefm_password">Libre.fm་གསང་ཚིག</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz་འཕར་སྤེལ་བྱེད་པ།</string>
+    <string name="listenbrainz_user_token">བཀོལ་མཁན་གྱི་མཆན་རྟགས།</string>
+    <string name="listenbrainz_user_token_desc">ཁྱེད་ཀྱི་མཆན་རྟགས་ https://listenbrainz.org/profile/་ནས་ལེན།</string>
+    <string name="listenbrainz_setup_title">ListenBrainz བཀོལ་མཁན་གྱི་མཆན་རྟགས</string>
+    <string name="listenbrainz_setup_desc">AuthTabIntent་བར་ནས་ཁྱེད་ཀྱི་ ListenBrainz ཡིག་སྟོན་ཁ་ཕྱེ། བཀོལ་མཁན་གྱི་མཆན་རྟགས་བཤུས། དེ་ནས་འོག་ཏུ་སྦྱར།</string>
+    <string name="open_listenbrainz_profile">ListenBrainz ཡིག་སྟོན་ཁ་ཕྱེ</string>
+    <string name="connected_as">%1$s་ཡིན་པར་འབྲེལ་ཟིན</string>
+    <string name="verify_and_save">ཞིབ་བཤེར་ &amp; ཉེན།</string>
+    <string name="listenbrainz_enter_token_first">ཐོག་མར་ཁྱེད་ཀྱི་ ListenBrainz བཀོལ་མཁན་གྱི་མཆན་རྟགས་འཇུག་རོགས</string>
+    <string name="listenbrainz_token_saved">ListenBrainz མཆན་རྟགས་ཉེན་ཟིན</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">ཚོགས་པའི་ད་ལྟའི་ཚད་མཐོང་དུ་འཇུག་པ།</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord་ཨང་རིམ་རེའུ་མིག</string>
+    <string name="discord_leaderboard_desc">Discord་ཁ་ལོང་དུ་ཨང་རིམ་རེའུ་མིག་སྤེལ་པ།</string>
+    <string name="discord_leaderboard_enabled">Discord་ཨང་རིམ་རེའུ་མིག་འཕར་སྤེལ་བྱེད་པ།</string>
+    <string name="discord_leaderboard_bot_token">བོཊ་མཆན་རྟགས།</string>
+    <string name="discord_leaderboard_bot_token_desc">ཁ་ལོང་དབང་ཚད་ཡོད་པའི་ Discord་བོཊ་མཆན་རྟགས།</string>
+    <string name="discord_leaderboard_channel_id">ཁ་ལོང་ཨང་རྟགས།</string>
+    <string name="discord_leaderboard_channel_id_desc">ཨང་རིམ་རེའུ་མིག་སྤེལ་བའི་ཆེད་དུ་བཀོལ་བའི་ Discord་ཁ་ལོང་ཨང་རྟགས།</string>
+    <string name="discord_leaderboard_interval">ལེགས་སྒྱུར་བར་ཐོ་(སྐར་མ་)</string>
+    <string name="discord_leaderboard_interval_desc">ཨང་རིམ་རེའུ་མིག་གི་ལེགས་སྒྱུར་དུས་ཚོད་ཅི་ཙམ་གྱིས་སྤེལ་དགོས།</string>
+    <string name="discord_leaderboard_max_entries">འཇུག་མཆན་ཆེས་མང་།</string>
+    <string name="discord_leaderboard_max_entries_desc">ཐེངས་རེའི་སྤེལ་ནང་འཇུག་མཆན་ཆེས་མང་གྲངས།</string>
+    <string name="discord_leaderboard_title">ཨང་རིམ་རེའུ་མིག་གི་ཆ་མཚོན།</string>
+    <string name="discord_leaderboard_title_desc">ནང་འཇུག་གི་ཆ་མཚོན།</string>
+    <string name="discord_leaderboard_description">ནང་དོན་བཤད་པ།</string>
+    <string name="discord_leaderboard_description_desc">ནང་འཇུག་གི་ནང་དོན་བཤད་པ།</string>
+    <string name="discord_leaderboard_submit_score">གྲངས་མཆན་འབུལ་རོགས།</string>
+    <string name="discord_leaderboard_submit_score_desc">ལག་བཟོས་ཨང་རིམ་རེའུ་མིག་གི་གྲངས་མཆན་འབུལ་རོགས།</string>
+    <string name="discord_leaderboard_connection">འབྲེལ་ཡོད།</string>
+    <string name="discord_leaderboard_embed">ནང་དུ་འཇུག་པ།</string>
+    <string name="discord_leaderboard_updates">ལེགས་སྒྱུར།</string>
+    <string name="discord_leaderboard_top_entries">གོང་གི་འཇུག་མཆན།</string>
+    <string name="discord_leaderboard_no_entries">ད་དུང་གྲངས་མཆན་འབུལ་མ་བྱུང་།</string>
+    <string name="discord_leaderboard_post_now">ད་ལྟ་སྤེལ།</string>
+    <string name="discord_leaderboard_post_now_desc">ད་ལྟའི་ཨང་རིམ་རེའུ་མིག་སྒྲིག་ཟིན་པའི་ཁ་ལོང་དུ་སྐུར་རོགས།</string>
+    <string name="discord_leaderboard_post_success">ཨང་རིམ་རེའུ་མིག་སྤེལ་ཟིན།</string>
+    <string name="discord_leaderboard_post_failed">ཨང་རིམ་རེའུ་མིག་སྤེལ་མ་ཐུབ། བོཊ་མཆན་རྟགས། ཁ་ལོང་ཨང་རྟགས་དང་དབང་ཚད་དག་ཞིབ་བཤེར་བྱེད་རོགས།</string>
+    <string name="discord_leaderboard_no_scores">ད་དུང་སྤེལ་རྒྱུའི་གྲངས་མཆན་མི་འདུག།</string>
+    <string name="discord_leaderboard_config_missing">སྤེལ་འགོ་འཛུགས་པར་བོཊ་མཆན་རྟགས་དང་ཁ་ལོང་ཨང་རྟགས་བསྣན་རོགས།</string>
+    <string name="discord_leaderboard_invalid_value">ཚད་ལྡན་པའི་གོང་ཚད་ཤིག་འཇུག་རོགས།</string>
+    <string name="discord_leaderboard_player_name">རྩེད་མཁན་གྱི་མིང་།</string>
+    <string name="discord_leaderboard_score">གྲངས་མཆན།</string>
+    <string name="discord_leaderboard_game_id_optional">རྩེད་རྩལ་གྱི་ཨང་རྟགས། (གདམ་ག་རང་གི་)</string>
+    <string name="discord_leaderboard_score_saved">གྲངས་མཆན་འབུལ་ཟིན།</string>
+    <string name="discord_leaderboard_entry_points">%1$d གྲངས་ཚད།</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway དོན་རྒྱུས་མི་འབྱུགས། ཐུགས་ཀས་དགོས་ལྟར་ཕྱིར་འཕྲེང་བཞུགས།</string>
+    <string name="api_key">API སྐྱེན།</string>
+    <string name="api_secret">API གསང་སྐྱེན།</string>
+    <string name="activity_details">ལས་ཀུན་གཞི་ཚུལ།</string>
+    <string name="activity_large_image">ལས་ཀུན་ཆེན་པོར་མེན་ཏག།</string>
+    <string name="activity_large_text">ལས་ཀུན་ཆེན་པོར་གསལ་ཚུལ།</string>
+    <string name="activity_name">ལས་ཀུན་མཚན།</string>
+    <string name="activity_state">ལས་ཀུན་གནས་ལུགས།</string>
+    <string name="activity_type">ལས་ཀུན་རིགས།</string>
+    <string name="all_rpc_modes_off">RPC ལམ་གཉིས་ཀུན་གཅོད།</string>
+    <string name="app_detection">གཞན་ཚོགས་རྩེག་སུ་གནད།</string>
+    <string name="apply_custom_presence">རང་བཞག་སྤྱིར་འབྱུང་བསྒྱུར།</string>
+    <string name="artist_album">དམར་གསེར། · སྒྲིག་ཚོམ།</string>
+    <string name="authorize">བསྐོར།</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Music Presence དཔྱད་ཡིག་ཅན་ནས་བསྐོར། འཕེལ་ཚུལ་ལ་གཅིག་བཅས་རྒྱུར།</string>
+    <string name="auto_detect">རང་འབྱུང་རྩེག་སུ་གནད།</string>
+    <string name="bot_gateway_is_ready">Bot Gateway བརྡ་གཞན་གནད།</string>
+    <string name="bot_activity_updated">གཞན་ཚོགས་ལས་ཀུན་དགོས་པོར་བཞུགས།</string>
+    <string name="bot_token">གཞན་ཚོགས་སྐྱེན།</string>
+    <string name="browser_tabs">དཔྱད་ཡིག་ཅན་བརྟབས།</string>
+    <string name="browser_opened_waiting_for_discord_authorization">དཔྱད་ཡིག་ཅན་འཕེལ། Discord བསྐོར་བཅས་རྒྱུགས།...</string>
+    <string name="canceling_browser_sign_in">དཔྱད་ཡིག་ཅན་འཕེལ་གཅོད།...</string>
+    <string name="channel">ཚོགས།</string>
+    <string name="connect">འཕེལ།</string>
+    <string name="connected_to_discord_desktop">Discord སྟོང་ཚག་ནས་འཕེལ།</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">གཞན་ཚོགས་སྤྱིར་འབྱུང་ནས་Discord Gateway ནས་འཕེལ།...</string>
+    <string name="connecting_to_discord_desktop">Discord སྟོང་ཚག་ནས་འཕེལ།...</string>
+    <string name="connecting">འཕེལ་གཞན།…</string>
+    <string name="custom_rpc_applied">རང་བཞགས་RPC བསྒྱུར།</string>
+    <string name="dark">མུན།</string>
+    <string name="desktop_rpc">སྟོང་ཚག RPC</string>
+    <string name="desktop_activity_updated">སྟོང་ཚག ལས་ཀུན་དགོས་པོར་བཞུགས།</string>
+    <string name="detect_now">དགོས་པོར་རྩེག།</string>
+    <string name="detection">རྩེག་སུ་གནད།</string>
+    <string name="detection_sources">རྩེག་སུ་གནད་ས་ཚོགས།</string>
+    <string name="disconnect">འཕེལ་གཅོད།</string>
+    <string name="disconnected">འཕེལ་གཅོད་བཞུགས།</string>
+    <string name="disconnecting">འཕེལ་གཅོད་གཞན།...</string>
+    <string name="disconnecting_1">འཕེལ་གཅོད་གཞན།…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway འབྲེལ་བསྐོར་དངོས་འགལ། གསལ་འཕྲེང་འདི་སྐར་ཤུགས།</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway འབྲེལ་བསྐོར་མཐོང་།</string>
+    <string name="discord_login">Discord དྲིལ་འགྱུར།</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth བོད་རྒྱུད་ཆེད་དུ། དྲིལ་འགྱུར་ལ།</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 དྲིལ་འགྱུར་བརྟག་ཏུ།</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 དྲིལ་འགྱུར་དུས་གཅིག།</string>
+    <string name="discord_bot_token">Discord སྒྲོགས་རྒྱུད་རྒྱུད།</string>
+    <string name="discord_dark">Discord མུན་པ།</string>
+    <string name="discord_light">Discord འོད།</string>
+    <string name="discord_login_was_cancelled">Discord དྲིལ་འགྱུར་བརྟག་ཏུ།</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">RPC འཕྲེན་པ་དང་ URL གཉིས་འདུས།</string>
+    <string name="enable_app_detection">ཁྲིད་ཡོད་དབུགས་བརྟག་དབྱེར་དངོས།</string>
+    <string name="enter_a_discord_bot_token">Discord སྒྲོགས་རྒྱུད་རྒྱུད་དྲིལ་འགྱུར།</string>
+    <string name="enter_a_listenbrainz_user_token">ListenBrainz མིའི་རྒྱུད་རྒྱུད་དྲིལ་འགྱུར།</string>
+    <string name="enter_activity_details_or_state_before_connecting">འབྲེལ་བསྐོར་སྔོན་ནས་དོན་དམིགས་ཀྱི་ཚོལ་དོན་དང་གནས་ཡོན།</string>
+    <string name="enter_an_activity_name">དོན་དམིགས་ཀྱི་མཚན་དྲིལ་འགྱུར།</string>
+    <string name="enter_the_numeric_discord_application_id_first">Discord ཚོགས་འབྱུང་ ID-ཀྱི་རྩིས་དྲིལ་འགྱུར།</string>
+    <string name="field_urls">ཚུལ་URL</string>
+    <string name="finish_sign_in">དྲིལ་འགྱུར་བརྒྱུད།</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">བྱོར་ཡིག་ཡིག་འཕབས་པའི་དབུགས་དང་བསྐོར་བརྒྱུད།</string>
+    <string name="follow_system_language">ལྷག་རྣམས་སྐད་འབྱུང་དྲིལ་འགྱུར།</string>
+    <string name="idle_press_detect_now">བོས་པ — དེར་གསོལ།</string>
+    <string name="last_fm_api_key">Last.fm API སྐྱོན།</string>
+    <string name="last_fm_api_secret">Last.fm API གསང་།</string>
+    <string name="libre_fm_api_key">Libre.fm API སྐྱོན།</string>
+    <string name="libre_fm_api_secret">Libre.fm API གསང་།</string>
+    <string name="light">འོད།</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz དེས་མཁན་འཕྲིན་ལས་གསོལ།</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz རྒྱུད་བརྒྱུད་གནོན།</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz བྱོར་ཡིག་དང་མཚོས་རྒྱུད་བརྒྱུད།</string>
+    <string name="listening_to_music">དམར་སྒན་ལྷུང་དུ།</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">སྒྲོགས་རྒྱུད་དང་དྲིལ་འགྱུར། རྒྱུད་བརྒྱུད་OS རྒྱུད་དབུགས་དང་གནོན།</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">འབར་། སྒྲོགས་རྒྱུད་ཚོལ་འཛོམས་བརྒྱུད།</string>
+    <string name="logging_out">འབར་དགོས།</string>
+    <string name="login">དྲིལ་འགྱུར།</string>
+    <string name="login_with_discord">Discord དྲིལ་འགྱུར།</string>
+    <string name="media_players">དམག་འཕྲེན་ཕྲེན།</string>
+    <string name="media_detection">དམག་འཕྲེན་བརྟག་དབྱེར།</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">དམག་རྒྱུད་དུས་གཅིག་ཡོངས།</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — ནོར་བཞུགས་ཀྱི་Kizzy Enhanced དཔེ་ཚུལ།</string>
+    <string name="native_now_playing">གནས་ལྟར་དུས།</string>
+    <string name="no_about_me_text_is_set_on_this_account">དེའི་ཚོགས་ནང་དངོས་འགྲུལ་ཚིག་མེད།</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">རྣམ་གཞིག་དཔེ་རྣམས་ཀྱི་དཔེ་རིས་མེད།</string>
+    <string name="no_media_detected_yet">དམིགས་སྣང་མེད།</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">དམིགས་སྣང་མེད། མཐོང་ཚོར་བརྟག་མཚན་ཞིག་ནས་སྒྲོགས།</string>
+    <string name="not_connected">འབྲེལ་བའི་མེད།</string>
+    <string name="not_connected_1">འབྲེལ་བའི་མེད།</string>
+    <string name="not_logged_in">འབུད་ལེན་མེད།</string>
+    <string name="not_signed_in">མཚན་ཚིག་མེད།</string>
+    <string name="numeric_application_id">གཞིས་རྒྱུན་དངོས་གཞིད་ ID</string>
+    <string name="open">འགྲོགས།</string>
+    <string name="open_sign_in_link">འབུད་ལེན་དོན་གཞིའི་ཚིག་བརྗེས་འགྲོགས།</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord-གི་འབུད་ལེན་དོན་གཞིའི་ཚིག་བརྗེས་ཁྱབ་འཕེལ།</string>
+    <string name="opening_browser">ཁྱབ་འཕེལ་བྱེད།…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">གནད་སྒོས་གནད་ཚོར་དུས་གསུམ་འབྲེལ་བའི་མེད།</string>
+    <string name="profile">དངོས་རྒྱུས།</string>
+    <string name="profile_artwork_loaded_from_discord">Discord-ནང་བཏན་ནས་དངོས་རྒྱུས་བརྟན་པ་ཞུགས།</string>
+    <string name="rpc_settings">RPC བཞུགས་ཁ།</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC གནད་རྒྱུན་URL ཀྱིས་HTTP ནམ་HTTPS བསྒྲུབ།</string>
+    <string name="remember_bot_token">འགྲོ་འདོད་དོན་ཚིག དྲན་པས།</string>
+    <string name="reset_to_english">ཨིང་ལིཤ་ནས་འགྲེལ་བཟོས།</string>
+    <string name="save_token">དོན་ཚིག བཏན་འཛིན།</string>
+    <string name="saving">བཏན་འཛིན་བྱེད།…</string>
+    <string name="scanning_for_media">དམིགས་རྩིས་བྱེད་བཞིན།…</string>
+    <string name="scrobbling">སྐྲོབ་ལིང།</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">སྐྲོབ་ལིང་རྩེ་གཅིག་དང་དཔེ་སྐྲུན།</string>
+    <string name="show_album_name">སྔོན་རྒྱུན་མཚན་གསལ།</string>
+    <string name="show_artist_name">དཔེ་སྐྲུན་མཚན་གསལ།</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Discord དངོས་རྒྱུས་རྩིག་འགྲེལ་བཞིན།</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Discord-ནི་འབུད་ལེན་གཞན།; OAuth2 དོན་ཚིག འགའ་འཛིན།</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">འབུད་ལེན་གཞན། OAuth2 ཆུས་འགྲེལ་མེད།</string>
+    <string name="signing_out_of_discord">Discord-ནི་འབུད་ལེན་གཞན་བྱེད།...</string>
+    <string name="signing_out">འབུད་ལེན་གཞན།…</string>
+    <string name="starting_discord_oauth2_login">Discord OAuth2 འབུད་ལེན་བཞིན་བྱེད་བཞིན།...</string>
+    <string name="system_default">རང་བྱུང་གཞན་གྱི་སྣང་ཚུལ།</string>
+    <string name="update_presence">དངོས་འགྲོའི་འཕེལ་བ།</string>
+    <string name="user_token">འགྲོ་འདོད་དོན་ཚིག།</string>
+    <string name="asset_key_or_url">asset མདོར་ཚིག ནམ་ URL</string>
+    <string name="hover_text">hover ཚིག་བརྗེས།</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings དོན་ཚིག</string>
+</resources>

@@ -1,0 +1,765 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Хуш омадед</string>
+    <string name="features">Хусусиятҳо</string>
+    <string name="account">Ҳисоб</string>
+    <string name="display">Намоиш</string>
+    <string name="about">Дар бораи</string>
+    <string name="settings">Танзимот</string>
+    <string name="advanced_settings">Танзимоти пешрафта</string>
+    <string name="general_settings">Умумӣ</string>
+    <string name="language">Забон</string>
+    <string name="version">Версия</string>
+    <string name="more">Бештар</string>
+    <string name="coming_soon">Дар роҳ аст</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Фаъол</string>
+    <string name="state_off">Ғайрифаъол</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Ҳа</string>
+    <string name="cancel">Бекор кардан</string>
+    <string name="confirm">Тасдиқ кардан</string>
+    <string name="save">Захира кардан</string>
+    <string name="delete">Нест кардан</string>
+    <string name="clear">Тоза кардан</string>
+    <string name="clear_all_fields">Ҳамаи майдонҳоро тоза кунед</string>
+    <string name="copy">Нусха баред</string>
+    <string name="copied_to_clipboard">Ба буфери хотира нусхабардорӣ шуд</string>
+    <string name="paste">Гузоштан</string>
+    <string name="update">Навсозӣ</string>
+    <string name="restart">Аз нав оғоз кардан</string>
+    <string name="stop">Қатъ кардан</string>
+    <string name="exit">Баромадан</string>
+    <string name="skip">Гузандан</string>
+    <string name="search">Ҷустуҷӯ</string>
+    <string name="search_placeholder">Ҷустуҷӯ…</string>
+    <string name="selected">Интихоб шудааст</string>
+    <string name="are_you_sure">Боварӣ доред?</string>
+    <string name="retry">Боз кӯшиш кунед</string>
+    <string name="learn_more">Бештар омӯзед</string>
+    <string name="mandatory">Ҳатмӣ</string>
+    <string name="optional">Ихтиёрӣ</string>
+    <string name="auto_scroll">Ба таври худкор ҳаракат</string>
+    <string name="compact_mode">Режими фишурда</string>
+    <string name="developer_mode">Режими таҳиякунанда</string>
+    <string name="idling_notification">Бекорӣ…</string>
+    <string name="no_internet_connection">Пайвасти интернет мавҷуд нест</string>
+    <string name="unknown_error">Хатогии ғайричашмдошт рух дод</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC илова кунед</string>
+    <string name="home_add_rpc_tooltip">RPC-и нав илова кунед (Медиа, Дастӣ ё Шахсӣ)</string>
+    <string name="add_rpc_select_type">Навъи RPC-ро интихоб кунед:</string>
+    <string name="choose_rpc">RPC-ро интихоб кунед</string>
+    <string name="rich_presence_active">Rich Presence фаъол аст</string>
+    <string name="stop_rpc">RPC-ро қатъ кунед</string>
+    <string name="stop_rpc_toast">Ҳамаи хидматҳо қатъ шуданд</string>
+    <string name="service_enabled">Хидмат фаъол шуд</string>
+    <string name="hide_on_pause">Ҳангоми танаффус RPC-ро пинҳон кунед</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Набурдани барномаҳо RPC</string>
+    <string name="app_detection_rpc_details">Kizzy ба шумо имкон медиҳад, ки фаъолияти ҷории худро дар Discord бо Набурдани Барномаҳо RPC мубодила кунед, бо муайян кардани барномае, ки дар дастгоҳи шумо истифода мебаред.</string>
+    <string name="enable_app_detection_rpc">Набурдани барномаҳо RPC-ро фаъол созед</string>
+    <string name="start_app_detection_rpc">Набурдани барномаҳо RPC-ро оғоз кунед</string>
+    <string name="start_app_detection_rpc_toast">Набурдани барномаҳо RPC оғоз шуд</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Медиа RPC</string>
+    <string name="media_rpc_details">Комбинатсияи ҷории медиаии худро барои Discord бо Media RPC истифода мебарад.</string>
+    <string name="enable_media_rpc">RPC-и медиаро фаъол созед</string>
+    <string name="start_media_rpc">RPC-и медиаро оғоз кунед</string>
+    <string name="start_media_rpc_toast">RPC-и медиаӣ оғоз шуд</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC-и шахсӣ</string>
+    <string name="custom_rpc_details">Барои сохтани Rich Presence-и шахсӣ бо Custom RPC имкон медиҳад.</string>
+    <string name="enable_custom_rpc">RPC-и шахсиро фаъол созед</string>
+    <string name="start_custom_rpc_toast">Огоҳии оғози RPC-и фард</string>
+    <string name="custom_rpc_running">RPC-и шахсӣ кор мекунад</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Барои танзими ҳузури Discord бо профилҳои пешакӣ таъиншуда ва Console RPC имкон медиҳад.</string>
+    <string name="enable_console_rpc">RPC-и консолро фаъол созед</string>
+    <string name="start_console_rpc_toast">Огоҳии оғози RPC-и консол</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC-и дастӣ</string>
+    <string name="manual_rpc_details">Байни Набурдани Барномаҳо RPC ва Media RPC гузаред.</string>
+    <string name="enable_manual_rpc">RPC-и дастӣ-ро фаъол созед</string>
+    <string name="start_manual_rpc">RPC-и дастӣ оғоз кунед</string>
+    <string name="start_manual_rpc_toast">RPC-и дастӣ оғоз шуд</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Барномаро ҳоло оғоз кунед</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Ном: номи бозӣ ё барнома</string>
+    <string name="activity_type_label">Навъ: бозигар чӣ мекунад (мас., “Бозӣ кардан”, “Тамошо кардан”, “Гӯш додан”)</string>
+    <string name="custom_activity_type_desc">Навъи фаъолияти пешфарзро пушти сар мекунад. Танҳо барои медиа
+        ва RPC-и таҷрибавӣ кор мекунад</string>
+    <string name="activity_type_invalid">Навъи фаъолияти ҷориро ворид кунед (0-5, ба ҷуз 4)</string>
+    <string name="activity_type_not_rich_presence">Ҳолати шахсӣ (4) ва Hang Status (6) ҳамчун кортҳои Rich Presence намоиш дода намешаванд</string>
+    <string name="activity_details_label">Тафсилот: тавсифи асосӣ</string>
+    <string name="enter_details">Тафсилот ворид кунед</string>
+    <string name="activity_state_label">Ҳолат: вазъияти дуюмдараҷа</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Бозӣ кардани бозӣ</string>
+    <string name="activity_listening_title">%1$s-ро гӯш додан</string>
+    <string name="activity_watching_title">%1$s-ро тамошо кардан</string>
+    <string name="activity_competiting_title">Дар %1$s рақобат кардан</string>
+    <string name="activity_competitive">Рақобатӣ</string>
+    <string name="activity_streaming_title">Дар %1$s пахши бевосита</string>
+    <string name="activity_type_playing">Бозӣ</string>
+    <string name="activity_type_streaming">Пахши бевосита</string>
+    <string name="activity_type_listening">Гӯш додан</string>
+    <string name="activity_type_watching">Тамошо</string>
+    <string name="activity_type_custom_status">Ҳолати шахсӣ</string>
+    <string name="activity_type_competing">Рақобат</string>
+    <string name="activity_type_hang_status">Ҳолати Hang</string>
+    <string name="activity_type_auto">Худкор</string>
+    <string name="activity_fallback_music">мусиқӣ</string>
+    <string name="activity_fallback_video">видео</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Худкор · %1$s</string>
+    <string name="auto_detect_activity_type">Навъи фаъолиятро худкор муайян кун</string>
+    <string name="auto_detect_activity_type_desc">Барномаҳои мусиқӣ ҳамчун мусиқӣ ва барномаҳои видео ҳамчун видео муайян мешаванд, бинобар ин YouTube Music дигар ҳамчун бозӣ нишон дода намешавад. Навъи як барои як барнома ҳар вақт афзалият дорад.</string>
+    <string name="activity_type_fallback_desc">Барои барномаҳои шинохтанашуда ва барои ҳар як барнома, вақте ки муайяни худкорӣ хомӯш аст, истифода мешавад.</string>
+    <string name="custom_activity_status">Ҳолати шахсии фаъолият</string>
+    <string name="custom_activity_status_desc">Ҳолати фаъолияти пешфарзро пушти сар мекунад</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Онлайн</string>
+    <string name="status_idle">Бекорӣ</string>
+    <string name="status_dnd">Мазала макунед</string>
+    <string name="status_invisible_offline">Ноаён ва ҳамчун офлайн нишон дода мешавад</string>
+    <string name="status_offline">Офлайн</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Гурӯҳ: андоза ва ғунҷоиши гурӯҳро нишон медиҳад</string>
+    <string name="party_max">Андозаи максималии гурӯҳ</string>
+    <string name="user_profile_party">(%1$d аз %2$d)</string>
+    <string name="party_invalid_number">Андозаи гурӯҳ бояд адади бутун бошад</string>
+    <string name="party_less_than_zero">Андозаи гурӯҳ бояд аз сифр зиёдтар бошад</string>
+    <string name="party_greater_than_max">Андозаи ҷории гурӯҳ аз максимум набояд зиёдтар бошад</string>
+    <string name="party_max_cannot_be_empty">Андозаи максималии гурӯҳ холӣ буданро наметавонад</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Мӯҳлатҳоро фаъол созед</string>
+    <string name="activity_start_timestamps">Оғози мӯҳлатҳо</string>
+    <string name="activity_stop_timestamps">Истфодаи мӯҳлатҳо</string>
+    <string name="start_timestamp_ms">Мӯҳлати оғоз (дар миллисония)</string>
+    <string name="end_timestamp_ms">Мӯҳлати анҷом (дар миллисония)</string>
+    <string name="timestamp_mode">Режими мӯҳлат</string>
+    <string name="timestamp_mode_default">Медиа / Барнома (пешфарз)</string>
+    <string name="timestamp_mode_current">Монанди ҳолати ҷории рӯз</string>
+    <string name="timestamp_mode_custom">Шахсӣ</string>
+    <string name="time_elapsed">%1$s гузашт</string>
+    <string name="time_left">%1$s мондааст</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Платформаи фаъолият</string>
+    <string name="platform_none_desktop">Ҳеҷ (Компьютер)</string>
+    <string name="platform_desktop">Компьютер</string>
+    <string name="platform_web">Веб</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Тугмаҳои RPC</string>
+    <string name="button1_label">Матни тугмаи 1</string>
+    <string name="button1_url">URL тугмаи 1</string>
+    <string name="button2_label">Матни тугмаи 2</string>
+    <string name="button2_url">URL тугмаи 2</string>
+    <string name="activity_button_max_character">Ҳадди аксари ҳарф 31 аст</string>
+    <string name="use_custom_buttons">Тугмаҳои шахсиро истифода баред</string>
+    <string name="use_custom_buttons_desc">Тугмаҳои пешакӣ таъиншударо барои намоиш дар Медиа RPC ва Набурдани Барномаҳои RPC истифода баред.</string>
+    <string name="stream_url">URL ҷараён</string>
+    <string name="stream_url_info">Танҳо URLҳои https://twitch.tv/ ва https://youtube.com/ кор мекунанд.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL тафсилот</string>
+    <string name="rpc_state_url">URL ҳолат</string>
+    <string name="rpc_large_url">URL сурати калон</string>
+    <string name="rpc_small_url">URL сураи хурд</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Сурати калони фаъолият</string>
+    <string name="small_image">Сурати хурди фаъолият</string>
+    <string name="large_text">Матни калони фаъолият</string>
+    <string name="small_text">Матни хурди фаъолият</string>
+    <string name="browse_files">Файлҳоро кушоед</string>
+    <string name="upload_image">Сура бор кунед</string>
+    <string name="show_cover_art">Муқоваро нишон диҳед</string>
+    <string name="show_cover_art_desc">Муқоваи албомро ҳамчун сураи калон нишон диҳед</string>
+    <string name="rpc_hide_cover_art">Сураҳои муқоваро пинҳон кунед</string>
+    <string name="rpc_hide_cover_art_desc">Танҳо матнро дар ҳамаи намудҳои RPC (Медиа, Шахсӣ, Консол, Таҷрибавӣ) нишон диҳед. Муқоваҳо дар Discord пайдо нашаванд.</string>
+    <string name="rpc_default_cover_art_large">Муқоваи калони пешфарз</string>
+    <string name="rpc_default_cover_art_large_desc">Сураи URL барои истифода ҳамчун муқоваи калон, вақте ки огоҳӣ муқова надорад</string>
+    <string name="rpc_default_cover_art_small">Муқоваи хурди пешфарз</string>
+    <string name="rpc_default_cover_art_small_desc">Сураи URL барои истифода ҳамчун муқоваи хурд, вақте ки огоҳӣ муқова надорад</string>
+    <string name="use_low_res_icon">Сураҳои ҳалли паст истифода баред</string>
+    <string name="use_low_res_icon_desc">Айкони барномаи ҳали пастро барои намоиш дар RPC истифода баред (агар
+        RPC афтад, онро фаъол кунед). Ин танзимот барои Барномаҳо низ татбиқ мешавад.</string>
+    <string name="delete_saved_icon_urls">Пайвастҳои нигоҳдоришудаи айконҳоро нест кунед</string>
+    <string name="delete_saved_icon_urls_desc">URLҳои айкони барномаи дар файлҳои маҳаллӣ нигоҳдоришударо нест кунед (танҳо
+        ҳангоми зарурат истифода баред, зеро он сураҳоро ба серверҳои Discord дубора мефиристад, ки маълумоти бештарро
+        сарф мекунад)</string>
+    <string name="use_imgur_desc">Imgur-ро ҳамчун проксии алтернативии сура истифода баред.</string>
+    <string name="set_imgur_client_id">ID-и мизоҷи Imgur-ро танзим кунед</string>
+    <string name="set_imgur_client_id_desc">Агар сураҳо бо Imgur намоиш дода нашаванд, шумо метавонед
+        ID-и мизоҷи худро танзим кунед</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Пешнамоиши RPC</string>
+    <string name="config_name">Номи танзимот</string>
+    <string name="config_name_empty">Номи танзимот холӣ буданро наметавонад</string>
+    <string name="load_config">Боргузорӣ аз файлҳо</string>
+    <string name="save_config">Захираи танзимот</string>
+    <string name="delete_configs">Нест кардани танзимот</string>
+    <string name="share_config">Танзимотро мубодила кунед</string>
+    <string name="select_a_config">Интихоби танзимот</string>
+    <string name="configs_directory">Феҳристи танзимот</string>
+    <string name="custom_rpc_directory">Феҳристи нигоҳдории танзимоти RPC-и шахсӣ</string>
+    <string name="select_directory">Феҳристи интихоб кунед</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; бомуваффақият захира шуд</string>
+    <string name="error_saving_config_toast">Хато дар захиратсии танзимот</string>
+    <string name="delete_config_successfully_toast">%1$s бомуваффақият нест шуд</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Танзими иҷроиши қаблиро ба майдонҳои RPC-и шахсӣ
+        танзим кунед</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Майдонҳои RPC-и шахсиро аз
+        RPC-и охирини иҷроишаванда ба таври худкор танзим кунед</string>
+    <string name="copy_to_custom_rpc">Ба RPC-и шахсӣ нусха баред</string>
+    <string name="copy_to_custom_rpc_desc">Ҳузури ҷории медиаӣ/дастиро ба таҳриргари RPC-и шахсӣ нусха баред</string>
+    <string name="copied_to_custom_rpc">Ба танзимоти RPC-и шахсӣ нусха шуд</string>
+    <string name="copy_to_custom_rpc_no_presence">Ҳузур барои нусха бардорӣ нест</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Лавхаи RPC-и шахсӣ</string>
+    <string name="custom_rpc_board_open">Лавхаи RPC-и шахсиро кушоед</string>
+    <string name="custom_rpc_board_open_desc">Лавхаҳои ҳурури шахсиро идора ва фаъол кунед</string>
+    <string name="custom_rpc_board_add">Лавха илова кунед</string>
+    <string name="custom_rpc_board_edit">Лавхаро ислоҳ кунед</string>
+    <string name="custom_rpc_board_delete">Лавхаро нест кунед</string>
+    <string name="custom_rpc_board_activate">Фаъол кунед</string>
+    <string name="custom_rpc_board_deactivate">Ғайрифаъол кунед</string>
+    <string name="custom_rpc_board_label">Барчаспи лавха</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC-и фард</string>
+    <string name="rpc_tab_console_presets">RPC-и консол</string>
+    <string name="rpc_tab_console_presets_desc">Як якыли як таърихи пешмуҳайро интихоб кунед, то Console RPC зуд бурда соз шавед. Баъд дар Custom RPC ҷадда ҳар якро тағйир додан мумкин аст.</string>
+    <string name="rpc_tab_back_to_settings">Бозгашт ба Custom RPC танзимҳо</string>
+    <string name="console_options_title">Имкониятҳои RPC-и консол</string>
+    <string name="console_presets_title">Профилҳо</string>
+    <string name="console_games_title">Бозиҳо</string>
+    <string name="console_preset_games">Бозонҳои пешмуҳай</string>
+    <string name="console_detected">Муайян шуд</string>
+    <string name="console_detected_in_game">Дар бозӣ</string>
+    <string name="console_detected_games">Бозиҳои муайяншуда</string>
+    <string name="console_detected_hint">Барои истифодаи ин бозӣ бо Console RPC клик кунед</string>
+    <string name="console_game_selected">%1$s барои RPC-и консол интихоб шуд</string>
+    <string name="console_auto_detect">Дарёфти худкорӣ DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Сохти сохтҳои бардурғ</string>
+    <string name="console_preset_name">Номи профил</string>
+    <string name="console_preset_new">Профили нав</string>
+    <string name="console_preset_edit">Профилро ислоҳ кунед</string>
+    <string name="console_preset_applied">Профил татбиқ шуд</string>
+    <string name="console_preset_delete_title">Профил нест кунед?</string>
+    <string name="console_preset_delete_desc">Профил аз рӯйхат нест мешавад. Профилҳои дохилӣ нест карда намешаванд.</string>
+    <string name="console_preset_embedded">Дохилӣ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Интихоби барнома</string>
+    <string name="app_preferences">Танзимоти барнома</string>
+    <string name="app_preferences_desc">Барномаҳоеро, ки барои RPC-и дастӣ фаъол карда шудаанд, интихоб кунед</string>
+    <string name="turn_on_all_apps">Ҳамаи барномаҳоро фаъол кунед</string>
+    <string name="turn_on_all_apps_desc">Барои ҳамаи барномаҳо RPC-и медиаӣ-ро фаъол кунед</string>
+    <string name="turn_off_all_apps">Ҳамаи барномаҳоро ғайрифаъол кунед</string>
+    <string name="turn_off_all_apps_desc">Барои ҳамаи барномаҳо RPC-и медиаӣ-ро ғайрифаъол кунед</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Номи ҳунармандро фаъол созед</string>
+    <string name="enable_album_name">Номи албомро фаъол созед</string>
+    <string name="show_app_icon">Айкони барномаро нишон диҳед</string>
+    <string name="show_channel_icon">Айкони каналро нишон диҳед</string>
+    <string name="show_channel_icon_desc">Аватари видео/каналро ҳамчун сурати хурд нишон диҳед (танҳо видео/музики якканала)</string>
+    <string name="show_playback_state">Ҳолати пахшро нишон диҳед</string>
+    <string name="show_song_as_title">Оҳангро ҳамчун сарлавҳа нишон диҳед</string>
+    <string name="show_app_name_in_details">Номи барномаро дар тафсилот нишон диҳед</string>
+    <string name="show_app_name_in_details_desc">&quot; • номи барнома&quot;-ро ба сатри тафсилот (сатри 2) ҳузури RPC-и медиаӣ илова кунед</string>
+    <string name="media_rpc_use_apps_rpc">Барномаҳо ва бозиҳоро нишон диҳед</string>
+    <string name="media_rpc_use_apps_rpc_desc">Вақте ки ҳеҷ медиа пахш намешавад, барнома ё бозии ҷории кушодашударо ҳамчун фаъолияти Discord-и худ нишон диҳед</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Тугмаи медиаӣ илова кунед</string>
+    <string name="use_youtube_button_desc">Ҳангоми пахши медиаӣ тугмаи кликшаванда (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) -ро ба таври худкор илова кунед</string>
+    <string name="link_to_artist_channel">Пайвастагӣ ба канал ҳунарманд</string>
+    <string name="link_to_artist_channel_desc">Тугмаи дуюмро илова мекунад, ки ба ҳунарманди медиаи пахшшаванда пайваст мешавад</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Барои муайян кардани барномаҳои коранда RPC-и дастӣ-ро иҷозат диҳед</string>
+    <string name="manual_rpc_detect_media">Барои муайян кардани пахши медиаӣ RPC-и дастӣ-ро иҷозат диҳед</string>
+    <string name="manual_rpc_detect_artist">Барои намоиш додани номи ҳунарманд RPC-и дастӣ-ро иҷозат диҳед</string>
+    <string name="manual_rpc_detect_album">Барои намоиш додани номи албом RPC-и дастӣ-ро иҷозат диҳед</string>
+    <string name="manual_rpc_title_toggle">Сарлавҳа</string>
+    <string name="manual_rpc_title_toggle_desc">Маълумоти оҳангро ба ҷои номи барнома
+        дар сарлавҳаи фаъолият нишон диҳед</string>
+    <string name="title_source_song">Номи оҳанг</string>
+    <string name="title_source_artist">Ҳунарманд</string>
+    <string name="rpc_settings_button_configs">Танзими тугмаҳо барои Медиа RPC ва Набурдани Барномаҳои RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Номи барнома</string>
+    <string name="completion_app_name_detected">Номи барномаи муайяншуда</string>
+    <string name="completion_media_title">Сарлавҳаи оҳанг/видео</string>
+    <string name="completion_media_artist">Ҳунарманди асосӣ</string>
+    <string name="completion_media_author">Муаллифи асосӣ</string>
+    <string name="completion_media_album">Номи албом</string>
+    <string name="completion_media_album_artist">Ҳунарманди албом</string>
+    <string name="completion_media_duration">Давомнокии оҳанг</string>
+    <string name="completion_media_writer">Нависанда</string>
+    <string name="completion_media_composer">Оҳангсоз</string>
+    <string name="completion_battery">Сатҳи батарея</string>
+    <string name="completion_playback">Ҳолати пахш</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Ворид кардан бо Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Ворид кардан бо дискорд-и шаҳр</string>
+    <string name="paste_account_token">Нишонаи ҳисобро ба таврии дастӣ часп кунед</string>
+    <string name="logged_in">Даромадааст</string>
+    <string name="logout">Баромадан</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ID-и барнома</string>
+    <string name="custom_application_id">ID-и барномаи фаъолияти шахсӣ</string>
+    <string name="custom_application_id_desc">ID-и барномаи Discord-и пешфарзро пушти сар мекунад</string>
+    <string name="application_id_invalid">Лутфан ID-и барномаи эътибордорро ворид кунед</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Усули пайвастшавӣ</string>
+    <string name="rpc_connection_method_desc">Интихобед ку да Kizzy бо Discord пайваст шавад</string>
+    <string name="currently_using">Дар истифода: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (ҳисоби Discord-и шумо)</string>
+    <string name="rpc_connection_method_local">Барномаи маҳаллии Discord (бешомил)</string>
+    <string name="discord_oauth2_authorize">Бо Discord пайваст шавед</string>
+    <string name="discord_oauth2_authorize_desc">Иҷозод ба Kizzy фаъолияти шуморо дар профили Discord-и шумто нишон диҳад</string>
+    <string name="discord_oauth2_client_id">ID-и мизоҷи Discord OAuth</string>
+    <string name="discord_oauth2_client_id_desc">ID-и ихтиёрии барномаи Discord (Client ID) аз https://discord.com/developers/applications. Барои истифодаи пайвасти Gateway холӣ гузоред.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">Барномаи RPC %1$s</string>
+    <string name="tap_to_authorize_app">Барои иҷозат додан ба барномаи %1$s занед</string>
+    <string name="authorized_app">Иҷозат дода шуд • барномаи %1$s</string>
+    <string name="rpc_app_authorized_toast">Ба барномаи RPC %1$s иҷозат дода шуд</string>
+    <string name="authorization_failed">Иҷозат додан ноком шуд</string>
+    <string name="unexpected_error">Хатогии ғайричашмдошт: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Профили корбар</string>
+    <string name="go_to_profile">Ба профил гузаред</string>
+    <string name="user_profile_bio">Био</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Ҳанӯз био нест.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Био тавассути Discord OAuth2 дастрас нест. Барои намоиш додан бо нишонаи ҳисоб ворид шавед.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Биои пурраро диҳед</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Камтар нишон диҳед</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Пешнамоиши RPC-ро кушоед</string>
+    <string name="user_profile_special_button">Тугмаи махсус</string>
+    <string name="user_profile_error">Профили корбарро навсозӣ кардан имконпазир нест:</string>
+    <string name="no_internet_user_profile">Пайвастагии интернет нест. Дертар боз кӯшиш кунед.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Мавзӯи торик</string>
+    <string name="amoled_theme">Мавзуи AMOLED</string>
+    <string name="follow_system">Системаро пайравӣ кунед</string>
+    <string name="dynamic_color">Рангҳои ҷорӣ</string>
+    <string name="dynamic_color_desc">Рангҳоро аз пасзаминаҳо татбиқ кунед</string>
+    <string name="primary_color">Ранги асосӣ</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Стили мавзу</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Системаи тарҳеро, ки дар барнома истифода мешавад, интихоб кунед</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Танзим</string>
+    <string name="setup_desc">Пеш аз идома додан, тавсия мешавад, ки амалҳои лозимиро
+        иҷро кунед, то ҳамаи имкониятҳои барнома кор кунанд.</string>
+    <string name="discord_setup_title">Пеш аз оғоз</string>
+    <string name="discord_setup_desc">Маълум кунед, ки Discord ба шумо иҷозат медиҳад, ки фаъолияти худро дар профили худ нишон диҳед.</string>
+    <string name="discord_step1_title">Қадами 1: Танзимотҳои Приватӣро кушод</string>
+    <string name="discord_step1_content">Барномаи Discord-ро кушод → ба нишонаи «Ту» (сурати профил) клик кунед → Танзимот (⚙️) клик кунед → ба поён ҳарф бозгаред ва ба «Мундаво ва шабароти иҷтимоӣ» (ё «Приватӣи фаъолият» дар версияҳои кӯҳни) клик кунед.</string>
+    <string name="discord_step2_title">Қадами 2: Мубодилонии фаъолиятро фаъол кун</string>
+    <string name="discord_step2_content">«Ман фаъолияти худро муҳокама мекунам» ёбед ва онро ба кор дарвед. Дар зери «Дар куҷо фаъолияти худро муҳокама мекунам», «Дар ҳамаи серверҳо муҳокама мекунам»-ро интихоб кунед. То «Серверҳои ман» то ҳарф бозгаред ва серверҳоиеро, ки мехоҳед ҳолати худро дар онҳо бинед, ба кор дарвед.</string>
+    <string name="discord_step3_title">Қадами 3: Ҳолати онлайни худро тафтиш кунед</string>
+    <string name="discord_step3_content">Дар сурати ҳолати худ (зerexи номи корбар) клик кунед ва Онлайн, Без кор ва ё На пашавад интихоб кунед. ⚠️ Пинҳон накунед — ҳангуз нустар ки шумо нопишкор ҳаст, Discord фаъолияти Kizzy-ро пинҳон мекунад.</string>
+    <string name="discord_tip_title">«Ман фаъолияти худро муҳокама мекунам»-ро наёфтед?</string>
+    <string name="discord_tip_content">Баъзе версияҳои мобилӣи Discord ин тугмаро пинҳон мекунанд. Дар Chrome discord.com-ро кушод ва Ҳамроҳи Desktop-ро фаъол кунед → ворид → Танзимот (⚙️) → Приватӣи фаъолият → «Ман фаъолияти худро муҳокама мекунам»-ро ба кор дарвед.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Иҷозат лозим аст</string>
+    <string name="permission_granted">Иҷозат дода шуд</string>
+    <string name="permission_not_granted">Иҷозат дода нашуд, барои иҷозат клик кунед</string>
+    <string name="grant_permission">Иҷозат диҳед</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Дастрасии анбор</string>
+    <string name="request_for_storage_access">Иҷозати анбор барои кори имкониятҳои
+        танзимот лозим аст. Лутфан иҷозат диҳед.</string>
+    <string name="text_after_permission_denied">Дастрасӣ ба анбор барои ин барнома барои нигоҳдории
+        танзимот дар феҳристҳои умумӣ муҳим аст. Лутфан иҷозат диҳед.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Иҷозати дастрасии огоҳиҳо</string>
+    <string name="usage_access">Иҷозати истифода лозим аст</string>
+    <string name="usage_access_desc">Қадами 1: Маълумоти Барнома (⋮ → Иҷозати танзимоти маҳдуд) кушоед, сипас Қадами 2: Иҷозати истифода-ро фаъол кунед.</string>
+    <string name="allow_usage_access">Иҷозати истифодаро иҷозат диҳед</string>
+    <string name="allow_usage_access_desc">Қадами 2: Танзимоти Иҷозати истифода кушоед ва Kizzy-Enhanced-ро фаъол кунед.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Барои Набурдани Барномаҳои RPC Иҷозати истифода лозим аст. Лутфан онро дар Танзимот иҷозат диҳед.</string>
+    <string name="post_notification">Огоҳӣ ҷойгир кунед</string>
+    <string name="request_for_post_notification">Барои намоиш додани огоҳӣ иҷозат диҳед</string>
+    <string name="request_for_notification_access">Барои барнома барои баровардани маълумоти медиаӣ дастрасӣ ба огоҳиҳо лозим аст. Дар рӯйхати танзимоте, ки кушода мешавад, &quot;Kizzy-Enhanced&quot;-ро ёбед ва клик кунед, сипас танаффусро фаъол кунед.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Беҳтарсозии батарея</string>
+    <string name="battery_optimization_desc">Kizzy-ро дар пасзамина нигоҳ доред, то Discord Rich Presence пас аз муддате қатъ нашавад</string>
+    <string name="battery_optimization_unrestricted">Бе маҳдудият</string>
+    <string name="battery_optimization_restricted">Маҳдуд</string>
+    <string name="background_data_usage">Истифодаи маълумоти замина</string>
+    <string name="background_data_usage_desc">Ба Kizzy иҷозат диҳед, ки маълумоти мобилиро дар замина истифода барад, то Rich Presence ҳангоми баста будани барнома кор кунад</string>
+    <string name="background_data_usage_allowed">Иҷозат дода шудааст</string>
+    <string name="background_data_usage_restricted">Маҳдуд</string>
+    <string name="background_data_open_settings">Танзимоти маълумотро кушоед</string>
+    <string name="background_data_settings_error">Дар ин дастгоҳ танзимоти маълумоти замина кушода намешавад</string>
+    <string name="background_data_fallback_hint">Агар дастгоҳи шумо Маълумоти барномаро кушояд, маълумоти замина, Истифодаи маълумот ё сарфакунандаи батарея/Барномаро ҷустуҷӯ кунед ва ба фаъолияти пасзамина иҷозат диҳед</string>
+    <string name="use_a_vpn_desc">Вуруд ба Discord дар кишвари шумо бе VPN/DPI кор карда наметавонад.
+        Барои идома VPN/DPI истифода баред.</string>
+    <string name="user_data_policy">Ин барнома ҳеҷ маълумоти корбарро ҷамъ намекунад</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Қайдҳо (Logs)</string>
+    <string name="pause_logs">Қайдҳоро таваққуф кунед</string>
+    <string name="resume_logs">Қайдҳоро идома диҳед</string>
+    <string name="filter_logs">Қайдҳоро филтр кунед</string>
+    <string name="log_level_verbose">МУФАССАЛ</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">МАЪЛУМОТ</string>
+    <string name="log_level_warn">ҲУШДОР</string>
+    <string name="log_level_error">ХАТОГӢ</string>
+    <string name="jump_to_top">Ба боло гузаред</string>
+    <string name="jump_to_bottom">Ба поён гузаред</string>
+    <string name="save_logs_to_file">Саҳротҳоро дар файл захир кунед</string>
+    <string name="logs_saved_toast">Саҳротҳо дар %1$s захир шуданд</string>
+    <string name="logs_save_error">Саҳротҳо саҳра нашуданд</string>
+    <string name="tap_to_collapse">Барои хурд кардан занед</string>
+    <string name="app_crashed">Барнома сар зад</string>
+    <string name="share_crash_logs">ҚАЙДҲОРО МУБОРИСТ КУНЕД</string>
+    <string name="share_crash_logs_desc">Лутфан Қайдҳоро дар канал бо Discord ҳамроҳии ин
+        трагедия :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Тағйирот</string>
+    <string name="update_check_for_update">Санҷидани навсозӣ…</string>
+    <string name="update_no_updates_available">Ҳеҷ навсозӣ дастрас нест</string>
+    <string name="update_installing">Насб мешавад…</string>
+    <string name="update_download_error">Боргирӣ ноком шуд. Боз кӯшиш кунед.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Делта бор мешавад</string>
+    <string name="ota_stage_applying_delta">Делта татбиқ мешавад</string>
+    <string name="ota_stage_downloading_entry_bundle">Бастаи вурудӣ бор мешавад</string>
+    <string name="ota_stage_applying_entry_delta">Делтаи вурудӣ татбиқ мешавад</string>
+    <string name="ota_stage_rebuilding_apk">APK аз нав сохта мешавад</string>
+    <string name="ota_stage_downloading_update">Навсозӣ бор мешавад</string>
+    <string name="ota_stage_verifying_checksum">Суммаи назоратӣ санҷида мешавад</string>
+    <string name="ota_update_ready">Навсозӣ тайёр аст</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) барои насб тайёр аст.</string>
+    <string name="ota_reconstructed_delta">Аз тариқи ислоҳи делтаи ABI аз нав сохта шуд &amp; тасдиқ шуд.</string>
+    <string name="ota_full_apk_verified">APK-и пурра боргирӣ шуд &amp; тасдиқ шуд.</string>
+    <string name="ota_install">Насб кардан</string>
+    <string name="ota_update_error">Хатои навсозӣ</string>
+    <string name="update_status_ready">Тайёр</string>
+    <string name="update_status_preparing_delta">Тайёр кардани ислоҳи делтаи вурудӣ...</string>
+    <string name="update_status_downloading_full">Боргирӣ кардани APK-и пурраи релиз...</string>
+    <string name="update_status_patched_ready">APK-и ислоҳшуда барои насб тайёр аст</string>
+    <string name="update_status_full_ready">APK-и пурра барои насб тайёр аст</string>
+    <string name="update_status_update_ready">Навсозӣ барои насб тайёр аст</string>
+    <string name="update_status_installing">Кушодани насбкунандаи бастаҳо...</string>
+    <string name="update_status_failed">Навсозӣ ноком шуд</string>
+    <string name="update_install_delta">Насби делта</string>
+    <string name="update_install_apk">Насби APK</string>
+    <string name="update_unable_launch_installer">Насбкунандаро оғоз кардан имконпазир нест</string>
+    <string name="update_prepare_failed">Навсозиро тайёр кардан ноком шуд</string>
+    <string name="update_enable_unknown_apps">Лутфан барои Kizzy \'Насби барномаҳои номаълум\'-ро фаъол кунед, сипас боз кӯшиш кунед.</string>
+    <string name="update_entry_delta_fallback">Насби делтаи вурудӣ анҷом нашуд; APK-и пурра бор мешавад.</string>
+    <string name="apk_missing_or_unreadable">Файли APK вуҷуд надорад ё хонда намешавад: %1$s</string>
+    <string name="apk_fileprovider_error">Хатогии роҳи FileProvider: %1$s</string>
+    <string name="apk_no_installer">Дар ин дастгоҳ насбкунандаи бастаҳои Android мавҷуд нест</string>
+    <string name="apk_permission_denied">Ҳангоми оғози насбкунандаи APK иҷозат дода нашуд</string>
+    <string name="apk_installer_launch_failed">Насбкунандаи APK оғоз карда нашуд</string>
+    <string name="apk_unknown_sources_error">Танзимоти Барномаҳои номаълумро кушодан имконпазир нест</string>
+    <string name="auto_check_update">Санҷидани худкори навсозӣ</string>
+    <string name="auto_check_update_desc">Ҳангоми оғоз навсозиҳои нави барномаро ба таври худкор санҷед.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">ХУНDЕД (README)</string>
+    <string name="github_readme_desc">Маҷмӯи GitHub-ро санҷед</string>
+    <string name="github_latest_release">&quot;Охирин нашр &quot;</string>
+    <string name="github_latest_release_desc">Барои версияи нав ва тағйирот ҷустуҷӯ кунед</string>
+    <string name="github_discussions">Муҳокимаҳои GitHub</string>
+    <string name="github_discussions_desc">Савол диҳед, хатогӣ гузориш диҳед ё фикр мубодила кунед</string>
+    <string name="github_issue">Масъалаи GitHub</string>
+    <string name="github_issue_desc">Барои гузориши хато ё дархости имконият масъала пешниҳод кунед</string>
+    <string name="privacy_policy">Сиёсати махфият</string>
+    <string name="privacy_policy_desc">Сиёсати махфиятро санҷед</string>
+    <string name="credits">Сипосномаҳо</string>
+    <string name="credits_desc">Эътирофи китобхонаҳо ва ҳамкорон</string>
+    <string name="design_credits">Эътирофи тарҳ</string>
+    <string name="contributors">Ҳамкорон</string>
+    <string name="drawer_subtitle_help">ЁРИ</string>
+    <string name="drawer_faq">Саволҳо</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm-ро фаъол созед</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Номи корбар</string>
+    <string name="lastfm_password">Рамз</string>
+    <string name="lastfm_login">Ворид шавед</string>
+    <string name="lastfm_logout">Баромадед</string>
+    <string name="lastfm_get_token">Нишона гиред</string>
+    <string name="lastfm_get_session">Ҷаласа гиред</string>
+    <string name="lastfm_authenticated">Тасдиқ шудааст</string>
+    <string name="lastfm_not_authenticated">Тасдиқ нашудааст</string>
+    <string name="lastfm_show_password">Рамзро нишон диҳед</string>
+    <string name="lastfm_hide_password">Рамзро пинҳон кунед</string>
+    <string name="login_with_username_password">Воридшавӣ бо номи корбар/рамз</string>
+    <string name="lastfm_authorize_toast">Дар браузер иҷозат диҳед, сипас \'Ҷаласа гиред\'-ро клик кунед</string>
+    <string name="lastfm_enter_credentials">Аввал номи корбар ва рамзро ворид кунед</string>
+    <string name="lastfm_get_session_failed">Гирифтани Ҷалса аз Last.fm ноком шуд: %1$s</string>
+    <string name="lastfm_login_failed">Воридшавӣ ба Last.fm ноком шуд</string>
+    <string name="lastfm_login_failed_detail">Воридшавӣ ба Last.fm ноком шуд: %1$s</string>
+    <string name="lastfm_logged_in">Ба Last.fm ворид шудед</string>
+    <string name="lastfm_logged_in_as">Ба Last.fm ҳамчун %1$s ворид шудед</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm-ро фаъол созед</string>
+    <string name="librefm_api_key">Калиди API Libre.fm</string>
+    <string name="librefm_secret">Сирри API Libre.fm</string>
+    <string name="librefm_username">Номи корбари Libre.fm</string>
+    <string name="librefm_password">Рамзи Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz-ро фаъол созед</string>
+    <string name="listenbrainz_user_token">Нишонаи корбар</string>
+    <string name="listenbrainz_user_token_desc">Нишонаи худро аз ин суроға гиред: https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Нишонаи корбари ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Профили ListenBrainz-и худро тавассути AuthTabIntent кушоед, Нишонаи корбарии худро нусха баред, сипас онро дар поён гузошед.</string>
+    <string name="open_listenbrainz_profile">Кушодани профили ListenBrainz</string>
+    <string name="connected_as">Пайвастшуда ҳамчун %1$s</string>
+    <string name="verify_and_save">Санҷидан &amp; Захира кардан</string>
+    <string name="listenbrainz_enter_token_first">Аввал нишонаи корбари ListenBrainz-и худро ворид кунед</string>
+    <string name="listenbrainz_token_saved">Нишонаи ListenBrainz захира шуд</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Андозаи ҷории гурӯҳро нишон диҳед</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Ҷадвали Discord</string>
+    <string name="discord_leaderboard_desc">Ҷадвалро ба канал ҷойгир кунед</string>
+    <string name="discord_leaderboard_enabled">Ҷадвали Discord-ро фаъол созед</string>
+    <string name="discord_leaderboard_bot_token">Нишонаи бот</string>
+    <string name="discord_leaderboard_bot_token_desc">Нишонаи боти Discord бо дастрасӣ ба канал</string>
+    <string name="discord_leaderboard_channel_id">ID-и канал</string>
+    <string name="discord_leaderboard_channel_id_desc">ID-и канал барои ҷойгиркунии ҷадвал</string>
+    <string name="discord_leaderboard_interval">Фосилаи навсозӣ (дақиқаҳо)</string>
+    <string name="discord_leaderboard_interval_desc">Навсозиҳои ҷадвал чӣ қадар зуд ҷойгир карда шаванд</string>
+    <string name="discord_leaderboard_max_entries">Ҳадди аксари воридшавӣ</string>
+    <string name="discord_leaderboard_max_entries_desc">Ҳадди аксари воридшавӣ барои ҳар як ҷойгиркунӣ</string>
+    <string name="discord_leaderboard_title">Сарлавҳаи ҷадвал</string>
+    <string name="discord_leaderboard_title_desc">Сарлавҳаи воридшуда</string>
+    <string name="discord_leaderboard_description">Тафсилот</string>
+    <string name="discord_leaderboard_description_desc">Тафсилоти воридшуда</string>
+    <string name="discord_leaderboard_submit_score">Холро пешниҳод кунед</string>
+    <string name="discord_leaderboard_submit_score_desc">Холи ҷадвалро дастӣ пешниҳод кунед</string>
+    <string name="discord_leaderboard_connection">Пайвастагӣ</string>
+    <string name="discord_leaderboard_embed">Воридшуда</string>
+    <string name="discord_leaderboard_updates">Навсозиҳо</string>
+    <string name="discord_leaderboard_top_entries">Воридшавиҳои беҳтарин</string>
+    <string name="discord_leaderboard_no_entries">Ҳанӯз холҳо пешниҳод нашудаанд.</string>
+    <string name="discord_leaderboard_post_now">Ҳоло ҷойгир кунед</string>
+    <string name="discord_leaderboard_post_now_desc">Ҷадвали ҷориро ба канал танзимшуда фиристед</string>
+    <string name="discord_leaderboard_post_success">Ҷадвал ҷойгир шуд</string>
+    <string name="discord_leaderboard_post_failed">Ҷадвалро ҷойгир кардан имконпазир нест. Нишонаи бот, ID-и канал ва иҷозатҳоро санҷед.</string>
+    <string name="discord_leaderboard_no_scores">Ҳанӯз холҳо барои ҷойгиркунӣ нест.</string>
+    <string name="discord_leaderboard_config_missing">Барои оғози ҷойгиркунӣ нишонаи бот ва ID-и канал илова кунед</string>
+    <string name="discord_leaderboard_invalid_value">Арзиши ҷориро ворид кунед</string>
+    <string name="discord_leaderboard_player_name">Номи бозигар</string>
+    <string name="discord_leaderboard_score">Хол</string>
+    <string name="discord_leaderboard_game_id_optional">ID-и бозӣ (ихтиёрӣ)</string>
+    <string name="discord_leaderboard_score_saved">Хол пешниҳод шуд</string>
+    <string name="discord_leaderboard_entry_points">%1$d хол</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Ҳодисаи Gateway-и Дискорда куноён нашудаанд; имкон доштани таътилот ёフト.</string>
+    <string name="api_key">Калиди API</string>
+    <string name="api_secret">Сир API</string>
+    <string name="activity_details">Тафсилотҳои фаъолият</string>
+    <string name="activity_large_image">Сурати бузурги фаъолият</string>
+    <string name="activity_large_text">Матни бузурги фаъолият</string>
+    <string name="activity_name">Номи фаъолият</string>
+    <string name="activity_state">Ҳолати фаъолият</string>
+    <string name="activity_type">Типи фаъолият</string>
+    <string name="all_rpc_modes_off">Ҳамаи намунаҳои RPC оф</string>
+    <string name="app_detection">Явроғадани дастгоҳҳо</string>
+    <string name="apply_custom_presence">Иҷрои мавҷудати махсус</string>
+    <string name="artist_album">Иҷодкор · Албом</string>
+    <string name="authorize">Рӯйҳатгирӣ</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Music Presence-ро дар интернет рӯйҳатгирӣ кунед, баъд дугмаи 'Ҳаҳангкордани хосилот' баланд кунед.</string>
+    <string name="auto_detect">Авто таҷвизия</string>
+    <string name="bio">БИО</string>
+    <string name="bot_gateway">Бот-дарвоза</string>
+    <string name="bot_gateway_is_ready">Бот-дарвоза SamplingOptions tayor ast.</string>
+    <string name="bot_activity_updated">Фаолияти бот навсази шуд.</string>
+    <string name="bot_token">Токени бот</string>
+    <string name="browser_tabs">Браузер табҳо</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Браузер SamplingOptions shuda ast.</string>
+    <string name="canceling_browser_sign_in">Браузер sign-in рвос...</string>
+    <string name="channel">Kanal</string>
+    <string name="connect">Такид</string>
+    <string name="connected_to_discord_desktop">Discord desktop bāndаст.</string>
+    <string name="dark">Тарӣк</string>
+    <string name="detect_now">Асосомон обед</string>
+    <string name="detection">Яворгад</string>
+    <string name="detection_sources">Марбаби яворгад</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Сессияи Discord Gateway бастида; клиент бо trảҷа пейванд кушӯяд.</string>
+    <string name="discord_gateway_connection_ended">Пейванди Discord Gateway тугат шуд.</string>
+    <string name="discord_login">Ворид бо Discordo</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Сессия OAuth Discorsi вақт 괘шт; занова warmed шуд.</string>
+    <string name="discord_oauth2_login_cancelled">Воридгиӣ OAuth2 Discorsi бекор шуд.</string>
+    <string name="discord_oauth2_login_timed_out">Воридгиӣ OAuth2 Discorsi вақт餐 шуд.</string>
+    <string name="discord_bot_token">Токени боти Discordo</string>
+    <string name="discord_dark">Темаи торк Discordo</string>
+    <string name="discord_light">Темаи нӯр Discordo</string>
+    <string name="discord_login_was_cancelled">Воридгиӣ бо Discordo бекор шуд.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Ҳар як тағми RPC баяд маълумоти модели ва URL дошта бошад.</string>
+    <string name="enable_app_detection">Фаъол кардани пежӯдагӣ додаҳо</string>
+    <string name="enter_a_discord_bot_token">Лутфан токени боти Discорди ворид кунед.</string>
+    <string name="enter_a_listenbrainz_user_token">Лутфан токени коркарони ListenBrainz ворид кунед.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Пеш аз кардани пейванд пешавди кардани activity ё холиро ворид кунед.</string>
+    <string name="enter_an_activity_name">Номи кардани activity ворид кунед.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Пеш аз ҳама ID рақами Discорда ворид кунед.</string>
+    <string name="field_urls">Филаҳои URL</string>
+    <string name="finish_sign_in">Воридгиӣро тумред.</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Пеш аз ҳама авторизаториюн ки дар браузер карда шудро тумред.</string>
+    <string name="follow_system_language">Ба забони систомаро поӯхідт.</string>
+    <string name="idle_press_detect_now">Безфаъол — ба тугмеи яфт корсози намоед.</string>
+    <string name="last_fm_api_key">Калени API Last.fm</string>
+    <string name="last_fm_api_secret">Калени сифи API Last.fm</string>
+    <string name="libre_fm_api_key">Калени API Libre.fm</string>
+    <string name="libre_fm_api_secret">Калени сифи API Libre.fm</string>
+    <string name="light">Нӯр</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz ин жарендаи авторизаториюни истифода на맯урад.</string>
+    <string name="listenbrainz_token_saved_1">Токени ListenBrainz сабт шуд.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz токени коркаронро дар predictive браузер...</string>
+    <string name="listening_to_music">Монандидани моусиқӣ</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Ворид шуд ба такси bot. Токени дар хонениҳои паролusi ОС шифр шуда сабт шуд.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Видоред шуд; меълоти сабтшудаи bot пу AlphaDurdast.</string>
+    <string name="logging_out">Видоредӣ…</string>
+    <string name="login">Ворид</string>
+    <string name="login_with_discord">Ворид бо Discord</string>
+    <string name="media_players">Инструментҳои media</string>
+    <string name="media_detection">Пеҷёндгирии media</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Хатҳаи вақти media ҳадди сенаи Discордаро ме珠ҳад.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Music Presence — Kizzy Enhancedning stul kompyuter nusxasi.</string>
+    <string name="native_now_playing">Натив</string>
+    <string name="no_about_me_text_is_set_on_this_account">Матни бояд дар ин ҳисоб сохта нашудааст.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Аватарӣ ё банери профили махсус сохта нашудааст.</string>
+    <string name="no_media_detected_yet">Медиаҳо ал ҳали яҳо Пеёда нашудаанд.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Медиаҳо Пеёда нашудаанд. Чизаро дар барномаё ё браузери павпуравӣво бешавед.</string>
+    <string name="not_connected">Немесоюда</string>
+    <string name="not_connected_1">Немесоюда.</string>
+    <string name="not_logged_in">Вӯрӯд нашудааст</string>
+    <string name="not_signed_in">Вӯрӯд нашудааст</string>
+    <string name="numeric_application_id">Рқамӣ ID барнома</string>
+    <string name="open">Бояд</string>
+    <string name="open_sign_in_link">Вӯрӯди бояд</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Вӯрӯди Discord дар браузери шуморо ба estudi 보zad.</string>
+    <string name="opening_browser">Браузер мебаяд…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Позицияи плебеки метавонад аз дурояти трек беhtar гашта нашавад.</string>
+    <string name="profile">Профил</string>
+    <string name="profile_artwork_loaded_from_discord">Искарҳои профили Discord ёфт.</string>
+    <string name="rpc_settings">Танзимоти RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URLҳои тугмаҳои RPC бояд бо HTTP ё HTTPS фойда бошад.</string>
+    <string name="remember_bot_token">Яд кунед токени бот</string>
+    <string name="reset_to_english">Ба инглисӣ ҷудa кардан</string>
+    <string name="save_token">Зеребт кардан токен</string>
+    <string name="saving">Зеребтанад…</string>
+    <string name="scanning_for_media">Скеҳни медиаҳо…</string>
+    <string name="scrobbling">Скробблинг</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Скробблинг бояд бо сарлавҳаи трек ё.</string>
+    <string name="show_album_name">Нишон диҳед номи албом</string>
+    <string name="show_artist_name">Нишон диҳед номи sanatkār</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Ба Discord баргашед, тафсилотҳои профилро Baromed.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Аз Discord чиред. Овози OAuth2 Behtar rafteaand.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Чиред. Сессияи OAuth2 Неformation.</string>
+    <string name="signing_out_of_discord">Чиредан аз Discord...</string>
+    <string name="signing_out">Чиредан…</string>
+    <string name="starting_discord_oauth2_login">Оғозгиред кардани вӯрӯд OAuth2 Discord...</string>
+    <string name="system_default">Аввалгии система</string>
+    <string name="update_presence">Песойида кардани воjud</string>
+    <string name="user_token">Токени корбар</string>
+    <string name="asset_key_or_url">Калиди асети ё URL</string>
+    <string name="hover_text">Матни hover</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings токен</string>
+</resources>
