@@ -1,0 +1,764 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy kiirühendus</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Tere tulemast</string>
+    <string name="features">Omadused</string>
+    <string name="account">Konto</string>
+    <string name="display">Ekraan</string>
+    <string name="about">Meist</string>
+    <string name="settings">Seaded</string>
+    <string name="advanced_settings">Täpsemad seaded</string>
+    <string name="general_settings">Üldised</string>
+    <string name="language">Keel</string>
+    <string name="version">Versioon</string>
+    <string name="more">Rohkem</string>
+    <string name="coming_soon">Kiiresti tuleb</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Sisse</string>
+    <string name="state_off">Välja</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Jah</string>
+    <string name="cancel">Tühista</string>
+    <string name="confirm">Kinnita</string>
+    <string name="save">Salvesta</string>
+    <string name="delete">Kustuta</string>
+    <string name="clear">Tühjenda</string>
+    <string name="clear_all_fields">Tühjenda kõik väljad</string>
+    <string name="copy">Kopeeri</string>
+    <string name="copied_to_clipboard">Kopeeritud lõikelauale</string>
+    <string name="paste">Kleebi</string>
+    <string name="update">Värskenda</string>
+    <string name="restart">Käivita uuesti</string>
+    <string name="stop">Peata</string>
+    <string name="exit">Välju</string>
+    <string name="skip">Jätka</string>
+    <string name="search">Otsi</string>
+    <string name="search_placeholder">Otsi…</string>
+    <string name="selected">Valitud</string>
+    <string name="are_you_sure">Kas olete kindel?</string>
+    <string name="retry">Proovi uuesti</string>
+    <string name="learn_more">Palju rohkem</string>
+    <string name="mandatory">Nõutav</string>
+    <string name="optional">Valikuline</string>
+    <string name="auto_scroll">Automaatne vieritus</string>
+    <string name="compact_mode">Kompaktsed režiim</string>
+    <string name="developer_mode">Arendaja režiim</string>
+    <string name="idling_notification">Pärast…</string>
+    <string name="no_internet_connection">Internetiühendus puudub</string>
+    <string name="unknown_error">Tehtis ootamatu tõrge</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Lisa RPC</string>
+    <string name="home_add_rpc_tooltip">Lisa uus RPC-instants (Meedia, Käsitsi või Kohandatud)</string>
+    <string name="add_rpc_select_type">Vali RPC tüüp:</string>
+    <string name="choose_rpc">Valige üks RPC</string>
+    <string name="rich_presence_active">Rich Presence aktiivne</string>
+    <string name="stop_rpc">Peata RPC</string>
+    <string name="stop_rpc_toast">Kõik teenused on peatatud</string>
+    <string name="service_enabled">Teenus lubatud</string>
+    <string name="hide_on_pause">Peida RPC pausil</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Rakenduse tuvastus RPC</string>
+    <string name="app_detection_rpc_details">Kizzy võimaldab jagada oma praegust tegevust Discordis, tuvastades, millist rakendust sa oma seadmes kasutad rakenduse tuvastus RPC abil.</string>
+    <string name="enable_app_detection_rpc">Aktiveeri rakenduse tuvastus RPC</string>
+    <string name="start_app_detection_rpc">Käivita rakenduse tuvastus RPC</string>
+    <string name="start_app_detection_rpc_toast">Rakenduse tuvastus RPC käivitus</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Meedia RPC</string>
+    <string name="media_rpc_details">Kasutab sinu praegust meediaühendust Discordi jaoks Media RPC abil.</string>
+    <string name="enable_media_rpc">Otsita Media RPC</string>
+    <string name="start_media_rpc">Käivita Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC käivitatud</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Kohandatud RPC</string>
+    <string name="custom_rpc_details">Võimaldab luua kohandatud Rich Presence\'i Custom RPC abil.</string>
+    <string name="enable_custom_rpc">Otsita Custom RPC</string>
+    <string name="start_custom_rpc_toast">Kohandatud RPC käivitatud</string>
+    <string name="custom_rpc_running">Kohandatud RPC töötab</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Võimaldab määrata Discordi oleku eelmääratletud mallide abil Console RPC abil.</string>
+    <string name="enable_console_rpc">Luba konsooli RPC</string>
+    <string name="start_console_rpc_toast">Konsooli RPC käivitatud</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Käsitsi RPC</string>
+    <string name="manual_rpc_details">Vaheta rakenduse tuvastus RPC ja Media RPC vahel.</string>
+    <string name="enable_manual_rpc">Luba Manual RPC</string>
+    <string name="start_manual_rpc">Käivita Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC käivitatud</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Käivita rakendus kohe</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Nimi: Mängu või rakenduse nimi</string>
+    <string name="activity_type_label">Tüüp: Mida mängija teeb (nt “Mängib”, “Vaatab”, “Kuulab”)</string>
+    <string name="custom_activity_type_desc">Überikirjutab vaikeaktiviiteedi tüüp. Töötab ainult Media ja Manual RPC valdkonna</string>
+    <string name="activity_type_invalid">Sisesta kehtiv tegevuse tüüp (0-5, välja arvatud 4)</string>
+    <string name="activity_type_not_rich_presence">Kohandatud olek (4) ja Hang-olek (6) ei kuvata Rich Presence kaartidena</string>
+    <string name="activity_details_label">Üksikasjad: Põhikirjeldus</string>
+    <string name="enter_details">Sisestage ükskõik</string>
+    <string name="activity_state_label">Olek: Teisene olek</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Mängib mängu</string>
+    <string name="activity_listening_title">Kuulab: %1$s</string>
+    <string name="activity_watching_title">Vaatab: %1$s</string>
+    <string name="activity_competiting_title">Võistlemine: %1$s</string>
+    <string name="activity_competitive">Võistluslik</string>
+    <string name="activity_streaming_title">Voogedastus: %1$s</string>
+    <string name="activity_type_playing">Mängib</string>
+    <string name="activity_type_streaming">Voogedastus</string>
+    <string name="activity_type_listening">Kuulab</string>
+    <string name="activity_type_watching">Vaatab</string>
+    <string name="activity_type_custom_status">Kohandatud olek</string>
+    <string name="activity_type_competing">Võistleb</string>
+    <string name="activity_type_hang_status">Hang-olek</string>
+    <string name="activity_type_auto">Automaatne</string>
+    <string name="activity_fallback_music">muusika</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Automaatne · %1$s</string>
+    <string name="auto_detect_activity_type">Tuvasta tegevuse tüüp automaatselt</string>
+    <string name="auto_detect_activity_type_desc">Muusika rakendused tuvastatakse muusikana ja video rakendused videona, mistõttu YouTube Musici ei kuvata enam mänguna. Ühe rakendi jaoks valitud tüüp on alati ülimuslik.</string>
+    <string name="activity_type_fallback_desc">Kasutatakse äratundmatute rakenduste ja iga rakendi puhul, kui automaatne tuvastamine on välja lülitatud.</string>
+    <string name="custom_activity_status">Kohandatud aktiviteedi seisund</string>
+    <string name="custom_activity_status_desc">Ülekirjutab standard aktiviteedi seisundi</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Võrrgas</string>
+    <string name="status_idle">Tühi</string>
+    <string name="status_dnd">Ära häiri</string>
+    <string name="status_invisible_offline">Vaamatuna ja kuvatakse offline’na</string>
+    <string name="status_offline">Võrlas</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Rühm: Näitab rühma suurust ja mahtuvust</string>
+    <string name="party_max">Maksimaalne rühmauhustus</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">Rühma suurus peab olema täisarv</string>
+    <string name="party_less_than_zero">Rühma suurus peab olema suurem kui null</string>
+    <string name="party_greater_than_max">Praegune rühma suurus ei tohi ületada maksimaalset rühma suurust</string>
+    <string name="party_max_cannot_be_empty">Rühma maksimaalne suurus ei tohi olla tühi</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Aktiivne aikamärkide</string>
+    <string name="activity_start_timestamps">Alusaega märgid</string>
+    <string name="activity_stop_timestamps">Lõpuajaga märgid</string>
+    <string name="start_timestamp_ms">Algus aikamärk (ms)</string>
+    <string name="end_timestamp_ms">Lõpu aikamärk (ms)</string>
+    <string name="timestamp_mode">Aikamärgi režiim</string>
+    <string name="timestamp_mode_default">Meedia / rakendus (standard)</string>
+    <string name="timestamp_mode_current">Sama mis praegune kellaaeg</string>
+    <string name="timestamp_mode_custom">Oma</string>
+    <string name="time_elapsed">%1$s möödunud</string>
+    <string name="time_left">%1$s jäänud</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Aktivituse platform</string>
+    <string name="platform_none_desktop">Ei mitte (töölaua)</string>
+    <string name="platform_desktop">Työpöytä</string>
+    <string name="platform_web">Võrgustik</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC-kinnitused</string>
+    <string name="button1_label">Aktiivsuse nupu 1 tekst</string>
+    <string name="button1_url">Nupu 1 URL</string>
+    <string name="button2_label">Aktiivsu nupu 2 tekst</string>
+    <string name="button2_url">Nupu 2 URL</string>
+    <string name="activity_button_max_character">Märkide maksimaalne arv on 31</string>
+    <string name="use_custom_buttons">Kasuta kohandatud nuppu</string>
+    <string name="use_custom_buttons_desc">Kasuta enne määratud knappe Media RPC ja AppDetection RPC jaoks</string>
+    <string name="stream_url">Voogedastuse URL</string>
+    <string name="stream_url_info">Ainult https://twitch.tv/ ja https://youtube.com/ URL-id töötavad.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">Üksikasjade URL</string>
+    <string name="rpc_state_url">Oleku URL</string>
+    <string name="rpc_large_url">Suur pildi URL</string>
+    <string name="rpc_small_url">Väike pildi URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Suur aktiivisu pilt</string>
+    <string name="small_image">Väike aktiivisu pilt</string>
+    <string name="large_text">Tegevuse suur tekst</string>
+    <string name="small_text">Tegevuse väike tekst</string>
+    <string name="browse_files">Pöördu failide juurde</string>
+    <string name="upload_image">Laadi üles pilt</string>
+    <string name="show_cover_art">Kuva kaanepilt</string>
+    <string name="show_cover_art_desc">Kuva albumi kaanepilt suure pildina</string>
+    <string name="rpc_hide_cover_art">Peida kaanepildid</string>
+    <string name="rpc_hide_cover_art_desc">Kuva ainult tekst kõigis RPC tüüpides (meedia, kohandatud, konsool, Käsitsi-RPC). Kaaneid Discordis ei kuvata.</string>
+    <string name="rpc_default_cover_art_large">Vaike suur kaanepilt</string>
+    <string name="rpc_default_cover_art_large_desc">Pildi URL, mida kasutada suure kaanepildina, kui teavitusel pole kaanepilti</string>
+    <string name="rpc_default_cover_art_small">Vaike väike kaanepilt</string>
+    <string name="rpc_default_cover_art_small_desc">Pildi URL, mida kasutada väikese kaanepildina, kui teavitusel pole kaanepilti</string>
+    <string name="use_low_res_icon">Kasutage madala resolutsiooni pildid</string>
+    <string name="use_low_res_icon_desc">Kasutage madala resolutsiooni rakenduse ikooni RPC kuvamiseks (selle aktiveerimiseks, kui RPC kukub). See sätted kohaldatakse ka rakendustele.</string>
+    <string name="delete_saved_icon_urls">Kustuta salvestatud ikooni URL:d</string>
+    <string name="delete_saved_icon_urls_desc">Kustutage salvestatud rakenduse ikooni URL:d kohalikust failist (kasutage ainult vajaduse korral, sest see saadab pilti Discord serverisse uuesti, kasutades rohkem andmeid)</string>
+    <string name="use_imgur_desc">Kasuta Imgurit alternatiivse pildiproxyna.</string>
+    <string name="set_imgur_client_id">Seta Imgur-klient-ID</string>
+    <string name="set_imgur_client_id_desc">Kui pildid ei kuva Imguriga, proovige seada oma ID klient</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC eelvaade</string>
+    <string name="config_name">Konfiguratsiooni nimi</string>
+    <string name="config_name_empty">Konfiguratsiooni nimi ei tohi olla tühi</string>
+    <string name="load_config">Laadige failidest</string>
+    <string name="save_config">Salvesta konfiguratsioon</string>
+    <string name="delete_configs">Kustuta konfiguratsioon</string>
+    <string name="share_config">Jaga konfiguratsiooni</string>
+    <string name="select_a_config">Valige konfiguratsioon</string>
+    <string name="configs_directory">Konfiguratsioonide kataloog</string>
+    <string name="custom_rpc_directory">Kaust kohandatud RPC konfiguratsioonide salvestamiseks</string>
+    <string name="select_directory">Valige kaust</string>
+    <string name="saved_config_toast">&amp;quot;%1$s&amp;quot; salvestatud edukalt</string>
+    <string name="error_saving_config_toast">Konfiguratsiooni salvestamine ebaõnnestus</string>
+    <string name="delete_config_successfully_toast">%1$s kustutati edukalt</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Kanna eelmise käivituse seaded kohandatud RPC
+        väljadele</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Määra kohandatud RPC väljad automaatselt
+        viimase käivituse RPC põhjal</string>
+    <string name="copy_to_custom_rpc">Kopeeri kohandatud RPC-sse</string>
+    <string name="copy_to_custom_rpc_desc">Kopeeri praegune meedia-/käsitsi olek kohandatud RPC redaktorisse</string>
+    <string name="copied_to_custom_rpc">Kopeeritud kohandatud RPC konfiguratsiooni</string>
+    <string name="copy_to_custom_rpc_no_presence">Olekut pole, mida kopeerida</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Kohandatud RPC tahvel</string>
+    <string name="custom_rpc_board_open">Ava kohandatud RPC tahvel</string>
+    <string name="custom_rpc_board_open_desc">Halda ja aktiveeri kohandatud olekutahvleid</string>
+    <string name="custom_rpc_board_add">Lisa tahvel</string>
+    <string name="custom_rpc_board_edit">Muuda tahvlit</string>
+    <string name="custom_rpc_board_delete">Kustuta tahvel</string>
+    <string name="custom_rpc_board_activate">Aktiveeri</string>
+    <string name="custom_rpc_board_deactivate">Deaktiveeri</string>
+    <string name="custom_rpc_board_label">Tahvli silt</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Kohandatud RPC</string>
+    <string name="rpc_tab_console_presets">Konsooli RPC</string>
+    <string name="rpc_tab_console_presets_desc">Vali eelneade, et seada Console RPC kiiresti. Iga väärtust saad hiljem vahekaardil Custom RPC täpsustada.</string>
+    <string name="rpc_tab_back_to_settings">Tagasi Custom RPC seadetele</string>
+    <string name="console_options_title">Konsooli RPC valikud</string>
+    <string name="console_presets_title">Mallid</string>
+    <string name="console_games_title">Mängud</string>
+    <string name="console_preset_games">Eeldefineeritud mängud</string>
+    <string name="console_detected">Tuvastatud</string>
+    <string name="console_detected_in_game">Mängus</string>
+    <string name="console_detected_games">Tuvastatud mängud</string>
+    <string name="console_detected_hint">Puuduta, et kasutada seda mängu Console RPC jaoks</string>
+    <string name="console_game_selected">%1$s valitud konsooli RPC jaoks</string>
+    <string name="console_auto_detect">DroidDeck / Eden automaatne tuvastamine</string>
+    <string name="console_include_spoofed">Kaasa mõnitatud ehitusi</string>
+    <string name="console_preset_name">Malli nimi</string>
+    <string name="console_preset_new">Uus mall</string>
+    <string name="console_preset_edit">Muuda malli</string>
+    <string name="console_preset_applied">Eelneade rakendati</string>
+    <string name="console_preset_delete_title">Kas kustutada mall?</string>
+    <string name="console_preset_delete_desc">Mall eemaldatakse loendist. Sisseehitatud malle ei saa kustutada.</string>
+    <string name="console_preset_embedded">Manustatud</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Rakenduse valik</string>
+    <string name="app_preferences">Rakenduse eelistused</string>
+    <string name="app_preferences_desc">Valige, millised rakendused on lubatud Manual RPC jaoks</string>
+    <string name="turn_on_all_apps">Lülita kõik rakendused sisse</string>
+    <string name="turn_on_all_apps_desc">Lülita meedia RPC kõikidele rakendustele sisse</string>
+    <string name="turn_off_all_apps">Lülita kõik rakendused välja</string>
+    <string name="turn_off_all_apps_desc">Lülita meedia RPC kõikidele rakendustele välja</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Kuulsuse nimi aktiivne</string>
+    <string name="enable_album_name">Albuminimi aktiivne</string>
+    <string name="show_app_icon">Näita rakenduse ikooni</string>
+    <string name="show_channel_icon">Kuva kanali ikoon</string>
+    <string name="show_channel_icon_desc">Kuva video/kanali avatar väikese pildina (ainult ühe kanali video/muusika puhul)</string>
+    <string name="show_playback_state">Kuva esituse olek</string>
+    <string name="show_song_as_title">Kuva lugu pealkirjana</string>
+    <string name="show_app_name_in_details">Kuva rakenduse nimi üksikasjades</string>
+    <string name="show_app_name_in_details_desc">Lisa meedia RPC oleku üksikasjade reale (rida 2) \&quot; • rakenduse nimi\&quot;</string>
+    <string name="media_rpc_use_apps_rpc">Kuva rakendused ja mängud</string>
+    <string name="media_rpc_use_apps_rpc_desc">Kui ühtegi meediat ei esitata, kuva praegu avatud rakendus või mäng oma Discordi tegevusena</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Lisa meedia nupp</string>
+    <string name="use_youtube_button_desc">Lisa meedia esitamisel automaatselt klõpsatav nupp (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic)</string>
+    <string name="link_to_artist_channel">Link esitaja kanalile</string>
+    <string name="link_to_artist_channel_desc">Lisab teise nupu, mis viib esitatava meedia esitaja juurde</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Luba Manual RPC tuvastada käivatest rakendustest</string>
+    <string name="manual_rpc_detect_media">Eesti RPC lubada meedia esitamise tuvastamiseks</string>
+    <string name="manual_rpc_detect_artist">Luba käsitsi RPC-l näidata esitaja nime</string>
+    <string name="manual_rpc_detect_album">Luba käsitsi RPC-l näidata albumi nime</string>
+    <string name="manual_rpc_title_toggle">Titel</string>
+    <string name="manual_rpc_title_toggle_desc">Näita liidu tegevuse pealkirjas rakenduse nime asemel</string>
+    <string name="title_source_song">Laulunimi</string>
+    <string name="title_source_artist">Kunstner</string>
+    <string name="rpc_settings_button_configs">Media RPC ja rakenduse tuvastus RPC nuppude konfigureerimine</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Leitud rakenduse nimi</string>
+    <string name="completion_app_name_detected">Tuvastatud rakenduse nimi</string>
+    <string name="completion_media_title">Laulu/videonimi</string>
+    <string name="completion_media_artist">Peaesineja</string>
+    <string name="completion_media_author">Peaautor</string>
+    <string name="completion_media_album">Albuminimi</string>
+    <string name="completion_media_album_artist">Albumi esitaja</string>
+    <string name="completion_media_duration">Laulu kestvus</string>
+    <string name="completion_media_writer">Autor</string>
+    <string name="completion_media_composer">Säveltäjä</string>
+    <string name="completion_battery">Akku taseme</string>
+    <string name="completion_playback">Esitusplaybilus</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Logi sisse Discord Gateway\'i kaudu</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Logi sisse kohaliku Discord rakenduse kaudu</string>
+    <string name="paste_account_token">Kleepi kontotoken käsitsi</string>
+    <string name="logged_in">Sisse logitud</string>
+    <string name="logout">Logi välja</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Rakenduse ID</string>
+    <string name="custom_application_id">Kohandatud rakenduse aktivuse ID</string>
+    <string name="custom_application_id_desc">Ülekirjutab standard Discordi rakenduse ID</string>
+    <string name="application_id_invalid">Palun sisesta kehtiv rakenduse ID</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Ühendusmeetod</string>
+    <string name="rpc_connection_method_desc">Vali, kuidas Kizzy Discordiga ühendub</string>
+    <string name="currently_using">Praegu kasutusel: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (teie Discordi konto)</string>
+    <string name="rpc_connection_method_local">Kohalik Discordi rakendus (ilma sisselogimata)</string>
+    <string name="discord_oauth2_authorize">Ühenda Discordiga</string>
+    <string name="discord_oauth2_authorize_desc">Luba Kizzy-l näidata teie aktiivsust teie Discordi profiilil</string>
+    <string name="discord_oauth2_client_id">Discord OAuth kliendi ID</string>
+    <string name="discord_oauth2_client_id_desc">Valikuline Discord Application ID (Client ID) aadressilt https://discord.com/developers/applications. Gateway ühenduse kasutamiseks jäta tühjaks.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC rakendus %1$s</string>
+    <string name="tap_to_authorize_app">Puuduta rakenduse %1$s volitamiseks</string>
+    <string name="authorized_app">Volitatud • rakendus %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC rakendus %1$s volitatud</string>
+    <string name="authorization_failed">Volitamine ebaõnnestus</string>
+    <string name="unexpected_error">Ootamatu tõrge: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Kasutajaprofiil</string>
+    <string name="go_to_profile">Mine profiilile</string>
+    <string name="user_profile_bio">MINUST</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Elulugu veel puudub.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Elulugu pole Discord OAuth2 kaudu saadaval. Kuvamiseks logi sisse kontotokeniga.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Vaata täielikku elulugu</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Näita vähem</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Ava RPC eelvaade</string>
+    <string name="user_profile_special_button">Eriline nupp</string>
+    <string name="user_profile_error">Kasutajaprofiili värskendamine ebaõnnestus:</string>
+    <string name="no_internet_user_profile">Internetiühendus puudub. Proovi hiljem uuesti.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Tume teema</string>
+    <string name="amoled_theme">AMOLED teema</string>
+    <string name="follow_system">Jälgi süsteemi</string>
+    <string name="dynamic_color">Dinaamiline värv</string>
+    <string name="dynamic_color_desc">Kasuta taustapildi värve</string>
+    <string name="primary_color">Peamine värv</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Teema stiil</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Vali kogu rakenduses kasutatav disainisüsteem</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Seadistus</string>
+    <string name="setup_desc">Enne jätkamist on soovitatav teha vajalikud toimingud,
+        et kõik rakenduse funktsioonid töötaksid.</string>
+    <string name="discord_setup_title">Enne alustamist</string>
+    <string name="discord_setup_desc">Veenduge, et Discord lubab teie tegevuse profiilil kuvada.</string>
+    <string name="discord_step1_title">1. samm: Ava privaatsuse seaded</string>
+    <string name="discord_step1_content">"Avage Discord\'i rakendus → puuduta oma „Sina“ ikooni (profiilipilt) → puuduta Seaded (⚙️) → kerige alla ja puuduta „Sisu ja sotsiaalne“ (või „Tegevuse privaatsus“ vanemates rakenduse versioonides)."</string>
+    <string name="discord_step2_title">2. samm: Lülitage tegevuse jagamine sisse</string>
+    <string name="discord_step2_content">Leia &quot;Jaga minu tegevust&quot; ja lülitage see sisse. Jaotises &quot;Kus ma oma tegevust jagan&quot; valige &quot;Jaga kõigil serveritel&quot;. Kerige alla &quot; minu serverid&quot; ja lülitage sisse serverid, kus soovid oma olekut näha.</string>
+    <string name="discord_step3_title">3. samm: Kontrollige oma võrguolekut</string>
+    <string name="discord_step3_content">Puuduta oma olekut (kasutajanime all) ja vali Võrgus, Jõude või Ära häiri. ⚠️ Ära kasuta Nähtamatu — Discord peidab Kizzy tegevuse, kui oled Nähtamatu.</string>
+    <string name="discord_tip_title">Ei leia valikut &quot;Jaga minu tegevust&quot;?</string>
+    <string name="discord_tip_content">"Mõned Discord\'i mobiiliversioonid peidavad seda lülitit. Avage Chrome\'is discord.com → lubage „Töölaua sait“ → logige sisse → Seaded (⚙️) → Tegevuse privaatsus → lülitage sisse „Jaga minu tegevust“."</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Õigus vajalik</string>
+    <string name="permission_granted">Antud</string>
+    <string name="permission_not_granted">Puudub õigus, klõpsa lubamiseks</string>
+    <string name="grant_permission">Annetage lubu</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Salvestusruumi juurdepääs</string>
+    <string name="request_for_storage_access">Salvestusruumi juurdepääs on vajalik konfiguratsiooni funktsiooni toimimiseks. Palun andke luba.</string>
+    <string name="text_after_permission_denied">Salvestusruumi juurdepääs on tähtis, et rakendus salvestada konfiguratsiooni avaliku kausta. Palun andke luba.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Hoiatused juurdepääs</string>
+    <string name="usage_access">Kasutuspääs on vajalik</string>
+    <string name="usage_access_desc">Käitjuõigus on vajalik rakendusele praegu käivitatava rakenduse saamiseks</string>
+    <string name="allow_usage_access">Luba kasutusjuurdepääs</string>
+    <string name="allow_usage_access_desc">Samm 2: ava kasutusjuurdepääsu seaded ja lülita Kizzy-Enhanced sisse.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Rakenduse tuvastus RPC jaoks on vaja kasutusjuurdepääsu. Palun anna see seadetes.</string>
+    <string name="post_notification">Julka ilmoitus</string>
+    <string name="request_for_post_notification">Anna õigus teavituste kuvamiseks</string>
+    <string name="request_for_notification_access">Rakendus vajab meediateabe saamiseks juurdepääsu teavitustele. Avanenud seadete loendist leia ja puuduta \&quot;Kizzy-Enhanced\&quot; ning lülita see sisse.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Aku optimeerimine</string>
+    <string name="battery_optimization_desc">Hoia Kizzy taustal töös, et Discord Rich Presence ei peataks pärast mõnda aega</string>
+    <string name="battery_optimization_unrestricted">Piiranguteta</string>
+    <string name="battery_optimization_restricted">Piiratud</string>
+    <string name="background_data_usage">Taustaandmete kasutamine</string>
+    <string name="background_data_usage_desc">Lubage Kizzyl kasutada taustal mobiilset andmesidet, et Rich Presence jätkaks töötamist ka siis, kui rakendus on suletud</string>
+    <string name="background_data_usage_allowed">Lubatud</string>
+    <string name="background_data_usage_restricted">Piiratud</string>
+    <string name="background_data_open_settings">Avage andmeseaded</string>
+    <string name="background_data_settings_error">Selles seadmes ei saa taustaandmete seadeid avada</string>
+    <string name="background_data_fallback_hint">Kui teie seade avas rakenduse Teave, otsige jaotist Taustaandmed, Andmekasutus või Aku/rakenduse akusäästja ja lubage taustategevus</string>
+    <string name="use_a_vpn_desc">Discordi sisselogimine ei pruugi sinu riigis ilma VPN-i/DPI-ta töötada.
+        Jätkamiseks kasuta VPN-i/DPI-d.</string>
+    <string name="user_data_policy">See rakendus ei kogu kasutajaandmeid</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Logid</string>
+    <string name="pause_logs">Peata logid</string>
+    <string name="resume_logs">Jätka logidega</string>
+    <string name="filter_logs">Filtreeri logid</string>
+    <string name="log_level_verbose">Üksikasjalik</string>
+    <string name="log_level_debug">Silumine</string>
+    <string name="log_level_info">Info</string>
+    <string name="log_level_warn">Hoiatus</string>
+    <string name="log_level_error">Viga</string>
+    <string name="jump_to_top">Liigu üles</string>
+    <string name="jump_to_bottom">Liigu alla</string>
+    <string name="save_logs_to_file">Salvesta logid faili</string>
+    <string name="logs_saved_toast">Logid salvestati faili %1$s</string>
+    <string name="logs_save_error">Logide salvestamine ebaõnnestus</string>
+    <string name="tap_to_collapse">Puuduta kokkupanemiseks</string>
+    <string name="app_crashed">Rakendus kaatas</string>
+    <string name="share_crash_logs">Jaga loge</string>
+    <string name="share_crash_logs_desc">Palun saada logid Discordi kanalisse koos järgmise
+        pinumärkide jäljega:</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Muutuste logi</string>
+    <string name="update_check_for_update">Värskenduste kontrollimine…</string>
+    <string name="update_no_updates_available">Värskendusi pole saadaval</string>
+    <string name="update_installing">Paigaldatakse…</string>
+    <string name="update_download_error">Laadimise viga. Proovige uuesti.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Delta allalaadimine</string>
+    <string name="ota_stage_applying_delta">Delta rakendamine</string>
+    <string name="ota_stage_downloading_entry_bundle">Põhipaki allalaadimine</string>
+    <string name="ota_stage_applying_entry_delta">Põhipaki delta rakendamine</string>
+    <string name="ota_stage_rebuilding_apk">APK ülesehitamine</string>
+    <string name="ota_stage_downloading_update">Värskenduse allalaadimine</string>
+    <string name="ota_stage_verifying_checksum">Kontrollsumma kontrollimine</string>
+    <string name="ota_update_ready">Värskendus valmis</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) on paigaldamiseks valmis.</string>
+    <string name="ota_reconstructed_delta">Taastatud ABI delta-paiga abil &amp; kontrollitud.</string>
+    <string name="ota_full_apk_verified">Täielik APK alla laaditud &amp; kontrollitud.</string>
+    <string name="ota_install">Paigalda</string>
+    <string name="ota_update_error">Värskenduse viga</string>
+    <string name="update_status_ready">Valmis</string>
+    <string name="update_status_preparing_delta">Delta-paranduse ettevalmistamine...</string>
+    <string name="update_status_downloading_full">Täisversiooni APK allalaadimine...</string>
+    <string name="update_status_patched_ready">Parandatud APK on paigaldamiseks valmis</string>
+    <string name="update_status_full_ready">Täielik APK on paigaldamiseks valmis</string>
+    <string name="update_status_update_ready">Värskendus on paigaldamiseks valmis</string>
+    <string name="update_status_installing">Paketi paigaldaja avamine...</string>
+    <string name="update_status_failed">Värskendus ebaõnnestus</string>
+    <string name="update_install_delta">Paigalda delta</string>
+    <string name="update_install_apk">Paigalda APK</string>
+    <string name="update_unable_launch_installer">Paigaldaja käivitamine ei õnnestu</string>
+    <string name="update_prepare_failed">Värskenduse ettevalmistamine ebaõnnestus</string>
+    <string name="update_enable_unknown_apps">Palun luba Kizzy jaoks \'Tundmatute rakenduste paigaldamine\' ja proovi uuesti.</string>
+    <string name="update_entry_delta_fallback">Põhipaki delta paigaldus ei lõpetatud; alla laaditakse täielik APK.</string>
+    <string name="apk_missing_or_unreadable">APK fail puudub või pole loetav: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider asukoha viga: %1$s</string>
+    <string name="apk_no_installer">Selles seadmes pole Androidi paketi paigaldajat</string>
+    <string name="apk_permission_denied">APK paigaldaja käivitamisel on õigus keelatud</string>
+    <string name="apk_installer_launch_failed">APK paigaldaja käivitamine ebaõnnestus</string>
+    <string name="apk_unknown_sources_error">Tundmatute rakenduste seadeid ei saa avada</string>
+    <string name="auto_check_update">Automaatne värskenduste kontroll</string>
+    <string name="auto_check_update_desc">Kontrollib rakenduse uusi versioone käivitamisel automaatselt.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Vaata GitHubi sardet</string>
+    <string name="github_latest_release">&amp;quot;Uusim versioon &amp;quot;</string>
+    <string name="github_latest_release_desc">Leiate uimsa versiooni ja muutu logi</string>
+    <string name="github_discussions">GitHubi arutelud</string>
+    <string name="github_discussions_desc">Esita küsimusi, teata vigadest või jaga tagasisidet</string>
+    <string name="github_issue">GitHubi probleem</string>
+    <string name="github_issue_desc">Esita probleem veateate või funktsioonitaotluse jaoks</string>
+    <string name="privacy_policy">Privaatsuspoliitika</string>
+    <string name="privacy_policy_desc">Vaata privaatsuspoliitikat</string>
+    <string name="credits">Kredidid</string>
+    <string name="credits_desc">Tänu kasutatud teekidele ja kaastöölistele</string>
+    <string name="design_credits">Disaini krediteerimine</string>
+    <string name="contributors">Juhtmed</string>
+    <string name="drawer_subtitle_help">ABI</string>
+    <string name="drawer_faq">KKK</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Luba Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Kasutajanimi</string>
+    <string name="lastfm_password">Parool</string>
+    <string name="lastfm_login">Logi sisse</string>
+    <string name="lastfm_logout">Logi välja</string>
+    <string name="lastfm_get_token">Hanki token</string>
+    <string name="lastfm_get_session">Hanki seanss</string>
+    <string name="lastfm_authenticated">Autenditud</string>
+    <string name="lastfm_not_authenticated">Autentimata</string>
+    <string name="lastfm_show_password">Kuva parool</string>
+    <string name="lastfm_hide_password">Peida parool</string>
+    <string name="login_with_username_password">Logi sisse kasutajanime ja parooliga</string>
+    <string name="lastfm_authorize_toast">Volita brauseris, klõpsa seejärel Hanki seanss</string>
+    <string name="lastfm_enter_credentials">Sisesta kõigepealt kasutajanimi ja parool</string>
+    <string name="lastfm_get_session_failed">Last.fm seansi hankimine ebaõnnestus: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm sisselogimine ebaõnnestus</string>
+    <string name="lastfm_login_failed_detail">Last.fm sisselogimine ebaõnnestus: %1$s</string>
+    <string name="lastfm_logged_in">Logitud sisse Last.fm-i</string>
+    <string name="lastfm_logged_in_as">Logitud sisse Last.fm-i kasutajana %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Luba Libre.fm</string>
+    <string name="librefm_api_key">Libre.fm API-võti</string>
+    <string name="librefm_secret">Libre.fm API saladus</string>
+    <string name="librefm_username">Libre.fm kasutajanimi</string>
+    <string name="librefm_password">Libre.fm parool</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Luba ListenBrainz</string>
+    <string name="listenbrainz_user_token">Kasutaja token</string>
+    <string name="listenbrainz_user_token_desc">Hangi oma token aadressilt https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz kasutaja token</string>
+    <string name="listenbrainz_setup_desc">Ava oma ListenBrainz profiil AuthTabIntent-i kaudu, kopeeri kasutaja token ja kleebi see siia alla.</string>
+    <string name="open_listenbrainz_profile">Ava ListenBrainz profiil</string>
+    <string name="connected_as">Ühendatud kasutajana %1$s</string>
+    <string name="verify_and_save">Kontrolli &amp; salvesta</string>
+    <string name="listenbrainz_enter_token_first">Sisesta kõigepealt oma ListenBrainz kasutaja token</string>
+    <string name="listenbrainz_token_saved">ListenBrainz token salvestatud</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Kuva rühma praegune suurus</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discordi edetabel</string>
+    <string name="discord_leaderboard_desc">Postita edetabel Discordi kanalisse</string>
+    <string name="discord_leaderboard_enabled">Luba Discordi edetabel</string>
+    <string name="discord_leaderboard_bot_token">Boti token</string>
+    <string name="discord_leaderboard_bot_token_desc">Discordi boti token kanalile juurdepääsuga</string>
+    <string name="discord_leaderboard_channel_id">Kanal ID</string>
+    <string name="discord_leaderboard_channel_id_desc">Discordi kanal ID edetabelipostituste jaoks</string>
+    <string name="discord_leaderboard_interval">Uuendusintervall (minutites)</string>
+    <string name="discord_leaderboard_interval_desc">Kui sageli postitada edetabeli uuendusi</string>
+    <string name="discord_leaderboard_max_entries">Kirjete maksimaalne arv</string>
+    <string name="discord_leaderboard_max_entries_desc">Kirjete maksimaalne arv postituse kohta</string>
+    <string name="discord_leaderboard_title">Edetabeli pealkiri</string>
+    <string name="discord_leaderboard_title_desc">Manuse pealkiri</string>
+    <string name="discord_leaderboard_description">Kirjeldus</string>
+    <string name="discord_leaderboard_description_desc">Manuse kirjeldus</string>
+    <string name="discord_leaderboard_submit_score">Esita tulemus</string>
+    <string name="discord_leaderboard_submit_score_desc">Esita edetabeli tulemus käsitsi</string>
+    <string name="discord_leaderboard_connection">Ühendus</string>
+    <string name="discord_leaderboard_embed">Manus</string>
+    <string name="discord_leaderboard_updates">Värskendused</string>
+    <string name="discord_leaderboard_top_entries">Parimad kanded</string>
+    <string name="discord_leaderboard_no_entries">Ühtegi tulemust pole veel esitatud.</string>
+    <string name="discord_leaderboard_post_now">Postita kohe</string>
+    <string name="discord_leaderboard_post_now_desc">Saada praegune edetabel seadistatud kanalisse</string>
+    <string name="discord_leaderboard_post_success">Edetabel postitatud</string>
+    <string name="discord_leaderboard_post_failed">Tabelit ei õnnestunud postitada. Kontrolli boti tokenit, kanal ID-d ja õigusi.</string>
+    <string name="discord_leaderboard_no_scores">Postitamiseks pole veel tulemusi.</string>
+    <string name="discord_leaderboard_config_missing">Postitamise alustamiseks lisa boti token ja kanal ID</string>
+    <string name="discord_leaderboard_invalid_value">Sisesta kehtiv väärtus</string>
+    <string name="discord_leaderboard_player_name">Mängija nimi</string>
+    <string name="discord_leaderboard_score">Tulemus</string>
+    <string name="discord_leaderboard_game_id_optional">Mängu ID (valikuline)</string>
+    <string name="discord_leaderboard_score_saved">Tulemus esitatud</string>
+    <string name="discord_leaderboard_entry_points">%1$d punkti</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway'i sündmust ei õnnestunud lugeda; ühendatakse uuesti kui võimalik.</string>
+    <string name="api_key">API-võti</string>
+    <string name="api_secret">API-salavõti</string>
+    <string name="activity_details">Tegevuse detailid</string>
+    <string name="activity_large_image">Suur tegevuspilt</string>
+    <string name="activity_large_text">Suur tegevustekst</string>
+    <string name="activity_name">Tegevuse nimi</string>
+    <string name="activity_state">Tegevuse olek</string>
+    <string name="activity_type">Tegevuse tüüp</string>
+    <string name="all_rpc_modes_off">Kõik RPC-režiimid välja</string>
+    <string name="app_detection">Rakenduse tuvastus</string>
+    <string name="apply_custom_presence">Rakenda kohandatud staatus</string>
+    <string name="artist_album">Kunstner · Album</string>
+    <string name="authorize">Autoriseeri</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autoriseeri Discord Rich Presence Desktop (UnOfficial) oma brauseris, seejärel klõpsa 'Lõpeta sisselogimine'.</string>
+    <string name="auto_detect">Automaatne tuvastus</string>
+    <string name="bot_gateway_is_ready">Bot Gateway on valmis.</string>
+    <string name="bot_activity_updated">Boti tegevus uuendatud.</string>
+    <string name="bot_token">Boti token</string>
+    <string name="browser_tabs">Brauseri vahekaardid</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Brauser avatud. Ootame Discord autorisatsiooni...</string>
+    <string name="canceling_browser_sign_in">Brauseri sisselogimise tühistamine...</string>
+    <string name="channel">Kanaal</string>
+    <string name="connect">Ühenda</string>
+    <string name="connected_to_discord_desktop">Ühendatud Discord töölaua-kompjutariga.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Ühendatakse Discord Gateway-iga botina...</string>
+    <string name="connecting_to_discord_desktop">Ühendatakse Discord töölaua-kompjutariga...</string>
+    <string name="connecting">Ühendatakse…</string>
+    <string name="custom_rpc_applied">Kohandatud RPC rakendatud.</string>
+    <string name="dark">Tume</string>
+    <string name="desktop_rpc">Töölaua RPC</string>
+    <string name="desktop_activity_updated">Töölaua tegevus uuendatud.</string>
+    <string name="detect_now">Tuvasta nüüd</string>
+    <string name="detection">Tuvastus</string>
+    <string name="detection_sources">Tuvastuse allikad</string>
+    <string name="disconnect">Lõpeta ühendus</string>
+    <string name="disconnected">Ühendus lõpetatud.</string>
+    <string name="disconnecting">Ühendust lõpetatakse...</string>
+    <string name="disconnecting_1">Ühendust lõpetatakse…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway sulgi ühenduse; klient proovib uuesti ühenduda.</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway ühendus lõpetatud.</string>
+    <string name="discord_login">Discord sisselogimine</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth sessioon on aegunud; logige uuesti sisse.</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 sisselogimine tühistatud.</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 sisselogimine aegus.</string>
+    <string name="discord_bot_token">Discord boti token</string>
+    <string name="discord_dark">Discord tumed</string>
+    <string name="discord_light">Discord heled</string>
+    <string name="discord_login_was_cancelled">Discord sisselogimine tühistati.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Iga RPC nupp vajab märget ja URL-i.</string>
+    <string name="enable_app_detection">Luba rakenduste tuvastamine</string>
+    <string name="enter_a_discord_bot_token">Sisestage Discord boti token.</string>
+    <string name="enter_a_listenbrainz_user_token">Sisestage ListenBrainz kasutajatoken.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Sisestage tegevuse üksikasjad või olek enne ühendamist.</string>
+    <string name="enter_an_activity_name">Sisestage tegevuse nimi.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Sisestage esmalt numbriline Discord rakenduse ID.</string>
+    <string name="field_urls">Väljade URL-id</string>
+    <string name="finish_sign_in">Lõpetage sisselogimine</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Lõpetage esmalt veebis avatud autoriseerimine.</string>
+    <string name="follow_system_language">Järgige süsteemi keelt</string>
+    <string name="idle_press_detect_now">Töötlemata — vajutage Detect praegu</string>
+    <string name="last_fm_api_key">Last.fm API võti</string>
+    <string name="last_fm_api_secret">Last.fm API salajane võti</string>
+    <string name="libre_fm_api_key">Libre.fm API võti</string>
+    <string name="libre_fm_api_secret">Libre.fm API salajane võti</string>
+    <string name="light">Hele</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz ei kasutage seda autoriseerimisvoogu.</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz token salvestatud.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz kasutab kasutajatõkki brauseri autoriseerimise asemel.</string>
+    <string name="listening_to_music">Muusika kuulemine</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Sisse logitud botina. Token on krüpteeritud salvestatud OS-andmehoidlas.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Logitud välja; salvestatud boti andmed kustutatud.</string>
+    <string name="logging_out">Logime välja…</string>
+    <string name="login">Sisselogimine</string>
+    <string name="login_with_discord">Logige sisse Discordiga</string>
+    <string name="media_players">Mediaesitajad</string>
+    <string name="media_detection">Meedia tuvastamine</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Meediaaegajaal ületab Discordi ajamärgiiranguid.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced töölaua versioon.</string>
+    <string name="native_now_playing">Natiiv praegu</string>
+    <string name="no_about_me_text_is_set_on_this_account">Sellisel konto pole kaasas tekst.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Ei ole seatud kohandatud avatari ega profiili baneri.</string>
+    <string name="no_media_detected_yet">Mediaid pole veel tuvastatud.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Mediaid ei leitud. Mängige midagi toetatud rakenduses või brauseris.</string>
+    <string name="not_connected">Pole ühendatud</string>
+    <string name="not_connected_1">Pole ühendatud.</string>
+    <string name="not_logged_in">Pole sisse loginitud</string>
+    <string name="not_signed_in">Salvestatud sessiot pole</string>
+    <string name="numeric_application_id">Rakenduse numberlik ID</string>
+    <string name="open">Ava</string>
+    <string name="open_sign_in_link">Ava sisselogimislink</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discordi sisselogimislink avatud sinu brauseris.</string>
+    <string name="opening_browser">Avatakse brauserit…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Esituspositsioon ei tohi ületada pista kestust.</string>
+    <string name="profile">Profiil</string>
+    <string name="profile_artwork_loaded_from_discord">Profiilikoormus laaditud Discordist.</string>
+    <string name="rpc_settings">RPC seaded</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC-nuppude URL-id peavad kasutama HTTP või HTTPS-i.</string>
+    <string name="remember_bot_token">Mäleta botitokeni</string>
+    <string name="reset_to_english">Taasta inglise keelde</string>
+    <string name="save_token">Salvesta token</string>
+    <string name="saving">Salvestatakse…</string>
+    <string name="scanning_for_media">Skannitakse mediaid…</string>
+    <string name="scrobbling">Skrobbling</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Skrobbling vajab mõlemat: pista pealkirja ja esitajat.</string>
+    <string name="show_album_name">Näita albumi nime</string>
+    <string name="show_artist_name">Näita esitaja nime</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Logige sisse uuesti, et laadida Discordiprofiili üksikasjad.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Te olete logitud välja Discordist; OAuth2-token on tühistatud.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Te olete logitud välja. Salvestatud OAuth2-sessiot ei leitud.</string>
+    <string name="signing_out_of_discord">Logitakse välja Discordist...</string>
+    <string name="signing_out">Logitakse välja…</string>
+    <string name="starting_discord_oauth2_login">Käivitatakse Discord OAuth2-sisselogimist...</string>
+    <string name="system_default">Süsteemi vaikeväärtus</string>
+    <string name="update_presence">Uuenda olemasolu</string>
+    <string name="user_token">Kasutajatoken</string>
+    <string name="asset_key_or_url">asset-väli või URL</string>
+    <string name="hover_text">hover-tekst</string>
+</resources>

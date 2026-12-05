@@ -1,0 +1,752 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy სწრაფი</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">მოგესალმებით</string>
+    <string name="features">ფუნქციები</string>
+    <string name="account">ანგარიში</string>
+    <string name="display">ჩვენება</string>
+    <string name="about">შესახებ</string>
+    <string name="settings">პარამეტრები</string>
+    <string name="advanced_settings">დამატებითი პარამეტრები</string>
+    <string name="general_settings">ზოგადი</string>
+    <string name="language">ენა</string>
+    <string name="version">ვერსია</string>
+    <string name="more">მეტი</string>
+    <string name="coming_soon">მალე გამოვა</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">ჩართული</string>
+    <string name="state_off">გამორთული</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">დიახ</string>
+    <string name="cancel">გაუქმება</string>
+    <string name="confirm">დადასტურება</string>
+    <string name="save">შენახვა</string>
+    <string name="delete">წაშლა</string>
+    <string name="clear">გასუფთავება</string>
+    <string name="clear_all_fields">ყველა ველის გასუფთავება</string>
+    <string name="copy">კოპირება</string>
+    <string name="copied_to_clipboard">დაკოპირდა ბუფერში</string>
+    <string name="paste">ჩასმა</string>
+    <string name="update">განახლება</string>
+    <string name="restart">გადაგაშვება</string>
+    <string name="stop">შეჩერება</string>
+    <string name="exit">გასვლა</string>
+    <string name="skip">გამოტოვება</string>
+    <string name="search">ძებნა</string>
+    <string name="search_placeholder">ძებნა…</string>
+    <string name="selected">არჩეული</string>
+    <string name="are_you_sure">დარწმუნებული ხართ?</string>
+    <string name="retry">ხელახლა ცდა</string>
+    <string name="learn_more">გაიგეთ მეტი</string>
+    <string name="mandatory">სავალდებულო</string>
+    <string name="optional">არასავალდებულო</string>
+    <string name="auto_scroll">ავტომატური გადახდა</string>
+    <string name="compact_mode">კომპაქტური რეჟიმი</string>
+    <string name="developer_mode">დეველოპერის რეჟიმი</string>
+    <string name="idling_notification">უმოქმედობა…</string>
+    <string name="no_internet_connection">ინტერნეტის კავშირი არ არის</string>
+    <string name="unknown_error">მოულოდნელი შეცდომა მოხდა</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC-ის დამატება</string>
+    <string name="home_add_rpc_tooltip">დაამატეთ ახალი RPC ინსტანცია (მედია, მექანიკური ან მორგებული)</string>
+    <string name="add_rpc_select_type">აირჩიე RPC-ის ტიპი:</string>
+    <string name="choose_rpc">აირჩიეთ RPC</string>
+    <string name="rich_presence_active">Rich Presence აქტიურია</string>
+    <string name="stop_rpc">RPC-ის შეჩერება</string>
+    <string name="stop_rpc_toast">ყველა სერვისი შეჩერდა</string>
+    <string name="service_enabled">სერვისი ჩართულია</string>
+    <string name="hide_on_pause">RPC-ის დამალვა შეჩერებისას</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">აპის აღმოჩენა RPC</string>
+    <string name="app_detection_rpc_details">Kizzy გაძლევთ საშუალებას გააზიაროთ თქვენი მიმდინარე აქტივობა Discord-ში აპის აღმოჩენა RPC-ით თქვენს მოწყობილობაზე გამოყენებული აპის აღმოჩენით.</string>
+    <string name="enable_app_detection_rpc">აპლიკაციების აღმოჩენა RPC-ის ჩართვა</string>
+    <string name="start_app_detection_rpc">აპლიკაციების აღმოჩენა RPC-ის გაშვება</string>
+    <string name="start_app_detection_rpc_toast">აპლიკაციების აღმოჩენა RPC დაიწყო</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">მედია RPC</string>
+    <string name="media_rpc_details">Kizzy გაძლავს მიმდინარე მედიის აქტივობის გაზიარებას Discord-ზე Media RPC-ით.</string>
+    <string name="enable_media_rpc">Media RPC-ის ჩართვა</string>
+    <string name="start_media_rpc">Media RPC-ის გაშვება</string>
+    <string name="start_media_rpc_toast">Media RPC დაიწყო</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">მორგებული RPC</string>
+    <string name="custom_rpc_details">Kizzy გაძლავს სრულად კასტომიზებდაგი Rich Presence-ის შექმნას Discord-ისთვის Custom RPC-ით.</string>
+    <string name="enable_custom_rpc">Custom RPC-ის ჩართვა</string>
+    <string name="start_custom_rpc_toast">Custom RPC დაიწყო</string>
+    <string name="custom_rpc_running">Custom RPC მუშაობს</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Kizzy გაძლავს წინასწირი პრესეტების გამოყენებას თქვენი სტატუსის დასაწერად Discord-ზე Console RPC-ით.</string>
+    <string name="enable_console_rpc">კონსოლის RPC-ის ჩართვა</string>
+    <string name="start_console_rpc_toast">Console RPC დაიწყო</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">მექანიკური RPC</string>
+    <string name="manual_rpc_details">გადართეთ აპლიკაციების აღმოჩენის RPC-სა და მედია RPC-ს შორის.</string>
+    <string name="enable_manual_rpc">Manual RPC-ის ჩართვა</string>
+    <string name="start_manual_rpc">Manual RPC-ის გაშვება</string>
+    <string name="start_manual_rpc_toast">Manual RPC დაიწყო</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">აპლიკაციის გაშვება ახლა</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">სახელი: თამაშის ან აპის სახელი</string>
+    <string name="activity_type_label">ტიპი: რას აკეთებს მოთამაშე (მაგ., “თამაში”, “ყურება”, “მოსმენა”)</string>
+    <string name="custom_activity_type_desc">ნაგულისხმავ კონფიგურაციის გადაჭარბებს. მუშაობს მხოლოდ მედია და ექსპერიმენტულ RPC-სთვის</string>
+    <string name="activity_type_invalid">შეიყვანეთ სწორი აქტივობის ტიპი (0-5, 4-ის გარდა)</string>
+    <string name="activity_type_not_rich_presence">მორგებული სტატუსი (4) და Hang სტატუსი (6) არ არის ნაჩვენები როგორც Rich Presence ბარათები</string>
+    <string name="activity_details_label">დეტალები: მთავარი აღწერა</string>
+    <string name="enter_details">შეიყვანეთ დეტალები</string>
+    <string name="activity_state_label">მდგომარეობა: მეორადი სტატუსი</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">თამაშობს თამაშს</string>
+    <string name="activity_listening_title">უსმენებს %1$s-ს</string>
+    <string name="activity_watching_title">უყურებს %1$s-ს</string>
+    <string name="activity_competiting_title">შეჯიბრება %1$s</string>
+    <string name="activity_competitive">შეჯიბრებითი</string>
+    <string name="activity_streaming_title">ასტრიმავს %1$s-ზე</string>
+    <string name="activity_type_playing">თამაშობს</string>
+    <string name="activity_type_streaming">გადაცემა</string>
+    <string name="activity_type_listening">უსმენებს</string>
+    <string name="activity_type_watching">უყურებს</string>
+    <string name="activity_type_custom_status">მორგებული სტატუსი</string>
+    <string name="activity_type_competing">შეჯიბრება</string>
+    <string name="activity_type_hang_status">Hang სტატუსი</string>
+    <string name="activity_type_auto">ავტომატური</string>
+    <string name="activity_fallback_music">მუსიკა</string>
+    <string name="activity_fallback_video">ვიდეო</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">ავტომატური · %1$s</string>
+    <string name="auto_detect_activity_type">აქტივობის ტიპის ავტომატური აღმოჩენა</string>
+    <string name="auto_detect_activity_type_desc">მუსიკის აპები აღმოჩენილია როგორც მუსიკა და ვიდეო აპები როგორც ვიდეო, ამიტომ YouTube Music აღარ ჩანაჩვენება როგორც თამაში. ერთი აპისთვის არჩეული ტიპი ყოველთვის უპირატესოა.</string>
+    <string name="activity_type_fallback_desc">გამოიყენება არადაჭერიგი აპებისთვის და ყოველი აპისთვის, როცა ავტომატური აღმოჩენა გამორთულია.</string>
+    <string name="custom_activity_status">მორგალური აქტივობის სტატუსი</string>
+    <string name="custom_activity_status_desc">ანიცვრის სტატუსს ანიცვრის ნაგულისხმავი მდგომარეობას ანიცვრის სტატუსს ცვლის</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">ონლაინ</string>
+    <string name="status_idle">უმოქმედობა</string>
+    <string name="status_dnd">არ შევაწუხო</string>
+    <string name="status_invisible_offline">უხილველობა და ოფლაინად ჩვენება</string>
+    <string name="status_offline">ოფლაინ</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">პარტია: აჩვენებს პარტიის ზომას და ტევადობას</string>
+    <string name="party_max">პარტიის მაქსიმალური ზომა</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">პარტიის ზომა უნდა იყოს მთელი რიცხვი</string>
+    <string name="party_less_than_zero">პარტიის ზომა უნდა იყოს ნულზე დიდი</string>
+    <string name="party_greater_than_max">პარტიის მიმდინარე ზომა არ უნდა აღემატებოდეს მაქსიმალურ ზომას</string>
+    <string name="party_max_cannot_be_empty">პარტიის მაქსიმალური ზომა არ უნდა იყოს ცარიელი</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">დროის მონიშვნების ჩართვა</string>
+    <string name="activity_start_timestamps">დასწყების დროის მონიშვნები</string>
+    <string name="activity_stop_timestamps">შეჩერების დროის მონიშვნები</string>
+    <string name="start_timestamp_ms">დასწყების დროის მონიშვნა (მილიწამებში)</string>
+    <string name="end_timestamp_ms">დასრულების დროის მონიშვნა (მილიწამებში)</string>
+    <string name="timestamp_mode">დროის მონიშვნის რეჟიმი</string>
+    <string name="timestamp_mode_default">მედია / აპლიკაცია (ნაგულისხმავი)</string>
+    <string name="timestamp_mode_current">დღის მიმდინარე დროის მსგავსი</string>
+    <string name="timestamp_mode_custom">მორგალური</string>
+    <string name="time_elapsed">გასულია %1$s</string>
+    <string name="time_left">დარჩა %1$s</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">აქტივობის პლატფორმა</string>
+    <string name="platform_none_desktop">არაფერი (კომპიუტერი)</string>
+    <string name="platform_desktop">კომპიუტერი</string>
+    <string name="platform_web">ვები</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC-ის ღილაკები</string>
+    <string name="button1_label">აქტივობის 1 ღილაკის ტექსტი</string>
+    <string name="button1_url">ღილაკის 1 URL</string>
+    <string name="button2_label">აქტივობის 2 ღილაკის ტექსტი</string>
+    <string name="button2_url">ღილაკის 2 URL</string>
+    <string name="activity_button_max_character">მაქსიმალური სიმბოლოს ზღვარი 31-ია</string>
+    <string name="use_custom_buttons">საკუთარი ღილაკების გამოყენება</string>
+    <string name="use_custom_buttons_desc">გამოიყენეთ წინასწირი ღილაკები მედიის RPC-სა და აპლიკაციების აღმოჩენის RPC-ში საჩვენებლად.</string>
+    <string name="stream_url">სტრიმის URL</string>
+    <string name="stream_url_info">მუშაობს მხოლოდ https://twitch.tv/ და https://youtube.com/ URL-ები.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">დეტალების URL</string>
+    <string name="rpc_state_url">მდგომარეობის URL</string>
+    <string name="rpc_large_url">დიდი სურათის URL</string>
+    <string name="rpc_small_url">პატარა სურათის URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">აქტივობის დიდი სურათი</string>
+    <string name="small_image">აქტივობის პატარა სურათი</string>
+    <string name="large_text">აქტივობის დიდი ტექსტი</string>
+    <string name="small_text">აქტივობის პატარა ტექსტი</string>
+    <string name="browse_files">ფაილების ნახვა</string>
+    <string name="upload_image">სურათის ატვირთვა</string>
+    <string name="show_cover_art">ალბომის გამოსავლის ჩვენება</string>
+    <string name="show_cover_art_desc">ალბომის გამოსავლის ჩვენება დიდი სურათად</string>
+    <string name="rpc_hide_cover_art">გარეკანის სურათების დამალვა</string>
+    <string name="rpc_hide_cover_art_desc">აჩვენე მხოლოდ ტექსტი ყველა RPC ტიპში (მედია, მორგებული, კონსოლი, ექსპერიმენტული). გარეკანები Discord-ში არ გამოჩნდება.</string>
+    <string name="rpc_default_cover_art_large">ნაგულისხმევი დიდი გარეკანი</string>
+    <string name="rpc_default_cover_art_large_desc">სურათის URL, რომელიც გამოყენებული იქნება როგორც დიდი გარეკანი, როცა შეტყობინებას გარეკანი არ აქვს</string>
+    <string name="rpc_default_cover_art_small">ნაგულისხმევი პატარა გარეკანი</string>
+    <string name="rpc_default_cover_art_small_desc">სურათის URL, რომელიც გამოყენებული იქნება როგორც პატარა გარეკანი, როცა შეტყობინებას გარეკანი არ აქვს</string>
+    <string name="use_low_res_icon">დაბალი გარჩევადობის სურათების გამოყენება</string>
+    <string name="use_low_res_icon_desc">გამოიყენეთ აპლიკაციის დაბალი გარჩევადობის ხატულა RPC-ში საჩვენებლად (ჩართეთ ეს ჩართეთ, თუ RPC იციდება). ეს პარამეტრი აპლიკაციებზეც გამოვრცემდება.</string>
+    <string name="delete_saved_icon_urls">შენახული ხატულების ბმულების წაშლა</string>
+    <string name="delete_saved_icon_urls_desc">წაშლის ლოკალურ ფაილებში შენახული აპლიკაციის ხატულების URL-ები (გამოიყენეთ მხოლოდ საჭიროებისამებრე, რადგან ეს სურათებს თავიდან ეხლა Discord-ის სერვერებზე გამოგზავნის საშუალებას იძლევა და მეტი მონაცემს დაიტვირს)</string>
+    <string name="use_imgur_desc">გამოიყენეთ Imgur ალტერნატიული სურათის პროქსის სახით.</string>
+    <string name="set_imgur_client_id">Imgur Client ID-ის დაყენება</string>
+    <string name="set_imgur_client_id_desc">თუ Imgur-ით სურათები არ ჩანს, შეგიძლიათ საკუთარი Client ID დააყენოთ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC-ის მინიატურა</string>
+    <string name="config_name">კონფიგურაციის სახელი</string>
+    <string name="config_name_empty">კონფიგურაციის სახელი არ უნდა იყოს ცარიელი</string>
+    <string name="load_config">ფაილებიდან ჩატვირთვა</string>
+    <string name="save_config">კონფიგურაციის შენახვა</string>
+    <string name="delete_configs">კონფიგურაციის წაშლა</string>
+    <string name="share_config">კონფიგურაციის გაზიარება</string>
+    <string name="select_a_config">აირჩიეთ კონფიგურაცია</string>
+    <string name="configs_directory">კონფიგურაციების სივრცია</string>
+    <string name="custom_rpc_directory">Custom RPC კონფიგურაციების შენახვის სივრცია</string>
+    <string name="select_directory">აირჩიეთ სივრცია</string>
+    <string name="saved_config_toast">&amp;quot;%1$s&amp;quot; წარმატებით შენახულია</string>
+    <string name="error_saving_config_toast">შეცდომა კონფიგურაციის შენახვისას</string>
+    <string name="delete_config_successfully_toast">%1$s წარმატებით წაიშლა</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">წინა გაშვების კონფიგურაციის დაყენება Custom RPC-ის ველებში</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">წინა გაშვების RPC-დან ველების ავტომატური შეყოფვა Custom RPC-ში</string>
+    <string name="copy_to_custom_rpc">კოპირება მორგებულ RPC-ში</string>
+    <string name="copy_to_custom_rpc_desc">გადაიტანეთ მიმდინარე მედია/მექანიკური პრეზენსი მორგებულ RPC რედაქტორში</string>
+    <string name="copied_to_custom_rpc">კოპირებულია მორგებულ RPC კონფიგურაციაში</string>
+    <string name="copy_to_custom_rpc_no_presence">არ არის პრეზენსი კოპირებისთვის</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">მორგებული RPC დაფა</string>
+    <string name="custom_rpc_board_open">მორგებული RPC დაფის გახსნა</string>
+    <string name="custom_rpc_board_open_desc">მართე და გააქტიურე მორგებული პრეზენსის დაფები</string>
+    <string name="custom_rpc_board_add">დაფის დამატება</string>
+    <string name="custom_rpc_board_edit">დაფის რედაქტირება</string>
+    <string name="custom_rpc_board_delete">დაფის წაშლა</string>
+    <string name="custom_rpc_board_activate">გააქტიურე</string>
+    <string name="custom_rpc_board_deactivate">გათიშე</string>
+    <string name="custom_rpc_board_label">დაფის ეტიკეტი</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">მორგებული RPC</string>
+    <string name="rpc_tab_console_presets">კონსოლის RPC</string>
+    <string name="rpc_tab_console_presets_desc">აირჩიეთ წინასწარ განსაზღვული, რომ Console RPC სწრაფად დააგეშიოთ. შემდეგ თითოეული მნიშვნელობის შესწორებას Custom RPC ჩანთაქში შეძლებთ.</string>
+    <string name="rpc_tab_back_to_settings">დაბრუნება Custom RPC-ის პარამეტრებზე</string>
+    <string name="console_options_title">კონსოლის RPC-ის პარამეტრები</string>
+    <string name="console_presets_title">პრესეტები</string>
+    <string name="console_games_title">თამაშები</string>
+    <string name="console_preset_games">წინასწარ განსაზღვული თამარები</string>
+    <string name="console_detected">აღმოჩენილია</string>
+    <string name="console_detected_in_game">თამაში</string>
+    <string name="console_detected_games">აღმოჩენილი თამაშები</string>
+    <string name="console_detected_hint">დააჭირეთ, რომ ეს თამაში Console RPC-სთვის გამოიყენოთ</string>
+    <string name="console_game_selected">%1$s არჩეულია კონსოლის RPC-სთვის</string>
+    <string name="console_auto_detect">DroidDeck / Eden ავტომატური აღმოჩენა</string>
+    <string name="console_include_spoofed">ყალბი კრებების დამატება</string>
+    <string name="console_preset_name">პრესეტის სახელი</string>
+    <string name="console_preset_new">ახალი პრესეტი</string>
+    <string name="console_preset_edit">პრესეტის რედაქტირება</string>
+    <string name="console_preset_applied">პრესეტი გამოყენებულია</string>
+    <string name="console_preset_delete_title">წავშალოთ პრესეტი?</string>
+    <string name="console_preset_delete_desc">პრესეტი წაიშალა სიიდან. ჩაშენებული პრესეტების წაშლა შეუძლებელია.</string>
+    <string name="console_preset_embedded">ჩაშენებული</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">აპლიკაციის არჩევა</string>
+    <string name="app_preferences">აპლიკაციის პარამეტრები</string>
+    <string name="app_preferences_desc">აირჩიეთ, რომელი აპლიკაციები იყო ჩართული Manual RPC-სთვის</string>
+    <string name="turn_on_all_apps">ჩართე ყველა აპი</string>
+    <string name="turn_on_all_apps_desc">ჩართე მედია RPC ყველა აპისთვის</string>
+    <string name="turn_off_all_apps">გათიშე ყველა აპი</string>
+    <string name="turn_off_all_apps_desc">გათიშე მედია RPC ყველა აპისთვის</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">შესრულებლის სახელის ჩართვა</string>
+    <string name="enable_album_name">ალბომის სახელის ჩართვა</string>
+    <string name="show_app_icon">აპლიკაციის ხატულის ჩვენება</string>
+    <string name="show_channel_icon">არხის ხატულის ჩვენება</string>
+    <string name="show_channel_icon_desc">აჩვენე ვიდეო/არხის ავატარი პატარა სურათად (მხოლოდ ერთარხიანი ვიდეო/მუსიკა)</string>
+    <string name="show_playback_state">დაკვრაფის სტატუსის ჩვენება</string>
+    <string name="show_song_as_title">სიმღერთის ჩვენება სათაურად</string>
+    <string name="show_app_name_in_details">აპის სახელის ჩვენება დეტალებში</string>
+    <string name="show_app_name_in_details_desc">მედია RPC-ის დეტალების ხაზს (მე-2 ხაზი) დაუმატეთ \&quot; • აპის სახელი\&quot;</string>
+    <string name="media_rpc_use_apps_rpc">აპების და თამაშების ჩვენება</string>
+    <string name="media_rpc_use_apps_rpc_desc">როცა მედია არ უკრავს, აჩვენე ამჟამად გახსნილი აპი ან თამაში როგორც თქვენი Discord აქტივობა</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">მედიის ღილაკის დამატება</string>
+    <string name="use_youtube_button_desc">მედიის დაკვრაფისას ავტომატურად დაემატოს დაწკაპული ღილაკი (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic)</string>
+    <string name="link_to_artist_channel">შესრულებლის არხაზე ბმული</string>
+    <string name="link_to_artist_channel_desc">ამატებს მეორე ღილაკს, რომელიც მიუთითებს მოთამაშებადი მედიის შესრულებელზე</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">მიერთ უფლება Manual RPC-ს აღმოჩენოს მოქმედი აპლიკაციები</string>
+    <string name="manual_rpc_detect_media">მიერთ უფლება Manual RPC-ს აღმოჩენოს მედიის დაკვრაფა</string>
+    <string name="manual_rpc_detect_artist">დაუშვი მექანიკურ RPC-ს შემსრულებლის სახელის ჩვენება</string>
+    <string name="manual_rpc_detect_album">დაუშვი მექანიკურ RPC-ს ალბომის სახელის ჩვენება</string>
+    <string name="manual_rpc_title_toggle">სათაური</string>
+    <string name="manual_rpc_title_toggle_desc">აქტივობის სათაურში აპლიკაციის ნაცვლედ სიმღერთის ინფორმაციის ჩვენება</string>
+    <string name="title_source_song">სიმღერთის სახელი</string>
+    <string name="title_source_artist">შესრულებელი</string>
+    <string name="rpc_settings_button_configs">ღილაკების კონფიგურაცია მედიის RPC-სა და აპლიკაციების აღმოჩენის RPC-სთვის</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">აპის სახელი</string>
+    <string name="completion_app_name_detected">აღმოჩენილი აპლიკაციის სახელი</string>
+    <string name="completion_media_title">სიმღერთის/ვიდეოს სათაური</string>
+    <string name="completion_media_artist">მთავარი შესრულებელი</string>
+    <string name="completion_media_author">მთავარი ავტორი</string>
+    <string name="completion_media_album">ალბომის სახელი</string>
+    <string name="completion_media_album_artist">ალბომის შესრულებელი</string>
+    <string name="completion_media_duration">ტრეკის ხანგრძელობა</string>
+    <string name="completion_media_writer">ტექსტის ავტორი</string>
+    <string name="completion_media_composer">კომპოზიტორი</string>
+    <string name="completion_battery">ბატარეის დონე</string>
+    <string name="completion_playback">დაკვრაფის მდგომარეობა</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">შესვლა Discord Gateway-ით</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">შესვლა ადგილური Discord აპლიკაცი</string>
+    <string name="paste_account_token">ანგარიშის ტოკენი ხელით ჩასვით</string>
+    <string name="logged_in">შესულია</string>
+    <string name="logout">გამოსვლა</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">აპლიკაციის ID</string>
+    <string name="custom_application_id">მორგალური აქტივობის აპლიკაციის ID</string>
+    <string name="custom_application_id_desc">ნაგულისხმავ Discord აპლიკაციის ID-ს ცვლის</string>
+    <string name="application_id_invalid">შეიყვანეთ სწორი Application ID</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">კავშირის მეთოდი</string>
+    <string name="rpc_connection_method_desc">აირჩიეთ, როგორ აკავშირებს Kizzy Discord-ს</string>
+    <string name="currently_using">ამჟამად გამოიყენება: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (თქვენი Discord ანგანტი)</string>
+    <string name="rpc_connection_method_local">ადგილობრივი Discord აპი (შესვლის გარეშე)</string>
+    <string name="discord_oauth2_authorize">დაკავშირება Discord-თან</string>
+    <string name="discord_oauth2_authorize_desc">მიეცალით Kizzy-გან აჩვენეთ თქვენი აქტივობა თქვენს Discord პროფილზე</string>
+    <string name="discord_oauth2_client_id">Discord OAuth კლიენტის ID</string>
+    <string name="discord_oauth2_client_id_desc">სასურველი Discord Application ID (Client ID) მისამართიდან https://discord.com/developers/applications. Gateway კავშირის გამოსაყენებლად დატოვეთ ცარიელი.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC აპი %1$s</string>
+    <string name="tap_to_authorize_app">აპის %1$s ავტორიზაციისთვის დააჭირეთ</string>
+    <string name="authorized_app">ავტორიზებული • აპი %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC აპი %1$s ავტორიზებულია</string>
+    <string name="authorization_failed">ავტორიზაცია ვერ მოხერხდა</string>
+    <string name="unexpected_error">მოულოდნელი შეცდომა: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">მომხმარებლის პროფილი</string>
+    <string name="go_to_profile">პროფილზე გადასვლა</string>
+    <string name="user_profile_bio">ჩემი შესახებ</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">ბიოგრაფია ჯერ არ არის.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">ბიოგრაფია Discord OAuth2-ით არ არის ხელმისაწვდომი. საჩვენებლად შედით ანგარიშის ტოკენით.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">სრული ბიოგრაფიის ნახვა</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">ნაკლების ჩვენება</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">RPC-ის წინასწარი დათვალიერების გახსნა</string>
+    <string name="user_profile_special_button">განსაკუთვითი ღილაკი</string>
+    <string name="user_profile_error">მომხმარებლის პროფილის განახლება ვერ მოხერხდა:</string>
+    <string name="no_internet_user_profile">ინტერნეტის კავშირი არ არის. სცადეთ მერე მოგვიანებით.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">მუქი თემა</string>
+    <string name="amoled_theme">AMOLED თემა</string>
+    <string name="follow_system">სისტემის მიჰყვენა</string>
+    <string name="dynamic_color">დინამიური ფერი</string>
+    <string name="dynamic_color_desc">ფერების გამოყენება ნაკედრებიდან</string>
+    <string name="primary_color">ძირითადი ფერი</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">თემის სტილი</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">აირჩიე დიზაინის სისტემა, რომელიც გამოიყენება მთელ აპში</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">კონფიგურაცია</string>
+    <string name="setup_desc">წინ გაგზავლისას სადაცმდეგ მიუხედავათ, განახლება საჭირო მოქმედებები, რათა აპლიკაციის ყველა ფუნქცია სწორად მუშაობდეს.</string>
+    <string name="discord_setup_title">დაწყებამდე</string>
+    <string name="discord_setup_desc">დარწმუნდით, რომ Discord საშუალებას აძლევს თქვენს აქტივობის ჩვენებას თქვენს პროფილში.</string>
+    <string name="discord_step1_title">ნაბიჯი 1: გახსენით კონფიდენციალობის პარამეტრები</string>
+    <string name="discord_step1_content">გახსენით Discord აპი → დააჭირეთ თქვენს „თქვენ“ ხატულას (პროფილის ფოტო) → დააჭირეთ პარამეტრებს (⚙️) → ჩასვლით გადაახრეთ და დააჭირეთ „შიგთავსება და სოციალური“ (ან აპის ძველი ვერსიებში „აქტივობის კონფიდენციალობა“).</string>
+    <string name="discord_step2_title">ნაბიჯი 2: ჩართეთ აქტივობის გაზიარება</string>
+    <string name="discord_step2_content">იპოვნეთ „ჩემი მოქმედების გაზიარება“ და ჩართეთ იგი. „სად ვუშობ ჩემს მოქმედებას“ ქვეშ შეარჩიეთ „გაზიარება ყველა სერვერზე“; ჩავაარჩიეთ ჩემი სერვერებამდე და ჩართეთ იმ სერვერები, სადაც გსურთ თქვენი სტატუსი ნახვა.</string>
+    <string name="discord_step3_title">ნაბიჯი 3: შეამოწმეთ თქვენი ონლაინ სტატუსი</string>
+    <string name="discord_step3_content">დააჭირეთ თქვენს სტატუსზე (მომხმარებლის სახელს ქვემოთ) და აირჩიეთ ონლაინ, უმოქმედობა ან არ შევაწუხოთ. ⚠️ არ გამოიყენოთ უხილველობა — Discord იმალავს Kizzy-ს აქტივობას, როცა უხილველობაში ხართ.</string>
+    <string name="discord_tip_title">ვერ პოვლობთ „ჩემი მოქმედების გაზიარებას“?</string>
+    <string name="discord_tip_content">Discord-ის ზოგიერთი მობილური ვერსია მალავს ამ გადართველს. გახსენით discord.com Chrome-ში → ჩართეთ სადესკტოპ საიტი → შედით → პარამეტრები (⚙️) → მოქმედების კონფიდენციალობა → ჩართეთ „ჩემი მოქმედების გაზიარება“.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">საჭიროა ნება</string>
+    <string name="permission_granted">მიერთი დარწმუნებულია</string>
+    <string name="permission_not_granted">მიერთ არ დარწმუნებულია, დააჭირეთ დასაშვებად</string>
+    <string name="grant_permission">ნების მინიჭება</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">საცავლობაზე წვდის უფლება</string>
+    <string name="request_for_storage_access">საცავლობის უფლება საჭიროა კონფიგურაციის ფუნქციების მუშაობისთვის. გთხოვთ, დაერგმეთ უფლება.</string>
+    <string name="text_after_permission_denied">საცავლობაზე წვდის უფლება მნიშვნელოვანია ამ აპლიკაციისთვის, რომ კონფიგურაციები საჯარო სივრციებში შეინახოს. გთხოვთ, დაერგმეთ უფლება.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">შეტყობინებების წვდის უფლება</string>
+    <string name="usage_access">გამოყენების უფლება საჭიროა</string>
+    <string name="usage_access_desc">გამოყენების უფლება საჭიროა აპლიკაციისთვის, რომ გაიგოს მიმდინარე მოქმედი აპლიკაცია</string>
+    <string name="allow_usage_access">დაუშვი გამოყენების წვდომა</string>
+    <string name="allow_usage_access_desc">ნაბიჯი 2: გახსენით გამოყენების წვდომის პარამეტრები და ჩართეთ Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">აპის აღმოჩენა RPC-ისთვის საჭიროა გამოყენების წვდომა. გთხოვთ, მიანიჭოთ ის პარამეტრებში.</string>
+    <string name="post_notification">შეტყობინების გამოქვეყნება</string>
+    <string name="request_for_post_notification">ნება დარწმუნების ჩვენებისთვის</string>
+    <string name="request_for_notification_access">შეტყობინებების წვდის უფლება საჭიროა აპლიკაციისთვის, რომ მედიის ინფორმაცია გამოიღოს.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">ბატარეის ოპტიმიზაცია</string>
+    <string name="battery_optimization_desc">შეინახეთ Kizzy ფონში მუშაობისთვის, რათა Discord Rich Presence გარკვეული დროის შემდეგ არ შეჩერდეს</string>
+    <string name="battery_optimization_unrestricted">შეუზღუდავი</string>
+    <string name="battery_optimization_restricted">შეზღუდული</string>
+    <string name="background_data_usage">ფონური მონაცემების გამოყენება</string>
+    <string name="background_data_usage_desc">ნება მიეცით Kizzy-ს გამოიყენოს მობილური მონაცემები ფონზე, რათა Rich Presence-მა განაგრძოს მუშაობა, სანამ აპი დახურულია</string>
+    <string name="background_data_usage_allowed">ნებადართულია</string>
+    <string name="background_data_usage_restricted">შეზღუდული</string>
+    <string name="background_data_open_settings">გახსენით მონაცემთა პარამეტრები</string>
+    <string name="background_data_settings_error">ამ მოწყობილობაზე ფონური მონაცემების პარამეტრების გახსნა შეუძლებელია</string>
+    <string name="background_data_fallback_hint">თუ თქვენმა მოწყობილობამ გახსნა აპის ინფორმაცია, მოძებნეთ ფონური მონაცემები, მონაცემთა მოხმარება ან ბატარეის/აპის ბატარეის დამზოგავი და დაუშვით ფონური აქტივობა</string>
+    <string name="use_a_vpn_desc">Discord-ის შესვლა თქვენს ქვეყანაში VPN/DPI-ის გამო შეიძლება არ მუშაობდეს. გამოიყენეთ VPN/DPI წინ.</string>
+    <string name="user_data_policy">ეს აპლიკაცია არ იწევს მომხმარებლის მონაცემებს</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">ჟურნალები</string>
+    <string name="pause_logs">ჟურნალების შეჩერება</string>
+    <string name="resume_logs">ჟურნალების გაგრძელება</string>
+    <string name="filter_logs">ჟურნალების ფილტრავა</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">ზედა ნაწილზე გადასვლა</string>
+    <string name="jump_to_bottom">ქვედა ნაწილზე გადასვლა</string>
+    <string name="save_logs_to_file">ჟურნალების შენახვა ფაილში</string>
+    <string name="logs_saved_toast">ჟურნალები შენახულია %1$s-ში</string>
+    <string name="logs_save_error">ჟურნალების შენახვა ვერ მოხერხდა</string>
+    <string name="tap_to_collapse">შესაკეცად დააჭირეთ</string>
+    <string name="app_crashed">აპლიკაცია გაიცვალა</string>
+    <string name="share_crash_logs">ჟურნალების გაზიარება</string>
+    <string name="share_crash_logs_desc">გთხოვთ, გააგზავნოთ ჟურნალები Discord არხში შემდეგი
+        შეცდომის კვალით :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">ცვლილებების ჩანაწერი</string>
+    <string name="update_check_for_update">მიმდინარე განახლების ძებნა…</string>
+    <string name="update_no_updates_available">განახლებები არ არის ხელმისაწყომი</string>
+    <string name="update_installing">ინსტალაცია…</string>
+    <string name="update_download_error">ჩამოტვირთვა ვერ მოხერხდა. სცადეთ ხელახლა.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">დელტას ჩამოტვირთვა</string>
+    <string name="ota_stage_applying_delta">დელტას გამოყენება</string>
+    <string name="ota_stage_downloading_entry_bundle">შესავალი პაკეტის ჩამოტვირთვა</string>
+    <string name="ota_stage_applying_entry_delta">შესავალი დელტას გამოყენება</string>
+    <string name="ota_stage_rebuilding_apk">APK-ის ხელახლა აგება</string>
+    <string name="ota_stage_downloading_update">განახლების ჩამოტვირთვა</string>
+    <string name="ota_stage_verifying_checksum">ჩექსუმის შემოწმება</string>
+    <string name="ota_update_ready">განახლება მზადაა</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) მზადაა ინსტალაციისთვის.</string>
+    <string name="ota_reconstructed_delta">აღდგენილია ABI დელტა-პაჩით &amp; შემოწმებულია.</string>
+    <string name="ota_full_apk_verified">სრული APK ჩამოტვირთულია &amp; შემოწმებულია.</string>
+    <string name="ota_install">დაყენება</string>
+    <string name="ota_update_error">განახლების შეცდომა</string>
+    <string name="update_status_ready">მზადაა</string>
+    <string name="update_status_preparing_delta">შესავალი დელტა-პაჩის მომზადება...</string>
+    <string name="update_status_downloading_full">სრული გამოშვების APK-ის ჩამოტვირთვა...</string>
+    <string name="update_status_patched_ready">გადაკეთებული APK მზადაა ინსტალაციისთვის</string>
+    <string name="update_status_full_ready">სრული APK მზადაა ინსტალაციისთვის</string>
+    <string name="update_status_update_ready">განახლება მზადაა ინსტალაციისთვის</string>
+    <string name="update_status_installing">პაკეტის ინსტალატორი იხსნება...</string>
+    <string name="update_status_failed">განახლება ვერ მოხერხდა</string>
+    <string name="update_install_delta">დელტას დაყენება</string>
+    <string name="update_install_apk">APK-ის დაყენება</string>
+    <string name="update_unable_launch_installer">ინსტალატორის გაშვება შეუძლებელია</string>
+    <string name="update_prepare_failed">განახლების მომზადება ვერ მოხერხდა</string>
+    <string name="update_enable_unknown_apps">გთხოვთ, ჩართოთ \'უცნობი აპლიკაციების დაყენება\' Kizzy-სთვის, შემდეგ სცადეთ ხელახლა.</string>
+    <string name="update_entry_delta_fallback">შესავალი დელტა-ინსტალაცია არ დასრულებულა; სრული APK ჩამოიტვირთება.</string>
+    <string name="apk_missing_or_unreadable">APK ფაილი არ არის ან ვერ იკითხება: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider გზის შეცდომა: %1$s</string>
+    <string name="apk_no_installer">ამ მოწყობილობაზე Android პაკეტის ინსტალატორი არ არის ხელმისაწვდომი</string>
+    <string name="apk_permission_denied">APK ინსტალატორის გაშვებისას ნება არ მიენიჭა</string>
+    <string name="apk_installer_launch_failed">APK ინსტალატორის გაშვება ვერ მოხერხდა</string>
+    <string name="apk_unknown_sources_error">უცნობი აპლიკაციების წყაროების პარამეტრების გახსნა შეუძლებელია</string>
+    <string name="auto_check_update">განახლების ავტომატური შემოწმება</string>
+    <string name="auto_check_update_desc">განახლებების შემოწმება ავტომატურად გაშვებისას.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">ნახეთ GitHub საცავი</string>
+    <string name="github_latest_release">&amp;quot;უახლესი გამოცემა &amp;quot;</string>
+    <string name="github_latest_release_desc">მოძებნეთ ახალი ვერსია და ცვლილებების ჩანაწერი</string>
+    <string name="github_discussions">GitHub განხილვები</string>
+    <string name="github_discussions_desc">დასვით კითხვები, შეატყობინეთ შეცდომები ან გაუზიარეთ უკუკავშირი</string>
+    <string name="github_issue">GitHub საკითხი</string>
+    <string name="github_issue_desc">გააგზავნე პრობლემა შეცდომის ან ფუნქციის მოთხოვნისთვის</string>
+    <string name="privacy_policy">კონფიდენციალობის პოლიტიკა</string>
+    <string name="privacy_policy_desc">ნახეთ კონფიდენციალობის პოლიტიკა</string>
+    <string name="credits">მადლობები</string>
+    <string name="credits_desc">მადლობა გამოყენებული ბიბლიოთეკებისა და თანაავტორებისთვის</string>
+    <string name="design_credits">დიზაინის მადლობები</string>
+    <string name="contributors">თანაავტორები</string>
+    <string name="drawer_subtitle_help">დახმარება</string>
+    <string name="drawer_faq">ხშირად დასმული კითხვები</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm-ის ჩართვა</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">მომხმარებლის სახელი</string>
+    <string name="lastfm_password">პაროლი</string>
+    <string name="lastfm_login">შესვლა</string>
+    <string name="lastfm_logout">გასვლა</string>
+    <string name="lastfm_get_token">ტოკენის მიღება</string>
+    <string name="lastfm_get_session">სესიის მიღება</string>
+    <string name="lastfm_authenticated">ავტორიზებული</string>
+    <string name="lastfm_not_authenticated">არ არის ავტორიზებული</string>
+    <string name="lastfm_show_password">პაროლის ჩვენება</string>
+    <string name="lastfm_hide_password">პაროლის დამალვა</string>
+    <string name="login_with_username_password">შესვლა მომხმარებლის სახელით/პაროლით</string>
+    <string name="lastfm_authorize_toast">ავტორიზებთ ბრაუზერში, შემდეგ დააჭირეთ სესიის მიღება</string>
+    <string name="lastfm_enter_credentials">ჯერ შეიყვანეთ მომხმარებლის სახელი და პაროლი</string>
+    <string name="lastfm_get_session_failed">Last.fm სესიის მიღება ვერ მოხერხდა: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm-ზე შესვლა ვერ მოხერხდა</string>
+    <string name="lastfm_login_failed_detail">Last.fm-ზე შესვლა ვერ მოხერხდა: %1$s</string>
+    <string name="lastfm_logged_in">შესულია Last.fm-ზე</string>
+    <string name="lastfm_logged_in_as">შესულია Last.fm-ზე %1$s-ის სახელით</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm-ის ჩართვა</string>
+    <string name="librefm_api_key">Libre.fm API გასაღები</string>
+    <string name="librefm_secret">Libre.fm API საიდუმლო</string>
+    <string name="librefm_username">Libre.fm მომხმარებლის სახელი</string>
+    <string name="librefm_password">Libre.fm პაროლი</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz-ის ჩართვა</string>
+    <string name="listenbrainz_user_token">მომხმარებლის ტოკენი</string>
+    <string name="listenbrainz_user_token_desc">მიიღეთ თქვენი ტოკენი მისამართიდან https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz მომხმარებლის ტოკენი</string>
+    <string name="listenbrainz_setup_desc">გახსენით თქვენი ListenBrainz პროფილი AuthTabIntent-ით, დააკოპირეთ მომხმარებლის ტოკენი, შემდეგ ჩასვით ქვემოთ.</string>
+    <string name="open_listenbrainz_profile">ListenBrainz პროფილის გახსნა</string>
+    <string name="connected_as">დაკავშირებულია როგორც %1$s</string>
+    <string name="verify_and_save">შემოწმება &amp; შენახვა</string>
+    <string name="listenbrainz_enter_token_first">ჯერ შეიყვანეთ თქვენი ListenBrainz მომხმარებლის ტოკენი</string>
+    <string name="listenbrainz_token_saved">ListenBrainz ტოკენი შენახულია</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">ჯგუფის მიმდინარე ზომის ჩვენება</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord ლიდერთა ცხრილი</string>
+    <string name="discord_leaderboard_desc">ლიდერთა ცხრილის გამოქვეყნება Discord არხში</string>
+    <string name="discord_leaderboard_enabled">Discord ლიდერთა ცხრილის ჩართვა</string>
+    <string name="discord_leaderboard_bot_token">ბოტის ტოკენი</string>
+    <string name="discord_leaderboard_bot_token_desc">Discord ბოტის ტოკენი არხზე წვდომით</string>
+    <string name="discord_leaderboard_channel_id">არხის ID</string>
+    <string name="discord_leaderboard_channel_id_desc">Discord არხის ID ლიდერთა ცხრილის პოსტებისთვის</string>
+    <string name="discord_leaderboard_interval">განახლების ინტერვალი (წუთები)</string>
+    <string name="discord_leaderboard_interval_desc">რამდენად ხშირად გამოქვეყნდეს ლიდერთა ცხრილის განახლებები</string>
+    <string name="discord_leaderboard_max_entries">მაქსიმალური ჩანაწერები</string>
+    <string name="discord_leaderboard_max_entries_desc">ჩანაწერების მაქსიმალური რაოდენობა ერთ პოსტში</string>
+    <string name="discord_leaderboard_title">ლიდერთა ცხრილის სათაური</string>
+    <string name="discord_leaderboard_title_desc">ჩასმულის სათაური</string>
+    <string name="discord_leaderboard_description">აღწერა</string>
+    <string name="discord_leaderboard_description_desc">ჩასმულის აღწერა</string>
+    <string name="discord_leaderboard_submit_score">ქულის გაგზავნა</string>
+    <string name="discord_leaderboard_submit_score_desc">ხელით გააგზავნე ლიდერთა ცხრილის ქულა</string>
+    <string name="discord_leaderboard_connection">კავშირი</string>
+    <string name="discord_leaderboard_embed">ჩასმული</string>
+    <string name="discord_leaderboard_updates">განახლებები</string>
+    <string name="discord_leaderboard_top_entries">საუკეთესო ჩანაწერები</string>
+    <string name="discord_leaderboard_no_entries">ქულები ჯერ არ არის გაგზავნილი.</string>
+    <string name="discord_leaderboard_post_now">ახლავე გამოქვეყნება</string>
+    <string name="discord_leaderboard_post_now_desc">გააგზავნე მიმდინარე ლიდერთა ცხრილი დაყენებულ არხში</string>
+    <string name="discord_leaderboard_post_success">ლიდერთა ცხრილი გამოქვეყნდა</string>
+    <string name="discord_leaderboard_post_failed">ლიდერთა ცხრილის გამოქვეყნება ვერ მოხერხდა. შეამოწმეთ ბოტის ტოკენი, არხის ID და ნებართვები.</string>
+    <string name="discord_leaderboard_no_scores">გამოსაქვეყნებელი ქულები ჯერ არ არის.</string>
+    <string name="discord_leaderboard_config_missing">დაამატეთ ბოტის ტოკენი და არხის ID გამოქვეყნების დასაწყებად</string>
+    <string name="discord_leaderboard_invalid_value">შეიყვანეთ სწორი მნიშვნელობა</string>
+    <string name="discord_leaderboard_player_name">მოთამაშის სახელი</string>
+    <string name="discord_leaderboard_score">ქულა</string>
+    <string name="discord_leaderboard_game_id_optional">თამაშის ID (არასავალდებულო)</string>
+    <string name="discord_leaderboard_score_saved">ქულა გაგზავნილია</string>
+    <string name="discord_leaderboard_entry_points">%1$d ქულა</string>
+    <string name="no_about_me_text_is_set_on_this_account">ამ ანი squeze text ar shevkseba</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">ediworeba avatar da profil banneri ar shevkseba</string>
+    <string name="no_media_detected_yet">mediagram ar amogeba</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">mediagram ar amogeba. mosaxle seroshi programashi an brwzerashi</string>
+    <string name="not_connected">ar ukanoba</string>
+    <string name="not_connected_1">ar ukanoba.</string>
+    <string name="not_logged_in">ar svgavseba</string>
+    <string name="not_signed_in">ar svgavseba</string>
+    <string name="open">acvav</string>
+    <string name="open_sign_in_link">acvav sign-in links</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord sign-in link acvda brwzerze</string>
+    <string name="opening_browser">brwzer acvav…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">playback position ar dros trackis golas</string>
+    <string name="profile">profil</string>
+    <string name="profile_artwork_loaded_from_discord">profilis artwork brdzeneba Discord-it</string>
+    <string name="rpc_settings">RPC settings</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC button URLs mushave HTTP an HTTPS</string>
+    <string name="remember_bot_token">remember bot token</string>
+    <string name="reset_to_english">reset to English</string>
+    <string name="save_token">save token</string>
+    <string name="saving">saving…</string>
+    <string name="scanning_for_media">scanning for media…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling needs both track title and artist</string>
+    <string name="sign_in_again_to_load_discord_profile_details">sign in again to load Discord profile details</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">signed out of Discord; OAuth2 token revoked</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">signed out. no saved OAuth2 session found</string>
+    <string name="signing_out_of_discord">signing out of Discord...</string>
+    <string name="signing_out">signing out…</string>
+    <string name="starting_discord_oauth2_login">starting Discord OAuth2 login...</string>
+    <string name="system_default">system default</string>
+    <string name="update_presence">update presence</string>
+    <string name="user_token">user token</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway_-is czadgeni ar uknobs; eṙ aqli bolso, mes veradardznel e:</string>
+    <string name="api_key">API-kliichi</string>
+    <string name="api_secret">API-sikreti</string>
+    <string name="activity_details">Shedegebi detailebi</string>
+    <string name="activity_large_image">Didia galeris shedegebi</string>
+    <string name="activity_large_text">Didi texti shedegebi</string>
+    <string name="activity_name">Shedeges saganami</string>
+    <string name="activity_state">Shedeges statusi</string>
+    <string name="activity_type">Shedeges tipi</string>
+    <string name="all_rpc_modes_off">RPC-modetze ganshovuuli</string>
+    <string name="app_detection">Aplikatsias shegmeba</string>
+    <string name="apply_custom_presence">Shegvos sasavalo ufroba</string>
+    <string name="authorize">Avtorizatsia</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Avtorizatsia Discord Rich Presence Desktop (UnOfficial) brauserze, amoshe 'Finish sign-in'.</string>
+    <string name="auto_detect">avtomatiuri shegmeba</string>
+    <string name="bot_gateway_is_ready">Bot Gateway gamoiyeneba.</string>
+    <string name="bot_activity_updated">Bot-shedege amosats'uravt.</string>
+    <string name="bot_token">Bot-t'ok'ni</string>
+    <string name="browser_tabs">brauser-sakhlebi</string>
+    <string name="browser_opened_waiting_for_discord_authorization">brauseri anegs; gamtkhavebt Discord avtorizatsiis...</string>
+    <string name="canceling_browser_sign_in">brauser-shemsagis araakeb...</string>
+    <string name="channel">kanali</string>
+    <string name="connect">shekonebt</string>
+    <string name="connected_to_discord_desktop">misnemt Discord desktopze</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">koneqtons Discord Gatewayze botits...</string>
+    <string name="connecting_to_discord_desktop">koneqtons desktopze Discord...</string>
+    <string name="connecting">koneqtonis…</string>
+    <string name="custom_rpc_applied">sasavalo RPC amoeges.</string>
+    <string name="dark">chmi</string>
+    <string name="desktop_rpc">desktop RPC</string>
+    <string name="desktop_activity_updated">desktop-shedege amosats'uravt.</string>
+    <string name="detect_now">shegme sekven</string>
+    <string name="detection">shegmeba</string>
+    <string name="detection_sources">shegmebis isletebitebi</string>
+    <string name="disconnect">dakonebta</string>
+    <string name="disconnected">dakonebuli</string>
+    <string name="disconnecting">dakonebta...</string>
+    <string name="disconnecting_1">dakonebta…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway კავშირი დაიხურა։ კლიენტი კიდევ مرة…</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway კავშირი számos…</string>
+    <string name="discord_login">ავტორიზაცია Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth სესია მოდი expiration…</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 ავტორიზაცია გაუქმებულია…</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 ავტორიზაცია időszakი…</string>
+    <string name="discord_bot_token">Discord ბოტის ტოკენი</string>
+    <string name="discord_dark">Discord ^{q}</string>
+    <string name="discord_light">Discord ^{q}</string>
+    <string name="discord_login_was_cancelled">Discord ავტორიზაცია გაუქმებულია…</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">��ქ_rate RPC hover…</string>
+    <string name="enable_app_detection">Urdibat App Detection</string>
+    <string name="enter_a_discord_bot_token">შემდეგი Discord bot token.</string>
+    <string name="enter_a_listenbrainz_user_token">შემდეგი ListenBrainz მომხმარებლის ტოკენი.</string>
+    <string name="enter_activity_details_or_state_before_connecting">შემდეგი ატტივnosის მ rež…</string>
+    <string name="enter_an_activity_name">შემდეგი ატტივnosი Georgia…</string>
+    <string name="enter_the_numeric_discord_application_id_first">Primul ${\ } Discords Application ID…</string>
+    <string name="field_urls">Ври� URL</string>
+    <string name="finish_sign_in">Završen prijava</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Završi autorizaciju koja je otvorena u Vašem pregledniku prvo.</string>
+    <string name="follow_system_language">Pratite jezik sistema</string>
+    <string name="idle_press_detect_now">Miran — pritisnite Detektiraj sada</string>
+    <string name="last_fm_api_key">Last.fm API ключ</string>
+    <string name="last_fm_api_secret">Last.fm API таjna</string>
+    <string name="libre_fm_api_key">Libre.fm API ключ</string>
+    <string name="libre_fm_api_secret">Libre.fm API таjna</string>
+    <string name="light">Светло</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz не использует этот поток авторизации.</string>
+    <string name="listenbrainz_token_saved_1">Токен ListenBrainz сохранен.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz използва потребителски токен вместо браузърна авторизация.</string>
+    <string name="listening_to_music">Слуша музика</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Влезен като бот. Токенът е съхранен криптиран в хранилището на ОС.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Излезен; запасаните бот учреди беха премахнати.</string>
+    <string name="logging_out">Излягане…</string>
+    <string name="login">Вход</string>
+    <string name="login_with_discord">Вход с Discord</string>
+    <string name="media_players">Медийни плеъри</string>
+    <string name="media_detection">Детекция на медии</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Хронологията на медиите надвишава ограниченията за отметки на време на Discord.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — десктопно воспроизвеждане на Kizzy Enhanced.</string>
+    <string name="native_now_playing">Сега пуска се</string>
+</resources>

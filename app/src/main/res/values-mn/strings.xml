@@ -1,0 +1,752 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Таныг угт аялалд урьдчилаа</string>
+    <string name="features">Боломжууд</string>
+    <string name="account">Бүрт бүрт</string>
+    <string name="display">Харуулах</string>
+    <string name="about">Тухай</string>
+    <string name="settings">Тохиргоо</string>
+    <string name="advanced_settings">Дэлгэрэнгүй тохиргоо</string>
+    <string name="general_settings">Ерөнхий</string>
+    <string name="language">Хэл</string>
+    <string name="version">Хувилбар</string>
+    <string name="more">Илүү их</string>
+    <string name="coming_soon">Тун удахгүй</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Нээлттэй</string>
+    <string name="state_off">Хаалттай</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Тийм</string>
+    <string name="cancel">Цуцлах</string>
+    <string name="confirm">Баталгаажуулах</string>
+    <string name="save">Хадгалах</string>
+    <string name="delete">Устгах</string>
+    <string name="clear">Цэвэрлэх</string>
+    <string name="clear_all_fields">Бүх талбарыг цэвэрлэх</string>
+    <string name="copy">Хуулах</string>
+    <string name="copied_to_clipboard">Хуваалц руу хувилагдсан</string>
+    <string name="paste">Буулгах</string>
+    <string name="update">Шинэчлэх</string>
+    <string name="restart">Дахин эхлүүлэх</string>
+    <string name="stop">Зогсоох</string>
+    <string name="exit">Гарах</string>
+    <string name="skip">Алгасах</string>
+    <string name="search">Хайх</string>
+    <string name="search_placeholder">Хайх…</string>
+    <string name="selected">Сонгогдсон</string>
+    <string name="are_you_sure">Та итгэлтэй юу?</string>
+    <string name="retry">Дахин оролдоно</string>
+    <string name="learn_more">Илүү ойлгох</string>
+    <string name="mandatory">Заавал</string>
+    <string name="optional">Заавал биш</string>
+    <string name="auto_scroll">Автомат скролл</string>
+    <string name="compact_mode">Тавчилсан горим</string>
+    <string name="developer_mode">Хөгжүүлэгчийн горим</string>
+    <string name="idling_notification">Юу ч хийхгүй…</string>
+    <string name="no_internet_connection">Интернет холбоо байхгүй</string>
+    <string name="unknown_error">Тайлбаргүй алдаа гарлаа</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC нэмэх</string>
+    <string name="home_add_rpc_tooltip">Шинэ RPC нэмэх (Медиа, Гарын эсвэл Захиалгат)</string>
+    <string name="add_rpc_select_type">RPC төрлийг сонгоно уу:</string>
+    <string name="choose_rpc">RPC сонгох</string>
+    <string name="rich_presence_active">Rich Presence идэвхтэй</string>
+    <string name="stop_rpc">RPC зогсоох</string>
+    <string name="stop_rpc_toast">Бүх үйлчилгээ зогссон</string>
+    <string name="service_enabled">Үйлчилгээ нээлттэй</string>
+    <string name="hide_on_pause">Түр зогссон үед RPC-г нуух</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Апп илрүүлэлт RPC</string>
+    <string name="app_detection_rpc_details">Kizzy нь таны төхөөрөмж дээр ямар апп ашиглаж байгааг илрүүлж, одоогийн үйл ажиллагаагаа Discord дээр Апп илрүүлэлт RPC-гэр хуваалцах боломжийг олгоно.</string>
+    <string name="enable_app_detection_rpc">Апп илрүүлэлт RPC-г нээх</string>
+    <string name="start_app_detection_rpc">Апп илрүүлэлт RPC-г эхлэх</string>
+    <string name="start_app_detection_rpc_toast">Апп илрүүлэлт RPC эхэлсэн</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Медиа RPC</string>
+    <string name="media_rpc_details">Одоогийн медиа хослолоо Discord-д Media RPC-ээр ашиглана.</string>
+    <string name="enable_media_rpc">Media RPC-г нээх</string>
+    <string name="start_media_rpc">Media RPC эхлүүлэх</string>
+    <string name="start_media_rpc_toast">Media RPC эхэлсэн</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Захиалгат RPC</string>
+    <string name="custom_rpc_details">Захиалгат баялаг байдал үүсгэх боломжийг Custom RPC-г ашиглан олгоно.</string>
+    <string name="enable_custom_rpc">Custom RPC-г нээх</string>
+    <string name="start_custom_rpc_toast">Захиалгат RPC эхэлсэн</string>
+    <string name="custom_rpc_running">Custom RPC ажиллаж байна</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Урьдчилан тодорхойлсон загваруудыг ашиглан Discord байдлаа Console RPC-г ашиглан тохируулах боломжийг олгоно.</string>
+    <string name="enable_console_rpc">Console RPC-г нээх</string>
+    <string name="start_console_rpc_toast">Консол RPC эхэлсэн</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Гарын RPC</string>
+    <string name="manual_rpc_details">Апп илрүүлэлт RPC болон Media RPC хооронд эргэлддэг.</string>
+    <string name="enable_manual_rpc">Manual RPC-г нээх</string>
+    <string name="start_manual_rpc">Manual RPC эхлүүлэх</string>
+    <string name="start_manual_rpc_toast">Manual RPC эхэлсэн</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Апп-ыг одоо эхлүүлэх</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Нэр: Тоглоом эсвэл аппликейшн нэр</string>
+    <string name="activity_type_label">Төрөл: Тоглогч юу хийж байгаа (жишээ нь, “Тоглож байна”, “Үзэж байна”, “Сонсож байна”)</string>
+    <string name="custom_activity_type_desc">Үндсэн үйл ажиллагааны төрлийг дарна. Зөвхөн медиа болон туршилтын RPC-д ажиллана</string>
+    <string name="activity_type_invalid">Зөв үйл ажиллагааны төрөл оруулна уу (0-5, 4-ээс бусад)</string>
+    <string name="activity_type_not_rich_presence">Захиалгат байдал (4) болон түр зогссон байдал (6) нь баялаг байдлын карт болгон харагдахгүй</string>
+    <string name="activity_details_label">Дэлгэрэнгүй: Үндсэн тайлбар</string>
+    <string name="enter_details">Мэдээлэл оруулна уу</string>
+    <string name="activity_state_label">Байдал: Дэд төлөв</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Тоглож байна</string>
+    <string name="activity_listening_title">%1$s-ийг сонсож байна</string>
+    <string name="activity_watching_title">%1$s-ийг үзэж байна</string>
+    <string name="activity_competiting_title">%1$s-тэй өрсөлдөж байна</string>
+    <string name="activity_competitive">Өрсөлдөөнтэй</string>
+    <string name="activity_streaming_title">%1$s-д стрим хийж байна</string>
+    <string name="activity_type_playing">Тоглож байна</string>
+    <string name="activity_type_streaming">Стрим хийж байна</string>
+    <string name="activity_type_listening">Сонсож байна</string>
+    <string name="activity_type_watching">Үзэж байна</string>
+    <string name="activity_type_custom_status">Захиалгат байдал</string>
+    <string name="activity_type_competing">Өрсөлдөөн</string>
+    <string name="activity_type_hang_status">Түр зогссон байдал</string>
+    <string name="activity_type_auto">Автоматаар</string>
+    <string name="activity_fallback_music">хөгжим</string>
+    <string name="activity_fallback_video">видео</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Автомат · %1$s</string>
+    <string name="auto_detect_activity_type">Үйлдлийн төрлийг автоматаар илрүүлэх</string>
+    <string name="auto_detect_activity_type_desc">Хөгжмийн апп-уудыг хөгжим, видео апп-уудыг видео гэж илрүүлдэг тул YouTube Music-ийг цаашид тогloom гэж үзүүлэхгүй. Ганц апп-д сонгосон төрөл үргэлж давамгайлна.</string>
+    <string name="activity_type_fallback_desc">Танигдаагүй апп-ууд болон автомат илрүүлэлт таалагдсан үед бүх апп-д ашиглагдана.</string>
+    <string name="custom_activity_status">Өөрийн үйлдлийн төлөв</string>
+    <string name="custom_activity_status_desc">Үндсэн үйлдлийн төлөвийг хориглоно</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Онлайн</string>
+    <string name="status_idle">Юу ч хийхгүй…</string>
+    <string name="status_dnd">Сэг зогсоохгүй</string>
+    <string name="status_invisible_offline">Харагдахгүй бөгөөд оффлайн гэж харагдана</string>
+    <string name="status_offline">Оффлайн</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Бүлэг: Бүлгийн хэмжээ, багтаамжийг харуулна</string>
+    <string name="party_max">Хамгийн их бүлгийн хэмжээ</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">Бүлгийн хэмжээ бүхэл тоо байх ёстой</string>
+    <string name="party_less_than_zero">Бүлгийн хэмжээ тэгээс их байх ёстой</string>
+    <string name="party_greater_than_max">Одоогийн бүлгийн хэмжээ хамгийн их хэмжээнээс хэтрэхгүй</string>
+    <string name="party_max_cannot_be_empty">Хамгийн их бүлгийн хэмжээ хоосон байж болохгүй</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Цагийг нээх</string>
+    <string name="activity_start_timestamps">Эхлэх цаг</string>
+    <string name="activity_stop_timestamps">Дуусах цаг</string>
+    <string name="start_timestamp_ms">Эхлэх цаг (мс)</string>
+    <string name="end_timestamp_ms">Дуусах цаг (мс)</string>
+    <string name="timestamp_mode">Цагийн горим</string>
+    <string name="timestamp_mode_default">Медиа / Апп (үндсэн)</string>
+    <string name="timestamp_mode_current">Өдрийн одоогийн цагтай адил</string>
+    <string name="timestamp_mode_custom">Өөрийн</string>
+    <string name="time_elapsed">%1$s өнгөрсөн</string>
+    <string name="time_left">%1$s үлдсэн</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Үйлдлийн платформ</string>
+    <string name="platform_none_desktop">Байхгүй (компьютер)</string>
+    <string name="platform_desktop">Компьютер</string>
+    <string name="platform_web">Вэб</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC товчнууд</string>
+    <string name="button1_label">Үйлдлийн 1-р товчны текст</string>
+    <string name="button1_url">1-р товчны URL</string>
+    <string name="button2_label">Үйлдлийн 2-р товчны текст</string>
+    <string name="button2_url">2-р товчны URL</string>
+    <string name="activity_button_max_character">Хамгийн их тэмдэглэл — 31</string>
+    <string name="use_custom_buttons">Өөрийн товчнуудыг ашиглах</string>
+    <string name="use_custom_buttons_desc">Медиа RPC болон Апп илрүүлэх RPC дээр харуулахад урьдчилан тодорхойлсон товчлуурууд ашиглах.</string>
+    <string name="stream_url">Стримийн URL</string>
+    <string name="stream_url_info">Зөвхөн https://twitch.tv/ болон https://youtube.com/ холбоо ажиллана.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">Дэлгэрэнгүй URL</string>
+    <string name="rpc_state_url">Статус URL</string>
+    <string name="rpc_large_url">Том зургийн URL</string>
+    <string name="rpc_small_url">Жижиг зургийн URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Үйлдлийн том зураг</string>
+    <string name="small_image">Үйлдлийн жижиг зураг</string>
+    <string name="large_text">Үйлдлийн том текст</string>
+    <string name="small_text">Үйлдлийн жижиг текст</string>
+    <string name="browse_files">Файлууд үзэх</string>
+    <string name="upload_image">Зураг татах</string>
+    <string name="show_cover_art">Хучилтыг харуулах</string>
+    <string name="show_cover_art_desc">Цорын хучилтыг том зураг болгож харуулах</string>
+    <string name="rpc_hide_cover_art">Хавтсан зургуудыг нуух</string>
+    <string name="rpc_hide_cover_art_desc">Бүх RPC төрөлд (Медиа, Захиалгат, Консол, Туршилтын) зөвхөн текст харуулах. Хазаглал Discord дээр харагдахгүй.</string>
+    <string name="rpc_default_cover_art_large">Анхдагч том хавтсан зураг</string>
+    <string name="rpc_default_cover_art_large_desc">Мэдэгдэлд хавтсан зураг байхгүй үед том хавтсан зураг болгон ашиглах зургийн URL</string>
+    <string name="rpc_default_cover_art_small">Анхдагч жижиг хавтсан зураг</string>
+    <string name="rpc_default_cover_art_small_desc">Мэдэгдэлд хавтсан зураг байхгүй үед жижиг хавтсан зураг болгон ашиглах зургийн URL</string>
+    <string name="use_low_res_icon">Бага нарийвжтай зурагнуудыг ашиглах</string>
+    <string name="use_low_res_icon_desc">RPC дээр харуулахын тулд бага нягтралтай аппын дүрс ашиглах (RPC унавал энийг асаана уу). Энэ тохиргоо Аппуудад ч хэрэглэгдэнэ.</string>
+    <string name="delete_saved_icon_urls">Хадгалсан дүрсний холбоосуудыг устгах</string>
+    <string name="delete_saved_icon_urls_desc">Локал файлд хадгалагдсан аппын дүрсийн URL-уудыг устгах (Зөвхөн шаардлагатай үед хэрэглээрэй, учир нь зургуудыг Discord сервер рүү дахин илгээж, илүү их өгөгдөл зарцуулна)</string>
+    <string name="use_imgur_desc">Imgur-ийг зургийн прокси болгон ашиглах.</string>
+    <string name="set_imgur_client_id">Imgur клиентийн ID-г тохируулна</string>
+    <string name="set_imgur_client_id_desc">Imgur ашиглаж зургууд харагдахгүй байвал өөрийн Клиент ID-г тохируулж үзээрэй</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC-ийн харагдац</string>
+    <string name="config_name">Тохиргооны нэр</string>
+    <string name="config_name_empty">Тохиргооны нэр хоосон байж болохгүй</string>
+    <string name="load_config">Файлаас ачаалах</string>
+    <string name="save_config">Тохиргоог хадгалах</string>
+    <string name="delete_configs">Тохиргоог устгах</string>
+    <string name="share_config">Тохиргоогоо хуваалцах</string>
+    <string name="select_a_config">Тохиргоо сонгох</string>
+    <string name="configs_directory">Тохиргооны файл</string>
+    <string name="custom_rpc_directory">Custom RPC тохиргоог хадгалах файл</string>
+    <string name="select_directory">Файл сонгох</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; амжилттай хадгалагдлаа</string>
+    <string name="error_saving_config_toast">Тохиргоо хадгалахад алдаа</string>
+    <string name="delete_config_successfully_toast">%1$s амжилттай устгагдав</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Өмнөх ажиллуулсан тохиргоог Захиалгат RPC талбаруудад оруулах</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Сүүлийн RPC-ээс захиалгат RPC талбаруудыг автоматаар бөглөх</string>
+    <string name="copy_to_custom_rpc">Захиалгат RPC руу хуулах</string>
+    <string name="copy_to_custom_rpc_desc">Одоогийн медиа/гарын байдлыг Захиалгат RPC редактор руу хуулах</string>
+    <string name="copied_to_custom_rpc">Захиалгат RPC тохиргоонд хуулсан</string>
+    <string name="copy_to_custom_rpc_no_presence">Хуулах байдал байхгүй байна</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Захиалгат RPC самбар</string>
+    <string name="custom_rpc_board_open">Захиалгат RPC самбарыг нээх</string>
+    <string name="custom_rpc_board_open_desc">Захиалгат байдлын самбаруудыг удирдах, идэвхжүүлэх</string>
+    <string name="custom_rpc_board_add">Самбар нэмэх</string>
+    <string name="custom_rpc_board_edit">Самбар засах</string>
+    <string name="custom_rpc_board_delete">Самбар устгах</string>
+    <string name="custom_rpc_board_activate">Идэвхжүүлэх</string>
+    <string name="custom_rpc_board_deactivate">Идэвхгүй болгох</string>
+    <string name="custom_rpc_board_label">Самбарын шошго</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Захиалгат RPC</string>
+    <string name="rpc_tab_console_presets">Консол RPC</string>
+    <string name="rpc_tab_console_presets_desc">Console RPC-г хурдан тохируулахын тулд preset сонгоно уу. Дараа нь Custom RPC табд бүх утгыг тохируулж болно.</string>
+    <string name="rpc_tab_back_to_settings">Custom RPC тохиргоо руу буцах</string>
+    <string name="console_options_title">Консол RPC сонголтууд</string>
+    <string name="console_presets_title">Загварууд</string>
+    <string name="console_games_title">Тоглоомууд</string>
+    <string name="console_preset_games">Урьдчилан тохируулсан тогломууд</string>
+    <string name="console_detected">Илэрсэн</string>
+    <string name="console_detected_in_game">Тоглодог</string>
+    <string name="console_detected_games">Илэрсэн тоглоомууд</string>
+    <string name="console_detected_hint">Энэ тоглогрыг Console RPC-д ашиглахын тулд дарна уу</string>
+    <string name="console_game_selected">%1$s нь Консол RPC-д сонгогдлоо</string>
+    <string name="console_auto_detect">DroidDeck / Eden-ийг автоматаар илрүүлэх</string>
+    <string name="console_include_spoofed">Хуурамч загсаар оруулж иргэдэг</string>
+    <string name="console_preset_name">Загварын нэр</string>
+    <string name="console_preset_new">Шинэ загвар</string>
+    <string name="console_preset_edit">Загвар засах</string>
+    <string name="console_preset_applied">Загвар хэрэглэгдлээ</string>
+    <string name="console_preset_delete_title">Загварыг устгах уу?</string>
+    <string name="console_preset_delete_desc">Загвар жагсаалтаас хасагдана. Суулгасан загваруудыг устгах боломжгүй.</string>
+    <string name="console_preset_embedded">Суулгасан</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Апп сонгох</string>
+    <string name="app_preferences">Апп-ын тохиргоо</string>
+    <string name="app_preferences_desc">Manual RPC-д аль аппыг нээхийг сонгоно уу</string>
+    <string name="turn_on_all_apps">Бүх аппыг асаах</string>
+    <string name="turn_on_all_apps_desc">Бүх аппуудад Медиа RPC асаах</string>
+    <string name="turn_off_all_apps">Бүх аппыг унтраах</string>
+    <string name="turn_off_all_apps_desc">Бүх аппуудад Медиа RPC унтраах</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Гүйгчийн нэрийг нээх</string>
+    <string name="enable_album_name">Цорын нэрийг нээх</string>
+    <string name="show_app_icon">Апп-ын дүрсийг харуулах</string>
+    <string name="show_channel_icon">Сувалгийн дүрсийг харуулах</string>
+    <string name="show_channel_icon_desc">Видео/сувгийн аватарыг жижиг зураг болгон харуулах (зөвхөн нэг сувагтай видео/хөгжим)</string>
+    <string name="show_playback_state">Тоглуулах төлөвийг харуулах</string>
+    <string name="show_song_as_title">Дууг гарчиг болгож харуулах</string>
+    <string name="show_app_name_in_details">Дэлгэрэнгүй мэдээлэлд аппын нэрийг харуулах</string>
+    <string name="show_app_name_in_details_desc">Медиа RPC байдлын дэлгэрэнгүй мөрөнд (2 дахь мөр) \&quot; • аппын нэр\&quot; нэмэх</string>
+    <string name="media_rpc_use_apps_rpc">Аппууд болон тоглоомуудыг харуулах</string>
+    <string name="media_rpc_use_apps_rpc_desc">Медиа тоглож байхгүй үед одоо нээлттэй байгаа апп эсвэл тоглоомыг таны Discord үйл ажиллагаа болгон харуулах</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Медиа товч нэмэх</string>
+    <string name="use_youtube_button_desc">Медиа тоглож байхад дарах боломжтой товчлуурыг автоматаар нэмэх (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic)</string>
+    <string name="link_to_artist_channel">Гүйгчийн сувгийн холбоос</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Ажиллаж буй апп-ыг Manual RPC илрүүлэхэд зөвшөөрнө</string>
+    <string name="manual_rpc_detect_media">Медиа тоглуулалтыг Manual RPC илрүүлэхэд зөвшөөрнө</string>
+    <string name="manual_rpc_detect_artist">Гарын RPC-д уран бүтээлчийн нэрийг харуулахыг зөвшөөрөх</string>
+    <string name="manual_rpc_detect_album">Гарын RPC-д цомгийн нэрийг харуулахыг зөвшөөрөх</string>
+    <string name="manual_rpc_title_toggle">Гарчиг</string>
+    <string name="manual_rpc_title_toggle_desc">Аппын нэрийн оронд үйл ажиллагааны гарчигт дууны мэдээллийг харуулах</string>
+    <string name="title_source_song">Дууны нэр</string>
+    <string name="title_source_artist">Гүйгч</string>
+    <string name="rpc_settings_button_configs">Media RPC ба AppDetection RPC-ийн товчийн тохиргоо</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Аппын нэр</string>
+    <string name="completion_app_name_detected">Илэрхийлсэн аппын нэр</string>
+    <string name="completion_media_title">Дуу/Видеоны гарчиг</string>
+    <string name="completion_media_artist">Үндсэн гүйгч</string>
+    <string name="completion_media_author">Үндсэн зохиогч</string>
+    <string name="completion_media_album">Цорын гарчиг</string>
+    <string name="completion_media_album_artist">Цорын гүйгч</string>
+    <string name="completion_media_duration">Трекийн урт</string>
+    <string name="completion_media_writer">Текст зохиогч</string>
+    <string name="completion_media_composer">Композёр</string>
+    <string name="completion_battery">Цувьны түвшин</string>
+    <string name="completion_playback">Тоглуулах төлөв</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Discord Gateway-р нэвтрэнэ</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Өмнөх Discord апп-р нэвтрэнэ</string>
+    <string name="paste_account_token">Дансны токеныг гараар буулгана уу</string>
+    <string name="logged_in">Нэвтэрсэн</string>
+    <string name="logout">Гарах</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Апп-ын ID</string>
+    <string name="custom_application_id">Өөрийн Discord аппын ID</string>
+    <string name="custom_application_id_desc">Үндсэн Discord аппын ID-г хориглоно</string>
+    <string name="application_id_invalid">Зөв Application ID-г оруулна уу</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Холбох арга</string>
+    <string name="rpc_connection_method_desc">Kizzy Discord-тай хэрхэн холбогдохыг сонгоно уу</string>
+    <string name="currently_using">Одоогоор ашиглаж байна: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (таны Discord аккаунт)</string>
+    <string name="rpc_connection_method_local">Орон нутгийн Discord апп (нэвтрэхгүй)</string>
+    <string name="discord_oauth2_authorize">Discord-тай холбох</string>
+    <string name="discord_oauth2_authorize_desc">Discord профилдээ хөдөлмөрийг харуулахыг Kizzy-д зөвшөөрнө үү</string>
+    <string name="discord_oauth2_client_id">Discord OAuth Клиент ID</string>
+    <string name="discord_oauth2_client_id_desc">Сонголтоор Discord Application ID (Client ID) https://discord.com/developers/applications хаягаас авна. Gateway холболт ашиглахын тулд хоосон үлдээнэ үү.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC апп %1$s</string>
+    <string name="tap_to_authorize_app">Апп %1$s-г зөвшөөрөхөд дарна уу</string>
+    <string name="authorized_app">Зөвшөөрөгдсөн • апп %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC апп %1$s зөвшөөрөгдлөө</string>
+    <string name="authorization_failed">Зөвшөөрөл амжилтгүй боллоо</string>
+    <string name="unexpected_error">Гэнэтийн алдаа: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Хэрэглэгчийн профайл</string>
+    <string name="go_to_profile">Профайл руу очих</string>
+    <string name="user_profile_bio">НАДАЙ ХЭРЭГ</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Одоогоор намтар байхгүй байна.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Намтар нь Discord OAuth2-оор дамжуулан авах боломжгүй. Үүнийг харуулахын тулд дансны токенээр нэвтэрнэ үү.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Бүтэн намтарыг харах</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Бага харуулах</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">RPC урьдчилан харахыг нээх</string>
+    <string name="user_profile_special_button">Тусгай товч</string>
+    <string name="user_profile_error">Хэрэглэгчийн профайлыг шинэчлэж чадсангүй:</string>
+    <string name="no_internet_user_profile">Интернет холбоо байхгүй. Дараа нь дахин оролдоно.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Бараан загвар</string>
+    <string name="amoled_theme">AMOLED загвар</string>
+    <string name="follow_system">Системтэй дагааж</string>
+    <string name="dynamic_color">Динамик өнгө</string>
+    <string name="dynamic_color_desc">Ханаас өнгө хэрэглэх</string>
+    <string name="primary_color">Үндсэн өнгө</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Сэдвийн хэв маяг</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Апп даяар хэрэглэгдэх дизайны системийг сонгоно уу</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Тохируулах</string>
+    <string name="setup_desc">Цааш ажиллахын өмнө аппын бүх боломжууд ажиллахад шаардлагатай арга хэмжээг авахыг зөвлөж байна.</string>
+    <string name="discord_setup_title">Эхлэхийн өмнө</string>
+    <string name="discord_setup_desc">Discord таны хувийн хуудсанд үйлдлийг харуулахыг зөвшөөрдөг эсэхийг шалгаарай.</string>
+    <string name="discord_step1_title">1-р алхам: Нууцлалын тохиргоог нээх</string>
+    <string name="discord_step1_content">Discord апп-ийг нээж → өөрийн "Би" (профайлын зураг) дүрсийг даран → Тохиргоо (⚙️) → доош гүйлгээд "Контент ба нийгмийн сүлжээ" (эсвэл хуучин хувилбарт "Үйлдлийн нууцлал") руу орно уу.</string>
+    <string name="discord_step2_title">2-р алхам: Үйлдлийг хуваалцахыг нээх</string>
+    <string name="discord_step2_content">"Миний үйлдлийг хуваалцах" гэж олж асаа ON болгоно. "Миний үйлдлийг хаана хуваалцах" гэсний доор "Бүх серверт хуваалцах" гэж сонгоно. "Миний серверүүд" руу гүйлгээд өөрийн төлөвийг харахыг хүссэн серверүүдийг ON болгоно.</string>
+    <string name="discord_step3_title">3-р алхам: Онлайн төлөвөө шалгах</string>
+    <string name="discord_step3_content">Өөрийн төлөв (хэрэглэгчийн нэрийн доор) дээр дарж Онлайн, Ажилгүй эсвэл Хөндөг үгүй гэж сонгоно. ⚠️ Харагдахгүй гэдгийг хэрэглэж болохгүй — харагдахгүй үед Discord Kizzy-ийн үйлдлийг нууцалдаг.</string>
+    <string name="discord_tip_title">"Миний үйлдлийг хуваалцах" олдож байна уу?</string>
+    <string name="discord_tip_content">Discord-ийн зарим гар утасны хувилбар энэ сэлгүүрийг нуусан байдаг. Chrome дээр discord.com нээж → Desktop сайт асаагаад → нэвтэрч → Тохиргоо (⚙️) → Үйлдлийн нууц → "Миний үйлдлийг хуваалцах"-ыг ON болгоно.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Зөвшөөрөл шаардлагатай</string>
+    <string name="permission_granted">Олгосон</string>
+    <string name="permission_not_granted">Олгоогүй, зөвшөөрөл олохын тулд дарна уу</string>
+    <string name="grant_permission">Зөвшөөрөл олгох</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Хадгаламжийн хандалт</string>
+    <string name="request_for_storage_access">Тохиргооны боломжууд ажиллахад хадгаламжийн зөвшөөрөл шаардлагатай. Зөвшөөрөл олгоно уу.</string>
+    <string name="text_after_permission_denied">Энэ апп тохиргоогоо нийтийн хавтаст хадгалахад агуулах хандалт чухал тул зөвшөөрөл олгоно уу.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Мэдэгдэл харах зөвшөөрөл</string>
+    <string name="usage_access">Ашиглалтын хандалт шаардлагатай</string>
+    <string name="usage_access_desc">Апп одоогийн ажиллаж буй аппыг олохын тулд ашиглалтын хандалт хэрэгтэй</string>
+    <string name="allow_usage_access">Хэрэглээний хандалтыг зөвшөөрөх</string>
+    <string name="allow_usage_access_desc">Алхам 2: Хэрэглээний хандалтын тохиргоог нээж Kizzy-Enhanced-ийг АСААсан байдалд оруулна уу.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Апп илрүүлэлт RPC-д Хэрэглээний хандалт шаардлагатай. Тохиргоонд зөвшөөрөл олгоно уу.</string>
+    <string name="post_notification">Мэдэгдэл илгээх</string>
+    <string name="request_for_post_notification">Мэдэгдэл харах зөвшөөрөл өгнө</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Батерийн оновчлол</string>
+    <string name="battery_optimization_desc">Discord-ийн баялаг байдал түр хугацааны дараа зогсохгүйн тулд Kizzy-ийг арын дэвсгэр дээр ажиллуулж байлгана уу</string>
+    <string name="battery_optimization_unrestricted">Хязгаарлалтгүй</string>
+    <string name="battery_optimization_restricted">Хязгаарлалттай</string>
+    <string name="background_data_usage">Өгөгдлийн суурь ашиглалт</string>
+    <string name="background_data_usage_desc">Kizzy-д гар утасны датаг далд ашиглахыг зөвшөөрч, Rich Presence програмыг хаасан үед үргэлжлүүлэн ажиллана</string>
+    <string name="background_data_usage_allowed">Зөвшөөрөгдсөн</string>
+    <string name="background_data_usage_restricted">Хязгаарлагдмал</string>
+    <string name="background_data_open_settings">Өгөгдлийн тохиргоог нээнэ үү</string>
+    <string name="background_data_settings_error">Энэ төхөөрөмж дээр далд өгөгдлийн тохиргоог нээх боломжгүй байна</string>
+    <string name="background_data_fallback_hint">Хэрэв таны төхөөрөмж Аппын мэдээллийг нээсэн бол арын дата, Дата ашиглалт эсвэл Батарей / Апп-ын батарей хэмнэгчийг хайж, арын үйл ажиллагааг зөвшөөрнө үү.</string>
+    <string name="use_a_vpn_desc">VPN/DPIгүйгээр таны улсад Discord-д нэвтрэх боломжгүй байж болно. Үргэлжлүүлэхийн тулд VPN/DPI ашиглана уу.</string>
+    <string name="user_data_policy">Энэ апп хэрэглэгчийн мэдээлэл цуглуулахгүй</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Түүхүүд</string>
+    <string name="pause_logs">Түүхүүдийг түр зогсоох</string>
+    <string name="resume_logs">Түүхүүдийг үргэлжлүүлэх</string>
+    <string name="filter_logs">Түүхүүдийг шүүх</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Дээд хэсэг рүү шилжих</string>
+    <string name="jump_to_bottom">Доод хэсэг рүү шилжих</string>
+    <string name="save_logs_to_file">Түүхүүдийг файлд хадгалах</string>
+    <string name="logs_saved_toast">Түүхүүдийг %1$s файлд хадгаллаа</string>
+    <string name="logs_save_error">Түүхүүдийг хадгалаж чадсангүй</string>
+    <string name="tap_to_collapse">Хураахын тулд дарна уу</string>
+    <string name="app_crashed">Апп зогссон</string>
+    <string name="share_crash_logs">ТҮҮХИЙГ ХУВААЛЦАХ</string>
+    <string name="share_crash_logs_desc">Доорх алдааны мөрөөр харуулсан бүртгэлийг Discord суваг руу илгээнэ үү :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Өөрчлөлтийн түүх</string>
+    <string name="update_check_for_update">Шинэчлэл шалгаж байна…</string>
+    <string name="update_no_updates_available">Шинэчлэл байхгүй</string>
+    <string name="update_installing">Суулгаж байна…</string>
+    <string name="update_download_error">Татах амжилтгүй боллоо. Дахин оролдоно.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Дельта татаж байна</string>
+    <string name="ota_stage_applying_delta">Дельта хэрэглэж байна</string>
+    <string name="ota_stage_downloading_entry_bundle">Эхлэл багцыг татаж байна</string>
+    <string name="ota_stage_applying_entry_delta">Эхлэл дельтаг хэрэглэж байна</string>
+    <string name="ota_stage_rebuilding_apk">APK-г дахин бүтээж байна</string>
+    <string name="ota_stage_downloading_update">Шинэчлэл татаж байна</string>
+    <string name="ota_stage_verifying_checksum">Контроль нүүрийг шалгаж байна</string>
+    <string name="ota_update_ready">Шинэчлэл бэлэн</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) суулгахад бэлэн байна.</string>
+    <string name="ota_reconstructed_delta">ABI дельта нэмэлтээр сэргээсэн &amp; шалгагдсан.</string>
+    <string name="ota_full_apk_verified">Бүтэн APK татагдсан &amp; шалгагдсан.</string>
+    <string name="ota_install">Суулгах</string>
+    <string name="ota_update_error">Шинэчлэлийн алдаа</string>
+    <string name="update_status_ready">Бэлэн</string>
+    <string name="update_status_preparing_delta">Эхлэл дельта нэмэлтийг бэлтгэж байна...</string>
+    <string name="update_status_downloading_full">Бүтэн хувилбарын APK-г татаж байна...</string>
+    <string name="update_status_patched_ready">Нэмэлттэй APK суулгахад бэлэн</string>
+    <string name="update_status_full_ready">Бүтэн APK суулгахад бэлэн</string>
+    <string name="update_status_update_ready">Шинэчлэл суулгахад бэлэн</string>
+    <string name="update_status_installing">Пакет суулгагчийг нээж байна...</string>
+    <string name="update_status_failed">Шинэчлэл амжилтгүй боллоо</string>
+    <string name="update_install_delta">Дельта суулгах</string>
+    <string name="update_install_apk">APK суулгах</string>
+    <string name="update_unable_launch_installer">Суулгагчийг эхлүүлэх боломжгүй</string>
+    <string name="update_prepare_failed">Шинэчлэлийг бэлтгэхэд алдаа гарлаа</string>
+    <string name="update_enable_unknown_apps">Kizzy-н хувьд \'Танигдаагүй програмуудыг суулгах\' тохиргоог идэвхжүүлээд, дараа нь дахин оролдоно уу.</string>
+    <string name="update_entry_delta_fallback">Эхлэл дельта суулгалт дууссангүй; бүтэн APK татаж байна.</string>
+    <string name="apk_missing_or_unreadable">APK файл олдсонгүй эсвэл унших боломжгүй: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider замын алдаа: %1$s</string>
+    <string name="apk_no_installer">Энэ төхөөрөмж дээр Android пакет суулгагч байхгүй</string>
+    <string name="apk_permission_denied">APK суулгагчийг эхлүүлэхэд зөвшөөрөл татгалзсан</string>
+    <string name="apk_installer_launch_failed">APK суулгагчийг эхлүүлэхэд алдаа гарлаа</string>
+    <string name="apk_unknown_sources_error">Танигдаагүй эх сурвалжийн тохиргоог нээх боломжгүй</string>
+    <string name="auto_check_update">Шинэчлэлийг автоматаар шалгах</string>
+    <string name="auto_check_update_desc">Аппыг нээх үед шинэ хувилбаруудыг автоматаар шалгана.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">GitHub репозиторийг үзэх</string>
+    <string name="github_latest_release">&quot;Сүүлийн хувилбар &quot;</string>
+    <string name="github_latest_release_desc">Шинэ хувилбар болон өөрчлөлтийн түүхийг хайх</string>
+    <string name="github_discussions">GitHub хэлэлцүүлэг</string>
+    <string name="github_discussions_desc">Асуулт асуу, алдаагаа мэдэгдээрэй, эсвэл санал хуваалцах</string>
+    <string name="github_issue">GitHub-ын асуулт</string>
+    <string name="github_issue_desc">Алдааны тайлан эсвэл шинэ функц хүсэлтэд асуулт илгээнэ</string>
+    <string name="privacy_policy">Нууц тулдгийн бодлого</string>
+    <string name="privacy_policy_desc">Нууц тулдгийн бодлогыг үзэх</string>
+    <string name="credits">Тайлбар</string>
+    <string name="credits_desc">Ашигласан санхүүгийн сангууд болон хувь нэмэрдэгчдэд тайлбар</string>
+    <string name="design_credits">Дизайны тайлбар</string>
+    <string name="contributors">Хувь нэмэрдэгчдэд</string>
+    <string name="drawer_subtitle_help">ТУСЛАХ</string>
+    <string name="drawer_faq">Түгээмэл асуултууд</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm идэвхжүүлэх</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Хэрэглэгчийн нэр</string>
+    <string name="lastfm_password">Нууц үг</string>
+    <string name="lastfm_login">Нэвтрэх</string>
+    <string name="lastfm_logout">Гарах</string>
+    <string name="lastfm_get_token">Токен авах</string>
+    <string name="lastfm_get_session">Сесс авах</string>
+    <string name="lastfm_authenticated">Баталгаажсан</string>
+    <string name="lastfm_not_authenticated">Баталгаажаагүй</string>
+    <string name="lastfm_show_password">Нууц үгийг харуулах</string>
+    <string name="lastfm_hide_password">Нууц үгийг нуух</string>
+    <string name="login_with_username_password">Хэрэглэгчийн нэр/нууц үгээр нэвтрэх</string>
+    <string name="lastfm_authorize_toast">Хөтөч дээр зөвшөөрөл авч, дараа нь Сесс авах дээр дарна уу</string>
+    <string name="lastfm_enter_credentials">Эхлээд хэрэглэгчийн нэр болон нууц үгээ оруулна уу</string>
+    <string name="lastfm_get_session_failed">Last.fm сессийг авахад алдаа гарлаа: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm-д нэвтрэхэд алдаа гарлаа</string>
+    <string name="lastfm_login_failed_detail">Last.fm-д нэвтрэхэд алдаа гарлаа: %1$s</string>
+    <string name="lastfm_logged_in">Last.fm-д нэвтэрсэн</string>
+    <string name="lastfm_logged_in_as">%1$s нэрээр Last.fm-д нэвтэрсэн</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm идэвхжүүлэх</string>
+    <string name="librefm_api_key">Libre.fm API түлхүүр</string>
+    <string name="librefm_secret">Libre.fm API нууц</string>
+    <string name="librefm_username">Libre.fm хэрэглэгчийн нэр</string>
+    <string name="librefm_password">Libre.fm нууц үг</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz идэвхжүүлэх</string>
+    <string name="listenbrainz_user_token">Хэрэглэгчийн токен</string>
+    <string name="listenbrainz_user_token_desc">Токеноо https://listenbrainz.org/profile/ хаягаас авна уу.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz хэрэглэгчийн токен</string>
+    <string name="listenbrainz_setup_desc">AuthTabIntent ашиглан өөрийн ListenBrainz профайлыг нээж, хэрэглэгчийн токеноо хуулаад доор буулгана уу.</string>
+    <string name="open_listenbrainz_profile">ListenBrainz профайлыг нээх</string>
+    <string name="connected_as">%1$s байдлаар холбогдсон</string>
+    <string name="verify_and_save">Шалгах &amp; Хадгалах</string>
+    <string name="listenbrainz_enter_token_first">Эхлээд өөрийн ListenBrainz хэрэглэгчийн токен оруулна уу</string>
+    <string name="listenbrainz_token_saved">ListenBrainz токен хадгалагдлаа</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Одоогийн бүлгийн тоог харуулах</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord шилдэгүүдийн жагсаалт</string>
+    <string name="discord_leaderboard_desc">Шилдэгүүдийн жагсаалтыг Discord сувагт нийтлэх</string>
+    <string name="discord_leaderboard_enabled">Discord шилдэгүүдийн жагсаалтыг идэвхжүүлэх</string>
+    <string name="discord_leaderboard_bot_token">Бот токен</string>
+    <string name="discord_leaderboard_bot_token_desc">Сувагт хандах эрхтэй Discord ботын токен</string>
+    <string name="discord_leaderboard_channel_id">Сувгийн ID</string>
+    <string name="discord_leaderboard_channel_id_desc">Шилдэгүүдийн жагсаалт нийтлэх Discord сувгийн ID</string>
+    <string name="discord_leaderboard_interval">Шинэчлэх давтамж (минут)</string>
+    <string name="discord_leaderboard_interval_desc">Шилдэгүүдийн жагсаалтыг хэр олон удаа нийтлэх</string>
+    <string name="discord_leaderboard_max_entries">Дээд бичлэг</string>
+    <string name="discord_leaderboard_max_entries_desc">Нэг нийтлэл дэх бичлэгийн дээд тоо</string>
+    <string name="discord_leaderboard_title">Жагсаалтын гарчиг</string>
+    <string name="discord_leaderboard_title_desc">Нэмэлт картын гарчиг</string>
+    <string name="discord_leaderboard_description">Тайлбар</string>
+    <string name="discord_leaderboard_description_desc">Нэмэлт картын тайлбар</string>
+    <string name="discord_leaderboard_submit_score">Оноо илгээх</string>
+    <string name="discord_leaderboard_submit_score_desc">Жагсаалтын оноог гараар илгээх</string>
+    <string name="discord_leaderboard_connection">Холболт</string>
+    <string name="discord_leaderboard_embed">Нэмэлт карт</string>
+    <string name="discord_leaderboard_updates">Шинэчлэлтүүд</string>
+    <string name="discord_leaderboard_top_entries">Шилдэг бичлэгүүд</string>
+    <string name="discord_leaderboard_no_entries">Одоогоор оноо илгээгдээгүй байна.</string>
+    <string name="discord_leaderboard_post_now">Одоо нийтлэх</string>
+    <string name="discord_leaderboard_post_now_desc">Одоогийн жагсаалтыг тохируулсан суваг руу илгээх</string>
+    <string name="discord_leaderboard_post_success">Жагсаалт нийтлэгдлээ</string>
+    <string name="discord_leaderboard_post_failed">Жагсаалтыг нийтлэх боломжгүй. Бот токен, сувгийн ID болон зөвшөөрлүүдийг шалгана уу.</string>
+    <string name="discord_leaderboard_no_scores">Нийтлэх оноо байхгүй байна.</string>
+    <string name="discord_leaderboard_config_missing">Нийтлэж эхлэхийн тулд бот токен болон сувгийн ID нэмэх</string>
+    <string name="discord_leaderboard_invalid_value">Зөв утга оруулна уу</string>
+    <string name="discord_leaderboard_player_name">Тоглогчийн нэр</string>
+    <string name="discord_leaderboard_score">Оноо</string>
+    <string name="discord_leaderboard_game_id_optional">Тоглоомын ID (сонголтоор)</string>
+    <string name="discord_leaderboard_score_saved">Оноо илгээгдлээ</string>
+    <string name="discord_leaderboard_entry_points">%1$d оноо</string>
+    <string name="no_about_me_text_is_set_on_this_account">Энэ нэвтрэх хэсэгт өөрийгөө тайлбарласан текст өгөгдсөн биш.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Зөвхөн для хоёрholmг дүрсээр хадгалагдаж байна.</string>
+    <string name="no_media_detected_yet">Медээлэл олдсонгүй.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Медээлэл олдсонгүй. Саmaryн програм эсвэл браузерд ямар нэгэнthing лэн zvui уна.</string>
+    <string name="not_connected">Холбогдоогүй</string>
+    <string name="not_connected_1">Холбогдоогүй.</string>
+    <string name="not_logged_in">Нэвтрээгүй</string>
+    <string name="not_signed_in">Нэвтрээгүй</string>
+    <string name="numeric_application_id">тоо Application ID</string>
+    <string name="open">Нээх</string>
+    <string name="open_sign_in_link">Нэвтэрчих холбоосыг нээх</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord нэвтрэх холбоос татад хөдөлгөөнд болсон.</string>
+    <string name="opening_browser">Браузер нээгдэж байна…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Өмнөх байрлалд зүйлтэй байхгүй.</string>
+    <string name="profile">Профайл</string>
+    <string name="profile_artwork_loaded_from_discord">Профайлын өргөн зураг Discord-аас татагдсан.</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC талбарын URL-үүд HTTP болон HTTPS-аар ашиглагдах ёстой.</string>
+    <string name="remember_bot_token">Бот токеныг сэтгүүл зэрэгт хадгалах</string>
+    <string name="reset_to_english">Анги насаар сэргээх</string>
+    <string name="save_token">Токен хадгалах</string>
+    <string name="saving">Хадгалаж байна…</string>
+    <string name="scanning_for_media">Медээлэл skan…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling-ын зэрэгт зүйл болон дуулагч хэрэгтэй.</string>
+    <string name="show_album_name">Альбым нэрийг харуулах</string>
+    <string name="show_artist_name">Артист нэрийг харуулах</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Discord профайлын өөрчлөлтөө нь дахин нэвтэрнэ.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Discord-аас гарла; OAuth2 токеныг цуцлагдсан.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Гарсан. Хадгалагдсан OAuth2 сессия олдсонгүй.</string>
+    <string name="signing_out_of_discord">Discord-аас гарна...</string>
+    <string name="signing_out">Гарна…</string>
+    <string name="starting_discord_oauth2_login">Discord OAuth2 нэвтрэх эхлэл...</string>
+    <string name="system_default">Системийн тохиргоо</string>
+    <string name="user_token">Хэрэглэгчийн токен</string>
+    <string name="asset_key_or_url">active key or URL</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings токен</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway үйлчилгээний санал өгөх боломжгүй; боломжтой бол шинэ холбох.</string>
+    <string name="api_key">API түлхүүр</string>
+    <string name="api_secret">API нууц</string>
+    <string name="activity_details">Өрсөл боломжийн тіль тайлбар</string>
+    <string name="activity_large_image">Өрсөл боломжийн зургийг хэмжээх</string>
+    <string name="activity_large_text">Өрсөл боломжийн үгийг хэмжээх</string>
+    <string name="activity_name">Өрсөл боломжийн нэр</string>
+    <string name="activity_state">Өрсөл боломжийн төлөв</string>
+    <string name="activity_type">Өрсөл боломжийн төрөл</string>
+    <string name="all_rpc_modes_off">Бүх RPC режим офф</string>
+    <string name="app_detection">Анх хайлт</string>
+    <string name="apply_custom_presence">Custom presence применити</string>
+    <string name="artist_album">Артистин · Альбом</string>
+    <string name="authorize">Зөвшөөрөх</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Зөвшөөрөх Discord Rich Presence Desktop (UnOfficial) в вэб хөтөч, дараа Finish sign-in ба licenses.</string>
+    <string name="auto_detect">Автоматрик хайлт</string>
+    <string name="bot_gateway_is_ready">Bot Gateway багтаамжтай.</string>
+    <string name="bot_activity_updated">Bot өрсөл боломж шинэчлэгдлээ.</string>
+    <string name="bot_token">Bot токен</string>
+    <string name="browser_tabs">Вэб хөтөчийн таб</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Вэб хөтөч нээгдлээ. Discord зөвшөөрөл хүлээгдэж байна...</string>
+    <string name="canceling_browser_sign_in">Вэб хөтөчийн sign-in босгоож байна...</string>
+    <string name="channel">Канал</string>
+    <string name="connect">Холбогдоно</string>
+    <string name="connected_to_discord_desktop">Discord desktop-тай холбогдсон</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Bot гэж Discord Gateway-тай холбох байна...</string>
+    <string name="connecting_to_discord_desktop">Discord desktop-тай холбох байна...</string>
+    <string name="connecting">Холбогдож байна…</string>
+    <string name="custom_rpc_applied">Custom RPC применив.</string>
+    <string name="dark">Харьга</string>
+    <string name="desktop_activity_updated">Desktop өрсөл боломж шинэчлэгдлээ.</string>
+    <string name="detect_now">Одоо хайх</string>
+    <string name="detection">Хайлт</string>
+    <string name="detection_sources">Хайлтын зүйлс</string>
+    <string name="disconnect">Холбоо авч</string>
+    <string name="disconnected">Холболтоог арилга</string>
+    <string name="disconnecting">Холболт арилгаж байна...</string>
+    <string name="disconnecting_1">Холболт арилгаж байна…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway холболтогдсон…</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway холболт дууслаа.</string>
+    <string name="discord_login">Discordороор нэвтрэх</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth сессийг дуусгаад шинээр нэвтрнэ үү.</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 нэвтрэх цуцлагдсан.</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 нэвтрэх хугацаа дуusah…</string>
+    <string name="discord_bot_token">Discord бот токен</string>
+    <string name="discord_dark">Discord дармаг</string>
+    <string name="discord_light">Discord шил</string>
+    <string name="discord_login_was_cancelled">Discord нэвтрэх цуцлагдсан.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Өөр RPC товч label болон URL-аар байх ёстой.</string>
+    <string name="enable_app_detection">Апп ажиллагаа асуудалээ…</string>
+    <string name="enter_a_discord_bot_token">Discord бот токен оруулна уу.</string>
+    <string name="enter_a_listenbrainz_user_token">ListenBrainz хэрэглэгчийн токен оруулна уу.</string>
+    <string name="enter_activity_details_or_state_before_connecting">ХолBOLтоогоор мöntгөн…</string>
+    <string name="enter_an_activity_name">Ажлын нэвчээс оруулна уу.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Discord Application ID нийтлүүлнэ үү.</string>
+    <string name="field_urls">URL талбай</string>
+    <string name="finish_sign_in">Нэвтрэхийн зогソウ…</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Браузер дээрээ нээгдсэн б автралаас…</string>
+    <string name="follow_system_language">Системийн хэлнийг ашиглана уу.</string>
+    <string name="idle_press_detect_now">Цахилгаан — Detect now дарна уу.</string>
+    <string name="last_fm_api_key">Last.fm API түлхүүр</string>
+    <string name="last_fm_api_secret">Last.fm API нууц</string>
+    <string name="libre_fm_api_key">Libre.fm API түлхүүр</string>
+    <string name="libre_fm_api_secret">Libre.fm API нууц</string>
+    <string name="light">Шил</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz энэ authorization-ыг ашигланагүй.</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz токен хадгалагдлаа.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz browser authorization-аар ойртой хэрэглэгчийн токен ашиглана.</string>
+    <string name="listening_to_music">Хэрэглээний боловсроллос…</string>
+    <string name="login">Нэвтрэх</string>
+    <string name="login_with_discord">Discordороор нэвтрэх</string>
+    <string name="media_players">Медиа тоглоогчид</string>
+    <string name="media_detection">Медиа асуудал</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Медиа боловсроллос Discord timestamp limits…</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced desktop боловсроллос.</string>
+    <string name="native_now_playing">Одоогоор тогтвортой</string>
+</resources>

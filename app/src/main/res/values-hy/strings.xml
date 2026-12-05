@@ -1,0 +1,721 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Բարիվ եք գալուս</string>
+    <string name="features">Հնարավորություններ</string>
+    <string name="account">Անձնական հաշիվ</string>
+    <string name="display">Ցուցադրել</string>
+    <string name="about">Համառոտ</string>
+    <string name="settings">Կարգավորումներ</string>
+    <string name="advanced_settings">Ընդլացիկ կարգավորումներ</string>
+    <string name="general_settings">Ընդհանուր</string>
+    <string name="language">Լեզու</string>
+    <string name="version">Տարբերակ</string>
+    <string name="more">Ավելին</string>
+    <string name="coming_soon">Շուտ</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Միացված</string>
+    <string name="state_off">Անջայն</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Այո</string>
+    <string name="cancel">Չեղարկում</string>
+    <string name="confirm">Հաստատել</string>
+    <string name="save">Պահել</string>
+    <string name="delete">Ջնջել</string>
+    <string name="clear">Մաքրել</string>
+    <string name="clear_all_fields">Մաքրել բոլոր դաշտերը</string>
+    <string name="copy">Պատճենել</string>
+    <string name="copied_to_clipboard">Պատճենված է սեփնաթերթին</string>
+    <string name="paste">Տեղադրել</string>
+    <string name="update">Թարմացնել</string>
+    <string name="restart">Վերագիտել</string>
+    <string name="stop">Կանգնեցնել</string>
+    <string name="exit">Ելք</string>
+    <string name="skip">Բաց թողնել</string>
+    <string name="search">Որոնել</string>
+    <string name="search_placeholder">Որոնել…</string>
+    <string name="selected">Ընտրված է</string>
+    <string name="are_you_sure">Վստհ՞ համոզված եք</string>
+    <string name="retry">Փորձել կրկին</string>
+    <string name="learn_more">Իմանալ ավելին</string>
+    <string name="mandatory">Անհանջական</string>
+    <string name="optional">Ընտրելի</string>
+    <string name="auto_scroll">Ավտոմատիկ սահղում</string>
+    <string name="compact_mode">Սեղմ ռեժիմ</string>
+    <string name="developer_mode">Մշակողի ռեժիմ</string>
+    <string name="idling_notification">Անգործում է…</string>
+    <string name="no_internet_connection">Ինտերնետ կապ չկա</string>
+    <string name="unknown_error">Անսպաստինելի սխալ է պատահել</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Ավելացնել RPC</string>
+    <string name="home_add_rpc_tooltip">Ավելացնել նոր RPC օրինակ (Մեդիա, ձեռքով կամ հատուկ)</string>
+    <string name="add_rpc_select_type">Ընտրեք RPC տիպը՝</string>
+    <string name="choose_rpc">Ընտրեք RPC</string>
+    <string name="rich_presence_active">Rich Presence-ը ակտիվ է</string>
+    <string name="stop_rpc">Կանգնեցնել RPC-ն</string>
+    <string name="stop_rpc_toast">Բոլոր ծառայությունները կանգնվել են</string>
+    <string name="service_enabled">Ծառայությունը միացված է</string>
+    <string name="hide_on_pause">Թաքցնել RPC-ն դադարի ժամանակին</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Հավելերի հայտնաբերում RPC</string>
+    <string name="app_detection_rpc_details">Kizzy-ն թույլ է տալիս կիսվել ձեր ընթացիկ գործունեությամբ Discord-ում՝ հայտնաբերելով, թե որ հավելվածն եք օգտագործում սարքում՝ Հավելերի հայտնաբերում RPC-ի միջոցով:</string>
+    <string name="enable_app_detection_rpc">Միացնել հավելերի հայտնաբերում RPC</string>
+    <string name="start_app_detection_rpc">Սկսել հավելվածի հայտնաբերում RPC</string>
+    <string name="start_app_detection_rpc_toast">Հավելերի հայտնաբերում RPC-ն սկսվել է</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Մեդիա RPC</string>
+    <string name="media_rpc_details">Օգտագործում է ձեր ընթացիկ մեդիա համադրությունը Discord-ի համար Media RPC-ի միջոցով.</string>
+    <string name="enable_media_rpc">Միացնել Media RPC</string>
+    <string name="start_media_rpc">Սկսել Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC-ն սկսվել է</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Հատուկ RPC</string>
+    <string name="custom_rpc_details">Թույլ է տալիս ստեղծել հատուկ Rich Presence Custom RPC-ի միջոցով.</string>
+    <string name="enable_custom_rpc">Միացնել Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC-ն սկսվել է</string>
+    <string name="custom_rpc_running">Custom RPC-ն աշխատում է</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Թույլ է տալիս սահմանել ձեր Discord ներկայությունը նախապես սահմանված կանխավորումներով և Console RPC-ի միջոցով.</string>
+    <string name="enable_console_rpc">Միացնել Console RPC</string>
+    <string name="start_console_rpc_toast">Console RPC-ն սկսվել է</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Ձեռքով RPC</string>
+    <string name="manual_rpc_details">Փոխվում է Հավելերի հայտնաբերում RPC-ի և Media RPC-ի միջև:</string>
+    <string name="enable_manual_rpc">Միացնել Manual RPC</string>
+    <string name="start_manual_rpc">Սկսել Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC-ն սկսվել է</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Հիմա սկսել հավելը</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Անուն: խաղի կամ հավելվածի անուն</string>
+    <string name="activity_type_label">Տեսակ: ի՞նչ է անում խաղացողը (օր., “Խաղում է”, “Դիտում է”, “Լսում է”)</string>
+    <string name="custom_activity_type_desc">Վերագրում է լռելյայն գործունեության տեսակը: Աշխատում է միայն Երաժշտության և փորձնական RPC-ի համար</string>
+    <string name="activity_type_invalid">Մուտքագրել վավեր գործունեության տեսակ (0-5, 4-ը բացառելով)</string>
+    <string name="activity_type_not_rich_presence">Հատուկ կարգավիճակը (4) և Կախված կարգավիճակը (6) չեն ցուցադրվում որպես Rich Presence քարտեր</string>
+    <string name="activity_details_label">Մանրամասներ: հիմնական նկարագրություն</string>
+    <string name="enter_details">Մուտքագրեք մանրամբներ</string>
+    <string name="activity_state_label">Վիճակ: երկրորդական կարգավիճակ</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Խաղում է խաղ</string>
+    <string name="activity_listening_title">Հնում է %1$s</string>
+    <string name="activity_watching_title">Նորդում է %1$s-ին</string>
+    <string name="activity_competiting_title">Մրթում է %1$s-ի հետ</string>
+    <string name="activity_competitive">Մրցակցային</string>
+    <string name="activity_streaming_title">Հեռուսում է %1$s-ին</string>
+    <string name="activity_type_playing">Խաղում է</string>
+    <string name="activity_type_streaming">Հեռարձակում</string>
+    <string name="activity_type_listening">Լսում է</string>
+    <string name="activity_type_watching">Դիտում է</string>
+    <string name="activity_type_custom_status">Անձնական կարգավիճակ</string>
+    <string name="activity_type_competing">Մրցակցություն</string>
+    <string name="activity_type_hang_status">Hang կարգավիճակ</string>
+    <string name="activity_type_auto">Ավտոմատ</string>
+    <string name="activity_fallback_music">երաժշտություն</string>
+    <string name="activity_fallback_video">տեսանյութ</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Ավտոմատիկ · %1$s</string>
+    <string name="auto_detect_activity_type">Ավտոմատիկ գործունեության տեսակի հայտնաբերում</string>
+    <string name="auto_detect_activity_type_desc">Երաժշտական հավելումները հայտնաբերվում են որպես երաժշտություն, իսկ վիդեո հավելումները՝ որպես վիդեո, ուստի YouTube Music-ը այլևս չի ցուցադրվում որպես խաղ։ Մեկ հավելումի համար ընտրված տեսակն միշտ ունի առաջինություն։</string>
+    <string name="activity_type_fallback_desc">Օգտագործվում է այն հավելումների համար, որոնք չեն ճշտվում, և ամբողջ հավելումների համար, երբ ավտոմատիկ հայտնաբերումը անջատված է։</string>
+    <string name="custom_activity_status">Անձնական ակտիվության վիճակ</string>
+    <string name="custom_activity_status_desc">Չափոփում է լռելյայն ակտիվության վիճակը</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Անունային</string>
+    <string name="status_idle">Անգործում է…</string>
+    <string name="status_dnd">Մի խոսել մի տարիր</string>
+    <string name="status_invisible_offline">Անտեսիվ է և ցույց է տրվում որպես անունային</string>
+    <string name="status_offline">Անունային</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Խումբ: ցույց է տալիս խմբի չափը և հզորությունը</string>
+    <string name="party_max">Խմբի առավելագույն չափը</string>
+    <string name="user_profile_party">(%1$d ից %2$d)</string>
+    <string name="party_invalid_number">Խմբի չափը պետք է լինի ամբողջ թիվ</string>
+    <string name="party_less_than_zero">Խմբի չափը պետք է լինի զրոյից մեծ</string>
+    <string name="party_greater_than_max">Խմբի ընթացիկ չափը չպիտի գերազանցի առավելագույն խմբի չափը</string>
+    <string name="party_max_cannot_be_empty">Խմբի առավելագույն չափը չպիտի դատարկ լինի</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Միացնել ժամանակները</string>
+    <string name="activity_start_timestamps">Սկիզմայի ժամանակներ</string>
+    <string name="activity_stop_timestamps">Ավարտի ժամանակներ</string>
+    <string name="start_timestamp_ms">Սկիզմայի ժամանակը (միլիվարկաներով)</string>
+    <string name="end_timestamp_ms">Ավարտի ժամանակը (միլիվարկաներով)</string>
+    <string name="timestamp_mode">Ժամանակների ռեժիմ</string>
+    <string name="timestamp_mode_default">Մեդիա / Հավել (լռելյայն)</string>
+    <string name="timestamp_mode_current">Նույն է, ինչ օրվա ժամը</string>
+    <string name="timestamp_mode_custom">Անձնական</string>
+    <string name="time_elapsed">Անցավ %1$s</string>
+    <string name="time_left">Մնաց %1$s</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Ակտիվության հարթակ</string>
+    <string name="platform_none_desktop">Ոչ մի բան (այլ սարք)</string>
+    <string name="platform_desktop">Այլ սարք</string>
+    <string name="platform_web">Վեբ</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC կոճակներ</string>
+    <string name="button1_label">Ակտիվության 1. կոճակի տեքստ</string>
+    <string name="button1_url">1. կոճակի URL</string>
+    <string name="button2_label">Ակտիվության 2. կոճակի տեքստ</string>
+    <string name="button2_url">2. կոճակի URL</string>
+    <string name="activity_button_max_character">Առավելագույն նիշական սահմանը 31-ն է</string>
+    <string name="use_custom_buttons">Օգտագործել ձեր կոճակները</string>
+    <string name="use_custom_buttons_desc">Օգտագործել նախապես սահմանված կոճակներ Ցուցադրելու Երաժշտության և Հավելվածի հայտնաբերման RPC-ում</string>
+    <string name="stream_url">Հոսումի URL</string>
+    <string name="stream_url_info">Կգործեն միայն https://twitch.tv/ և https://youtube.com/ URL-ները.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">Մանրամասների URL</string>
+    <string name="rpc_state_url">Վիճակի URL</string>
+    <string name="rpc_large_url">Մեծ պատկերի URL</string>
+    <string name="rpc_small_url">Փոքր պատկերի URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Ակտիվության մեծ պատկեր</string>
+    <string name="small_image">Ակտիվության փոքր պատկեր</string>
+    <string name="large_text">Ակտիվության մեծ տեքստ</string>
+    <string name="small_text">Ակտիվության փոքր տեքստ</string>
+    <string name="browse_files">Դիտել ֆայլերը</string>
+    <string name="upload_image">Ներբեռնել պատկեր</string>
+    <string name="show_cover_art">Ցույց տալ մասնաշերը</string>
+    <string name="show_cover_art_desc">Ցույց տալ ալբոմի մասնաշերը որպես մեծ պատկեր</string>
+    <string name="rpc_hide_cover_art">Թաքցնել շապիկի պատկերները</string>
+    <string name="rpc_hide_cover_art_desc">Ցուցադրել միայն տեքստ բոլոր RPC տիպերում (Երաժշտություն, Հատուկ, Խաղային վահանակ, Փորձնական): Շապիկները չեն երևի Discord-ում:</string>
+    <string name="rpc_default_cover_art_large">Լռելյայն մեծ շապիկ</string>
+    <string name="rpc_default_cover_art_large_desc">Պատկերի URL որպես մեծ շապիկ, երբ ծանուցումը շապիկ չունի</string>
+    <string name="rpc_default_cover_art_small">Լռելյայն փոքր շապիկ</string>
+    <string name="rpc_default_cover_art_small_desc">Պատկերի URL որպես փոքր շապիկ, երբ ծանուցումը շապիկ չունի</string>
+    <string name="use_low_res_icon">Օգտագործել ցածր հյուսության պատկերներ</string>
+    <string name="use_low_res_icon_desc">Օգտագործել ավելի ցածր լուծողականությամբ հավելվածի պատկերիկ RPC-ում ցուցադրելու համար (միացրեք, եթե RPC-ն վթարվում է): Այս կարգավորումը կիրառվելու է նաև Հավելվածների համար:</string>
+    <string name="delete_saved_icon_urls">Ջնջել պահպանված պատկերների հղումները</string>
+    <string name="delete_saved_icon_urls_desc">Ջնջել լոկալ ֆայլերում պահված հավելվածի պատկերիկի URL-ները (Օգտագործեք միայն անհրաժեշտության դեպքում, քանի որ այն կրկին կուղարկի պատկերները Discord սերվերներ, ինչը ավելի շատ տվյալ կծախսի)</string>
+    <string name="use_imgur_desc">Օգտագործել Imgur-ը որպես այլընտրելի պրոքսի։</string>
+    <string name="set_imgur_client_id">Սահմանել Imgur հաճարի ID</string>
+    <string name="set_imgur_client_id_desc">Եթե պատկերները չեն երևում Imgur-ի միջոցով, կարող եք փորձել սահմանել ձեր սեփական Հաճախորդի ID-ն</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC-ի նախադիտում</string>
+    <string name="config_name">Կարգավորման անուն</string>
+    <string name="config_name_empty">Կարգավորման անունը չպիտի լինի դատարկ</string>
+    <string name="load_config">Բեռնել ֆայլերից</string>
+    <string name="save_config">Կարգավորումը պահել</string>
+    <string name="delete_configs">Ջնջել կարգավորումը</string>
+    <string name="share_config">Կիսվել կարգավորումը</string>
+    <string name="select_a_config">Ընտրեք կարգավորում</string>
+    <string name="configs_directory">Կարգավորմանների պանակ</string>
+    <string name="custom_rpc_directory">Custom RPC կարգավորումների պահելու պանակ</string>
+    <string name="select_directory">Ընտրեք պանակ</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; հաջողությամբ պահվեց</string>
+    <string name="error_saving_config_toast">Սխալ՝ կարգավորումը պահելու ժամանակին</string>
+    <string name="delete_config_successfully_toast">%1$s-ը հաջողությամբ ջնջվեց</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Սահմանել նախորդ գործարկման կարգավորումը Հատուկ RPC դաշտերում</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Ավտոմատ կերպով սահմանել հատուկ RPC դաշտերը վերջին գործարկման RPC-ից</string>
+    <string name="copy_to_custom_rpc">Պատճենել Հատուկ RPC-ում</string>
+    <string name="copy_to_custom_rpc_desc">Պատճենել ընթացիկ մեդիա/ձեռքով ներկայությունը Հատուկ RPC խմբագրիչում</string>
+    <string name="copied_to_custom_rpc">Պատճենվեց Հատուկ RPC կարգավորման մեջ</string>
+    <string name="copy_to_custom_rpc_no_presence">Պատճենելու ներկայություն չկա</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Հատուկ RPC վահանակ</string>
+    <string name="custom_rpc_board_open">Բացել Հատուկ RPC վահանակը</string>
+    <string name="custom_rpc_board_open_desc">Կառավարել և ակտիվացնել հատուկ ներկայության վահանակները</string>
+    <string name="custom_rpc_board_add">Ավելացնել վահանակ</string>
+    <string name="custom_rpc_board_edit">Խմբագրել վահանակը</string>
+    <string name="custom_rpc_board_delete">Ջնջել վահանակը</string>
+    <string name="custom_rpc_board_activate">Ակտիվացնել</string>
+    <string name="custom_rpc_board_deactivate">Դեակտիվացնել</string>
+    <string name="custom_rpc_board_label">Վահանակի պիտակ</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Հատուկ RPC</string>
+    <string name="rpc_tab_console_presets">Խաղային վահանակի RPC</string>
+    <string name="rpc_tab_console_presets_desc">Ընտրեք նախապայտում՝ Console RPC-ն արագ կարգավորելու համար. Ամեն արժեք կարող եք հետո ճշտողել Custom RPC ներթերում։</string>
+    <string name="rpc_tab_back_to_settings">Անդիր վերադառնալ Custom RPC-ի կարգավորումներին</string>
+    <string name="console_options_title">Խաղային վահանակի RPC տարբերակներ</string>
+    <string name="console_presets_title">Կանխավորումներ</string>
+    <string name="console_games_title">Խաղեր</string>
+    <string name="console_preset_games">Նախապայտված խաղեր</string>
+    <string name="console_detected">Հայտնաբերված է</string>
+    <string name="console_detected_in_game">Խաղի մեջ</string>
+    <string name="console_detected_games">Հայտնաբերված խաղեր</string>
+    <string name="console_detected_hint">Սեղմեք՝ այս խաղն օգտագործելու համար Console RPC-ով</string>
+    <string name="console_game_selected">%1$s ընտրվեց Խաղային վահանակի RPC-ի համար</string>
+    <string name="console_auto_detect">Ավտոմատիկ հայտնաբերում DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Ներառել կեղծված կառուցվածքներ</string>
+    <string name="console_preset_name">Կանխավորման անուն</string>
+    <string name="console_preset_new">Նոր կանխավորում</string>
+    <string name="console_preset_edit">Խմբագրել կանխավորումը</string>
+    <string name="console_preset_applied">Կանխավորումը կիրառվեց</string>
+    <string name="console_preset_delete_title">Ջնջե՞լ կանխավորումը:</string>
+    <string name="console_preset_delete_desc">Կանխավորումը կհեռացվի ցանկից: Ներդրված կանխավորումները չեն կարող ջնջվել:</string>
+    <string name="console_preset_embedded">Ներդրված</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Հավելի ընտրություն</string>
+    <string name="app_preferences">Հավելի նախապեսներ</string>
+    <string name="app_preferences_desc">Ընտրեք, թե որ հավելներն են միացված Manual RPC-ի համար</string>
+    <string name="turn_on_all_apps">Միացնել բոլոր հավելվածները</string>
+    <string name="turn_on_all_apps_desc">Միացնել Երաժշտության RPC-ն բոլոր հավելվածների համար</string>
+    <string name="turn_off_all_apps">Անջատել բոլոր հավելվածները</string>
+    <string name="turn_off_all_apps_desc">Անջատել Երաժշտության RPC-ն բոլոր հավելվածների համար</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Միացնել կատարողի անուն</string>
+    <string name="enable_album_name">Միացնել ալբոմի անուն</string>
+    <string name="show_app_icon">Ցույց տալ հավելի պատկերը</string>
+    <string name="show_channel_icon">Ցուցադրել ալիքի պատկերիկը</string>
+    <string name="show_channel_icon_desc">Ցուցադրել տեսանյութ/ալիք ավատարը որպես փոքր պատկեր (միայն մեկ ալիքի տեսանյութ/երաժշտություն)</string>
+    <string name="show_playback_state">Ցույց տալ ներիշնառման վիճակը</string>
+    <string name="show_song_as_title">Ցույց տալ երաժշտը որպես վերնագիր</string>
+    <string name="show_app_name_in_details">Ցուցադրել հավելվածի անունը մանրամասներում</string>
+    <string name="show_app_name_in_details_desc">Ավելացնել &quot; • հավելվածի անուն&quot; մեդիա RPC ներկայության մանրամասների տողին (2-րդ տող)</string>
+    <string name="media_rpc_use_apps_rpc">Ցուցադրել Հավելվածները և Խաղերը</string>
+    <string name="media_rpc_use_apps_rpc_desc">Երբ մեդիա չի նվագում, ցուցադրում է հիմա բացված հավելվածը կամ խաղը որպես ձեր Discord գործունեություն</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Ավելացնել Մեդիա կոճակը</string>
+    <string name="use_youtube_button_desc">Ավտոմատ ավելացնել սեղմելի կոճակ (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic), երբ մեդիա նվագում է</string>
+    <string name="link_to_artist_channel">Հղորդել կատարողի ալուխին</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Թույլ տեղ տալ Manual RPC-ին հայտնաբերել աշխատող հավելերը</string>
+    <string name="manual_rpc_detect_media">Թույլ տեղ տալ Manual RPC-ին հայտնաբերել մեդիա ներիշնառումը</string>
+    <string name="manual_rpc_detect_artist">Թույլատրել Ձեռքով RPC-ին ցուցադրել կատարողի անունը</string>
+    <string name="manual_rpc_detect_album">Թույլատրել Ձեռքով RPC-ին ցուցադրել ալբոմի անունը</string>
+    <string name="manual_rpc_title_toggle">Վերնագիր</string>
+    <string name="manual_rpc_title_toggle_desc">Ցուցադրել երգի տեղեկությունը գործունեության վերնագրում հավելվածի անունի փոխարեն</string>
+    <string name="title_source_song">Երաժշտի անուն</string>
+    <string name="title_source_artist">Կատարող</string>
+    <string name="rpc_settings_button_configs">Media և AppDetection RPC կոճակների կարգավորում</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Հավելվածի անուն</string>
+    <string name="completion_app_name_detected">Նշված հավելի անուն</string>
+    <string name="completion_media_title">Երաժշտի/տեսանության վերնագիր</string>
+    <string name="completion_media_artist">Գլխավոր կատարող</string>
+    <string name="completion_media_author">Գլխավոր հեղինակ</string>
+    <string name="completion_media_album">Ալբոմի անուն</string>
+    <string name="completion_media_album_artist">Ալբոմի կատարող</string>
+    <string name="completion_media_duration">Երաժշտի տևողություն</string>
+    <string name="completion_media_writer">Տեքստի հեղինակ</string>
+    <string name="completion_media_composer">Կոմպոզիտոր</string>
+    <string name="completion_battery">Մարտի մակարդը</string>
+    <string name="completion_playback">Ներիշնառման վիճակ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Մուտք Discord Gateway-ի միջոցով</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Մուտք տեղական Discord ծրագրի միջոցով</string>
+    <string name="paste_account_token">Տեղադրեք ձեր հաշվի տոկենը ձեռքով</string>
+    <string name="logged_in">Մուտք գործված է</string>
+    <string name="logout">Ելք</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Հավելի ID</string>
+    <string name="custom_application_id">Անձնական Discord հավելի ID</string>
+    <string name="custom_application_id_desc">Չափոփում է լռելյայն Discord հավելի ID-ն</string>
+    <string name="application_id_invalid">Մուտքագրեք վավեր Հավելի ID</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Միացման ձև</string>
+    <string name="rpc_connection_method_desc">Ընտրեք, թե ինչպես է Kizzy-ն միանում Discord-ին</string>
+    <string name="currently_using">Ընթացիկում օգտագործվում է՝ %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (ձեր Discord հաշվին)</string>
+    <string name="rpc_connection_method_local">Տեղային Discord հավելված (առանց մուտք գործելու)</string>
+    <string name="discord_oauth2_authorize">Միանալ Discord-ին</string>
+    <string name="discord_oauth2_authorize_desc">Թույլ տվեք Kizzy-ին ցույց տալ ձեր ակտիվությունը ձեր Discord պրոֆիլում</string>
+    <string name="discord_oauth2_client_id">Discord OAuth հաճախորդի ID</string>
+    <string name="discord_oauth2_client_id_desc">Ընտրովի Discord Հավելի ID (Client ID) https://discord.com/developers/applications-ից։ Կապը Gateway-ի միջոցով օգտագործելու համար թողեք դատարկ։</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC հավել %1$s</string>
+    <string name="tap_to_authorize_app">Սեղմեք՝ %1$s հավելը թույլատրելու համար</string>
+    <string name="authorized_app">Թույլատրված • հավել %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC հավել %1$s-ը թույլատրվել է</string>
+    <string name="authorization_failed">Թույլատրությունը ձախողվեց</string>
+    <string name="unexpected_error">Անսպասելի սխալ՝ %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Օգտագործողի հաշիվը</string>
+    <string name="go_to_profile">Անցնել հաշվին</string>
+    <string name="user_profile_bio">ԱՄԵ ՄԱՌՄ</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Դեռ ներածություն չկա:</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Ներածությունը հասանելի չէ Discord OAuth2-ի միջոցով: Մուտք գործեք հաշվի տոկենով այն ցուցադրելու համար:</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Դիտել ամբողջ ներածությունը</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Ցուցադրել պակաս</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Բացել RPC նախադիտումը</string>
+    <string name="user_profile_special_button">Հատուկ կոճակ</string>
+    <string name="user_profile_error">Օգտագործողի հաշվը չհաջողվեց՝</string>
+    <string name="no_internet_user_profile">Ինտերնետ կապ չկա։ Փորձեք հետո։</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Մուգ թեմա</string>
+    <string name="amoled_theme">AMOLED թեմա</string>
+    <string name="follow_system">Հետևել համակարգին</string>
+    <string name="dynamic_color">Դինամիկ գույն</string>
+    <string name="dynamic_color_desc">Կիրառել պատիկապտակից գույները</string>
+    <string name="primary_color">Գլխավոր գույն</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Թեմայի ոճ</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Ընտրեք հավելվածում օգտագործվող ձևավորման համակարգը</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Կարգավորում</string>
+    <string name="setup_desc">Շարունակելուց առաջ խորհուրդ է տրվում կատարել անհրաժեշտ գործողություններ՝ հավելվածի բոլոր հնարավորությունների աշխատելու համար:</string>
+    <string name="discord_setup_title">Նախքան սկսելը</string>
+    <string name="discord_setup_desc">Համոզվեք, որ Discord-ը թույլ է տալիս ցուցադրել ձեր գործունեությունը ձեր պրոֆիլում։</string>
+    <string name="discord_step1_title">Քայլ 1. Բացեք առանձնիվության կարգավորումները</string>
+    <string name="discord_step1_content">Բացեք Discord հավելումը → սեղմեք ձեր «Սեդ» (պրոֆիլի նկարի) պատկերիկը → սեղմեք Արխավորություններ (⚙️) → սահմանեք ցածր և սեղմեք «Բովանդակություն և սոցիալական ցանցեր» (կամ «Գործունեության առանձնիվություն» հավելումի հին տարբերակներում)։</string>
+    <string name="discord_step2_title">Քայլ 2. Միացրեք գործունեության համազամանումը</string>
+    <string name="discord_step2_content">Գտեք «Share my activity»-ը և միացրեք այն մի պատուհանով։ «Where I Share Activity»-ի տակում ընտրեք «Share in all servers»։ Ոլորեք մինչև «My Servers» և միացրեք այն սերվերները, որտեղ ցանկանում եք, որ ձեր կարգին երևսվի։</string>
+    <string name="discord_step3_title">Քայլ 3. Ստուգեք ձեր անունային կարգին</string>
+    <string name="discord_step3_content">Սեղմեք ձեր կարգին (ձեր անունի տակում) և ընտրեք Անունային, Անգործում է… կամ Մի խոսել մի տարիր։ ⚠️ Մի շրջանակե՛ք Օրհնելները որպես անտեսիվ — Discord-ը թաքցնում է Kizzy-ի գործունեությունը, երբ դուք անտեսիվ եք։</string>
+    <string name="discord_tip_title">Չե՞ք գտնում «Share my activity»-ը</string>
+    <string name="discord_tip_content">Discord-ի որոշ շարժային տարբերակներ թաքցնում են այս կոճակը։ Բացեք discord.com-ը Chrome-ում → միացրեք Desktop site → մուտք գործեք → Արխավորություններ (⚙️) → Գործունեության առանձնիվություն → միացրեք «Share my activity»։</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Թույլ է պահանջվում</string>
+    <string name="permission_granted">Թույլ է տրվել</string>
+    <string name="permission_not_granted">Չի տրվել, սեղմեք թույլ տալու համար</string>
+    <string name="grant_permission">Թույլ տալ</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Պահոցի հասանելություն</string>
+    <string name="request_for_storage_access">Պահեստի թույլտվությունը պարտադիր է կարգավորումների հնարավորությունների համար: Խնդրում ենք տրամադրել թույլտվությունը:</string>
+    <string name="text_after_permission_denied">Պահեստի մուտքը կարևոր է այս հավելվածի համար կարգավորումները հանրային պանակներում պահելու համար: Խնդրում ենք տրամադրել թույլտվությունը:</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Ուղացման թույլ</string>
+    <string name="usage_access">Պահանջվում է օգտագործման թույլ</string>
+    <string name="usage_access_desc">Հավելը ընթացիկ աշխատող հավելը ստանալու համար պետք է օգտագործման թույլ</string>
+    <string name="allow_usage_access">Թույլատրել օգտագործման մուտքը</string>
+    <string name="allow_usage_access_desc">Քայլ 2. Բացեք Օգտագործման մուտքի կարգավորումները և միացրեք Kizzy-Enhanced-ը:</string>
+    <string name="usage_access_required_for_app_detection_rpc">Հավելվածի հայտնաբերում RPC-ի համար պարտադիր է Օգտագործման մուտքը: Խնդրում ենք տրամադրել այն Կարգավորումներում:</string>
+    <string name="post_notification">Ուղացում ուղարկել</string>
+    <string name="request_for_post_notification">Թույլ տալ ուղացումներ ցույց տալու համար</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Մարտկոցի օպտիմալացում</string>
+    <string name="battery_optimization_desc">Պահել Kizzy-ն գործում հետին պլանում, որպեսզի Discord Rich Presence-ը մի ժամանակից հետո չկանգնի</string>
+    <string name="battery_optimization_unrestricted">Առանց սահմանափակումների</string>
+    <string name="battery_optimization_restricted">Սահմանափակված</string>
+    <string name="background_data_usage">Ֆոնային տվյալների օգտագործումը</string>
+    <string name="background_data_usage_desc">Թույլ տվեք Kizzy-ին օգտագործել բջջային տվյալները հետին պլանում, որպեսզի Rich Presence-ը շարունակի աշխատել, քանի դեռ հավելվածը փակ է</string>
+    <string name="background_data_usage_allowed">Թույլատրված է</string>
+    <string name="background_data_usage_restricted">Սահմանափակված</string>
+    <string name="background_data_open_settings">Բացեք տվյալների կարգավորումները</string>
+    <string name="background_data_settings_error">Հնարավոր չէ բացել ֆոնային տվյալների կարգավորումները այս սարքում</string>
+    <string name="background_data_fallback_hint">Եթե ձեր սարքը բացել է Հավելվածի տվյալները, փնտրեք ֆոնային տվյալներ, Տվյալների օգտագործում կամ Մարտկոցի/Հավելվածի մարտկոցի տնտեսում և թույլատրեք ֆոնային ակտիվությունը</string>
+    <string name="use_a_vpn_desc">Discord մուտքը գուցի չաշխատի ձեր երկրում VPN/DPI առանց: Խնդրում ենք օգտագործել VPN/DPI շարունակելու համար:</string>
+    <string name="user_data_policy">Այս հավելը չի հավաքում օգտագործողների տվյալներ</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Մատյաններ</string>
+    <string name="pause_logs">Դադարեցնել մատյանները</string>
+    <string name="resume_logs">Շարունակել մատյանները</string>
+    <string name="filter_logs">Զտել մատյանները</string>
+    <string name="log_level_verbose">ՄԱՆՐԱՄԱՍՆ</string>
+    <string name="log_level_debug">ՎՐԻՊԱԶԵՐԾՈՒՄ</string>
+    <string name="log_level_info">ՏԵՂԵԿՈՒԹՅՈՒՆ</string>
+    <string name="log_level_warn">ԶԳՈՒՇԱՑՈՒՄ</string>
+    <string name="log_level_error">ՍԽԱԼ</string>
+    <string name="jump_to_top">Անցնել վերև</string>
+    <string name="jump_to_bottom">Անցնել ներև</string>
+    <string name="save_logs_to_file">Պահել մատյանները ֆայլում</string>
+    <string name="logs_saved_toast">Մատյանները պահվեց %1$s-ում</string>
+    <string name="logs_save_error">Մատյանները պահելը ձախողվեց</string>
+    <string name="tap_to_collapse">Սեղմեք՝ ծալելու համար</string>
+    <string name="app_crashed">Հավելը խաղացել է</string>
+    <string name="share_crash_logs">ԿԻՍԵԼ ՄԱՏՅԱՆՆԵՐ</string>
+    <string name="share_crash_logs_desc">Խնդրում ենք ուղարկել տեղեկամատյանները Discord ալիքում հետևյալ stacktrace-ով՝</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Փոփոխությունների մատյան</string>
+    <string name="update_check_for_update">Ստուգում են թարմացումներ…</string>
+    <string name="update_no_updates_available">Թարմացումներ չկան</string>
+    <string name="update_installing">Տեղադրվում է…</string>
+    <string name="update_download_error">Ներբեռնելը ձախողվեց։ Փորձեք կրկին։</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Delta-ի ներբեռնում</string>
+    <string name="ota_stage_applying_delta">Delta-ի կիրառում</string>
+    <string name="ota_stage_downloading_entry_bundle">Entry Bundle-ի ներբեռնում</string>
+    <string name="ota_stage_applying_entry_delta">Entry Delta-ի կիրառում</string>
+    <string name="ota_stage_rebuilding_apk">APK-ի վերակառուցում</string>
+    <string name="ota_stage_downloading_update">Թարմացման ներբեռնում</string>
+    <string name="ota_stage_verifying_checksum">Checksum-ի ստուգում</string>
+    <string name="ota_update_ready">Թարմացումը պատրաստ է</string>
+    <string name="ota_ready_to_install">%1$s (%2$d)-ը պատրաստ է տեղադրման.</string>
+    <string name="ota_reconstructed_delta">Վերակառուցվել է ABI delta ուղղմամբ &amp; ստուգվել.</string>
+    <string name="ota_full_apk_verified">Ամբողջ APK-ն ներբեռնվել է &amp; ստուգվել.</string>
+    <string name="ota_install">Տեղադրել</string>
+    <string name="ota_update_error">Թարմացման սխալ</string>
+    <string name="update_status_ready">Պատրաստ է</string>
+    <string name="update_status_preparing_delta">Entry Delta ուղղման պատրաստում...</string>
+    <string name="update_status_downloading_full">Ամբողջ թողարկման APK-ի ներբեռնում...</string>
+    <string name="update_status_patched_ready">Ուղղված APK-ն պատրաստ է տեղադրման</string>
+    <string name="update_status_full_ready">Ամբողջ APK-ն պատրաստ է տեղադրման</string>
+    <string name="update_status_update_ready">Թարմացումը պատրաստ է տեղադրման</string>
+    <string name="update_status_installing">Փաթեթի տեղադրիչը բացվում է...</string>
+    <string name="update_status_failed">Թարմացումը ձախողվեց</string>
+    <string name="update_install_delta">Տեղադրել Delta</string>
+    <string name="update_install_apk">Տեղադրել APK</string>
+    <string name="update_unable_launch_installer">Չհաջողվեց գործարկել տեղադրիչը</string>
+    <string name="update_prepare_failed">Չհաջողվեց պատրաստել թարմացումը</string>
+    <string name="update_enable_unknown_apps">Խնդրում ենք Kizzy-ի համար միացնել «Install unknown apps», ապա փորձել կրկին.</string>
+    <string name="update_entry_delta_fallback">Entry Delta-ի տեղադրումը չավարտվեց; ներբեռնվում է ամբողջ APK.</string>
+    <string name="apk_missing_or_unreadable">APK ֆայլը չկա կամ այն կարդալ չի հաջողվում: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider ուղու սխալ: %1$s</string>
+    <string name="apk_no_installer">Այս սարքում չկա Android փաթեթի տեղադրիչ</string>
+    <string name="apk_permission_denied">Թույլտվությունը մերժվել է APK տեղադրիչը գործարկելիս</string>
+    <string name="apk_installer_launch_failed">Չհաջողվեց գործարկել APK տեղադրիչը</string>
+    <string name="apk_unknown_sources_error">Չհաջողվեց բացել անհայտ աղբյուրների կարգավորումները</string>
+    <string name="auto_check_update">Ավտոմատ թարմացումների ստուգում</string>
+    <string name="auto_check_update_desc">Մեկնարկի ժամանակ ավտոմատ ստուգում է հավելվածի նոր տարբերակները։</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Նյուդեք GitHub-ի պահոց</string>
+    <string name="github_latest_release">&quot;Վերջին թողարկում &quot;</string>
+    <string name="github_latest_release_desc">Փնտրեք նոր տարբերակ և փոփոխությունների մատյան</string>
+    <string name="github_discussions">GitHub քննարկումներ</string>
+    <string name="github_discussions_desc">Հարցեր տվեք, սխալներ հաղորդեք կամ կիսվեք կարծիքներով</string>
+    <string name="github_issue">GitHub հարց</string>
+    <string name="github_issue_desc">Ուղարկեք հարց բուգի հաղորդման կամ նոր հնարավորության համար</string>
+    <string name="privacy_policy">Մասնավորության քաղաքականություն</string>
+    <string name="privacy_policy_desc">Նյուդեք մասնավորության քաղաքականությունը</string>
+    <string name="credits">Հռեջներություն</string>
+    <string name="credits_desc">Հռեջներություն օգտագործված գրադարանների և ներդրունդիրների համար</string>
+    <string name="design_credits">Դիզայնի հռեջներություն</string>
+    <string name="contributors">Ներդրունդիրներ</string>
+    <string name="drawer_subtitle_help">ՕԳՆՈՒԹՅՈՒՄ</string>
+    <string name="drawer_faq">ՀՏՀ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Միացնել Last.fm-ը</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Օգտանուն</string>
+    <string name="lastfm_password">Գաղտնաբառ</string>
+    <string name="lastfm_login">Մուտք</string>
+    <string name="lastfm_logout">Ելք</string>
+    <string name="lastfm_get_token">Ստանալ տոկենը</string>
+    <string name="lastfm_get_session">Ստանալ նստաշրջանը</string>
+    <string name="lastfm_authenticated">Նույնականացված է</string>
+    <string name="lastfm_not_authenticated">Չի նույնականացվել</string>
+    <string name="lastfm_show_password">Ցուցադրել գաղտնաբառը</string>
+    <string name="lastfm_hide_password">Թաքցնել գաղտնաբառը</string>
+    <string name="login_with_username_password">Մուտք գործել օգտանունով և գաղտնաբառով</string>
+    <string name="lastfm_authorize_toast">Թույլատրեք դիտարկիչում, ապա սեղմեք Ստանալ նստաշրջանը</string>
+    <string name="lastfm_enter_credentials">Նախ մուտքագրեք օգտանունը և գաղտնաբառը</string>
+    <string name="lastfm_get_session_failed">Last.fm նստաշրջանը ստանալը ձախողվեց՝ %1$s</string>
+    <string name="lastfm_login_failed">Last.fm մուտքը ձախողվեց</string>
+    <string name="lastfm_login_failed_detail">Last.fm մուտքը ձախողվեց՝ %1$s</string>
+    <string name="lastfm_logged_in">Մուտք գործված է Last.fm-ում</string>
+    <string name="lastfm_logged_in_as">Մուտք գործված է Last.fm-ում՝ %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Միացնել Libre.fm-ը</string>
+    <string name="librefm_api_key">Libre.fm API բանալի</string>
+    <string name="librefm_secret">Libre.fm API գաղտնիք</string>
+    <string name="librefm_username">Libre.fm օգտանուն</string>
+    <string name="librefm_password">Libre.fm գաղտնաբառ</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Միացնել ListenBrainz-ը</string>
+    <string name="listenbrainz_user_token">Օգտատիրոջ տոկեն</string>
+    <string name="listenbrainz_user_token_desc">Ստացեք ձեր տոկենը https://listenbrainz.org/profile/-ից։</string>
+    <string name="listenbrainz_setup_title">ListenBrainz օգտատիրոջ տոկեն</string>
+    <string name="listenbrainz_setup_desc">Բացեք ձեր ListenBrainz պրոֆիլը AuthTabIntent-ի միջոցով, պատճենեք Օգտատիրոջ տոկենը, ապա այն տեղադրեք ստորև.</string>
+    <string name="open_listenbrainz_profile">Բացել ListenBrainz պրոֆիլը</string>
+    <string name="connected_as">Կապված է՝ %1$s</string>
+    <string name="verify_and_save">Ստուգել &amp; Պահել</string>
+    <string name="listenbrainz_enter_token_first">Նախ մուտքագրեք ձեր ListenBrainz օգտատիրոջ տոկենը</string>
+    <string name="listenbrainz_token_saved">ListenBrainz տոկենը պահվեց</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Ցուցադրել ընթացիկ թիմի չափը</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord աղյուսակ</string>
+    <string name="discord_leaderboard_desc">Հրապարակել աղյուսակը Discord ալիքում</string>
+    <string name="discord_leaderboard_enabled">Միացնել Discord աղյուսակը</string>
+    <string name="discord_leaderboard_bot_token">Բոտի տոկեն</string>
+    <string name="discord_leaderboard_bot_token_desc">Discord բոտի տոկեն ալիքի մուտքով</string>
+    <string name="discord_leaderboard_channel_id">Ալիքի ID</string>
+    <string name="discord_leaderboard_channel_id_desc">Discord ալիքի ID աղյուսակի հրապարակումների համար</string>
+    <string name="discord_leaderboard_interval">Թարմացման միջակայք (րոպե)</string>
+    <string name="discord_leaderboard_interval_desc">Որքան հաճախ հրապարակել աղյուսակի թարմացումները</string>
+    <string name="discord_leaderboard_max_entries">Առավելագույն գրառումներ</string>
+    <string name="discord_leaderboard_max_entries_desc">Գրառումների առավելագույն քանակ հրապարակումը դեպքում</string>
+    <string name="discord_leaderboard_title">Աղյուսակի վերնագիր</string>
+    <string name="discord_leaderboard_title_desc">Ներդրման վերնագիր</string>
+    <string name="discord_leaderboard_description">Նկարագրություն</string>
+    <string name="discord_leaderboard_description_desc">Ներդրման նկարագրություն</string>
+    <string name="discord_leaderboard_submit_score">Ուղարկել միավորը</string>
+    <string name="discord_leaderboard_submit_score_desc">Ձեռքով ուղարկել աղյուսակի միավորը</string>
+    <string name="discord_leaderboard_connection">Կապ</string>
+    <string name="discord_leaderboard_embed">Ներդրում</string>
+    <string name="discord_leaderboard_updates">Թարմացումներ</string>
+    <string name="discord_leaderboard_top_entries">Լավագույն գրառումներ</string>
+    <string name="discord_leaderboard_no_entries">Դեռ ուղարկված միավորներ չկան:</string>
+    <string name="discord_leaderboard_post_now">Հրապարակել հիմա</string>
+    <string name="discord_leaderboard_post_now_desc">Ուղարկել ընթացիկ աղյուսակը կարգավորված ալիքին</string>
+    <string name="discord_leaderboard_post_success">Աղյուսակը հրապարակվեց</string>
+    <string name="discord_leaderboard_post_failed">Աղյուսակը չհաջողվեց հրապարակել: Ստուգեք բոտի տոկենը, ալիքի ID-ն և թույլտվությունները:</string>
+    <string name="discord_leaderboard_no_scores">Դեռ հրապարակելու միավորներ չկան:</string>
+    <string name="discord_leaderboard_config_missing">Ավելացրեք բոտի տոկեն և ալիքի ID՝ հրապարակումը սկսելու համար</string>
+    <string name="discord_leaderboard_invalid_value">Մուտքագրել վավեր արժեք</string>
+    <string name="discord_leaderboard_player_name">Խաղացողի անուն</string>
+    <string name="discord_leaderboard_score">Միավոր</string>
+    <string name="discord_leaderboard_game_id_optional">Խաղի ID (ընտրովի)</string>
+    <string name="discord_leaderboard_score_saved">Միավորը ուղարկվեց</string>
+    <string name="discord_leaderboard_entry_points">%1$d միավոր</string>
+    <string name="no_about_me_text_is_set_on_this_account">Հשב Archivi text chka</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Մասնակitzat avatar ķev profil banner chset</string>
+    <string name="no_media_detected_yet">Աinda mediali chkum</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Մедиա franceses nisht chkum. Hamarvor program chka.</string>
+    <string name="not_connected">Ցcalar okelni</string>
+    <string name="not_connected_1">Քokelok chka</string>
+    <string name="not_logged_in">Nëk kyeru</string>
+    <string name="not_signed_in">Neset kya</string>
+    <string name="numeric_application_id">Tgtmon Application ID</string>
+    <string name="open">Vrtev</string>
+    <string name="open_sign_in_link">Vrtev masuk link</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord masuk link-open barin browser-in</string>
+    <string name="opening_browser">Brvsev vzvlv…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Gerevin poshiva demv el kavul duration</string>
+    <string name="profile">Profil</string>
+    <string name="profile_artwork_loaded_from_discord">Profil artuk load chka Discord</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC button URLs HTTP or HTTPS use</string>
+    <string name="remember_bot_token">Vzgaker bot token</string>
+    <string name="save_token">Vxvaker token</string>
+    <string name="saving">Vzhzhv…</string>
+    <string name="scanning_for_media">Skanev media…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling numen track title and artist</string>
+    <string name="show_album_name">Grtkek Album Name</string>
+    <string name="show_artist_name">Grtkek Artist Name</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Kes kyou load Discord profile details</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">kchuoygav Discord; OAuth2 token nxaadzsc</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">kchuoygav. Kken saved OAuth2 session chkatvats</string>
+    <string name="signing_out_of_discord">Fqxigvav Discord...</string>
+    <string name="starting_discord_oauth2_login">kyebreg Discord OAuth2 login...</string>
+    <string name="system_default">Default system</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">ԴiscoРD Gateway_-ի rivะ못 č’em kardel; eṙ karox e, mes veradardznel e:</string>
+    <string name="api_key">API բանალი</string>
+    <string name="api_secret">API գաղտնաբառ</string>
+    <string name="activity_details">Գործույթի տվյալները</string>
+    <string name="activity_large_image">Գործத்தின் մեծ պատկերը</string>
+    <string name="activity_large_text">Գործத்தின் մեծ տեքստը</string>
+    <string name="activity_name">Գործ당의 անունը</string>
+    <string name="activity_state">Գործத்தின் վիճակը</string>
+    <string name="activity_type">Գործի տიპը</string>
+    <string name="all_rpc_modes_off">Hamarot RPC režer heto</string>
+    <string name="app_detection">Program chshmarutyun</string>
+    <string name="apply_custom_presence">Yez custom presence hamapatuvel</string>
+    <string name="artist_album">Mghat · Gorts</string>
+    <string name="authorize">Hanapatuvel</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Hanapatuvel Discord Rich Presence Desktop (UnOfficial) brauzeryan, arajin khndir Finish sign-in:</string>
+    <string name="auto_detect">Avto-chshmarutyun</string>
+    <string name="bot_gateway_is_ready">Bot Gateway tayti e.</string>
+    <string name="bot_activity_updated">Bot gortsavory tayti e.</string>
+    <string name="browser_tabs">Brauzeryan tabner</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Brauzery hingac. Archetel Discordo hayrenov...</string>
+    <string name="canceling_browser_sign_in">Brauzeryan het krec...</string>
+    <string name="channel">T'rkan</string>
+    <string name="connect">Hanvel</string>
+    <string name="connected_to_discord_desktop">Hanenc Discord stolis</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Hanenc Discord Gateway-ov bot-i...</string>
+    <string name="connecting_to_discord_desktop">Hanenc Discord stolis...</string>
+    <string name="connecting">Hanenc…</string>
+    <string name="custom_rpc_applied">Custom RPC aragatseal e.</string>
+    <string name="dark">Char</string>
+    <string name="desktop_rpc">Stol RPC</string>
+    <string name="desktop_activity_updated">Stol gortsavory tayti e.</string>
+    <string name="detect_now">Patasxan araj</string>
+    <string name="detection">Patasxan</string>
+    <string name="detection_sources">Patasxanoc skzbanner</string>
+    <string name="disconnect">Handznvel</string>
+    <string name="disconnected">Handznac</string>
+    <string name="disconnecting">Handznvac...</string>
+    <string name="disconnecting_1">Handznvac…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway կապը փակեց։ ք/client wieder ullen…</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway կապը ավարտվեց։</string>
+    <string name="discord_login">Մուտք Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth սեսիան ^{q}՝ մուտք ചെയ്യեք կրկին։</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 մուտքը ^{q}։</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 մուտքը ^{q}։</string>
+    <string name="discord_bot_token">Discord բոտ那么кեն</string>
+    <string name="discord_dark">Discord ^{q}</string>
+    <string name="discord_light">Discord ^{q}</string>
+    <string name="discord_login_was_cancelled">Discord մուտքը ^{q}։</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Հրեқ RPCitoneal…</string>
+    <string name="enable_app_detection">Echmiadzin App Detection</string>
+</resources>

@@ -1,0 +1,35 @@
+name: discord-rich-presence-desktop-unofficial
+arch: amd64
+platform: linux
+version: __VERSION__
+release: "1"
+section: sound
+priority: optional
+maintainer: Discord Rich Presence Desktop (UnOfficial) contributors
+description: Desktop music presence and Discord Rich Presence
+license: Unspecified
+contents:
+  - src: app/target/x86_64-unknown-linux-gnu/release/discord-rich-presence-desktop-unofficial
+    dst: /usr/bin/discord-rich-presence-desktop-unofficial
+    file_info:
+      mode: 0755
+  - src: app/packaging/discord-rich-presence-desktop-unofficial.desktop
+    dst: /usr/share/applications/discord-rich-presence-desktop-unofficial.desktop
+  - src: app/packaging/discord-rich-presence-desktop-unofficial.svg
+    dst: /usr/share/icons/hicolor/scalable/apps/discord-rich-presence-desktop-unofficial.svg
+  - src: app/README.md
+    dst: /usr/share/doc/discord-rich-presence-desktop-unofficial/README.md
+depends:
+  - glibc
+  - fontconfig
+  - libX11
+  - libxcb
+  - libxkbcommon
+  - libxkbcommon-x11
+  - libwayland-client
+  - libwayland-cursor
+  - mesa-libEGL
+  - mesa-libGL
+rpm:
+  group: Applications/Multimedia
+  compression: xz

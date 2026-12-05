@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Siyakwamukela</string>
+    <string name="features">Izinto</string>
+    <string name="account">I-akawunti</string>
+    <string name="display">Bonisa</string>
+    <string name="about">Mayelana</string>
+    <string name="settings">Izilungiselelo</string>
+    <string name="advanced_settings">Izilungiselelo eliqhubekayo</string>
+    <string name="general_settings">Okw general</string>
+    <string name="language">Ulimi</string>
+    <string name="version">Ingqindisi</string>
+    <string name="more">Okwengeziwe</string>
+    <string name="coming_soon">Izokushesha</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Kuvulekile</string>
+    <string name="state_off">Kucinywe</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Yebo</string>
+    <string name="cancel">Khansela</string>
+    <string name="confirm">Qinisa</string>
+    <string name="save">Gcina</string>
+    <string name="delete">Susa</string>
+    <string name="clear">Cisha</string>
+    <string name="clear_all_fields">Cisha konke imiziba</string>
+    <string name="copy">Kopisha</string>
+    <string name="copied_to_clipboard">Ikopishelwe ku-clipboard</string>
+    <string name="paste">Namathisela</string>
+    <string name="update">Lungisa</string>
+    <string name="restart">Qala kabusha</string>
+    <string name="stop">Yima</string>
+    <string name="exit">Phuma</string>
+    <string name="skip">Nguphuthele</string>
+    <string name="search">Sesha</string>
+    <string name="search_placeholder">Sesha…</string>
+    <string name="selected">Okukhethiwe</string>
+    <string name="are_you_sure">Uqinisekile?</string>
+    <string name="retry">Zamezela futhi</string>
+    <string name="learn_more">Funda kabanzi</string>
+    <string name="mandatory">Okudingekile</string>
+    <string name="optional">Akudingekile</string>
+    <string name="auto_scroll">Ukuziphuzula okuzenzekelayo</string>
+    <string name="compact_mode">Imo ekhompisi</string>
+    <string name="developer_mode">Imo yomthuthukisi</string>
+    <string name="idling_notification">Akukho okwenzakayo…</string>
+    <string name="no_internet_connection">Akukho uxhunxwano lwe-inthanethi</string>
+    <string name="unknown_error">Iphutha elingalindileke libekane</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Faka I-RPC</string>
+    <string name="home_add_rpc_tooltip">Faka i-RPC entsha (Imidiya, Ngezandla noma Ezifiswayo)</string>
+    <string name="add_rpc_select_type">Khetha uhlobo lwe-RPC:</string>
+    <string name="choose_rpc">Khetha i-RPC</string>
+    <string name="rich_presence_active">I-Rich Presence isisebenzi</string>
+    <string name="stop_rpc">Yima i-RPC</string>
+    <string name="stop_rpc_toast">Zonke izinsiza zimiswe</string>
+    <string name="service_enabled">Isevisi isisebenziwe</string>
+    <string name="hide_on_pause">Fihla i-RPC ngesikhathi esimekile</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Ukuthola izinhelo RPC</string>
+    <string name="app_detection_rpc_details">I-Kizzy ikuvumela ukwabelana ngenzenzo yakho manje kwi-Discord ngokuhlola ukuthi iyiphi i-app oyisebenzisayo kudivayisi lakho nge-Ukuthola izinhelo RPC.</string>
+    <string name="enable_app_detection_rpc">Vumela ukuthola izinhelo RPC</string>
+    <string name="start_app_detection_rpc">Qalisa Ukuhlola I-app RPC</string>
+    <string name="start_app_detection_rpc_toast">Ukuthola izinhelo RPC kuqale</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">i-Media RPC</string>
+    <string name="media_rpc_details">Isebenzisa inhlanganisela yakho yamanje yezokudlala ye-Discord nge-Media RPC.</string>
+    <string name="enable_media_rpc">Vumela i-Media RPC</string>
+    <string name="start_media_rpc">Qala i-Media RPC</string>
+    <string name="start_media_rpc_toast">I-Media RPC iqale</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">i-Custom RPC</string>
+    <string name="custom_rpc_details">Ikuvumela ukwakha i-Rich Presence ekhethekile nge-Custom RPC.</string>
+    <string name="enable_custom_rpc">Vumela i-Custom RPC</string>
+    <string name="start_custom_rpc_toast">I-Custom RPC iqale</string>
+    <string name="custom_rpc_running">I-Custom RPC isebenzela</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Ikuvumela ukumisa ukubukwayo kwakho kwe-Discord usebenzisa ama-preset akhethiwe nge-Console RPC.</string>
+    <string name="enable_console_rpc">Vumela i-Console RPC</string>
+    <string name="start_console_rpc_toast">I-Console RPC iqale</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">i-Manual RPC</string>
+    <string name="manual_rpc_details">Shintsha phakathi kwe-Ukuthola izinhelo RPC ne-Media RPC.</string>
+    <string name="enable_manual_rpc">Vumela i-Manual RPC</string>
+    <string name="start_manual_rpc">Qala i-Manual RPC</string>
+    <string name="start_manual_rpc_toast">I-Manual RPC iqale</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Qala uhlelo manje</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Igama: igama lomdlalo noma le-app</string>
+    <string name="activity_type_label">Uhlobo: umdlali uzenza njani (isb. “Ukudlala”, “Ukubuka”, “Ukulalela”)</string>
+    <string name="custom_activity_type_desc">Yenza ukweqiwa uhlobo lwenzenzo
+        oluzenzakalele. Isebenela ku-Media
+        ne-experimental RPC kuphela</string>
+    <string name="activity_type_invalid">Faka uhlobo lwenzenzo olusebenzayo
+        (0-5, ngaphandle kuka-4)</string>
+    <string name="activity_type_not_rich_presence">Isimo Esihlelwe Ngezifiso (4)
+        ne-Hang Status (6) azibonakali njengamakhadi e-Rich Presence</string>
+    <string name="activity_details_label">Imininingi: incazelo eyinhloko</string>
+    <string name="enter_details">Faka imininingi</string>
+    <string name="activity_state_label">Isimo: isimo sesibili</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Udlala umdlalo</string>
+    <string name="activity_listening_title">Uyamzelela i-%1$s</string>
+    <string name="activity_watching_title">U-bheka i-%1$s</string>
+    <string name="activity_competiting_title">Uphini na-%1$s</string>
+    <string name="activity_competitive">Okuncintisanayo</string>
+    <string name="activity_streaming_title">U-streama ku-%1$s</string>
+    <string name="activity_type_playing">Udlala</string>
+    <string name="activity_type_streaming">Ukusakaza</string>
+    <string name="activity_type_listening">Uyamzelela</string>
+    <string name="activity_type_watching">Uyabheka</string>
+    <string name="activity_type_custom_status">Isimo Esihlelwe Ngezifiso</string>
+    <string name="activity_type_competing">Okuncintisanayo</string>
+    <string name="activity_type_hang_status">Isimo se-Hang</string>
+    <string name="activity_type_auto">Ngokuzenzakalelayo</string>
+    <string name="activity_fallback_music">umculo</string>
+    <string name="activity_fallback_video">ividiyo</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Okuzenzakalayo · %1$s</string>
+    <string name="auto_detect_activity_type">Ukuthola uhlobo lwemsebenzi ngokuzenzakalayo</string>
+    <string name="auto_detect_activity_type_desc">Ezinye izinhlelo zemculo zithola umculo, kanti izinhlelo zevidiyo zithola ividiyo, ngakho YouTube Music akusabikadi ukubonakala njengomdlalo. Uhlobo olukhethiwe izinhlelo ezingabhali zihlaba njengolunye.</string>
+    <string name="activity_type_fallback_desc">Isetshenziselwa izinhlelo ezingaziwayo, kanye nazo zonke izinhlelo uma ukuthola ngokuzenzakalayo kukhutshiwe.</string>
+    <string name="custom_activity_status">Isimo somsebeni esilungisiwe</string>
+    <string name="custom_activity_status_desc">Ushintshela isimo somsebeni esizenzile</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Ku-inthanethi</string>
+    <string name="status_idle">Akukho okwenzakayo…</string>
+    <string name="status_dnd">Ungowazi</string>
+    <string name="status_invisible_offline">Ihlolwe futhi libonakaliswa njenge-offline</string>
+    <string name="status_offline">Kungaxhunyiwe</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Ipheshegi: ikhombisa usayizi nokukwazi kwephesh</string>
+    <string name="party_max">Usayizi olukhulu lwepheshegeni</string>
+    <string name="user_profile_party">(%1$d kuka %2$d)</string>
+    <string name="party_invalid_number">Usayizi lwepheshegeni kumele lube yonke</string>
+    <string name="party_less_than_zero">Usayizi lwepheshegeni kumele lube kunophezulu</string>
+    <string name="party_greater_than_max">Usayizi lwamanje lwepheshegeni alunokwedela usayizi olukhulu</string>
+    <string name="party_max_cannot_be_empty">Usayizi olukhulu lwepheshegeni alunokuba lize</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Vumela izikhathi</string>
+    <string name="activity_start_timestamps">Isikhathi esiqala</string>
+    <string name="activity_stop_timestamps">Isikhathi esiphelele</string>
+    <string name="start_timestamp_ms">Isikhathi sokuqala (ngemillisecond)</string>
+    <string name="end_timestamp_ms">Isikhathi sopheli (ngemillisecond)</string>
+    <string name="timestamp_mode">Imo yesikhathi</string>
+    <string name="timestamp_mode_default">Izinto/Hlelo (okuzenzekelayo)</string>
+    <string name="timestamp_mode_current">Kufanana nesikhathi samanje usuku</string>
+    <string name="timestamp_mode_custom">Olungisiwe</string>
+    <string name="time_elapsed">%1$s isedlile</string>
+    <string name="time_left">%1$s isasele</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Iph-platform yomsebeni</string>
+    <string name="platform_none_desktop">Akukho (i-desktop)</string>
+    <string name="platform_desktop">I-desktop</string>
+    <string name="platform_web">I-web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Izinkiniso ze-RPC</string>
+    <string name="button1_label">Umsebeni womuntu 1</string>
+    <string name="button1_url">I-URL ye-button 1</string>
+    <string name="button2_label">Umsebeni womuntu 2</string>
+    <string name="button2_url">I-URL ye-button 2</string>
+    <string name="activity_button_max_character">Umugwa wamagama uhlaka 31</string>
+    <string name="use_custom_buttons">Sebenzisa izinkiniso zakho</string>
+    <string name="use_custom_buttons_desc">Sebenzisa amabhathoni akhethekile ukubonisa ku-Media ne-AppDetection RPC</string>
+    <string name="stream_url">I-URL yomucu</string>
+    <string name="stream_url_info">Amagu URL asuka ku-https://twitch.tv/ ne-https://youtube.com/ kuphela asebenzeka.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">I-URL Yemininingwane</string>
+    <string name="rpc_state_url">I-URL Yesimo</string>
+    <string name="rpc_large_url">I-URL Yesithombe Esikhulu</string>
+    <string name="rpc_small_url">I-URL Yesithombe Esincane</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Isithombe esikhulu somsebeni</string>
+    <string name="small_image">Isithombe esincane somsebeni</string>
+    <string name="large_text">Umbhalo olukhulu somsebeni</string>
+    <string name="small_text">Umbhalo oluncane somsebeni</string>
+    <string name="browse_files">Buka amafayela</string>
+    <string name="upload_image">Layisha isithombe</string>
+    <string name="show_cover_art">Bonisa isiphahla</string>
+    <string name="show_cover_art_desc">Bonisa isiphahla se-album njengesithombe esikhulu</string>
+    <string name="rpc_hide_cover_art">Fihla Izithombe Zebhokisi</string>
+    <string name="rpc_hide_cover_art_desc">Bonisa umbhalo kuphela kuzo zonke izinhlobo
+        ze-RPC (Media, Custom, Console, Manual). Izibhokisi
+        ngeke zibonakale kwi-Discord.</string>
+    <string name="rpc_default_cover_art_large">Ibhokisi Elikhulu Elizenzakalele</string>
+    <string name="rpc_default_cover_art_large_desc">I-URL yesithombe esisetshenziswa njengesithombe
+        esikhulu uma isaziso singenasithombe</string>
+    <string name="rpc_default_cover_art_small">Ibhokisi Elicane Elizenzakalele</string>
+    <string name="rpc_default_cover_art_small_desc">I-URL yesithombe esisetshenziswa njengesithombe
+        esincane uma isaziso singenasithombe</string>
+    <string name="use_low_res_icon">Sebenzisa imifanekelo ephantsi</string>
+    <string name="use_low_res_icon_desc">Sebenzisa isithonjana se-app esinokuncane kokusobala
+        ukubonisa ku-RPC (vula lokhu uma i-RPC iyaqhephuka). Lokhu kuzosetwa
+        nakwi-Apps.</string>
+    <string name="delete_saved_icon_urls">Susa izixhumi zemifanekelo ezisavele</string>
+    <string name="delete_saved_icon_urls_desc">Susa ama-URL esithonjana se-app agciniwe emafayeleni
+        asendaweni (Sebenzisa lokhu kuphela uma kudingeka ngoba kuzothumela
+        izithombe ezinkonjweni ze-Discord futhi kuzodla idatha eningi)</string>
+    <string name="use_imgur_desc">Sebenzisa i-Imgur njengomuntu othile wemifanekelo.</string>
+    <string name="set_imgur_client_id">Beka i-ID yomuntu we-Imgur</string>
+    <string name="set_imgur_client_id_desc">Uma izithombe zingabeki usebenzisa i-Imgur,
+        ungazama ukubeka owakho i-Client ID</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Ukubuka i-RPC</string>
+    <string name="config_name">Igama lesilungiselelo</string>
+    <string name="config_name_empty">Igama lesilungiselelo alinokuba lize</string>
+    <string name="load_config">Layisha emafayelini</string>
+    <string name="save_config">Gcina isilungiselelo</string>
+    <string name="delete_configs">Susa isilungiselelo</string>
+    <string name="share_config">Yabelana isilungiselelo</string>
+    <string name="select_a_config">Khetha isilungiselelo</string>
+    <string name="configs_directory">Isiqondiso sezingiselelo</string>
+    <string name="custom_rpc_directory">Isiqondiso sokugcina izilungiselelo ze-Custom RPC</string>
+    <string name="select_directory">Khetha isiqondiso</string>
+    <string name="saved_config_toast">Ukugcinwa kwe &quot;%1$s&quot; kwenziwe ngempumelelo</string>
+    <string name="error_saving_config_toast">Iphutha ekusavelweni izilungiselelo</string>
+    <string name="delete_config_successfully_toast">%1$s isuswe ngempumeliso</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Beka isimo sokugcina sisebenzile
+        emibolweni ye-Custom RPC</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Misa ngokuzenzekelayo imibholo
+        ye-Custom RPC ivela ekuhlelweni kokugcina okusebenzile</string>
+    <string name="copy_to_custom_rpc">Kopisa ku-Custom RPC</string>
+    <string name="copy_to_custom_rpc_desc">Kopisa ukubukwayo kwe-media/manje ku-editor
+        ye-Custom RPC</string>
+    <string name="copied_to_custom_rpc">Kukhishwe kwesimo se-Custom RPC</string>
+    <string name="copy_to_custom_rpc_no_presence">Akukho okukuphekayo ukukopisha</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Ibhodi Le-Custom RPC</string>
+    <string name="custom_rpc_board_open">Vula Ibhodi Le-Custom RPC</string>
+    <string name="custom_rpc_board_open_desc">Phatha futhi uvule amabhodi okubukwayo
+        akhethekile</string>
+    <string name="custom_rpc_board_add">Faka Ibhodi</string>
+    <string name="custom_rpc_board_edit">Hlela Ibhodi</string>
+    <string name="custom_rpc_board_delete">Susa Ibhodi</string>
+    <string name="custom_rpc_board_activate">Vula</string>
+    <string name="custom_rpc_board_deactivate">Cima</string>
+    <string name="custom_rpc_board_label">Ilebula Lebhodi</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">I-Custom RPC</string>
+    <string name="rpc_tab_console_presets">I-Console RPC</string>
+    <string name="rpc_tab_console_presets_desc">Khetha okusethiwe ukuze ulungise i-Console RPC ngokushesha. Ungabhulisa inani ngayinye ngemuva kuthe Custom RPC ithebhu.</string>
+    <string name="rpc_tab_back_to_settings">Buyela kuzilungiseliso ze Custom RPC</string>
+    <string name="console_options_title">Izinketho Ze-Console RPC</string>
+    <string name="console_presets_title">Ama-preset</string>
+    <string name="console_games_title">Imidlalo</string>
+    <string name="console_preset_games">Imidlalo ehhleliwe</string>
+    <string name="console_detected">Kutholwe</string>
+    <string name="console_detected_in_game">Ngaphakathi komdlalo</string>
+    <string name="console_detected_games">Imidlalo Ehloliwe</string>
+    <string name="console_detected_hint">Cindisha ukuze usebenzise lo mdlalo we-Console RPC</string>
+    <string name="console_game_selected">%1$s ikhethiwe ye-Console RPC</string>
+    <string name="console_auto_detect">Ukuthola i-DroidDeck / Eden ngokuzenzakalayo</string>
+    <string name="console_include_spoofed">Faka ukwengeziyo ukuthi</string>
+    <string name="console_preset_name">Igama Le-preset</string>
+    <string name="console_preset_new">I-preset Elisha</string>
+    <string name="console_preset_edit">Hlela i-preset</string>
+    <string name="console_preset_applied">I-preset isisetshenzisiwe</string>
+    <string name="console_preset_delete_title">Susa i-preset?</string>
+    <string name="console_preset_delete_desc">I-preset izosuswa ohlwini. Ama-preset asefakwe
+        ngaphakathi awakwazi ukususwa.</string>
+    <string name="console_preset_embedded">Okufakwe ngaphakathi</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Ukukhetha kuhlelo</string>
+    <string name="app_preferences">Izilungiselelo zohlelo</string>
+    <string name="app_preferences_desc">Khetha izinhelo ezisebenzayo ku-Manual RPC</string>
+    <string name="turn_on_all_apps">Vula zonke ama-app</string>
+    <string name="turn_on_all_apps_desc">Vula i-Media RPC yayo yonke i-app</string>
+    <string name="turn_off_all_apps">Cima zonke ama-app</string>
+    <string name="turn_off_all_apps_desc">Cima i-Media RPC yayo yonke i-app</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Vumela igama lomculi</string>
+    <string name="enable_album_name">Vumela igama le-album</string>
+    <string name="show_app_icon">Bonisa isithombe somhlelo</string>
+    <string name="show_channel_icon">Bonisa Isithonjana Sesiteshi</string>
+    <string name="show_channel_icon_desc">Bonisa isithonjana somabonakude/iziteshi njengesithombe esincane (umabonakude/umculo wesiteshi esisodwa kuphela)</string>
+    <string name="show_playback_state">Bonisa isimo sokudlala</string>
+    <string name="show_song_as_title">Bonisa umculo njengesihloko</string>
+    <string name="show_app_name_in_details">Bonisa Igama Le-app Emininingwane</string>
+    <string name="show_app_name_in_details_desc">Faka \&quot; • igama le-app\&quot; emugqeni wemininingwane
+        (umugqa 2) wokubukwayo kwe-media RPC</string>
+    <string name="media_rpc_use_apps_rpc">Bonisa Ama-app Nemidlalo</string>
+    <string name="media_rpc_use_apps_rpc_desc">Uma akukho media ephuzwa, bonisa uhlelo
+        lokusebenza noma umdlalo ovuliwe manje njengenzenzo yakho
+        ye-Discord</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Faka inkiniso ye-Media</string>
+    <string name="use_youtube_button_desc">Faka ngokuzenzekelayo ibhathoni okungayicindezela
+        (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic)
+        uma udlala imidiya</string>
+    <string name="link_to_artist_channel">Isixhumi esiqhubekayo nomugela womculi</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Vumela i-Manual RPC ukuthola izinhelo ezisebenzayo</string>
+    <string name="manual_rpc_detect_media">Vumela i-Manual RPC ukuthola ukudlalwa kwemezinto</string>
+    <string name="manual_rpc_detect_artist">Vumela i-Manual RPC ukubonisa igama lomculi</string>
+    <string name="manual_rpc_detect_album">Vumela i-Manual RPC ukubonisa igama le-album</string>
+    <string name="manual_rpc_title_toggle">Isihloko</string>
+    <string name="manual_rpc_title_toggle_desc">Bonisa ulwazi lwengoma esihlokweni senzenzo
+        esikhundleni segama le-app</string>
+    <string name="title_source_song">Igana lomculo</string>
+    <string name="title_source_artist">Umculi</string>
+    <string name="rpc_settings_button_configs">Izilungiselelo zezinkiniso ze-Media ne-AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Igama Le-app</string>
+    <string name="completion_app_name_detected">Igama lomhlelo olutholakile</string>
+    <string name="completion_media_title">Isihloko somculo/ividiyo</string>
+    <string name="completion_media_artist">Umculi omkhulu</string>
+    <string name="completion_media_author">Umculi omkhulu wemibhalo</string>
+    <string name="completion_media_album">Igama le-album</string>
+    <string name="completion_media_album_artist">Umculi we-album</string>
+    <string name="completion_media_duration">Ubude bemculo</string>
+    <string name="completion_media_writer">Umbhali wemibhalo</string>
+    <string name="completion_media_composer">Umbongi</string>
+    <string name="completion_battery">Izinga lokuphili</string>
+    <string name="completion_playback">Isimo sokudlala</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Ngena nge-Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Ngena ngaphandle kwalokhu i-App ye-Discord yezakhiwo</string>
+    <string name="paste_account_token">Namathisela ithokhini ye-akhawunti yakho ngokwesandla</string>
+    <string name="logged_in">Ungenile</string>
+    <string name="logout">Phuma</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">I-ID yohlelo</string>
+    <string name="custom_application_id">I-ID yesihlo Discord esilungisiwe</string>
+    <string name="custom_application_id_desc">Ushintshela i-ID yesihlo Discord esizenzile</string>
+    <string name="application_id_invalid">Sicela ungenise i-ID yohlelo elilungile</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Indlela yokuxhumana</string>
+    <string name="rpc_connection_method_desc">Khetha ukuthi Kizzy luxhumana ne-Discord</string>
+    <string name="currently_using">Okusetshenziswa manje: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (i-akhawni lakho le-Discord)</string>
+    <string name="rpc_connection_method_local">Ithuluzi le-Discord lendawo (akukho ukungena)</string>
+    <string name="discord_oauth2_authorize">Xhumana ne-Discord</string>
+    <string name="discord_oauth2_authorize_desc">Vumela i-Kizzy ukubonisa umsebenzi wakho ku-profaili yakho ye-Discord</string>
+    <string name="discord_oauth2_client_id">I-Discord OAuth Client ID</string>
+    <string name="discord_oauth2_client_id_desc">I-ID yohlelo le-Discord (Client ID) engakhethiwe esuka ku-https://discord.com/developers/applications. Shiya okungenalutho ukusebenzisa ukuhlanganiswa kwe-Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">I-App ye-RPC %1$s</string>
+    <string name="tap_to_authorize_app">Cindezela ukuvumela i-app %1$s</string>
+    <string name="authorized_app">Kugunyaziwe • i-app %1$s</string>
+    <string name="rpc_app_authorized_toast">I-app ye-RPC %1$s igunyaziwe</string>
+    <string name="authorization_failed">Ukugunyaza kuhlulekile</string>
+    <string name="unexpected_error">Iphutha elingalindileke: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">I-prophile yomsebenzisi</string>
+    <string name="go_to_profile">Yiya ku-prophile</string>
+    <string name="user_profile_bio">NGAMANA</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Ayikho ibhayobhayo okwamanje.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Ibhayobhayo ayitholakali nge-Discord OAuth2.
+        Ngena ngethokhini ye-akhawunti ukubonisa.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Buka Ibhayobhayo Ephelele</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Bonisa Okuncane</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Vula Ukubuka Kwe-RPC</string>
+    <string name="user_profile_special_button">Inkiniso elikhethekile</string>
+    <string name="user_profile_error">Akwuphumele ukuhlola i-prophile yomsebenzisi:</string>
+    <string name="no_internet_user_profile">Akukho uxhunxwano lwe-inthanethi. Zamezela emva.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Ithemu emnyama</string>
+    <string name="amoled_theme">Ithemu ye-AMOLED</string>
+    <string name="follow_system">Landela uhlelo</string>
+    <string name="dynamic_color">Icolor ephucukile</string>
+    <string name="dynamic_color_desc">Sebenzisa imibala ye-backdrop</string>
+    <string name="primary_color">Icolor ephambili</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Isitayela seThimba</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Khetha uhlelo lokuklama olusetshenziswa kulo lonke
+        uhlelo lokusebenza</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Ukulungiselela</string>
+    <string name="setup_desc">Ngaphambi kokuthuthukela phambili, kunconywa ukwenza
+        izinyathelo ezidingekayo ukuze uqinisekise ukuthi zonke izici
+        zokusebenza zisebenza.</string>
+    <string name="discord_setup_title">Ngaphambi kokuba qale</string>
+    <string name="discord_setup_desc">Uqinisekise ukuthi i-Discord ivumela umsebenzi wakho ukubonakala ku-prophile yakho.</string>
+    <string name="discord_step1_title">Isinyathelo 1: Vula izilungiselelo zokubucwaningi</string>
+    <string name="discord_step1_content">Vula i-app ye-Discord → cindisha isithombe sakho ("Wena") → cindisha Izilungiselelo (⚙️) → skroliya phansi bese ucindisha "Umsayezo kanye Nezokuxhumana" (noma "Ubucwaningi bemsebenzi" emVERSIONS ezindala).</string>
+    <string name="discord_step2_title">Isinyathelo 2: Vula ukwabelana nomsebenzi</string>
+    <string name="discord_step2_content">Thola "Ukwabelana nomsebenzi wami" bese uyakuvula. Ngaphansi kwe"Ukuthi ngabelana nomsebenzi nini", khetha "Ukwabelana emisebenzini yonke". Skroliya ku-"Izinsiza zami" bese uvula izinsiza ofuna ukuthi isimo sakho sibonakale.</string>
+    <string name="discord_step3_title">Isinyathelo 3: Bheka isimo sakho se-inthanethi</string>
+    <string name="discord_step3_content">Cindisha isimo lakho (ngaphansi kwegama lakho) bese ukhetha Ku-inthanethi, Akukho okwenzakayo noma Ungomi. ⚠️ Ungasebenzisi Ukuxhweka — Discord ifihla umsebenzi wa Kizzy uma unguxhweka.</string>
+    <string name="discord_tip_title">Uthola "Ukwabelana nomsebenzi wami"?</string>
+    <string name="discord_tip_content">Ezinye izinguqulo zemobha ze-Discord zifihla lo switch. Vula i-discord.com ku-Chrome → nika i-sitesi ye-Desktop → ngena ngemilayezo → Izilungiselelo (⚙️) → Ubucwaningi bemsebenzi → vula "Ukwabelana nomsebenzi wami".</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Imvume iyadingekile</string>
+    <string name="permission_granted">Inikwa</string>
+    <string name="permission_not_granted">Akikunikezwa, ucindize ukuze unike imvume</string>
+    <string name="grant_permission">Nika imvume</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Ufinyezo lokugcina</string>
+    <string name="request_for_storage_access">Imvume ye-Storage idingeka ukuze izici zokumisa
+        zisebenze. Ngiyacela unikeze imvume.</string>
+    <string name="text_after_permission_denied">Ukufinyelela kwe-Storage kubalulekile kule app ukugcina
+        amafayela eziteshini ezivulekile. Ngiyacela unikeze imvume.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Imvume yezaziso</string>
+    <string name="usage_access">Ufinyezo lokusebenzisa luyidingekile</string>
+    <string name="usage_access_desc">Uhlelo ludinga ufinyezo lokusebenzisa ukuze luthole uhlelo olusebenzayo manje</string>
+    <string name="allow_usage_access">Vumela Ukufinyelela Kokusetshenziswa</string>
+    <string name="allow_usage_access_desc">Isinyathelo 2: Vula izilungiselelo zokufinyelela
+        kokusetshenziswa bese uvula u-Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Ukufinyelela kokusetshenziswa kuyadingeka ekuhloleni kwe-app RPC. Ngiyacela unikeze emilayeleni ye-Settings.</string>
+    <string name="post_notification">Thumela isaziso</string>
+    <string name="request_for_post_notification">Nika imvume yokubonisa izaziso</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Ukulungisa Ibhethri</string>
+    <string name="battery_optimization_desc">Gcina i-Kizzy isebenza ngemuva ukuze i-Discord
+        Rich Presence ingapheli emva kwesikathi</string>
+    <string name="battery_optimization_unrestricted">Okungenamkhawulo</string>
+    <string name="battery_optimization_restricted">Okuncishisiwe</string>
+    <string name="background_data_usage">Ukusetshenziswa kwedatha yangemuva</string>
+    <string name="background_data_usage_desc">Vumela i-Kizzy ukuthi isebenzise idatha yeselula ngemuva ukuze I-Rich Presence iqhubeke nokusebenza ngenkathi uhlelo lokusebenza luvaliwe</string>
+    <string name="background_data_usage_allowed">Kuvunyelwe</string>
+    <string name="background_data_usage_restricted">Kukhawulelwe</string>
+    <string name="background_data_open_settings">Vula izilungiselelo zedatha</string>
+    <string name="background_data_settings_error">Ayikwazi ukuvula izilungiselelo zedatha yangasemuva kule divayisi</string>
+    <string name="background_data_fallback_hint">Uma idivayisi yakho ivule ulwazi lohlelo lokusebenza, bheka idatha yasemuva, ukusetshenziswa kwedatha, noma isilondolozi sebhethri / sohlelo lokusebenza bese uvumela umsebenzi ongemuva.</string>
+    <string name="use_a_vpn_desc">Ukungena kwe-Discord kungase ungasebenzi elizweni lakho ngaphandle kwe-VPN/DPI.
+        Ngiyacela usebenzise i-VPN/DPI ukuze uqhubeke.</string>
+    <string name="user_data_policy">Lo hlelo alukusiza iqedo yedata yomsebenzisi</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Amarekhodi</string>
+    <string name="pause_logs">Misa amarekhodi</string>
+    <string name="resume_logs">Qhubeka namarekhodi</string>
+    <string name="filter_logs">Hluza amarekhodi</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Yiya phezulu</string>
+    <string name="jump_to_bottom">Yiya phansi</string>
+    <string name="save_logs_to_file">Songa amarekhodi kwifayela</string>
+    <string name="logs_saved_toast">Amarekhodi asonjathelwe ku-%1$s</string>
+    <string name="logs_save_error">Akuphezu ukusonga amarekhodi</string>
+    <string name="tap_to_collapse">Cindezela ukuphutha</string>
+    <string name="app_crashed">Uhlelo lususekile</string>
+    <string name="share_crash_logs">YABELANA AMAREKHODI</string>
+    <string name="share_crash_logs_desc">Ngiyacela uthumele amalogi esiteshi se-Discord
+        nilandele lo mqondo olandelayo :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Umlando woshintshiso</string>
+    <string name="update_check_for_update">Iyabheka izokubuyekeziwe…</string>
+    <string name="update_no_updates_available">Akukho okubuyekeziwe</string>
+    <string name="update_installing">Iyafakwa…</string>
+    <string name="update_download_error">Ukulanda akuphumele. Zamezela futhi.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">I-Delta iyalandwa</string>
+    <string name="ota_stage_applying_delta">I-Delta iyafakwa</string>
+    <string name="ota_stage_downloading_entry_bundle">I-Entry Bundle iyalandwa</string>
+    <string name="ota_stage_applying_entry_delta">I-Entry Delta iyafakwa</string>
+    <string name="ota_stage_rebuilding_apk">I-APK iyakhiwa kabusha</string>
+    <string name="ota_stage_downloading_update">Isibuyekezo siyalandwa</string>
+    <string name="ota_stage_verifying_checksum">I-checksum iyahlolwa</string>
+    <string name="ota_update_ready">Isibuyekezo sikulungele</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) kulungele ukufakwa.</string>
+    <string name="ota_reconstructed_delta">Yakhiwe kabusha ngophathi lwe-ABI delta &amp; yahlolwa.</string>
+    <string name="ota_full_apk_verified">I-APK ephelele ilandwe &amp; yahlolwa.</string>
+    <string name="ota_install">Faka</string>
+    <string name="ota_update_error">Iphutha Lesibuyekezo</string>
+    <string name="update_status_ready">Kulungele</string>
+    <string name="update_status_preparing_delta">Kulungiswa uphathi lwe-entry-delta...</string>
+    <string name="update_status_downloading_full">Kulandwa i-APK ephelele yenguqulo...</string>
+    <string name="update_status_patched_ready">I-APK elungisiwe kulungele ukufakwa</string>
+    <string name="update_status_full_ready">I-APK ephelele kulungele ukufakwa</string>
+    <string name="update_status_update_ready">Isibuyekezo kulungele ukufakwa</string>
+    <string name="update_status_installing">Kuvulwa umfaki wephakethe...</string>
+    <string name="update_status_failed">Isibuyekezo asiphumelelanga</string>
+    <string name="update_install_delta">Faka i-Delta</string>
+    <string name="update_install_apk">Faka i-APK</string>
+    <string name="update_unable_launch_installer">Ayikwazi ukuvula umfaki</string>
+    <string name="update_prepare_failed">Ayiphumelelanga ukulungisa isibuyekezo</string>
+    <string name="update_enable_unknown_apps">Sicela uvumele \'Faka ama-app angaziwayo\' ku-Kizzy, bese uzamezela futhi.</string>
+    <string name="update_entry_delta_fallback">Ukufakwa kwe-entry-delta akuqediwe; i-APK ephelele iyalandwa.</string>
+    <string name="apk_missing_or_unreadable">Ifayela le-APK alitholakali noma alikufundwa: %1$s</string>
+    <string name="apk_fileprovider_error">Iphutha le-path ye-FileProvider: %1$s</string>
+    <string name="apk_no_installer">Akukho mfaki wephakethe le-Android otholakalayo kule divayisi</string>
+    <string name="apk_permission_denied">Imvume eyenqatshelwe uma kuvulwa umfaki we-APK</string>
+    <string name="apk_installer_launch_failed">Ayikwazanga ukuvula umfaki we-APK</string>
+    <string name="apk_unknown_sources_error">Ayikwazi ukuvula izilungiselelo zama-app angaziwayo</string>
+    <string name="auto_check_update">Hlola isibuyekezo ngokuzenzakalelayo</string>
+    <string name="auto_check_update_desc">Hlola izinguqulo ezintsha ze-app ngokuzenzakalelayo uma iqala.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Buka indawo ye-GitHub</string>
+    <string name="github_latest_release">&quot;Ukukhululwa okusezingeni eliphezulu &quot;</string>
+    <string name="github_latest_release_desc">Bheka inguqulo emva kushintshwa</string>
+    <string name="github_discussions">Ingxoxo ze-GitHub</string>
+    <string name="github_discussions_desc">Buza imibuzo, bika amaphutha noma yabelana ngempendulo</string>
+    <string name="github_issue">Isinkinga se-GitHub</string>
+    <string name="github_issue_desc">Thumela isinkinga sokubika iphutha noma ucelo lomsebenzi</string>
+    <string name="privacy_policy">Umgqatelo wemvuso</string>
+    <string name="privacy_policy_desc">Bheka umgqatelo wemvuso</string>
+    <string name="credits">Ukwabonakazi</string>
+    <string name="credits_desc">Ukwabonakazi izincwadi ezisetshenzisiwe nabab contribute</string>
+    <string name="design_credits">Ukwabonakazi kwakusan</string>
+    <string name="contributors">Abab contribute</string>
+    <string name="drawer_subtitle_help">USIZO</string>
+    <string name="drawer_faq">Imibuzo Evame Ukubuzwa</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Vula I-Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Igama Lomsebenzisi</string>
+    <string name="lastfm_password">Iphasiwedi</string>
+    <string name="lastfm_login">Ngena</string>
+    <string name="lastfm_logout">Phuma</string>
+    <string name="lastfm_get_token">Thola Ithokhini</string>
+    <string name="lastfm_get_session">Thola i-Session</string>
+    <string name="lastfm_authenticated">Iqinisekisiwe</string>
+    <string name="lastfm_not_authenticated">Ayiqinisekisiwe</string>
+    <string name="lastfm_show_password">Bonisa iphasiwedi</string>
+    <string name="lastfm_hide_password">Fihla iphasiwedi</string>
+    <string name="login_with_username_password">Ngena ngegama lomsebenzisi nephasiwedi</string>
+    <string name="lastfm_authorize_toast">Gunyaza esikwebini, bese uchofoza Thola i-Session</string>
+    <string name="lastfm_enter_credentials">Faka igama lomsebenzisi nephasiwedi kuqala</string>
+    <string name="lastfm_get_session_failed">Ukuthola i-session ye-Last.fm kuhlulekile: %1$s</string>
+    <string name="lastfm_login_failed">Ukungena kwe-Last.fm kuhlulekile</string>
+    <string name="lastfm_login_failed_detail">Ukungena kwe-Last.fm kuhlulekile: %1$s</string>
+    <string name="lastfm_logged_in">Ungenile ku-Last.fm</string>
+    <string name="lastfm_logged_in_as">Ungenile ku-Last.fm njengo-%1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Vula I-Libre.fm</string>
+    <string name="librefm_api_key">I-Libre.fm API Key</string>
+    <string name="librefm_secret">I-Libre.fm API Secret</string>
+    <string name="librefm_username">I-Libre.fm Igama Lomsebenzisi</string>
+    <string name="librefm_password">I-Libre.fm Iphasiwedi</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Vula I-ListenBrainz</string>
+    <string name="listenbrainz_user_token">Ithokhini Yomsebenzisi</string>
+    <string name="listenbrainz_user_token_desc">Thola ithokhini yakho ku-https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Ithokhini Yomsebenzisi Ye-ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Vula iprofaili yakho ye-ListenBrainz nge-AuthTabIntent, kopisha Ithokhini Yomsebenzisi yakho, bese unamathisela ngaphansi.</string>
+    <string name="open_listenbrainz_profile">Vula Iprofaili Ye-ListenBrainz</string>
+    <string name="connected_as">Ixhunyiwe njengo-%1$s</string>
+    <string name="verify_and_save">Hlola &amp; Gcina</string>
+    <string name="listenbrainz_enter_token_first">Faka ithokhini yakho yomsebenzisi ye-ListenBrainz kuqala</string>
+    <string name="listenbrainz_token_saved">Ithokhini ye-ListenBrainz igciniwe</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Bonisa Usayizi Olusebenzayo Lweqembu</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Ibhodi Lamarekhodi Le-Discord</string>
+    <string name="discord_leaderboard_desc">Thumela ibhodi esiteshi se-Discord</string>
+    <string name="discord_leaderboard_enabled">Vula Ibhodi Lokuqala Le-Discord</string>
+    <string name="discord_leaderboard_bot_token">Ithokhini Yebhodi</string>
+    <string name="discord_leaderboard_bot_token_desc">Ithokhini yebhodi ye-Discord enokufinyelela
+        kwesiteshi</string>
+    <string name="discord_leaderboard_channel_id">I-Siteshi ID</string>
+    <string name="discord_leaderboard_channel_id_desc">I-Discord siteshi ID yezethulo zebhodi</string>
+    <string name="discord_leaderboard_interval">Isikhathi Sezibuyekezo (imizuzu)</string>
+    <string name="discord_leaderboard_interval_desc">Ukuruphulwa kanjani izibuyekezo zebhodi</string>
+    <string name="discord_leaderboard_max_entries">Okuninzi Okungangeniswa</string>
+    <string name="discord_leaderboard_max_entries_desc">Inani elikhulu lokungenisa ngesikhathi esisodwa</string>
+    <string name="discord_leaderboard_title">Isihloko Sebhodi</string>
+    <string name="discord_leaderboard_title_desc">Isihloko sokufakwa</string>
+    <string name="discord_leaderboard_description">Incazelo</string>
+    <string name="discord_leaderboard_description_desc">Incazelo yokufakwa</string>
+    <string name="discord_leaderboard_submit_score">Thumela Amaphuzu</string>
+    <string name="discord_leaderboard_submit_score_desc">Thumela ngokwesandla amaphuzu ebhodi</string>
+    <string name="discord_leaderboard_connection">Ukuxhunywa</string>
+    <string name="discord_leaderboard_embed">Ukufaka</string>
+    <string name="discord_leaderboard_updates">Izibuyekezo</string>
+    <string name="discord_leaderboard_top_entries">Okuphezulu</string>
+    <string name="discord_leaderboard_no_entries">Ayikho amaphuzu athunyiwe okwamanje.</string>
+    <string name="discord_leaderboard_post_now">Thumela Manje</string>
+    <string name="discord_leaderboard_post_now_desc">Thumela ibhodi lamanje esiteshi esihlelwe</string>
+    <string name="discord_leaderboard_post_success">Ibhodi lithunyiwe</string>
+    <string name="discord_leaderboard_post_failed">Ibhodi alikwazanga ukuthunyelwa. Hlola
+        ithokhini yebhodi, i-siteshi ID nemvume.</string>
+    <string name="discord_leaderboard_no_scores">Ayikho amaphuzu okuthumela okwamanje.</string>
+    <string name="discord_leaderboard_config_missing">Faka ithokhini yebhodi ne-siteshi ID
+        ukuze uqale ukuthumela</string>
+    <string name="discord_leaderboard_invalid_value">Faka inani elilungele</string>
+    <string name="discord_leaderboard_player_name">Igama Lomdlali</string>
+    <string name="discord_leaderboard_score">Amaphuzu</string>
+    <string name="discord_leaderboard_game_id_optional">I-Game ID (okukhethiwe)</string>
+    <string name="discord_leaderboard_score_saved">Amaphuzu athunyiwe</string>
+    <string name="discord_leaderboard_entry_points">%1$d amaphuzu</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Inqubo ye-Discord Gateway ayifundanga; uma kungenakufunda, kuya kuqhubeka futhi.</string>
+    <string name="api_key">Ikeyi ye-API</string>
+    <string name="api_secret">Isifingo esi-API</string>
+    <string name="activity_details">Izigaba zeMsebenzi</string>
+    <string name="activity_large_image">Isithombe esikhulu seMsebenzi</string>
+    <string name="activity_large_text">Ucwaningo olukhulu lweMsebenzi</string>
+    <string name="activity_name">Igama leMsebenzi</string>
+    <string name="activity_state">Isimo seMsebenzi</string>
+    <string name="activity_type">Uhlobo lweMsebenzi</string>
+    <string name="all_rpc_modes_off">Okonke konke bez-RPC bahlulekile</string>
+    <string name="app_detection">Ukwazi i-App</string>
+    <string name="apply_custom_presence">Sebenzisa isimo esikhuthazile</string>
+    <string name="artist_album">Umqwaliseli · Albhamu</string>
+    <string name="authorize">Vumisa</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Vumisa Discord Rich Presence Desktop (UnOfficial) enyuvesini yakho, kwanje uqhawuke 'ukugcina ukufaka'.</string>
+    <string name="auto_detect">Ukwazi ngenjalo</string>
+    <string name="bot_gateway">Gateway ye-Bot</string>
+    <string name="bot_gateway_is_ready">Gateway ye-Bot isebenza.</string>
+    <string name="bot_activity_updated">Isimo se-Bot sesishayiwe.</string>
+    <string name="bot_token">i-Token ye-Bot</string>
+    <string name="browser_tabs">i-Tabhi ze-Browser</string>
+    <string name="browser_opened_waiting_for_discord_authorization">I-Browser yavulwa. Umshini ucinga ukufundiswa kwe-Discord...</string>
+    <string name="canceling_browser_sign_in">Ukuqatshela ukufaka nge-Browser...</string>
+    <string name="channel">I-Channel</string>
+    <string name="connect">Xhumana</string>
+    <string name="connected_to_discord_desktop">Yiqinisekile kwe-Desktop yaseDiscord</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Uyayixhumana ne-Gateway yeDiscord njengobot...</string>
+    <string name="connecting_to_discord_desktop">Uyayixhumana ne-Desktop yaseDiscord...</string>
+    <string name="connecting">Uyayixhumana…</string>
+    <string name="custom_rpc_applied">i-RPC ekuthuthukisiwe yalandiwe.</string>
+    <string name="dark">Kubusika</string>
+    <string name="desktop_rpc">i-Desktop RPC</string>
+    <string name="desktop_activity_updated">Isimo se-Desktop sesishayiwe.</string>
+    <string name="detect_now">Khawulise manje</string>
+    <string name="detection">Ucwaningo</string>
+    <string name="detection_sources">Izindlela zocwaningo</string>
+    <string name="disconnect">Ushiyelana</string>
+    <string name="disconnected">Ushiyelaniwe</string>
+    <string name="disconnecting">Uyashiyelana...</string>
+    <string name="disconnecting_1">Uyashiyelana…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway yabadale inkonzo; client izoya ukuxhumanisa futhi.</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway inkonzo iyaphuma.</string>
+    <string name="discord_login">Ngeletha kuDiscord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">iSeshanthi yeOAuth yeDiscord isiphila; ngeletha futhi.</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 ngeletha yakhiwe.</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 ngeletha isiphila sikhathi.</string>
+    <string name="discord_bot_token">Discord bot ithekhi</string>
+    <string name="discord_dark">Discord themba mnyama</string>
+    <string name="discord_light">Discord themba mhlophe</string>
+    <string name="discord_login_was_cancelled">Discord ngeletha yakhiwe.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Ngoba RPC noma wamuyise lo mvelaphi yabo kune label kandi URL.</string>
+    <string name="enable_app_detection">Vumela ukuqonda izikhathi</string>
+    <string name="enter_a_discord_bot_token">Bhalela ithekhi le-bot ye-Discord.</string>
+    <string name="enter_a_listenbrainz_user_token">Bhalela ithekhi ye-wesayiva ye-ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Bhalela izifundo lezimo noma izimo zezimo kuya kuqala.</string>
+    <string name="enter_an_activity_name">Bhalela igama lezimo.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Qala nombolo ye-ID ye-Discord Application.</string>
+    <string name="field_urls">Fields URLs</string>
+    <string name="finish_sign_in">Vula ngeletha</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Vula kuqala le- authorization efihlangene we-browser.</string>
+    <string name="follow_system_language">Lungisa ulwimi lwesistimu</string>
+    <string name="idle_press_detect_now">Idle — Inqola Detect ngoku</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz akusebenzisi lo mthetho we-authorization.</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz ithekhi lihambelulwe.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz ithekhi ye-wesayiva kuthi ngaphandle kwa-browser authorization.</string>
+    <string name="listening_to_music">Uyangxoxa ngcwazi</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Ungelwe ngathi wesisiboti. Ithekhi lifaka encryption e-credential store ye-OS.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Uyephuma; ithekhi le-bot elihambelulwe liphinde.</string>
+    <string name="logging_out">Uyephuma…</string>
+    <string name="login">Ngeletha</string>
+    <string name="login_with_discord">Ngeletha kuDiscord</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Media timeline iyaphakeme i-time limits ye-Discord.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — desktop reproduction Kizzy Enhanced.</string>
+    <string name="no_about_me_text_is_set_on_this_account">Akukho umthwalo we-'about-me' owenziwe kweli nhloko yakho.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Akukho umthwalo we-avatar noma ibhaneri ye-profili oyenziwe ngenkqubo.</string>
+    <string name="no_media_detected_yet">Akukho media owaziwayo manje.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Akukho media owaziwayo. Awucwaningi kwe-application noma ibhayishekhi ekhawulekile.</string>
+    <string name="not_connected">Ayikhethiwe</string>
+    <string name="not_connected_1">Ayikhethiwe.</string>
+    <string name="not_logged_in">Ayikwazi ukuloga</string>
+    <string name="not_signed_in">Ayikwazi ukuloga</string>
+    <string name="numeric_application_id">Inombolo ye-Application ID</string>
+    <string name="open">Vala</string>
+    <string name="open_sign_in_link">Vala umqondo we-ukuloga</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Umqondo we-ukuloga we-Discord uvalelwe kwibhayishekhi yakho.</string>
+    <string name="opening_browser">Ibhayishekhi iyavalele…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Indlela ye-playback ingayikhiqiza isikhathi esingenakufika.</string>
+    <string name="profile">Profili</string>
+    <string name="profile_artwork_loaded_from_discord">Ubume bez-profili buyinjisiwe ngo-Discord.</string>
+    <string name="rpc_settings">RPC ezimisebenzi</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL-i ye-izibuthu ze-RPC kumele ikhawuleki HTTP noma HTTPS.</string>
+    <string name="remember_bot_token">Xoxa i-token ye-bot</string>
+    <string name="reset_to_english">Buyisa ku-IsiNgisi</string>
+    <string name="save_token">Hlola i-token</string>
+    <string name="saving">Kuhloliwe…</string>
+    <string name="scanning_for_media">Kuqhubiwa i-media…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling kumele kwenziwe umqondo we-trek kanye noma-nculazi.</string>
+    <string name="show_album_name">Yibona igama le-1ybomu</string>
+    <string name="show_artist_name">Yibona igama lomnculazi</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Login aphinde aphinde ngokuthi ufakwe i-inqaba ye-profili ye-Discord.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Uhamba kuzo Discord; i-token ye-OAuth2 yabuyisiwe.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Uhambe. Akukho i-session eyishicilelwe ye-OAuth2.</string>
+    <string name="signing_out_of_discord">Uhamba kuzo Discord...</string>
+    <string name="signing_out">Uhambe…</string>
+    <string name="starting_discord_oauth2_login">Uqhuba i-login ye-OAuth2 we-Discord...</string>
+    <string name="system_default">Isikhundla se-system</string>
+    <string name="update_presence">Hlola isimo</string>
+    <string name="user_token">i-token yomsebenzisi</string>
+    <string name="asset_key_or_url">ikeyi ye-aset noma URL</string>
+    <string name="hover_text">umuthi ngendlela yokuchaza</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings i-token</string>
+</resources>

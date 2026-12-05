@@ -1,0 +1,762 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy ātrā poga</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Laipni varēts</string>
+    <string name="features">Funkcionalitāte</string>
+    <string name="account">Konts</string>
+    <string name="display">Ekraņš</string>
+    <string name="about">Par</string>
+    <string name="settings">Iestatījumi</string>
+    <string name="advanced_settings">Papildinātas iestatījumi</string>
+    <string name="general_settings">Pamata iestatījumi</string>
+    <string name="language">Valoda</string>
+    <string name="version">Versija</string>
+    <string name="more">Vairāk</string>
+    <string name="coming_soon">Drīzumā</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Ieslēgts</string>
+    <string name="state_off">Izslēgts</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Jā</string>
+    <string name="cancel">Atcelt</string>
+    <string name="confirm">Apstiprināt</string>
+    <string name="save">Saglabāt</string>
+    <string name="delete">Dzēst</string>
+    <string name="clear">Dzēst</string>
+    <string name="clear_all_fields">Notīrīt visus laukus</string>
+    <string name="copy">Kopēt</string>
+    <string name="copied_to_clipboard">Kopēts starpliktuvē</string>
+    <string name="paste">Ielīmēt</string>
+    <string name="update">Atjaunināt</string>
+    <string name="restart">Atkārtoti sākt</string>
+    <string name="stop">Noliet</string>
+    <string name="exit">Iziet</string>
+    <string name="skip">Izlaisti</string>
+    <string name="search">Meklēt</string>
+    <string name="search_placeholder">Meklēt…</string>
+    <string name="selected">Izvēlēts</string>
+    <string name="are_you_sure">Vai esi pārliecināts?</string>
+    <string name="retry">Mēģini atkārtoti</string>
+    <string name="learn_more">Uzzini vairāk</string>
+    <string name="mandatory">Nepieciešams</string>
+    <string name="optional">Izvēlēts</string>
+    <string name="auto_scroll">Automātiskā pārskatīšana</string>
+    <string name="compact_mode">Kompaktiskais režīms</string>
+    <string name="developer_mode">Izstrādātāja režīms</string>
+    <string name="idling_notification">Inaktīvs…</string>
+    <string name="no_internet_connection">Nav interneta savienojuma</string>
+    <string name="unknown_error">Radās nezināma kļūda</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Pievienot RPC</string>
+    <string name="home_add_rpc_tooltip">Pievienot jaunu RPC vienību (multivides, manuālu vai pielāgotu)</string>
+    <string name="add_rpc_select_type">Izvēlieties RPC tipu:</string>
+    <string name="choose_rpc">Izvēlies RPC</string>
+    <string name="rich_presence_active">Rich Presence aktīvs</string>
+    <string name="stop_rpc">Noliet RPC</string>
+    <string name="stop_rpc_toast">Visi pakalpojumi apturēti</string>
+    <string name="service_enabled">Pakalpojums ieslēgts</string>
+    <string name="hide_on_pause">Slēpt RPC pauzes laikā</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Lietotņu atklāšana RPC</string>
+    <string name="app_detection_rpc_details">Kizzy ļauj kopīgot savu pašreizējo aktivitāti Discord, izmantojot Lietotņu atklāšana RPC, nosakot, kuru lietotni izmantojat ierīcē.</string>
+    <string name="enable_app_detection_rpc">Iespēlēt lietotņu atklāšanu RPC</string>
+    <string name="start_app_detection_rpc">Sākt lietotņu noteikšanu RPC</string>
+    <string name="start_app_detection_rpc_toast">Lietotņu noteikšanas RPC sākšanas paziņojums</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Multivides RPC</string>
+    <string name="media_rpc_details">Izmanto jūsu pašreizējo multivides kombināciju Discord ar Media RPC.</string>
+    <string name="enable_media_rpc">Iespēlēt Media RPC</string>
+    <string name="start_media_rpc">Sākt Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC sākta</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Pielāgotais RPC</string>
+    <string name="custom_rpc_details">Ļauj izveidot pielāgotu bagātināto klātbūtni ar Custom RPC.</string>
+    <string name="enable_custom_rpc">Iespēlēt Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC sākts</string>
+    <string name="custom_rpc_running">Pielāgotais RPC darbojas</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Ļauj iestatīt Discord klātbūtni, izmantojot iepriekš definētus priekšiestatījumus un Console RPC.</string>
+    <string name="enable_console_rpc">Ieslēgt konsoles RPC</string>
+    <string name="start_console_rpc_toast">Console RPC sākts</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Manuālā RPC</string>
+    <string name="manual_rpc_details">Pārslēgties starp Lietotņu atklāšana RPC un Media RPC.</string>
+    <string name="enable_manual_rpc">Iespējot Manual RPC</string>
+    <string name="start_manual_rpc">Sākt Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manuālā RPC sākta</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Sākt lietotni tagad</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Nosaukums: spēles vai lietotnes nosaukums</string>
+    <string name="activity_type_label">Tips: ko spēlētājs dara (piemēram, “Spēlē”, “Skatās”, “Klausās”)</string>
+    <string name="custom_activity_type_desc">Nomaina standarta aktivitātes tipu. Darbojas tikai Media un Manual RPC</string>
+    <string name="activity_type_invalid">Ievadiet derīgu aktivitātes tipu (0-5, izņemot 4)</string>
+    <string name="activity_type_not_rich_presence">Pielāgotais statuss (4) un Hang statuss (6) netiek attēloti kā bagātinātās klātbūtnes kartītes</string>
+    <string name="activity_details_label">Detaļas: galvenais apraksts</string>
+    <string name="enter_details">Ievietojiet detaļas</string>
+    <string name="activity_state_label">Stāvoklis: otrs stāvoklis</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Spēlē spēli</string>
+    <string name="activity_listening_title">Klausās %1$s</string>
+    <string name="activity_watching_title">Skatās %1$s</string>
+    <string name="activity_competiting_title">Sacenšas %1$s</string>
+    <string name="activity_competitive">Sacensību</string>
+    <string name="activity_streaming_title">Straumē no %1$s</string>
+    <string name="activity_type_playing">Spēlē</string>
+    <string name="activity_type_streaming">Straumē</string>
+    <string name="activity_type_listening">Klausās</string>
+    <string name="activity_type_watching">Skatās</string>
+    <string name="activity_type_custom_status">Pielāgotais statuss</string>
+    <string name="activity_type_competing">Sacensības</string>
+    <string name="activity_type_hang_status">Hang statuss</string>
+    <string name="activity_type_auto">Automātiski</string>
+    <string name="activity_fallback_music">mūzika</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Automātiski · %1$s</string>
+    <string name="auto_detect_activity_type">Automātiski noteikt darbības veidu</string>
+    <string name="auto_detect_activity_type_desc">Mūzikas lietojumprogrammas tiek noteiktas kā mūzika, bet video lietojumprogrammas kā video, tāpēc YouTube Music vairs netiek rādīts kā spēle. Veids, kas izvēlēts vienai lietojumprogrammai, vienmēr ir svarīgāks.</string>
+    <string name="activity_type_fallback_desc">Izmanto neatzināmiem lietojumprogrammām un katrai lietojumprogrammai, ja automātiskā noteikšana ir izslēgta.</string>
+    <string name="custom_activity_status">Personāligs aktivitātes stāvoklis</string>
+    <string name="custom_activity_status_desc">Pārraksta standarta aktivitātes stāvokli</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Tieši savienots</string>
+    <string name="status_idle">Inaktīvā</string>
+    <string name="status_dnd">Nemergties</string>
+    <string name="status_invisible_offline">Nekas nepieejams un rādās kā bezsaistē</string>
+    <string name="status_offline">Neērons</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Grupa: rāda grupas lielumu un ietilpību</string>
+    <string name="party_max">Maksimālais grupas lielums</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">Grupas lielumam jābūt veselam skaitlim</string>
+    <string name="party_less_than_zero">Grupas lielumam jābūt lielākam par nulli</string>
+    <string name="party_greater_than_max">Pašreizējais grupas lielums nedrīkst pārsniegt maksimālo grupas lielumu</string>
+    <string name="party_max_cannot_be_empty">Maksimālais grupas lielums nedrīkst būt tukšs</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Iespējot laika žēnus</string>
+    <string name="activity_start_timestamps">Sākuma laika nodaļas</string>
+    <string name="activity_stop_timestamps">Beigu laika nodaļas</string>
+    <string name="start_timestamp_ms">Sākuma laika nodaļas (milisekundēs)</string>
+    <string name="end_timestamp_ms">Beigu laika nodaļas (milisekundēs)</string>
+    <string name="timestamp_mode">Laika zīmju režīms</string>
+    <string name="timestamp_mode_default">Media / App (standarta)</string>
+    <string name="timestamp_mode_current">Vienāds ar pašreizējo dienas laiku</string>
+    <string name="timestamp_mode_custom">Pielāgotāms</string>
+    <string name="time_elapsed">%1$s noklusēts</string>
+    <string name="time_left">%1$s atstāts</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Aktivitātes platforma</string>
+    <string name="platform_none_desktop">Nekas (dators)</string>
+    <string name="platform_desktop">Dators</string>
+    <string name="platform_web">Tīmekļs</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC poga</string>
+    <string name="button1_label">Aktivitātes pogas 1 teksts</string>
+    <string name="button1_url">Pogas 1 URL</string>
+    <string name="button2_label">Aktivitātes pogas 2 teksts</string>
+    <string name="button2_url">Pogas 2 URL</string>
+    <string name="activity_button_max_character">Maksimālais rakstzīmju skaits ir 31</string>
+    <string name="use_custom_buttons">Izmantot pielāgotas pogas</string>
+    <string name="use_custom_buttons_desc">Lietot iepriekš definētās pogaļas Media RPC un AppDetection RPC parādīšanai.</string>
+    <string name="stream_url">Straumes URL</string>
+    <string name="stream_url_info">Darbosies tikai https://twitch.tv/ un https://youtube.com/ URL.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">Detaļu URL</string>
+    <string name="rpc_state_url">Stāvokļa URL</string>
+    <string name="rpc_large_url">Lielā attēla URL</string>
+    <string name="rpc_small_url">Mazā attēla URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Liels aktivitātes attēls</string>
+    <string name="small_image">Mazs aktivitātes attēls</string>
+    <string name="large_text">Aktivitātes lielais teksts</string>
+    <string name="small_text">Aktivitātes mazais teksts</string>
+    <string name="browse_files">Skatīties failos</string>
+    <string name="upload_image">Augšupielādēt attēlu</string>
+    <string name="show_cover_art">Rādīt vāka attēlu</string>
+    <string name="show_cover_art_desc">Rādīt albuma vāku kā lielo attēlu</string>
+    <string name="rpc_hide_cover_art">Slēpt vāka attēlus</string>
+    <string name="rpc_hide_cover_art_desc">Rādīt tikai tekstu visos RPC veidos (multivides, pielāgotais, konsoles, Ranka). Vāki neparādīsies Discord.</string>
+    <string name="rpc_default_cover_art_large">Noklusējuma lielais vāka attēls</string>
+    <string name="rpc_default_cover_art_large_desc">Attēla URL, ko izmantot kā lielo vāku, ja paziņojumam nav vāka attēla</string>
+    <string name="rpc_default_cover_art_small">Noklusējuma mazais vāka attēls</string>
+    <string name="rpc_default_cover_art_small_desc">Attēla URL, ko izmantot kā mazo vāku, ja paziņojumam nav vāka attēla</string>
+    <string name="use_low_res_icon">Izmelnot zilā kvalitātes attēlus</string>
+    <string name="use_low_res_icon_desc">Izmantot zemāka kvalitātes lietotnes ikonu RPC attēlojums (aktivizēt, ja RPC traucē). Šī iestatība ir derīga arī lietotnēm.</string>
+    <string name="delete_saved_icon_urls">Dzēst saglabātās ikonu URL</string>
+    <string name="delete_saved_icon_urls_desc">Dzēst saglabātās aplikācijas ikonu URL vietējās mapēs (lietot tikai pievienotā vajadzības gadījumā, jo tas nosūtīs attēlus uz Discord serveriem atkārtoti, lietojot vairāk datu)</string>
+    <string name="use_imgur_desc">Izmantot Imgur kā alternatīvu attēlu starpniekserveri.</string>
+    <string name="set_imgur_client_id">Iestatīt Imgur klient ID</string>
+    <string name="set_imgur_client_id_desc">Ja bildi netiek parādītas ar Imgur, varbūt varēsi ieslēgt savu klienta ID</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC priekšskatījums</string>
+    <string name="config_name">Konfigurācijas nosaukums</string>
+    <string name="config_name_empty">Konfigurācijas nosaukums nedrīkst būt tukšs</string>
+    <string name="load_config">Ielādēt no failiem</string>
+    <string name="save_config">Saglabāt konfigurāciju</string>
+    <string name="delete_configs">Dzēst konfigurāciju</string>
+    <string name="share_config">Dalīties ar konfigurāciju</string>
+    <string name="select_a_config">Izvēlieties konfigurāciju</string>
+    <string name="configs_directory">Konfigurācijas mapes</string>
+    <string name="custom_rpc_directory">Mape pielāgoto RPC konfigurāciju glabāšanai</string>
+    <string name="select_directory">Atlasīti mapi</string>
+    <string name="saved_config_toast">&amp;quot;%1$s&amp;quot; veiksmīgi saglabāts</string>
+    <string name="error_saving_config_toast">Kļūda, saglabājot konfigurāciju</string>
+    <string name="delete_config_successfully_toast">%1$s veiksmīgi dzēsts</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Iestatīt iepriekšējās palaišanas konfigurāciju pielāgotā RPC
+        laukos</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Automātiski aizpildīt laukus pielāgotajā RPC
+        no pēdējās palaišanas RPC</string>
+    <string name="copy_to_custom_rpc">Kopēt uz pielāgoto RPC</string>
+    <string name="copy_to_custom_rpc_desc">Kopēt pašreizējo multivides/manuālo klātbūtni uz pielāgotā RPC redaktoru</string>
+    <string name="copied_to_custom_rpc">Kopēts uz pielāgotās RPC konfigurācijas</string>
+    <string name="copy_to_custom_rpc_no_presence">Nav klātbūtnes, ko kopēt</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Pielāgotā RPC tāfele</string>
+    <string name="custom_rpc_board_open">Atvērt pielāgoto RPC tāfeli</string>
+    <string name="custom_rpc_board_open_desc">Pārvaldīt un aktivizēt pielāgotās klātbūtnes tāfeles</string>
+    <string name="custom_rpc_board_add">Pievienot tāfeli</string>
+    <string name="custom_rpc_board_edit">Rediģēt tāfeli</string>
+    <string name="custom_rpc_board_delete">Dzēst tāfeli</string>
+    <string name="custom_rpc_board_activate">Aktivizēt</string>
+    <string name="custom_rpc_board_deactivate">Deaktivizēt</string>
+    <string name="custom_rpc_board_label">Tāfeles etiķete</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Pielāgoto RPC</string>
+    <string name="rpc_tab_console_presets">Konsoles RPC</string>
+    <string name="rpc_tab_console_presets_desc">Izvēlieties iepriekš noteiktu opciju, lai ātri konfigurētu Console RPC. Vēlāk katru vērtību var precīzēt cilnē Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">Atgriezties uz Custom RPC iestatījumiem</string>
+    <string name="console_options_title">Konsoles RPC opcijas</string>
+    <string name="console_presets_title">Priekšiestatījumi</string>
+    <string name="console_games_title">Spēles</string>
+    <string name="console_preset_games">Priekšdefinētas spēles</string>
+    <string name="console_detected">Noteikts</string>
+    <string name="console_detected_in_game">Spēlē</string>
+    <string name="console_detected_games">Noteiktās spēles</string>
+    <string name="console_detected_hint">Pieskarieties, lai izmantotu šo spēli ar Console RPC</string>
+    <string name="console_game_selected">%1$s izvēlēts konsoles RPC</string>
+    <string name="console_auto_detect">Automātiska DroidDeck / Eden noteikšana</string>
+    <string name="console_include_spoofed">Iekļaut vilkoti būvieti</string>
+    <string name="console_preset_name">Priekšiestatījuma nosaukums</string>
+    <string name="console_preset_new">Jauns priekšiestatījums</string>
+    <string name="console_preset_edit">Rediģēt priekšiestatījumu</string>
+    <string name="console_preset_applied">Priekšiestatījums piemērots</string>
+    <string name="console_preset_delete_title">Dzēst priekšiestatījumu?</string>
+    <string name="console_preset_delete_desc">Priekšiestatījums tiks noņemts no saraksta. Iebūvētos priekšiestatījumus nevar dzēst.</string>
+    <string name="console_preset_embedded">Iebūvēts</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Programmu izvēlne</string>
+    <string name="app_preferences">Lietotāja iestatījumi</string>
+    <string name="app_preferences_desc">Izvēlēties lietotnes, kuriem ir iespējots Manual RPC</string>
+    <string name="turn_on_all_apps">Ieslēgt visas lietotnes</string>
+    <string name="turn_on_all_apps_desc">Ieslēgt multivides RPC visām lietotnēm</string>
+    <string name="turn_off_all_apps">Izslēgt visas lietotnes</string>
+    <string name="turn_off_all_apps_desc">Izslēgt multivides RPC visām lietotnēm</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Iespēlēt māksliniece/vārdu</string>
+    <string name="enable_album_name">Iespēlēt albuma nosaukumu</string>
+    <string name="show_app_icon">Parādīt lietotnes ikonu</string>
+    <string name="show_channel_icon">Rādīt kanāla ikonu</string>
+    <string name="show_channel_icon_desc">Rādīt video/kanāla avatāru kā mazo attēlu (tikai video/mūzikai no viena kanāla)</string>
+    <string name="show_playback_state">Rādīt atskaņošanas stāvokli</string>
+    <string name="show_song_as_title">Rādīt dziesmu kā nosaukumu</string>
+    <string name="show_app_name_in_details">Rādīt lietotnes nosaukumu detaļās</string>
+    <string name="show_app_name_in_details_desc">Pievienot \&quot; • lietotnes nosaukums\&quot; detaļu rindai (2. rinda) multivides RPC klātbūtnē</string>
+    <string name="media_rpc_use_apps_rpc">Rādīt lietotnes &amp; spēles</string>
+    <string name="media_rpc_use_apps_rpc_desc">Kad multivide netiek atskaņota, rādiet pašlaik atvērto lietotni vai spēli kā savu Discord aktivitāti</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Pievienot multivides pogu</string>
+    <string name="use_youtube_button_desc">Automātiski pievienot noklikšķināmu pogu (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic), atskaņojot multividi</string>
+    <string name="link_to_artist_channel">Saite uz izpildītāja kanālu</string>
+    <string name="link_to_artist_channel_desc">Pievieno otro pogu, kas ved uz atskaņotās multivides izpildītāju</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Pieļauj Manual RPC noteikt programmās</string>
+    <string name="manual_rpc_detect_media">Pielieto Media atpazīšanu Manual RPC</string>
+    <string name="manual_rpc_detect_artist">Atļaut manuālajam RPC rādīt izpildītāja nosaukumu</string>
+    <string name="manual_rpc_detect_album">Atļaut manuālajam RPC rādīt albuma nosaukumu</string>
+    <string name="manual_rpc_title_toggle">Nosaukums</string>
+    <string name="manual_rpc_title_toggle_desc">Rādījumi aktivitātes nosaukumā, taču neprogrammas nosaukā</string>
+    <string name="title_source_song">Dzesmas nosaukums</string>
+    <string name="title_source_artist">Mūzikas veidotājs</string>
+    <string name="rpc_settings_button_configs">Media RPC un AppDetection RPC poga konfigurācija</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Atrastais programmas nosaukums</string>
+    <string name="completion_app_name_detected">Noteiktās lietotnes nosaukums</string>
+    <string name="completion_media_title">Speletajā dziesma/videoklīps</string>
+    <string name="completion_media_artist">Galvenais mūzikants</string>
+    <string name="completion_media_author">Mūzikas veidātājs</string>
+    <string name="completion_media_album">Albuma nosaukums</string>
+    <string name="completion_media_album_artist">Albuma izpildītājs</string>
+    <string name="completion_media_duration">Mūzikas ilga</string>
+    <string name="completion_media_writer">Autors</string>
+    <string name="completion_media_composer">Kompozitors</string>
+    <string name="completion_battery">Baterijas stāvoklis</string>
+    <string name="completion_playback">Atskaņošanas statuss</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Pieslēgties ar Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Pieslēgties ar vietējo Discord lietotni</string>
+    <string name="paste_account_token">Ielīmē savu konta toķenu manuāli</string>
+    <string name="logged_in">Pieslēdzies</string>
+    <string name="logout">Iziet no konta</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Lietotnes ID</string>
+    <string name="custom_application_id">Izstrādāto lietotņu ID</string>
+    <string name="custom_application_id_desc">Izmanto standarta discordu ID</string>
+    <string name="application_id_invalid">Lūdzu, ievadiet derīgu lietotnes ID</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Savienojuma metode</string>
+    <string name="rpc_connection_method_desc">Izvēlieties, kā Kizzy savienojas ar Discord</string>
+    <string name="currently_using">Pašlaik izmanto: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (jūsu Discord konts)</string>
+    <string name="rpc_connection_method_local">Vietējā Discord lietotne (bez pieteikšanās)</string>
+    <string name="discord_oauth2_authorize">Savienoties ar Discord</string>
+    <string name="discord_oauth2_authorize_desc">Atļaujiet Kizzy rādīt jūsu aktivitāti savā Discord profilā</string>
+    <string name="discord_oauth2_client_id">Discord OAuth klienta ID</string>
+    <string name="discord_oauth2_client_id_desc">Neobligāts Discord lietotnes ID (klienta ID) no https://discord.com/developers/applications. Atstājiet tukšu, lai izmantotu Gateway savienojumu.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC lietotne %1$s</string>
+    <string name="tap_to_authorize_app">Pieskarieties, lai autorizētu lietotni %1$s</string>
+    <string name="authorized_app">Autorizēta • lietotne %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC lietotne %1$s autorizēta</string>
+    <string name="authorization_failed">Autorizācija neizdevās</string>
+    <string name="unexpected_error">Negaidīta kļūda: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Lietotāja profils</string>
+    <string name="go_to_profile">Eju uz profilu</string>
+    <string name="user_profile_bio">Par manu</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Vēl nav biogrāfijas.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Biogrāfija nav pieejama ar Discord OAuth2. Pieslēdzieties ar konta marķieri, lai to parādītu.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Skatīt visu biogrāfiju</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Rādīt mazāk</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Atvērt RPC priekšskatījumu</string>
+    <string name="user_profile_special_button">Īpašā poga</string>
+    <string name="user_profile_error">Nevarēja atjaunināt lietotāja profilu:</string>
+    <string name="no_internet_user_profile">Nav interneta savienojuma. Mēģiniet vēlāk.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Tumšā tēma</string>
+    <string name="amoled_theme">AMOLED tēma</string>
+    <string name="follow_system">Ierast sistēmu</string>
+    <string name="dynamic_color">Dinamiskā krāsa</string>
+    <string name="dynamic_color_desc">Lietot krāsas no fona attēla</string>
+    <string name="primary_color">Galeriskā krāsa</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Tēmas stils</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Izvēlieties lietotnē izmantoto dizaina sistēmu</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Iestatījumi</string>
+    <string name="setup_desc">Pirms turpināt, ieteicams veikt nepieciešamās darbības,
+        lai pārliecinātos, ka visas lietotnes funkcijas darbojas.</string>
+    <string name="discord_setup_title">Pirms sākšanas</string>
+    <string name="discord_setup_desc">Pārliecinieties, kaž Discord atļauj rādīt jūsu aktivitāti jūsu profilā.</string>
+    <string name="discord_step1_title">1. solis: Atveriet konfidencialitātes iestatījumus</string>
+    <string name="discord_step1_content">Atveriet Discord lietojumprogrammu → pieskarieties savai &quot;Jūs&quot; ikonai (profila attēlam) → pieskarieties Iestatījumiem (⚙️) → ritiniet uz leju un pieskarieties &quot;Saturs un sociālie tīkli&quot; (vai &quot;Darbības konfidencialitāte&quot; vecākās lietojumprogrammas versijās).</string>
+    <string name="discord_step2_title">2. solis: Ieslēdziet darbību dalīšanos</string>
+    <string name="discord_step2_content">Atradiet &quot;Dalīties ar manu aktivitāti&quot; un ieslēdziet to. Zem &quot;Kur dalos ar savu aktivitāti&quot; izvēlieties &quot;Dalīties visos serveros&quot;;. Ritiniet līdz &quot;Mani serveri&quot; un ieslēdziet serverus, kuros vēlaties redzēt savu statusu.</string>
+    <string name="discord_step3_title">3. solis: Pārbaudiet savu tiešsaistes statusu</string>
+    <string name="discord_step3_content">Pieskarieties savam statusam (zem lietotājvārda) un izvēlieties Tiešsaistē, Dīkstāvē vai Netraucēt. ⚠️ Neizmantojiet Nes redzams — Discord slēpj Kizzy aktivitāti, kad esat Nes redzams.</string>
+    <string name="discord_tip_title">Neatrodat &quot;Dalīties ar manu aktivitāti&quot;?</string>
+    <string name="discord_tip_content">Dažas Discord mobila versijas slēpj šo slēdzi. Atveriet discord.com Chromeā → iespējojiet &quot;Darbvirsmas vietne&quot; → pieteikties → Iestatījumi (⚙️) → Darbības konfidencialitāte → ieslēdziet &quot;Dalīties ar manu aktivitāti&quot;.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Pieeļa ir nepieciešams</string>
+    <string name="permission_granted">Piešķirta</string>
+    <string name="permission_not_granted">Nav piešķirta — noklikšķiniet, lai atļautu</string>
+    <string name="grant_permission">Izteikt atļauju</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Saglabājuma piekļuve</string>
+    <string name="request_for_storage_access">Saglabāšanas vietas pieeja ir nepieciešama, lai konfigurācijas funkcijas darbotos. Lūdzu, pieņemt atļauju.</string>
+    <string name="text_after_permission_denied">Šai lietojumprogrammai ir nepieciešams diska krājuma pieeja, lai saglabātu konfigurācijas publiskajās mapēs. Lūdzu, pieņemt atļauju.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Paziņojumu piekļuve</string>
+    <string name="usage_access">Lietojuma piekļuve ir nepieciešama</string>
+    <string name="usage_access_desc">Lietojuma pieeļa ir nepieciešama, lai programma varētu iegūt pašreizējā darbojos programmatūru</string>
+    <string name="allow_usage_access">Atļaut lietojuma piekļuvi</string>
+    <string name="allow_usage_access_desc">2. darbība: atveriet lietojuma piekļuves iestatījumus un ieslēdziet Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Lietojuma piekļuve ir nepieciešama lietotņu atklāšanai RPC. Lūdzu, piešķiriet to iestatījumos.</string>
+    <string name="post_notification">Nosūti paziņojumu</string>
+    <string name="request_for_post_notification">Piešķirt atļauju rādīt paziņojumus</string>
+    <string name="request_for_notification_access">Lietotnei nepieciešama paziņojumu piekļuve, lai iegūtu multivides informāciju. Atvērtajā iestatījumu sarakstā atrodiet un pieskarieties \&quot;Kizzy-Enhanced\&quot;, pēc tam ieslēdziet slēdzi.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Akumulatora optimizācija</string>
+    <string name="battery_optimization_desc">"Turiet Kizzy darbībā fonā, lai Discord bagātinātā klātbūtne\' neapstātos pēc kāda laika"</string>
+    <string name="battery_optimization_unrestricted">Neierobežots</string>
+    <string name="battery_optimization_restricted">Ierobežots</string>
+    <string name="background_data_usage">Fona datu lietojums</string>
+    <string name="background_data_usage_desc">Ļaujiet Kizzy fonā izmantot mobilos datus, lai Rich Presence turpinātu darboties, kamēr lietotne ir aizvērta</string>
+    <string name="background_data_usage_allowed">Atļauts</string>
+    <string name="background_data_usage_restricted">Ierobežots</string>
+    <string name="background_data_open_settings">Atveriet datu iestatījumus</string>
+    <string name="background_data_settings_error">Šajā ierīcē nevar atvērt fona datu iestatījumus</string>
+    <string name="background_data_fallback_hint">Ja ierīcē tika atvērta lietotnes informācija, meklējiet vienumu Fona dati, Datu lietojums vai Akumulatora/lietotnes akumulatora jaudas taupīšanas režīms un atļaujiet darbības fonā.</string>
+    <string name="use_a_vpn_desc">Discord pieslēgšana jūsu valstī var nedarboties bez VPN/DPI.
+        Lūdzu, izmantojiet VPN/DPI, lai turpinātu.</string>
+    <string name="user_data_policy">Šī lietotne nevāc nekādus lietotāja datus</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Žurnāli</string>
+    <string name="pause_logs">Pauzēt žurnālus</string>
+    <string name="resume_logs">Turpināt žurnālus</string>
+    <string name="filter_logs">Filtrēt žurnālus</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Pāriet uz augšu</string>
+    <string name="jump_to_bottom">Pāriet uz leju</string>
+    <string name="save_logs_to_file">Saglabāt žurnālus failā</string>
+    <string name="logs_saved_toast">Žurnāli saglabāti failā %1$s</string>
+    <string name="logs_save_error">Neizdevās saglabāt žurnālus</string>
+    <string name="tap_to_collapse">Pieskarieties, lai sakļautu</string>
+    <string name="app_crashed">Lietojumprogramma kritēja</string>
+    <string name="share_crash_logs">Dalīties žurnāliem</string>
+    <string name="share_crash_logs_desc">Lūdzu, nosūti žurnālus Discord kanālā kopā ar šo
+        kļūdu izsekošanu:</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Izmaiņu žurnāls</string>
+    <string name="update_check_for_update">Pārbauda atjauninājumus…</string>
+    <string name="update_no_updates_available">Nav pieejamu atjauninājumu</string>
+    <string name="update_installing">Instalē…</string>
+    <string name="update_download_error">Lejuplāde neizdevās. Mēģini atkārtoti.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Lejupielādē Delta</string>
+    <string name="ota_stage_applying_delta">Pielieto Delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Lejupielādē Entry Bundle</string>
+    <string name="ota_stage_applying_entry_delta">Pielieto Entry Delta</string>
+    <string name="ota_stage_rebuilding_apk">Pārbūvē APK</string>
+    <string name="ota_stage_downloading_update">Lejupielādē atjauninājumu</string>
+    <string name="ota_stage_verifying_checksum">Pārbauda kontrolsummu</string>
+    <string name="ota_update_ready">Atjauninājums gatavs</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) ir gatavs instalēšanai.</string>
+    <string name="ota_reconstructed_delta">Atjaunots ar ABI delta ielāpu &amp; pārbaudīts.</string>
+    <string name="ota_full_apk_verified">Pilns APK lejupielādēts &amp; pārbaudīts.</string>
+    <string name="ota_install">Instalēt</string>
+    <string name="ota_update_error">Atjaunināšanas kļūda</string>
+    <string name="update_status_ready">Gatavs</string>
+    <string name="update_status_preparing_delta">Gatavo entry-delta ielāpu...</string>
+    <string name="update_status_downloading_full">Lejupielādē pilnu APK izlaidumu...</string>
+    <string name="update_status_patched_ready">Ielāpētais APK gatavs instalēšanai</string>
+    <string name="update_status_full_ready">Pilns APK gatavs instalēšanai</string>
+    <string name="update_status_update_ready">Atjauninājums gatavs instalēšanai</string>
+    <string name="update_status_installing">Atver pakotnes instalētāju...</string>
+    <string name="update_status_failed">Atjaunināšana neizdevās</string>
+    <string name="update_install_delta">Instalēt Delta</string>
+    <string name="update_install_apk">Instalēt APK</string>
+    <string name="update_unable_launch_installer">Nevar palaist instalētāju</string>
+    <string name="update_prepare_failed">Neizdevās sagatavot atjauninājumu</string>
+    <string name="update_enable_unknown_apps">Lūdzu, ieslēdziet \'Instalēt nezināmas lietotnes\' Kizzy un mēģiniet vēlreiz.</string>
+    <string name="update_entry_delta_fallback">Entry-delta instalēšana nepabeidzās; lejupielādē pilnu APK.</string>
+    <string name="apk_missing_or_unreadable">APK fails nav atrasts vai to nevar nolasīt: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider ceļa kļūda: %1$s</string>
+    <string name="apk_no_installer">Šajā ierīcē nav Android pakotnes instalētāja</string>
+    <string name="apk_permission_denied">Atļauja liegta, palaižot APK instalētāju</string>
+    <string name="apk_installer_launch_failed">Neizdevās palaist APK instalētāju</string>
+    <string name="apk_unknown_sources_error">Nevar atvērt nezināmo avotu iestatījumus</string>
+    <string name="auto_check_update">Automātiski pārbaudīt atjauninājumus</string>
+    <string name="auto_check_update_desc">Automātiski pārbaudīt, vai nav pieejamas jaunas lietotnes versijas, startējot.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Skatīt GitHub sagatavi</string>
+    <string name="github_latest_release">&amp;quot;Jaunāka versija &amp;quot;</string>
+    <string name="github_latest_release_desc">Meklēt jaunāko versiju un izmaiņu žurnālu</string>
+    <string name="github_discussions">GitHub diskusijas</string>
+    <string name="github_discussions_desc">Uzdodiet jautājumus, ziņojiet par kļūdām vai dalieties ar atsauksmēm</string>
+    <string name="github_issue">GitHub problēma</string>
+    <string name="github_issue_desc">Iesniegt ziņojumu par kļūdu vai funkcijas pieprasījumu</string>
+    <string name="privacy_policy">Privātuma politika</string>
+    <string name="privacy_policy_desc">Skatīt privātuma politiku</string>
+    <string name="credits">Kredīti</string>
+    <string name="credits_desc">Pateicības izmantotajām bibliotēkām un līdzautoriem</string>
+    <string name="design_credits">Dizaina kredīti</string>
+    <string name="contributors">Dalībnieki</string>
+    <string name="drawer_subtitle_help">Palīdzība</string>
+    <string name="drawer_faq">Bieži uzdotie jautājumi</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Ieslēgt Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Lietotājvārds</string>
+    <string name="lastfm_password">Parole</string>
+    <string name="lastfm_login">Pieslēgties</string>
+    <string name="lastfm_logout">Atslēgties</string>
+    <string name="lastfm_get_token">Iegūt marķieri</string>
+    <string name="lastfm_get_session">Iegūt sesiju</string>
+    <string name="lastfm_authenticated">Autentificēts</string>
+    <string name="lastfm_not_authenticated">Nav autentificēts</string>
+    <string name="lastfm_show_password">Rādīt paroli</string>
+    <string name="lastfm_hide_password">Slēpt paroli</string>
+    <string name="login_with_username_password">Pieslēgties ar lietotājvārdu/paroli</string>
+    <string name="lastfm_authorize_toast">Autorizējiet pārlūkprogrammā un pēc tam noklikšķiniet uz Iegūt sesiju</string>
+    <string name="lastfm_enter_credentials">Vispirms ievadiet lietotājvārdu un paroli</string>
+    <string name="lastfm_get_session_failed">Neizdevās iegūt Last.fm sesiju: %1$s</string>
+    <string name="lastfm_login_failed">Neizdevās pieslēgties Last.fm</string>
+    <string name="lastfm_login_failed_detail">Neizdevās pieslēgties Last.fm: %1$s</string>
+    <string name="lastfm_logged_in">Pieslēgts Last.fm</string>
+    <string name="lastfm_logged_in_as">Pieslēgts Last.fm kā %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Ieslēgt Libre.fm</string>
+    <string name="librefm_api_key">Libre.fm API atslēga</string>
+    <string name="librefm_secret">Libre.fm API noslēpums</string>
+    <string name="librefm_username">Libre.fm lietotājvārds</string>
+    <string name="librefm_password">Libre.fm parole</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Ieslēgt ListenBrainz</string>
+    <string name="listenbrainz_user_token">Lietotāja marķieris</string>
+    <string name="listenbrainz_user_token_desc">Saņemiet savu marķieri vietnē https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz lietotāja marķieris</string>
+    <string name="listenbrainz_setup_desc">Atveriet savu ListenBrainz profilu, izmantojot AuthTabIntent, kopējiet lietotāja marķieri un pēc tam ielīmējiet to zemāk.</string>
+    <string name="open_listenbrainz_profile">Atvērt ListenBrainz profilu</string>
+    <string name="connected_as">Pieslēgts kā %1$s</string>
+    <string name="verify_and_save">Pārbaudīt &amp; saglabāt</string>
+    <string name="listenbrainz_enter_token_first">Vispirms ievadiet savu ListenBrainz lietotāja marķieri</string>
+    <string name="listenbrainz_token_saved">ListenBrainz marķieris saglabāts</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Rādīt pašreizējo grupas lielumu</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord kopvērtējums</string>
+    <string name="discord_leaderboard_desc">Publicēt kopvērtējumu Discord kanālā</string>
+    <string name="discord_leaderboard_enabled">Ieslēgt Discord kopvērtējumu</string>
+    <string name="discord_leaderboard_bot_token">Bota marķieris</string>
+    <string name="discord_leaderboard_bot_token_desc">Discord bota marķieris ar kanāla piekļuvi</string>
+    <string name="discord_leaderboard_channel_id">Kanāla ID</string>
+    <string name="discord_leaderboard_channel_id_desc">Discord kanāla ID kopvērtējuma publicēšanai</string>
+    <string name="discord_leaderboard_interval">Atjaunināšanas intervāls (minūtēs)</string>
+    <string name="discord_leaderboard_interval_desc">Cik bieži publicēt kopvērtējuma atjauninājumus</string>
+    <string name="discord_leaderboard_max_entries">Maksimālais ierakstu skaits</string>
+    <string name="discord_leaderboard_max_entries_desc">Maksimālais ierakstu skaits vienā publicējumā</string>
+    <string name="discord_leaderboard_title">Kopvērtējuma nosaukums</string>
+    <string name="discord_leaderboard_title_desc">Iegultā satura nosaukums</string>
+    <string name="discord_leaderboard_description">Apraksts</string>
+    <string name="discord_leaderboard_description_desc">Iegultā satura apraksts</string>
+    <string name="discord_leaderboard_submit_score">Iesniegt rezultātu</string>
+    <string name="discord_leaderboard_submit_score_desc">Manuāli iesniegt kopvērtējuma rezultātu</string>
+    <string name="discord_leaderboard_connection">Savienojums</string>
+    <string name="discord_leaderboard_embed">Iegultais saturs</string>
+    <string name="discord_leaderboard_updates">Atjauninājumi</string>
+    <string name="discord_leaderboard_top_entries">Labākie ieraksti</string>
+    <string name="discord_leaderboard_no_entries">Vēl nav iesniegtu rezultātu.</string>
+    <string name="discord_leaderboard_post_now">Publicēt tagad</string>
+    <string name="discord_leaderboard_post_now_desc">Nosūtīt pašreizējo kopvērtējumu uz norādīto kanālu</string>
+    <string name="discord_leaderboard_post_success">Kopvērtējums publicēts</string>
+    <string name="discord_leaderboard_post_failed">Nevarēja publicēt kopvērtējumu. Pārbaudiet bota marķieri, kanāla ID un atļaujas.</string>
+    <string name="discord_leaderboard_no_scores">Vēl nav rezultātu publicēšanai.</string>
+    <string name="discord_leaderboard_config_missing">Pievienojiet bota marķieri un kanāla ID, lai sāktu publicēšanu</string>
+    <string name="discord_leaderboard_invalid_value">Ievadiet derīgu vērtību</string>
+    <string name="discord_leaderboard_player_name">Spēlētāja vārds</string>
+    <string name="discord_leaderboard_score">Rezultāts</string>
+    <string name="discord_leaderboard_game_id_optional">Spēles ID (neobligāti)</string>
+    <string name="discord_leaderboard_score_saved">Rezultāts iesniegts</string>
+    <string name="discord_leaderboard_entry_points">%1$d punkti</string>
+    <string name="no_about_me_text_is_set_on_this_account">Šajā kontā nav iestatīts neviens „par manu“ teksts.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Nav iestatīts neviens pielāgots avatārs vai profila baners.</string>
+    <string name="no_media_detected_yet">Mediju nav atrasts.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Mediju nav atrasts. Atspējojiet kaut kas atbalstītajā lietotnē vai pārlūkā.</string>
+    <string name="not_connected">Nesavienots</string>
+    <string name="not_connected_1">Nesavienots.</string>
+    <string name="not_logged_in">Neslēdzies</string>
+    <string name="not_signed_in">Neslēdzies</string>
+    <string name="numeric_application_id">Skaitliskais Application ID</string>
+    <string name="open">Atvērt</string>
+    <string name="open_sign_in_link">Atvērt pierakstījuma saisi</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Diskords pierakstījuma saite atvērta jūsu pārlūkā.</string>
+    <string name="opening_browser">Atveras pārlūks…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Atklājuma pozīcija neatļauj pārsniegt atskaņošanas ilaiku.</string>
+    <string name="profile">Profils</string>
+    <string name="profile_artwork_loaded_from_discord">Profile less apraksts ielādēts no Discord.</string>
+    <string name="rpc_settings">RPC iestatījumi</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC pogu URL jāizmanto HTTP vai HTTPS.</string>
+    <string name="remember_bot_token">Atcerēties bot totenu</string>
+    <string name="reset_to_english">Atiestatīt uz angļu</string>
+    <string name="save_token">Saglabāt totenu</string>
+    <string name="saving">Saglabā…</string>
+    <string name="scanning_for_media">Skenēšana…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling nepieciešams skaņas nosaukums un izpildītājs.</string>
+    <string name="show_album_name">Parādīt Album nosaukumu</string>
+    <string name="show_artist_name">Parādīt Artist nosaukumu</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Pierakstieties atkārtoti, lai ielādētu Discord profila detalizēto informāciju.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Izrakstījies no Discord; OAuth2 tokens atcelts.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Izrakstījies. Saglabāta OAuth2 sesija nav atrasta.</string>
+    <string name="signing_out_of_discord">Izraksties no Discord...</string>
+    <string name="signing_out">Izrakstieties…</string>
+    <string name="starting_discord_oauth2_login">Sākama Discord OAuth2 pierakstā...</string>
+    <string name="system_default">Sistēmas noklusējums</string>
+    <string name="user_token">Lietotāja tokens</string>
+    <string name="asset_key_or_url">aktīva atslēga vai URL</string>
+    <string name="hover_text">pārslēguma teksts</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings tokns</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway notikums nevar tikt lasīts; atjauno savienojumu, ja iespējams.</string>
+    <string name="api_key">API atslēga</string>
+    <string name="api_secret">API slēptslodze</string>
+    <string name="activity_details">Aktivitātes detaļas</string>
+    <string name="activity_large_image">Liels aktivitātes attēls</string>
+    <string name="activity_large_text">Liels aktivitātes teksts</string>
+    <string name="activity_name">Aktivitātes nosaukums</string>
+    <string name="activity_state">Aktivitātes statuss</string>
+    <string name="activity_type">Aktivitātes tips</string>
+    <string name="all_rpc_modes_off">Visas RPC metas ir atspējotas</string>
+    <string name="app_detection">Programmas noteikšana</string>
+    <string name="apply_custom_presence">Pieņemt pielāgotu prezentāciju</string>
+    <string name="artist_album">Mākslinieks · Albums</string>
+    <string name="authorize">Autorizējies</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizējiet Discord Rich Presence Desktop (UnOfficial) savā pārlūkprogrammā, tad noklikšķiniet uz Pabeigt pierakstīšanos.</string>
+    <string name="auto_detect">Automātiskā noteikšana</string>
+    <string name="bot_gateway_is_ready">Bot Gateway ir gatavs.</string>
+    <string name="bot_activity_updated">Bot aktivitāte atjaunināta.</string>
+    <string name="bot_token">Bot žetons</string>
+    <string name="browser_tabs">Pārlūkprogrammas cilnes</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Pārlūkprogramma atvērta. Laukas Discord autorizāciju...</string>
+    <string name="canceling_browser_sign_in">Atcels pārlūkprogrammas pierakstīšanos...</string>
+    <string name="channel">Kanāls</string>
+    <string name="connect">Savienojies</string>
+    <string name="connected_to_discord_desktop">Savienojies ar Discord desktop</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Savienojas ar Discord Gateway kā bot...</string>
+    <string name="connecting_to_discord_desktop">Savienojas ar Discord desktop...</string>
+    <string name="connecting">Savienojas…</string>
+    <string name="custom_rpc_applied">Pielāgotais RPC pieņemts.</string>
+    <string name="dark">Tumšs</string>
+    <string name="desktop_activity_updated">Desktop aktivitāte atjaunināta.</string>
+    <string name="detect_now">Noteikiet tagad</string>
+    <string name="detection">Noteikšana</string>
+    <string name="detection_sources">Noteikšanas avoti</string>
+    <string name="disconnect">Atvienojies</string>
+    <string name="disconnected">Atvienots</string>
+    <string name="disconnecting">Atvienojas...</string>
+    <string name="disconnecting_1">Atvienojas…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway slēdz savienojumu; klients mēģinās pieslēgties atkārtoti.</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway savienojums beidzies.</string>
+    <string name="discord_login">Pierakstīties Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth sesija beigusies; pierakstieties atkārtoti.</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 pierakstīšana atcelta.</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 pierakstīšanas laiks beidzies.</string>
+    <string name="discord_bot_token">Discord bots tokens</string>
+    <string name="discord_dark">Discord tumšs</string>
+    <string name="discord_light">Discord gaisms</string>
+    <string name="discord_login_was_cancelled">Discord pierakstīšana atcelta.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Katram RPC pogai ir nepieciešams labels un URL.</string>
+    <string name="enable_app_detection">Iespējot lietotnes atklājumu</string>
+    <string name="enter_a_discord_bot_token">Ievadiet Discord bots token.</string>
+    <string name="enter_a_listenbrainz_user_token">Ievadiet ListenBrainz lietotāja token.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Ievadiet aktivitātes detalizēšanu vai stāvokli pirms savienojuma.</string>
+    <string name="enter_an_activity_name">Ievadiet aktivitātes nosaukumu.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Pirmkārt ievadiet skaitlisku Discord lietotnes ID.</string>
+    <string name="field_urls">Lauciņi URL</string>
+    <string name="finish_sign_in">Pabeigt pierakstīšanos</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Pirms pierakstīšanos pabeidziet autorizāciju, atvērtā pārlūkprogrammā.</string>
+    <string name="follow_system_language">Vēlties sistēmas valodas</string>
+    <string name="idle_press_detect_now">Lēni — nospiediet Atskaņot tagad</string>
+    <string name="last_fm_api_key">Last.fm API atslēga</string>
+    <string name="last_fm_api_secret">Last.fm API slaptums</string>
+    <string name="libre_fm_api_key">Libre.fm API atslēga</string>
+    <string name="libre_fm_api_secret">Libre.fm API slaptums</string>
+    <string name="light">Gaisms</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz neizmanto šo autorizācijas plūsmu.</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz tokens saglabāts.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz izmanto lietotāja tokenu vietoj pārlūkprogrammas autorizācijas.</string>
+    <string name="listening_to_music">Klausās mūziku</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Pierakstījies kā bots. Tokens saglabāts šifrēti OS acredīcijas krātuvē.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Izrakstītos; saglabāti bots atbilstošie dati noņemti.</string>
+    <string name="logging_out">Izrakstīšanās…</string>
+    <string name="login">Pierakstīties</string>
+    <string name="login_with_discord">Pierakstīties ar Discord</string>
+    <string name="media_players">Medija atskaņātāji</string>
+    <string name="media_detection">Medijas atklājums</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Medijas laikaeile pārsniedz Discord laikaeiles ierobežojumus.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced darbdiskas atjaunināšana.</string>
+    <string name="native_now_playing">Tagad atskaņojas</string>
+</resources>

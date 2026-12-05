@@ -1,0 +1,727 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">ຍິນດີຕ້ອນຮັບ</string>
+    <string name="features">ຄຸນສາມ</string>
+    <string name="account">ບັນຊີ</string>
+    <string name="display">ສະແດງ</string>
+    <string name="about">ກ່ຽວ</string>
+    <string name="settings">ການຕັ້ງຂອງ</string>
+    <string name="advanced_settings">ການຕັ້ງຂັ້ນສູງ</string>
+    <string name="general_settings">ທົ່ົລ</string>
+    <string name="language">ພາສາ</string>
+    <string name="version">ເວີຊັນ</string>
+    <string name="more">ເພີ່ມເຕີມ</string>
+    <string name="coming_soon">ແລ້ວເທິງ</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">ເປີດ</string>
+    <string name="state_off">ປິດ</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">ແມ່ນ</string>
+    <string name="cancel">ຍົກເລີກ</string>
+    <string name="confirm">ຢືນຢັນ</string>
+    <string name="save">ບັນທຶກ</string>
+    <string name="delete">ລຶບ</string>
+    <string name="clear">ລ້າງ</string>
+    <string name="clear_all_fields">ລ້າງຂໍ້ອມຄຳທັງໝົດ</string>
+    <string name="copy">ຄັດລອກ</string>
+    <string name="copied_to_clipboard">ຄັດລອກໄປທີ່ clipboard ແລ້ວ</string>
+    <string name="paste">ວາງ</string>
+    <string name="update">ອັບເດດ</string>
+    <string name="restart">ເລີ່ມ</string>
+    <string name="stop">ຢຸດ</string>
+    <string name="exit">ອອກ</string>
+    <string name="skip">ຂ້າມ</string>
+    <string name="search">ຄົ້ນຫາ</string>
+    <string name="search_placeholder">ຄົ້ນຫາ…</string>
+    <string name="selected">ໄດ້ເລືອກແລ້ວ</string>
+    <string name="are_you_sure">ເຈົ້າມັ່ນແນ່ບຫຼືບໍ?</string>
+    <string name="retry">ລອງໃໝ່ອີ້</string>
+    <string name="learn_more">ຮູ້ນາກັບເພີ່ມຂຶ້ນ</string>
+    <string name="mandatory">ຈຳເປັນ</string>
+    <string name="optional">ບໍ່ບັງຄັບ</string>
+    <string name="auto_scroll">ເລື່ອນລູນໂດຍອັດຕະໂນມັດ</string>
+    <string name="compact_mode">ໂມດກະກຸນ</string>
+    <string name="developer_mode">ໂມດຜູ້ພັດທະນາ</string>
+    <string name="idling_notification">ບໍ່ມີຫຍັງ…</string>
+    <string name="no_internet_connection">ບໍ່ມີການເຊື່ອມອິນເຕີ</string>
+    <string name="unknown_error">ເກີດຂໍ້ຜິດພາດທີ່ບໍ່ຄາດຫມາການ</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">ເພີ່ມ RPC</string>
+    <string name="home_add_rpc_tooltip">ເພີ່ມ RPC ໃໝ່ (ສື່, ດ້ວຍມື ຫຼື ກຳນົດເອງ)</string>
+    <string name="add_rpc_select_type">ເລືອກປະເພດ RPC:</string>
+    <string name="choose_rpc">ເລືອກ RPC</string>
+    <string name="rich_presence_active">Rich Presence ເປີດໄຟ</string>
+    <string name="stop_rpc">ຢຸດ RPC</string>
+    <string name="stop_rpc_toast">ຢຸດບໍາການທັງໝົດແລ້ວ</string>
+    <string name="service_enabled">ເປີດບໍາການໃຫ້ບໍາການ</string>
+    <string name="hide_on_pause">ເຮັດ RPC ຊົ່ງເມື່ອພາສິດ</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">ການກວດຈັບແອັບ RPC</string>
+    <string name="app_detection_rpc_details">Kizzy ອະນຸຍາດໃຫ້ທ່ານແບ່ງປັນກິດຈະກຳປັດຈຸບັນຂອງທ່ານໃນ Discord ໂດຍກວດຈັບວ່າທ່ານກຳລັງໃຊ້ແອັບໃດໃນອຸປະກອນຂອງທ່ານ ດ້ວຍການກວດຈັບແອັບ RPC.</string>
+    <string name="enable_app_detection_rpc">ເປີດການກວດຈັບແອັບ RPC</string>
+    <string name="start_app_detection_rpc">ເລີ່ມກວດຈັບແອັບ RPC</string>
+    <string name="start_app_detection_rpc_toast">ການກວດຈັບແອັບ RPC ເລີ່ມແລ້ວ</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC ສື່</string>
+    <string name="media_rpc_details">ໃຊ້ການປະສົມສື່ປັດຈຸບັນຂອງທ່ານສຳລັບ Discord ໂດຍໃຊ້ Media RPC.</string>
+    <string name="enable_media_rpc">ເປີດ Media RPC</string>
+    <string name="start_media_rpc">ເລີ່ມ Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC ເລີ່ມແລ້ວ</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC ແບບກຳນົດເອງ</string>
+    <string name="custom_rpc_details">ອະນຸຍາດໃຫ້ສ້າງ Rich Presence ແບບກຳນົດເອງດ້ວຍ Custom RPC.</string>
+    <string name="enable_custom_rpc">ເປີດ Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC ເລີ່ມແລ້ວ</string>
+    <string name="custom_rpc_running">Custom RPC ກຳລັງຫຼິ້ນຢູ່</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">ອະນຸຍາດໃຫ້ຕັ້ງສະຖານະ Discord ຂອງທ່ານໂດຍໃຊ້ພຣີເຊັດທີ່ກຳນົດໄວ້ກັບ Console RPC.</string>
+    <string name="enable_console_rpc">ເປີດ Console RPC</string>
+    <string name="start_console_rpc_toast">Console RPC ເລີ່ມແລ້ວ</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC ດ້ວຍມື</string>
+    <string name="manual_rpc_details">ສະຫຼັບລະຫວ່າງການກວດຈັບແອັບ RPC ແລະ Media RPC.</string>
+    <string name="enable_manual_rpc">ເປີດ Manual RPC</string>
+    <string name="start_manual_rpc">ເລີ່ມ Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC ເລີ່ມແລ້ວ</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">ເລີ່ມແອັບດຽວນັໃນ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">ຊື່: ຊື່ເກມ ຫຼື ແອັບ</string>
+    <string name="activity_type_label">ປະເພດ: ສິ່ງທີ່ຜູ້ຫຼິ້ນກຳລັງເຮັດ (ເຊັ່ນ: “ກຳລັງຫຼິ້ນ”, “ກຳລັງເບິ່ງ”, “ກຳລັງຟັງ”)</string>
+    <string name="custom_activity_type_desc">ປ່ຽນແທນປະເພດກິດຈະກຳເລີ່ມຕົ້ນ. ໃຊ້ໄດ້ສະເພາະ RPC ສື່ ແລະ RPC ທົດລອງ</string>
+    <string name="activity_type_invalid">ໃສ່ປະເພດກິດຈະກຳທີ່ຖືກຕ້ອງ (0-5, ຍົກເວັ້ນ 4)</string>
+    <string name="activity_type_not_rich_presence">ສະຖານະກຳນົດເອງ (4) ແລະສະຖານະ Hang (6) ບໍ່ຖືກສະແດງເປັນກາດ Rich Presence</string>
+    <string name="activity_details_label">ລາຍລະອຽດ: ຄຳອະທິບາຍຫຼັກ</string>
+    <string name="enter_details">ໃສ້ລາຍລະອຽດ</string>
+    <string name="activity_state_label">ສະຖານະ: ສະຖານະຮອງ</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">ກຳລັງຫຼິ້ນເກມ</string>
+    <string name="activity_listening_title">ກຳລັງຟັງ %1$s</string>
+    <string name="activity_watching_title">ກຳລັງເບິ່ງ %1$s</string>
+    <string name="activity_competiting_title">ກຳລັງແຂ່ງຂັນກັບ %1$s</string>
+    <string name="activity_competitive">ແຂ່ງຂັນ</string>
+    <string name="activity_streaming_title">ກຳລັງຖ່າຢ %1$s</string>
+    <string name="activity_type_playing">ກຳລັງຫຼິ້ນ</string>
+    <string name="activity_type_streaming">ຖ່າຍທອດສົດ</string>
+    <string name="activity_type_listening">ກຳລັງຟັງ</string>
+    <string name="activity_type_watching">ກຳລັງເບິ່ງ</string>
+    <string name="activity_type_custom_status">ສະຖານະກຳນົດເອງ</string>
+    <string name="activity_type_competing">ການແຂ່ງຂັນ</string>
+    <string name="activity_type_hang_status">ສະຖານະ Hang</string>
+    <string name="activity_type_auto">ອັດຕະໂນມັດ</string>
+    <string name="activity_fallback_music">ດົນຕີ</string>
+    <string name="activity_fallback_video">ວິດີໂອ</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">ອັດຕະໂນມັດ · %1$s</string>
+    <string name="auto_detect_activity_type">ຄົ້ນພົບປະເພດຂອງກິດຈະກຳອັດຕະໂນມັດ</string>
+    <string name="auto_detect_activity_type_desc">ແອັບດົນຊິງຄົນຈະຖືກມາເປັນດົນຊິງຄົນ ແລະແອັບດົນວິດີໂອຈະຖືກມາເປັນວິດີໂອ ດັ່ງນັ້ນ YouTube Music ຈະບໍ່ສະແດງເປັນເກມອີກ.</string>
+    <string name="activity_type_fallback_desc">ໃຊ້ກັບແອັບທີ່ບໍ່ໄດ້ຮູ້ຮັບ ແລະ ສຳລັບທຸກໆແອັບໃນເວລາທີ່ການຄົ້ນພົບອັດຕະໂນມັດຖືກປິດໄວ້.</string>
+    <string name="custom_activity_status">ສະຖານະກິດຈະກຳກຳເພີ່າ</string>
+    <string name="custom_activity_status_desc">ບົນລັບສະຖານະກິດຈະກຳປົວກຳລັບ</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">ໂອນໄລ</string>
+    <string name="status_idle">ບໍ່ມີຫຍັງ…</string>
+    <string name="status_dnd">ບໍ່ຢ່າລະກຽນ</string>
+    <string name="status_invisible_offline">ເບິ່ງບໍ່ໄດ້ ແລະສະແດງເປັນອອຟໄລທມ້ານ</string>
+    <string name="status_offline">ອອຟໄລ</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">ກຸ່ມ: ສະແດງຂະໜາດ ແລະ ຄວາມຈຸຂອງກຸ່ມ</string>
+    <string name="party_max">ຂນາດກຸນຫຼິ້ນປັດຈະກຳສູງສຸດ</string>
+    <string name="user_profile_party">(%1$d ຈາກ %2$d)</string>
+    <string name="party_invalid_number">ຂນາດກຸນຫຼິ້ນປັດຈະກຳຕ້ອງເປັນຕົວຈຳນວນ</string>
+    <string name="party_less_than_zero">ຂນາດກຸນຫຼິ້ນປັດຈະກຳຕ້ອງໃຫ້ໃຫຍ່າສູງໄດ້</string>
+    <string name="party_greater_than_max">ຂນາດກຸນຫຼິ້ນປັດຈະກຳບໍ່ຕ້ອງເກີນຂນາດກຸນຫຼິ້ນປັດຈະກຳໄດ້ສູງ</string>
+    <string name="party_max_cannot_be_empty">ຂນາດກຸນຫຼິ້ນປັດຈະກຳສູງສຸດບໍ່ຕ້ອງວ່າງ</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">ເປີດເວລາ</string>
+    <string name="activity_start_timestamps">ເວລາເລີ່ມຕົ້ນ</string>
+    <string name="activity_stop_timestamps">ເວລາຢຸດຕົ້ນ</string>
+    <string name="start_timestamp_ms">ເວລາເລີ່ມຕົ້ນ (ມິລລີແສນດ)</string>
+    <string name="end_timestamp_ms">ເວລາຢຸດຕົ້ນ (ມິລລີແສນດ)</string>
+    <string name="timestamp_mode">ໂມດເວລາ</string>
+    <string name="timestamp_mode_default">ມີດີອຽ / ແອັບ (ຄ່າປົວກຳລັບ)</string>
+    <string name="timestamp_mode_current">ເທີ່ເວລາປັດຈະກຳຂອງວັນນີ້</string>
+    <string name="timestamp_mode_custom">ກຳເພີ່າ</string>
+    <string name="time_elapsed">%1$s ເຄີນແແລ້ວ</string>
+    <string name="time_left">ເຫຼືອ %1$s</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">ແຜັ້ງຂອງກິດຈະກຳ</string>
+    <string name="platform_none_desktop">ບໍ່ມີ (ຄອມພິວຕ໌)</string>
+    <string name="platform_desktop">ຄອມພິວຕ໌</string>
+    <string name="platform_web">ເວັບ</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">ປຸມ໌ກິດ RPC</string>
+    <string name="button1_label">ຂໍ້ອມຄຳປຸມແຕະກິດຈະກຳ 1</string>
+    <string name="button1_url">URL ປຸມແຕະກິດຈະກຳ 1</string>
+    <string name="button2_label">ຂໍ້ອມຄຳປຸມແຕະກິດຈະກຳ 2</string>
+    <string name="button2_url">URL ປຸມແຕະກິດຈະກຳ 2</string>
+    <string name="activity_button_max_character">ຈຳກັດຕົວອັກສອສູງສຸດ 31</string>
+    <string name="use_custom_buttons">ໃຊ້ປຸມ໌ກິດຂອງທ່ານ</string>
+    <string name="use_custom_buttons_desc">ໃຊ້ປຸ່ມທີ່ກຳນົດໄວ້ເພື່ອສະແດງໃນ RPC ສື່ ແລະກວດຈັບແອັບ RPC</string>
+    <string name="stream_url">URL ສະຕະມ</string>
+    <string name="stream_url_info">ພຽກ URL ຈາກ https://twitch.tv/ ແລະ https://youtube.com/ ເທນານີ້ໄດ້.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL ລາຍລະອຽດ</string>
+    <string name="rpc_state_url">URL ສະຖານະ</string>
+    <string name="rpc_large_url">URL ຮູບໃຫຍ່</string>
+    <string name="rpc_small_url">URL ຮູບນ້ອຍ</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">ຮູບພາບໃຫຍໃຫ້ຂອງກິດຈະກຳ</string>
+    <string name="small_image">ຮູບພາບນ້ອຍຂອງກິດຈະກຳ</string>
+    <string name="large_text">ຂໍ້ອມຄຳໃຫຍໃຫ້ຂອງກິດຈະກຳ</string>
+    <string name="small_text">ຂໍ້ອມຄຳນ້ອຍຂອງກິດຈະກຳ</string>
+    <string name="browse_files">ເບິ່ງໄຟລ໌</string>
+    <string name="upload_image">ອັບໂຫຼດຮູບ</string>
+    <string name="show_cover_art">ສະແດງຝາມປົກອງ</string>
+    <string name="show_cover_art_desc">ສະແດງຝາມປົກອງອລະບູມເປັນຮູບໃຫຍໃຫ້</string>
+    <string name="rpc_hide_cover_art">ເຊື່ອງຮູບປົກ</string>
+    <string name="rpc_hide_cover_art_desc">ສະແດງສະເພາະຂໍ້ຄວາມໃນທຸກປະເພດ RPC (ສື່, ກຳນົດເອງ, ຄອນໂຊນ, ທົດລອງ). ຮູບປົກຈະບໍ່ປາກົດໃນ Discord.</string>
+    <string name="rpc_default_cover_art_large">ຮູບປົກໃຫຍ່ເລີ່ມຕົ້ນ</string>
+    <string name="rpc_default_cover_art_large_desc">URL ຮູບທີ່ໃຊ້ເປັນປົກໃຫຍ່ເມື່ອການແຈ້ງເຕືອນບໍ່ມີຮູບປົກ</string>
+    <string name="rpc_default_cover_art_small">ຮູບປົກນ້ອຍເລີ່ມຕົ້ນ</string>
+    <string name="rpc_default_cover_art_small_desc">URL ຮູບທີ່ໃຊ້ເປັນປົກນ້ອຍເມື່ອການແຈ້ງເຕືອນບໍ່ມີຮູບປົກ</string>
+    <string name="use_low_res_icon">ໃຊ້ຮູບຄວາມຕໍ່າ</string>
+    <string name="use_low_res_icon_desc">ໃຊ້ໄອຄອນແອັບຄວາມລະອຽດຕ່ຳເພື່ອສະແດງໃນ RPC (ເປີດອັນນີ້ຖ້າ RPC ຂັດຂ້ອງ). ການຕັ້ງຄ່ານີ້ຈະໃຊ້ກັບແອັບທັງໝົດນຳ.</string>
+    <string name="delete_saved_icon_urls">ລຶບລິງກ໌ຮູບທີ່ບັນທຶກໄວ້</string>
+    <string name="delete_saved_icon_urls_desc">ລຶບ URL ໄອຄອນແອັບທີ່ບັນທຶກໄວ້ໃນໄຟລ໌ທ້ອງຖິ່ນ (ໃຊ້ເມື່ອຈຳເປັນເທົ່ານັ້ນ ເພາະຮູບຈະຖືກສົ່ງໄປເຊີເວີ Discord ອີກ ເຊິ່ງຈະໃຊ້ຂໍ້ມູນຫຼາຍຂຶ້ນ)</string>
+    <string name="use_imgur_desc">ໃຊ້ Imgur ເປັນພຣັອກຊີຮູບທາງເລືອກ.</string>
+    <string name="set_imgur_client_id">ຕັ້ງ ID ລູກຄ້າ Imgur</string>
+    <string name="set_imgur_client_id_desc">ຖ້າຮູບບໍ່ສະແດງດ້ວຍ Imgur ທ່ານສາມາດລອງຕັ້ງ ID ລູກຄ້າ ຂອງທ່ານເອງໄດ້</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">ເບິ່ງຕົ້າງ RPC</string>
+    <string name="config_name">ຊື່ຄັ້ງຂອງ</string>
+    <string name="config_name_empty">ຊື່ຄັ້ງຂອງບໍ່ໄດ້ວ່າງ</string>
+    <string name="load_config">ໂຫຼດຈາກໄຟລ໌</string>
+    <string name="save_config">ບັນທຶກຄັ້ງຂອງ</string>
+    <string name="delete_configs">ລຶບຄັ້ງຂອງ</string>
+    <string name="share_config">ແບ່ງປັນຄັ້ງຂອງ</string>
+    <string name="select_a_config">ເລືອກຄັ້ງຂອງ</string>
+    <string name="configs_directory">ໄດກະຄັ້ງຂອງຄັ້ງຂອງ</string>
+    <string name="custom_rpc_directory">ໄດກະຄັ້ງຂອງຈັບຄັ້ງຂອງ Custom RPC</string>
+    <string name="select_directory">ເລືອກໄດກະ</string>
+    <string name="saved_config_toast">ບັນທຶກ &quot;%1$s&quot; ສຳເລັດແລ້ວ</string>
+    <string name="error_saving_config_toast">ຜິດພາດໃນບັນທຶກຄັ້ງຂອງ</string>
+    <string name="delete_config_successfully_toast">ລຶບ %1$s ສຳເລັດ</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">ຕັ້ງຄ່າຄັ້ງກ່ອນໃສ່ຊ່ອງ RPC ແບບກຳນົດເອງ</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">ຕັ້ງຊ່ອງໃນ RPC ແບບກຳນົດເອງໂດຍອັດຕະໂນມັດຈາກ RPC ຄັ້ງກ່ອນ</string>
+    <string name="copy_to_custom_rpc">ຄັດລອງໄປ RPC ແບບກຳນົດເອງ</string>
+    <string name="copy_to_custom_rpc_desc">ຄັດລອງສະຖານະສື່/ແບບກຳນົດເອງປັດຈຸບັນໃສ່ໂປຣແກຣມແກ້ໄຂ RPC ແບບກຳນົດເອງ</string>
+    <string name="copied_to_custom_rpc">ຄັດລອງໃສ່ການຕັ້ງຄ່າ RPC ແບບກຳນົດເອງແລ້ວ</string>
+    <string name="copy_to_custom_rpc_no_presence">ບໍ່ມີ presence ທີ່ຈະຄັດລອງ</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">ກະດານ RPC ແບບກຳນົດເອງ</string>
+    <string name="custom_rpc_board_open">ເປີດກະດານ RPC ແບບກຳນົດເອງ</string>
+    <string name="custom_rpc_board_open_desc">ຈັດການ ແລະເປີດໃຊ້ກະດານ presence ແບບກຳນົດເອງ</string>
+    <string name="custom_rpc_board_add">ເພີ່ມກະດານ</string>
+    <string name="custom_rpc_board_edit">ແກ້ໄຂກະດານ</string>
+    <string name="custom_rpc_board_delete">ລຶບກະດານ</string>
+    <string name="custom_rpc_board_activate">ເປີດໃຊ້</string>
+    <string name="custom_rpc_board_deactivate">ປິດໃຊ້ງານ</string>
+    <string name="custom_rpc_board_label">ປ້າຍກະດານ</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC ແບບກຳນົດເອງ</string>
+    <string name="rpc_tab_console_presets">RPC ຄອນໂຊນ</string>
+    <string name="rpc_tab_console_presets_desc">ເລືອກ Preset ເພື່ອຕັ້ງ Console RPC ໄດ້ວຽກ. ຫຼັງຕາງທ້າຍຄ່າໄດ້ປັບໃນແທບ Custom RPC ໄດ້.</string>
+    <string name="rpc_tab_back_to_settings">ກັບໄປທີ່ການຕັ້ງຄ່າ Custom RPC</string>
+    <string name="console_options_title">ຕົວເລືອກ RPC ຄອນໂຊນ</string>
+    <string name="console_presets_title">ພຣີເຊັດ</string>
+    <string name="console_games_title">ເກມ</string>
+    <string name="console_preset_games">ຄຳນຶງຕັ້ງລາຍ</string>
+    <string name="console_detected">ຄົ້ນພົບແລ້ວ</string>
+    <string name="console_detected_in_game">ໃນເກມ</string>
+    <string name="console_detected_games">ເກມທີ່ກວດພົບ</string>
+    <string name="console_detected_hint">ກົດເພື່ອໃຊ້ເກມນີ້ກັບ Console RPC</string>
+    <string name="console_game_selected">%1$s ຖືກເລືອກສຳລັບ RPC ຄອນໂຊນ</string>
+    <string name="console_auto_detect">ຄົ້ນພົບ DroidDeck / Eden ອັດຕະໂນມັດ</string>
+    <string name="console_include_spoofed">ກຽມເພີ່ມຕົ້ນທີ່ປອມປົນ</string>
+    <string name="console_preset_name">ຊື່ພຣີເຊັດ</string>
+    <string name="console_preset_new">ພຣີເຊັດໃໝ່</string>
+    <string name="console_preset_edit">ແກ້ໄຂພຣີເຊັດ</string>
+    <string name="console_preset_applied">ໃຊ້ພຣີເຊັດແລ້ວ</string>
+    <string name="console_preset_delete_title">ລຶບພຣີເຊັດບໍ່?</string>
+    <string name="console_preset_delete_desc">ພຣີເຊັດຈະຖືກລຶບອອກຈາກລາຍການ. ພຣີເຊັດທີ່ຕິດຕັ້ງມາບໍ່ສາມາດລຶບໄດ້.</string>
+    <string name="console_preset_embedded">ຝັງຕົວ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">ການເລືອກແອັບ</string>
+    <string name="app_preferences">ຄັ້ງຂອງແອັບ</string>
+    <string name="app_preferences_desc">ເລືອກເອັບໃດໃຊ້ຄື້ນເປີດໃຫ້ສຳລັບ Manual RPC</string>
+    <string name="turn_on_all_apps">ເປີດທຸກແອັບ</string>
+    <string name="turn_on_all_apps_desc">ເປີດ RPC ສື່ສຳລັບທຸກແອັບ</string>
+    <string name="turn_off_all_apps">ປິດທຸກແອັບ</string>
+    <string name="turn_off_all_apps_desc">ປິດ RPC ສື່ສຳລັບທຸກແອັບ</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">ເປີດຊື່ນັກເຕີ</string>
+    <string name="enable_album_name">ເປີດຊື່ອລະບູມ</string>
+    <string name="show_app_icon">ສະແດງໄອຄອນແອັບ</string>
+    <string name="show_channel_icon">ສະແດງໄອຄອນຊ່ອງ</string>
+    <string name="show_channel_icon_desc">ສະແດງ ອາວາຕາ ຂອງວິດີໂອ/ຊ່ອງເປັນຮູບນ້ອຍ (ສະເພາະວິດີໂອ/ເພງຊ່ອງດຽວ)</string>
+    <string name="show_playback_state">ສະແດງສະຖານະການຫຼິ້ນ</string>
+    <string name="show_song_as_title">ສະແດງເພື່ອເປັນຊື່</string>
+    <string name="show_app_name_in_details">ສະແດງຊື່ແອັບໃນລາຍລະອຽດ</string>
+    <string name="show_app_name_in_details_desc">ຕໍ່ \&quot; • ຊື່ແອັບ\&quot; ໃສ່ແຖວລາຍລະອຽດ (ແຖວທີ 2) ຂອງສະຖານະ RPC ສື່</string>
+    <string name="media_rpc_use_apps_rpc">ສະແດງແອັບ ແລະເກມ</string>
+    <string name="media_rpc_use_apps_rpc_desc">ເມື່ອບໍ່ມີສື່ຫຼິ້ນ ໃຫ້ສະແດງແອັບ ຫຼືເກມທີ່ເປີດຢູ່ເປັນກິດຈະກຳ Discord ຂອງທ່ານ</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">ເພີ່ມປຸມ໌ກິດມີດິອ</string>
+    <string name="use_youtube_button_desc">ເພີ່ມປຸ່ມທີ່ກົດໄດ້ໂດຍອັດຕະໂນມັດ (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) ເມື່ອຫຼິ້ນສື່</string>
+    <string name="link_to_artist_channel">ລິງຄ໌ໄປຫາຊ່ອນຂອງນັກເຕີ</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">ອະນຸມານໃຫ້ Manual RPC ກວດຈັບແອັບທີ່ກຳລັງຫຼິ້ນ</string>
+    <string name="manual_rpc_detect_media">ອະນຸມານໃຫ້ Manual RPC ກວດການຫຼິ້ນມີດິອ</string>
+    <string name="manual_rpc_detect_artist">ອະນຸຍາດໃຫ້ RPC ແບບກຳນົດເອງສະແດງຊື່ສິລະປິນ</string>
+    <string name="manual_rpc_detect_album">ອະນຸຍາດໃຫ້ RPC ແບບກຳນົດເອງສະແດງຊື່ອານທົລີ</string>
+    <string name="manual_rpc_title_toggle">ຊື່</string>
+    <string name="manual_rpc_title_toggle_desc">ສະແດງຂໍ້ມູນເພງໃນຊື່ກິດຈະກຳແທນຊື່ແອັບ</string>
+    <string name="title_source_song">ຊື່ເພື່ອ</string>
+    <string name="title_source_artist">ນັກເຕີ</string>
+    <string name="rpc_settings_button_configs">ການຕັ້ງປຸມ໌ກິດສຳລັບ Media ແລະ AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">ຊື່ແອັບ</string>
+    <string name="completion_app_name_detected">ຊື່ແອັບທີ່ກວດຈັບໄດ້</string>
+    <string name="completion_media_title">ຊື່ເພື່ອ/ວິດີໂອ</string>
+    <string name="completion_media_artist">ນັກເຕີຫຼິກ</string>
+    <string name="completion_media_author">ຜູ້ຂຽນຫຼິກ</string>
+    <string name="completion_media_album">ຊື່ອລະບູມ</string>
+    <string name="completion_media_album_artist">ນັກເຕີອລະບູມ</string>
+    <string name="completion_media_duration">ຄວາມຢາວຂອງເພື່ອ</string>
+    <string name="completion_media_writer">ຜູ້ຂຽນບົນຄຳ</string>
+    <string name="completion_media_composer">ຜູ້ປະສົງດາລອິກ</string>
+    <string name="completion_battery">ລະດັບແບັດຕີເຣີຍ</string>
+    <string name="completion_playback">ສະຖານະການຫຼິ້ນ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">ເຂົ້າລະບົບຜ່ານ Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">ເຂົ້າລະບົບຜ່ານແອັບ Discord ໃນສະຖານີ</string>
+    <string name="paste_account_token">ວາງໂທເກັນບັນຊີຂອງທ່ານດ້ວຍຕົນເອງ</string>
+    <string name="logged_in">ເຂົ້າສູ່ລະບົບແລ້ວ</string>
+    <string name="logout">ອອກຈາກລະບົບ</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ID ແອັບ</string>
+    <string name="custom_application_id">ID ແອັບ Discord ກຳເພີ່າ</string>
+    <string name="custom_application_id_desc">ບົນລັບ ID ແອັບ Discord ປົວກຳລັບ</string>
+    <string name="application_id_invalid">ກະລຸນາໃສ່ ID ແອັບທີ່ຖືກຕ້ອງ</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">ວິທີເຊື່ອມຕໍ່</string>
+    <string name="rpc_connection_method_desc">ເລືອກວ່າ Kizzy ຕໍ່າຮ່ວມຕໍ່ Discord ແນວໃດ</string>
+    <string name="currently_using">ກຳລັງໃຊ້ຢູ່: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (ບັນຊີ Discord ຂອງທ່ານ)</string>
+    <string name="rpc_connection_method_local">ແອັບ Discord ທ້ອງຖິ່ນ (ບໍ່ມີການເຂົ້າສູ່ລະບົບ)</string>
+    <string name="discord_oauth2_authorize">ເຊື່ອມຕໍ່ Discord</string>
+    <string name="discord_oauth2_authorize_desc">ອະນຸຍໃຫ້ Kizzy ສະແດງກິດຈະກຳຂອງທ່ານໃນໂປໄຟລ໌ Discord</string>
+    <string name="discord_oauth2_client_id">ID ລູກຄ້າ Discord OAuth</string>
+    <string name="discord_oauth2_client_id_desc">ID ແອັບ Discord (Client ID) ທີ່ບໍ່ບັງຄັບຈາກ https://discord.com/developers/applications. ປະໃຫ່າງເພື່ອໃຊ້ການເຊື່ອມຕໍ່ Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">ແອັບ RPC %1$s</string>
+    <string name="tap_to_authorize_app">ແຕະເພື່ອອະນຸຍາດແອັບ %1$s</string>
+    <string name="authorized_app">ອະນຸຍາດແລ້ວ • ແອັບ %1$s</string>
+    <string name="rpc_app_authorized_toast">ອະນຸຍາດແອັບ RPC %1$s ແລ້ວ</string>
+    <string name="authorization_failed">ການອະນຸຍາດລົ້ມເຫຼວ</string>
+    <string name="unexpected_error">ຂໍ້ຜິດພາດທີ່ບໍ່ຄາດໝາການ: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">ໂປໍໄປາຜູ້ໃຊ້</string>
+    <string name="go_to_profile">ໄປຫາໂປໄຟາມໄລ້</string>
+    <string name="user_profile_bio">ກ່ຽວກັນ</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">ຍັງບໍ່ມີປະຫວັດຫຍໍ້.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">ປະຫວັດຫຍໍ້ບໍ່ມີຜ່ານ Discord OAuth2. ເຂົ້າສູ່ລະບົບດ້ວຍ ໂທເກັນ ຂອງບັນຊີເພື່ອສະແດງມັນ.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">ເບິ່ງປະຫວັດຫຍໍ້ເຕັມ</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">ສະແດງໜ້ອຍລົງ</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">ເປີດຕົວຢ່າງ RPC</string>
+    <string name="user_profile_special_button">ປຸມ໌ກິດພິເສດ</string>
+    <string name="user_profile_error">ບໍ່ສຳເລັດອັບເດດໂປໍໄປາຜູ້ໃຊ້:</string>
+    <string name="no_internet_user_profile">ບໍ່ມີການເຊື່ອມອິນເຕີ ລືອງລອງໃໝ່ານີ້.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">ຊຸດມືດ</string>
+    <string name="amoled_theme">ຊຸດ AMOLED</string>
+    <string name="follow_system">ຕາມລະບົບ</string>
+    <string name="dynamic_color">ສີແປງເປັນສະລິ້ງ</string>
+    <string name="dynamic_color_desc">ໃສ້ສີຈາກພາບໜຶ້ງຫຼັງ</string>
+    <string name="primary_color">ສີຫຼັກ</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">ຮູບແບບທີມ</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">ເລືອກລະບົບການອອກແບບທີ່ໃຊ້ໃນແອັບ</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">ການຕິດຕັ້ງ</string>
+    <string name="setup_desc">ກ່ອນດຳເນີນຕໍ່ ແນະນຳໃຫ້ປະຕິບັດການທີ່ຈຳເປັນເພື່ອໃຫ້ຄຸນສົມບັດທັງໝົດຂອງແອັບເຮັດວຽກໄດ້.</string>
+    <string name="discord_setup_title">ກ່ອນຈະເລີ່ມ</string>
+    <string name="discord_setup_desc">ກວດວ່າ Discord ອະນຸຍໃຫ້ສະແດງກິດຈະກຳຂອງທ່ານໃນໂປໄຟລ໌ຂອງທ່ານ.</string>
+    <string name="discord_step1_title">ຂັ້ນຕອງທີ່ 1: ເປີດການຕັ້ງຄວາມເປັນສ່ວນຕົນ</string>
+    <string name="discord_step1_content">ເປີດແອັບ Discord → ກົດທີ່ໄອຄອນ "ຂ້ອຍ" (ຮູບໂປໂຟຟານ) → ກົດການຕັ້ງ (⚙️) → ເລື່ອນລົງ ແລະ ກົດ "ເນື້ອຄົນ ແລະ ສັງຄົມ" (ຫຼື "ຄວາມເປັນສ່ວນຕົນຂອງກິດຈະກຳ" ໃນແອັບເວີຊັ່ນເກົາ) .</string>
+    <string name="discord_step2_title">ຂັ້ນຕອງທີ່ 2: ເປີດການແບ່ງປັນກິດຈະກຳ</string>
+    <string name="discord_step2_content">ຄົ້ນຫາ "ແບ່ງປັນກິດຈະກຳຂອງຂ້ອຍ" ແລ້ວເປີດໃຫ້ເປັນ ON. ພາຍໃຕ້ "ແບ່ງປັນກິດຈະກຳຂອງຂ້ອຍ ຢູ່ໃສ" ເລືອກ "ແບ່ງປັນໃນທຸກໆເຊີຣເວີເດີຣ". ເລື່ອນໄລ່ື້ລູ່ "ເຊີຣເວີຂອງຂ້ອຍ" ແລ້ວເປີດໃຫ້ ON ເຊີຣເວີທີ່ຕ້ອງການເບິ່ງເຫັນສະຖານະຂອງທ່ານ.</string>
+    <string name="discord_step3_title">ຂັ້ນຕອງທີ່ 3: ກວດສະຖານະອອນໄລນຂອງທ່ານ</string>
+    <string name="discord_step3_content">ກົດສະຖານະຂອງທ່ານ (ຢູ່ໃຕ້ຊື່ຜູ້ໃຊ້) ແລ້ວເລືອກ ອອນໄລນ / ບໍ່ມີຫຍັງ / ຢ່າຢູ່ລະກຽນ, ⚠️ ຢ່າຢູ່ຕົ້ນຫນາຍິບາຍ — Discord ຈະເຊັບການເຄາະຂອງ Kizzy ເມື່ອທ່ານຫນາຍິບາຍ.</string>
+    <string name="discord_tip_title">ບໍ່ພົບ "ແບ່ງປັນກິດຈະກຳຂອງຂ້ອຍ" ບໍ?</string>
+    <string name="discord_tip_content">ບາງລຸດສັດມືຖືອຂອງ Discord ຈະເຊັບສະລິດນີ້. ເປີດ discord.com ໃນ Chrome → ເປີດເວັບໄ຋ຕ໌ Desktop → ເຂົ້າສູ່ລະບົບ → ການຕັ້ງ (⚙️) → ຄວາມເປັນສ່ວນຕົນຂອງກິດຈະກຳ → ເປີດ "ແບ່ງປັນກິດຈະກຳຂອງຂ້ອຍ".</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">ຕ້ອງມີສິດ</string>
+    <string name="permission_granted">ໃຫ້ແລ້ວ</string>
+    <string name="permission_not_granted">ບໍ່ໄດ້ແລ້ວ, ກົດເພື່ອໃຫ້ສິດ</string>
+    <string name="grant_permission">ໃຫ້ສິດ</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">ເຂົ້າເຖິງພື້ອເກັບພາບຈັບໄຟລ໌</string>
+    <string name="request_for_storage_access">ຕ້ອງການສິດເຂົ້າເຖິງບ່ອນເກັບຂໍ້ມູນເພື່ອໃຫ້ຄຸນສົມບັດການຕັ້ງຄ່າເຮັດວຽກໄດ້. ກະລຸນາໃຫ້ສິດອະນຸຍາດ.</string>
+    <string name="text_after_permission_denied">ການເຂົ້າເຖິງບ່ອນເກັບຂໍ້ມູນແມ່ນສຳຄັນສຳລັບແອັບນີ້ໃນການເກັບການຕັ້ງຄ່າໃນໂຟນເດີສາທາລະນະ. ກະລຸນາໃຫ້ສິດອະນຸຍາດ.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">ສິດໃຫ້ແຈ້ງຂໍ້າມ</string>
+    <string name="usage_access">ຕ້ອງມີສິດການໃຊ້ສິດ</string>
+    <string name="usage_access_desc">ແອັບຕ້ອງມີສິດການໃຊ້ສິດເພື່ອດຶ້າມຫຼິ້ນຢູ່</string>
+    <string name="allow_usage_access">ອະນຸຍາດການເຂົ້າເຖິງການນຳໃຊ້</string>
+    <string name="allow_usage_access_desc">ຂັ້ນທີ 2: ເປີດການຕັ້ງຄ່າການເຂົ້າເຖິງການນຳໃຊ້ ແລ້ວເປີດ Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">ຕ້ອງການການເຂົ້າເຖິງການນຳໃຊ້ສຳລັບການກວດຈັບແອັບ RPC. ກະລຸນາໃຫ້ສິດໃນການຕັ້ງຄ່າ.</string>
+    <string name="post_notification">ໂພສຕແຈ້າຍຂໍ້າມ</string>
+    <string name="request_for_post_notification">ໃຫ້ສິດໃຫ້ສະແດງຂໍ້າມ</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">ການເພີ່ມປະສິດທິພາບແບັດເຕີຣີ</string>
+    <string name="battery_optimization_desc">ປ່ອຍໃຫ້ Kizzy ເຮັດວຽກໃນພື້ນຫຼັງເພື່ອໃຫ້ Discord Rich Presence ບໍ່ຢຸດຫຼັງຈາກໄລຍະໜຶ່ງ</string>
+    <string name="battery_optimization_unrestricted">ບໍ່ຖືກຈຳກັດ</string>
+    <string name="battery_optimization_restricted">ຖືກຈຳກັດ</string>
+    <string name="background_data_usage">ການນຳໃຊ້ຂໍ້ມູນພື້ນຫຼັງ</string>
+    <string name="background_data_usage_desc">ອະນຸຍາດໃຫ້ Kizzy ໃຊ້ຂໍ້ມູນມືຖືໃນພື້ນຫຼັງເພື່ອໃຫ້ Rich Presence ເຮັດວຽກຕໍ່ໄປໃນຂະນະທີ່ແອັບປິດຢູ່</string>
+    <string name="background_data_usage_allowed">ອະນຸຍາດ</string>
+    <string name="background_data_usage_restricted">ຈຳກັດ</string>
+    <string name="background_data_open_settings">ເປີດການຕັ້ງຄ່າຂໍ້ມູນ</string>
+    <string name="background_data_settings_error">ບໍ່ສາມາດເປີດການຕັ້ງຄ່າຂໍ້ມູນພື້ນຫຼັງໃນອຸປະກອນນີ້ໄດ້</string>
+    <string name="background_data_fallback_hint">ຖ້າອຸປະກອນຂອງທ່ານເປີດຂໍ້ມູນແອັບ, ຊອກຫາຂໍ້ມູນພື້ນຫຼັງ, ການນຳໃຊ້ຂໍ້ມູນ ຫຼື ຕົວປະຢັດແບັດເຕີຣີ/ແອັບ ແລະ ອະນຸຍາດໃຫ້ມີການເຄື່ອນໄຫວໃນພື້ນຫຼັງ.</string>
+    <string name="use_a_vpn_desc">ການເຂົ້າສູ່ Discord ອາດບໍ່ໄດ້ໃນປະເທດຂອງທ່ານໂດຍບໍ່ມີ VPN/DPI. ກະລຸນາໃຊ້ VPN/DPI ເພື່ອດຳເນີນຕໍ່.</string>
+    <string name="user_data_policy">ແອັບນີ້ບໍ່ເກັບຂໍ້ອມຂອງຜູ້ໃຊ້ຄຳ</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">ບັນທຶກ</string>
+    <string name="pause_logs">ຢຸດບັນທຶກຊົ່ວຄາວ</string>
+    <string name="resume_logs">ສືບຕໍ່ບັນທຶກ</string>
+    <string name="filter_logs">ກອງບັນທຶກ</string>
+    <string name="log_level_verbose">ລາຍລະອຽດ</string>
+    <string name="log_level_debug">ດີບັກ</string>
+    <string name="log_level_info">ຂໍ້ມູນ</string>
+    <string name="log_level_warn">ເຕືອນ</string>
+    <string name="log_level_error">ຂໍ້ຜິດພາດ</string>
+    <string name="jump_to_top">ໄປເທິງສຸດ</string>
+    <string name="jump_to_bottom">ໄປລຸ່ມສຸດ</string>
+    <string name="save_logs_to_file">ບັນທຶກບາງໄຟລ໌</string>
+    <string name="logs_saved_toast">ບັນທຶກຖືກບັນທຶກໄຟລ໌ %1$s ແລ້ວ</string>
+    <string name="logs_save_error">ບັນທຶກບໍ່ສາມາດບັນທຶກໄຟລ໌ໄດ້</string>
+    <string name="tap_to_collapse">ແຕະເພື່ອຫຸ້ມລົງ</string>
+    <string name="app_crashed">ແອັບເຄຣຂັ້ນລົ້ມ</string>
+    <string name="share_crash_logs">ແບ່ງປັນບັນທຶກ</string>
+    <string name="share_crash_logs_desc">ກະລຸນາສົ່ງບັນທຶກຂໍ້ຜິດພາດພ້ອມການຕິດຕາມສະຕັກຕໍ່ໄປນີ້ໄປຫາຊ່ອງ Discord:</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">ປະຫວັດການປ່ຽນແປງ</string>
+    <string name="update_check_for_update">ກຳລັງຫາອັບເດດ…</string>
+    <string name="update_no_updates_available">ບໍ່ມີການອັບເດດ</string>
+    <string name="update_installing">ກຳລັງຕິດຕັ້ງ…</string>
+    <string name="update_download_error">ດາວໂຫຼດບໍ່ສຳເລັດ. ລອງໃໝ່ອີ້.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">ດາວໂຫຼດ Delta</string>
+    <string name="ota_stage_applying_delta">ນຳໃຊ້ Delta</string>
+    <string name="ota_stage_downloading_entry_bundle">ດາວໂຫຼດ Entry Bundle</string>
+    <string name="ota_stage_applying_entry_delta">ນຳໃຊ້ Entry Delta</string>
+    <string name="ota_stage_rebuilding_apk">ສ້າງ APK ຄືນໃໝ່</string>
+    <string name="ota_stage_downloading_update">ດາວໂຫຼດການອັບເດດ</string>
+    <string name="ota_stage_verifying_checksum">ກວດສອບ checksum</string>
+    <string name="ota_update_ready">ການອັບເດດພ້ອມແລ້ວ</string>
+    <string name="ota_ready_to_install">%1$s (%2$d)ພ້ອມຕິດຕັ້ງແລ້ວ.</string>
+    <string name="ota_reconstructed_delta">ສ້າງຄືນດ້ວຍ ABI delta patch &amp; ກວດສອບແລ້ວ.</string>
+    <string name="ota_full_apk_verified">ດາວໂຫຼດ APK ທັງໝົດ &amp; ກວດສອບແລ້ວ.</string>
+    <string name="ota_install">ຕິດຕັ້ງ</string>
+    <string name="ota_update_error">ຂໍ້ຜິດພາດການອັບເດດ</string>
+    <string name="update_status_ready">ພ້ອມແລ້ວ</string>
+    <string name="update_status_preparing_delta">ກະກຽມ patch entry-delta...</string>
+    <string name="update_status_downloading_full">ດາວໂຫຼດ APK ອອກສະບັບເຕັມ...</string>
+    <string name="update_status_patched_ready">APK ທີ່ປັບແຕ່ງແລ້ວພ້ອມຕິດຕັ້ງ</string>
+    <string name="update_status_full_ready">APK ທັງໝົດພ້ອມຕິດຕັ້ງ</string>
+    <string name="update_status_update_ready">ການອັບເດດພ້ອມຕິດຕັ້ງແລ້ວ</string>
+    <string name="update_status_installing">ກຳລັງເປີດໂປຣແກຣມຕິດຕັ້ງ...</string>
+    <string name="update_status_failed">ການອັບເດດລົ້ມເຫຼວ</string>
+    <string name="update_install_delta">ຕິດຕັ້ງ Delta</string>
+    <string name="update_install_apk">ຕິດຕັ້ງ APK</string>
+    <string name="update_unable_launch_installer">ບໍ່ສາມາດເປີດໂປຣແກຣມຕິດຕັ້ງໄດ້</string>
+    <string name="update_prepare_failed">ບໍ່ສາມາດກະກຽມການອັບເດດ</string>
+    <string name="update_enable_unknown_apps">ກະລຸນາເປີດໃຊ້ «Install unknown apps» ສຳລັບ Kizzy ຈາກນັ້ນລອງໃໝ່.</string>
+    <string name="update_entry_delta_fallback">ການຕິດຕັ້ງ Entry Delta ບໍ່ສຳເລັດ; ດາວໂຫຼດ APK ທັງໝົດ.</string>
+    <string name="apk_missing_or_unreadable">ໄຟລ໌ APK ບໍ່ມີ ຫຼື ອ່ານບໍ່ໄດ້: %1$s</string>
+    <string name="apk_fileprovider_error">ຂໍ້ຜິດພາດເສັ້ນທາງ FileProvider: %1$s</string>
+    <string name="apk_no_installer">ບໍ່ມີໂປຣແກຣມຕິດຕັ້ງ Android ໃນອຸປະກອນນີ້</string>
+    <string name="apk_permission_denied">ໄດ້ຮັບການປະຕິເສດສິດໃນການເປີດໂປຣແກຣມຕິດຕັ້ງ APK</string>
+    <string name="apk_installer_launch_failed">ເປີດໂປຣແກຣມຕິດຕັ້ງ APK ບໍ່ສຳເລັດ</string>
+    <string name="apk_unknown_sources_error">ບໍ່ສາມາດເປີດການຕັ້ງຄ່າແຫຼ່ງທີ່ບໍ່ຮູ້ຈັກໄດ້</string>
+    <string name="auto_check_update">ກວດຫາການອັບເດດອັດຕະໂນມັດ</string>
+    <string name="auto_check_update_desc">ກວດວ່າມີເວີຊັນແອັບໃໝ່ອັດຕະໂນມັດໃນເວລາເປີດແອັບ.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">ເບິ່ງ repository GitHub</string>
+    <string name="github_latest_release">&quot;ສະບັບລ່າສຸດ &quot;</string>
+    <string name="github_latest_release_desc">ຄົ້ນຫາຮູບສານລຸ້ານໃໝ່ ແລະປະຫວັດການປ່ຽນແປງ</string>
+    <string name="github_discussions">ການສົນທະນາ GitHub</string>
+    <string name="github_discussions_desc">ຖາມຄຳຖາມ, ລາຍງານບັກ ຫຼື ແບ່ງປັນຄໍາຄິດເຫັນ</string>
+    <string name="github_issue">ບັນຫວັດ GitHub</string>
+    <string name="github_issue_desc">ສົ່ງບັນຫວັດສຳລັບຂົ້ອງບົນຫລືຂໍ້ຮ້ອງຟີເຈັມ</string>
+    <string name="privacy_policy">ນະໂນບາຄວາມໃບ້ສະພາບ</string>
+    <string name="privacy_policy_desc">ເບິ່ງນະໂນບາຄວາມໃບ້ສະພາບ</string>
+    <string name="credits">ການຂອບຈຶບ</string>
+    <string name="credits_desc">ການຂອບຈຶບໃຫ້ແຫວັງສານທີ່ນຳໃຊ້ ແລະຜູ້ປະກອນການ</string>
+    <string name="design_credits">ການອອດການອອກແບ</string>
+    <string name="contributors">ຜູ້ປະກອນການ</string>
+    <string name="drawer_subtitle_help">ຊ່ວຍ</string>
+    <string name="drawer_faq">ຄຳຖາມທີ່ພົບເລື້ອຍ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">ເປີດໃຊ້ Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">ຊື່ຜູ້ໃຊ້</string>
+    <string name="lastfm_password">ລະຫັດຜ່ານ</string>
+    <string name="lastfm_login">ເຂົ້າສູ່ລະບົບ</string>
+    <string name="lastfm_logout">ອອກຈາກລະບົບ</string>
+    <string name="lastfm_get_token">ຮັບ ໂທເກັນ</string>
+    <string name="lastfm_get_session">ຮັບ Session</string>
+    <string name="lastfm_authenticated">ໄດ້ຮັບການຢືນຢັນແລ້ວ</string>
+    <string name="lastfm_not_authenticated">ບໍ່ໄດ້ຮັບການຢືນຢັນ</string>
+    <string name="lastfm_show_password">ສະແດງລະຫັດຜ່ານ</string>
+    <string name="lastfm_hide_password">ເຊື່ອງລະຫັດຜ່ານ</string>
+    <string name="login_with_username_password">ເຂົ້າສູ່ລະບົບດ້ວຍຊື່ຜູ້ໃຊ້/ລະຫັດຜ່ານ</string>
+    <string name="lastfm_authorize_toast">ອະນຸຍາດໃນບຣາວເຊີ ຈາກນັ້ນກົດຮັບ Session</string>
+    <string name="lastfm_enter_credentials">ໃສ່ຊື່ຜູ້ໃຊ້ ແລະ ລະຫັດຜ່ານກ່ອນ</string>
+    <string name="lastfm_get_session_failed">ຮັບ Session ຂອງ Last.fm ບໍ່ສຳເລັດ: %1$s</string>
+    <string name="lastfm_login_failed">ເຂົ້າສູ່ລະບົບ Last.fm ບໍ່ສຳເລັດ</string>
+    <string name="lastfm_login_failed_detail">ເຂົ້າສູ່ລະບົບ Last.fm ບໍ່ສຳເລັດ: %1$s</string>
+    <string name="lastfm_logged_in">ເຂົ້າສູ່ Last.fm ແລ້ວ</string>
+    <string name="lastfm_logged_in_as">ເຂົ້າສູ່ Last.fm ເປັນ %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">ເປີດໃຊ້ Libre.fm</string>
+    <string name="librefm_api_key">ກະແຈ API ຂອງ Libre.fm</string>
+    <string name="librefm_secret">ຄວາມລັບ API ຂອງ Libre.fm</string>
+    <string name="librefm_username">ຊື່ຜູ້ໃຊ້ Libre.fm</string>
+    <string name="librefm_password">ລະຫັດຜ່ານ Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ເປີດໃຊ້ ListenBrainz</string>
+    <string name="listenbrainz_user_token">ໂທເກັນ ຂອງຜູ້ໃຊ້</string>
+    <string name="listenbrainz_user_token_desc">ຮັບໂທເກັນຂອງທ່ານຈາກ https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">ໂທເກັນ ຂອງຜູ້ໃຊ້ ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">ເປີດໂປຣໄຟລ໌ ListenBrainz ຂອງທ່ານຜ່ານ AuthTabIntent, ຄັດລອກໂທເກັນ ຂອງຜູ້ໃຊ້ ຈາກນັ້ນວາງໄວ້ຂ້າງລຸ່ມນີ້.</string>
+    <string name="open_listenbrainz_profile">ເປີດໂປຣໄຟລ໌ ListenBrainz</string>
+    <string name="connected_as">ເຊື່ອມຕໍ່ເປັນ %1$s</string>
+    <string name="verify_and_save">ກວດສອບ &amp; ບັນທຶກ</string>
+    <string name="listenbrainz_enter_token_first">ໃສ່ໂທເກັນ ຂອງຜູ້ໃຊ້ ListenBrainz ກ່ອນ</string>
+    <string name="listenbrainz_token_saved">ບັນທຶກໂທເກັນ ListenBrainz ແລ້ວ</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">ສະແດງຂະໜາດກຸ່ມປັດຈຸບັນ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">ຕາຕະລາງອັນດັບ Discord</string>
+    <string name="discord_leaderboard_desc">ໂພສຕາຕະລາງອັນດັບໄປຊ່ອງ Discord</string>
+    <string name="discord_leaderboard_enabled">ເປີດໃຊ້ຕາຕະລາງອັນດັບ Discord</string>
+    <string name="discord_leaderboard_bot_token">ໂທເກັນ ຂອງ ບອດ</string>
+    <string name="discord_leaderboard_bot_token_desc">ໂທເກັນ ບອດ ຂອງ Discord ທີ່ມີສິດເຂົ້າຊ່ອງ</string>
+    <string name="discord_leaderboard_channel_id">ID ຊ່ອງ</string>
+    <string name="discord_leaderboard_channel_id_desc">ID ຊ່ອງ Discord ສຳລັບການໂພສຕາຕະລາງອັນດັບ</string>
+    <string name="discord_leaderboard_interval">ໄລຍະອັບເດດ (ນາທີ)</string>
+    <string name="discord_leaderboard_interval_desc">ຄວາມຖີ່ໃນການໂພສອັບເດດຕາຕະລາງອັນດັບ</string>
+    <string name="discord_leaderboard_max_entries">ຈຳນວນສູງສຸດ</string>
+    <string name="discord_leaderboard_max_entries_desc">ຈຳນວນລາຍການສູງສຸດຕໍ່ການໂພສ</string>
+    <string name="discord_leaderboard_title">ຊື່ຕາຕະລາງອັນດັບ</string>
+    <string name="discord_leaderboard_title_desc">ຊື່ຂໍ້ຄວາມຝັງຕົວ</string>
+    <string name="discord_leaderboard_description">ຄຳອະທິບາຍ</string>
+    <string name="discord_leaderboard_description_desc">ຄຳອະທິບາຍຂໍ້ຄວາມຝັງຕົວ</string>
+    <string name="discord_leaderboard_submit_score">ສົ່ງຄະແນນ</string>
+    <string name="discord_leaderboard_submit_score_desc">ສົ່ງຄະແນນໃສ່ຕາຕະລາງອັນດັບດ້ວຍຕົນເອງ</string>
+    <string name="discord_leaderboard_connection">ການເຊື່ອມຕໍ່</string>
+    <string name="discord_leaderboard_embed">ຂໍ້ຄວາມຝັງຕົວ</string>
+    <string name="discord_leaderboard_updates">ການອັບເດດ</string>
+    <string name="discord_leaderboard_top_entries">ລາຍການອັນດັບທຳອິດ</string>
+    <string name="discord_leaderboard_no_entries">ຍັງບໍ່ມີຄະແນນທີ່ສົ່ງເຂົ້າ.</string>
+    <string name="discord_leaderboard_post_now">ໂພສດຽວນີ້</string>
+    <string name="discord_leaderboard_post_now_desc">ສົ່ງຕາຕະລາງອັນດັບປັດຈຸບັນໄປຊ່ອງທີ່ຕັ້ງຄ່າໄວ້</string>
+    <string name="discord_leaderboard_post_success">ໄດ້ໂພສຕາຕະລາງອັນດັບແລ້ວ</string>
+    <string name="discord_leaderboard_post_failed">ບໍ່ສາມາດໂພສຕາຕະລາງອັນດັບໄດ້. ກວດສອບ ໂທເກັນ ຂອງ ບອດ, ID ຊ່ອງ ແລະສິດອະນຸຍາດ.</string>
+    <string name="discord_leaderboard_no_scores">ຍັງບໍ່ມີຄະແນນທີ່ຈະໂພສ.</string>
+    <string name="discord_leaderboard_config_missing">ເພີ່ມ ໂທເກັນ ຂອງ ບອດ ແລະ ID ຊ່ອງເພື່ອເລີ່ມໂພສ</string>
+    <string name="discord_leaderboard_invalid_value">ໃສ່ຄ່າທີ່ຖືກຕ້ອງ</string>
+    <string name="discord_leaderboard_player_name">ຊື່ຜູ້ຫຼິ້ນ</string>
+    <string name="discord_leaderboard_score">ຄະແນນ</string>
+    <string name="discord_leaderboard_game_id_optional">ID ເກມ (ບໍ່ບັງຄັບ)</string>
+    <string name="discord_leaderboard_score_saved">ສົ່ງຄະແນນແລ້ວ</string>
+    <string name="discord_leaderboard_entry_points">%1$d ຄະແນນ</string>
+    <string name="no_about_me_text_is_set_on_this_account">ບໍ່ມີຂໍ້ຄວາມກ່ຽວກັບຕົວເຮົາທີ່ຖูกກຳหนดໃນບັນຊีนี้ດ້ວຍການຕັ້ງຄ່າ</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">ບໍ່ມີອະວາຕານຫຼືແບນົວພຣ໌ທີ່ກຳຕັດແລ້ວ</string>
+    <string name="no_media_detected_yet">ບໍ່ພົບສື່ອໃດໆ</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">ບໍ່ພົບສື່ອໃດໆ ເປີດອີກສົດໆໃນອັບໂລກຫຼືເບຍเซີຊີງທີ່ຮອງຮับ</string>
+    <string name="not_connected">ບໍ່ໄດ້ຕໍ່ແຜງ</string>
+    <string name="not_connected_1">ບໍ່ໄດ້ຕໍ່ແຜງການ່</string>
+    <string name="not_logged_in">ບໍ່ໄດ້ເຂົ້ສູ່ລະບົບ</string>
+    <string name="not_signed_in">ບໍ່ໄດ້ເຂົ້ສູ່ລະບົບ</string>
+    <string name="numeric_application_id">Application ID ເປັນຕົວເລກ</string>
+    <string name="open">ເປິດ</string>
+    <string name="open_sign_in_link">ເປິດແລກເຂົ້ສູ່ລະບົບ</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">ແລກເຂົ້ສູ່ລະບົບ Discord ຖືກເປິດໃນເບຍเซີຊິງຂອງທ່ານ</string>
+    <string name="opening_browser">ກຳລັງເປິດເບຍเซີຊິງ…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">ຕຳແໜ່ງເປີດເຜີດບໍ່ສາມາດເກີດຈະເກັບກວດຂອງເພງ</string>
+    <string name="profile">ຂໍ້ມູນສ່ວນຕົວ</string>
+    <string name="profile_artwork_loaded_from_discord">ເຄື່ອງແຕ່ແພນຂໍ້ມູນສ່ວນຕົວຖຶກໂຫຼດຈາກ Discord</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL ປຸ່ມ RPC ຕ້ອງໃຊ້ HTTP ຫຼື HTTPS</string>
+    <string name="remember_bot_token">ຈຳເອົາໄວ້ token bot</string>
+    <string name="reset_to_english">ປັດຈະກັດເປັນ English</string>
+    <string name="save_token">ບັນທຶກ token</string>
+    <string name="saving">ກຳລັງບັນທຶກ…</string>
+    <string name="scanning_for_media">ກຳລັງສອບສວບສື່ອ…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling ຕ້ອງກາຍທັງຫົວຂ้อວແລະ ນັກຮ້ອງ</string>
+    <string name="show_album_name">ແນະນຳຊື່ Album</string>
+    <string name="show_artist_name">ແນະນຳຊື່ Artist</string>
+    <string name="sign_in_again_to_load_discord_profile_details">ເຂົ້ສູ່ລະບົບອີກຄັ້ງເພື່ອໂຫຼດລາຍລັດຂໍ້ມູນຂໍ້ມູນສ່ວນຕົວ Discord</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">ອອກຈາກ Discord; token OAuth2 ຖືກບົດການແລ້ວ</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">ອອກແລ້ວ. ບໍ່ພົບສື່ມ OAuth2 ທີ່ເກັບໄວ່ດຽວ</string>
+    <string name="signing_out_of_discord">ກຳລັງອອກຈາກ Discord...</string>
+    <string name="signing_out">ກຳລັງອອກ…</string>
+    <string name="starting_discord_oauth2_login">ເລີ່ມຕົ້ນ login OAuth2 Discord...</string>
+    <string name="system_default">ການຕັ້ງຄ່າໃນລະບົບ</string>
+    <string name="user_token">Token ຜູ່ໃຊ້</string>
+    <string name="asset_key_or_url">key asset or URL</string>
+    <string name="hover_text">text hover</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">ເຕັດການ Discord Gateway ບໍ່ສາມາດອ່ານໄດ້; ພະຍາດຕໍາແລ້ວເຊື່ອມຕໍ່ອກເມື່ອມີຄວາມເປັນສະພາບ.</string>
+    <string name="api_key">ກັນເຄີ API</string>
+    <string name="api_secret">ລະຫັກ API</string>
+    <string name="activity_details">ລາຍລະອຽດກິຈະການ</string>
+    <string name="activity_large_image">ຮູບພາບກິຈະການຂ້າງໃຫ້</string>
+    <string name="activity_large_text">ຂໍ້ຄວາມກິຈະການຂ້າງໃຫ້</string>
+    <string name="activity_name">ຊື່ກິຈະການ</string>
+    <string name="activity_state">ສະຖານະກິຈະການ</string>
+    <string name="activity_type">ປະເែបກິຈະການ</string>
+    <string name="all_rpc_modes_off">ໂມດ RPC ທັງໝົດປິດ</string>
+    <string name="app_detection">ການສໍາລັບ App</string>
+    <string name="apply_custom_presence">ກຳນົດການຕົ້ງຕົວ</string>
+    <string name="artist_album">ອາຕິສັດ · ອັນບັມ</string>
+    <string name="authorize">ອະນຸຍາດ</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">ອະນຸຍາດ Discord Rich Presence Desktop (UnOfficial) ໃນເວັບເບຍຊີຂອງທ່ານ, ແລ້ວຄລິກ ສົ່ງເຂົ້າລະບົບ.</string>
+    <string name="auto_detect">ອັດໂຕ-ກວດສອບ</string>
+    <string name="bot_gateway_is_ready">Bot Gateway ພ້າມໃຊ້ໄດ້ແລ້ວ.</string>
+    <string name="bot_activity_updated">ກ່ຽວກັບ Bot ອັບເດດແລ້ວ.</string>
+    <string name="bot_token">Token Bot</string>
+    <string name="browser_tabs">ແຖວເວັບເບຍຊີ</string>
+    <string name="browser_opened_waiting_for_discord_authorization">ເວັບເບຍຊີຖືກເປີດແລ້ວ. ກໍລູງຮອກການອະນຸຍາດ Discord...</string>
+    <string name="canceling_browser_sign_in">ກຳລັງຍົກເລີກເຂົ້າລະບົບເວັບເບຍຊີ...</string>
+    <string name="channel">ແຊນໂນນເວີ</string>
+    <string name="connect">ເຊື່ອມຕໍ່</string>
+    <string name="connected_to_discord_desktop">ເຊື່ອມຕໍ່ກັບ Discord desktop ແລ້ວ</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">ກໍລູງເຊື່ອມຕໍ່ກັບ Discord Gateway ເປັນ bot...</string>
+    <string name="connecting_to_discord_desktop">ກໍລູງເຊື່ອມຕໍ່ກັບ Discord desktop...</string>
+    <string name="connecting">ກໍລູງເຊື່ອມຕໍ່…</string>
+    <string name="custom_rpc_applied">ກຳນົດ RPC ຕົ້ງຕົວຖືກເອກະພາດແລ້ວ.</string>
+    <string name="dark">ແພ້</string>
+    <string name="desktop_activity_updated">ກ່ຽວກັບ desktop ອັບເດດແລ້ວ.</string>
+    <string name="detect_now">ກວດສອບເດີ່ນີ້</string>
+    <string name="detection">ກວດສອບ</string>
+    <string name="detection_sources">ແຫ່ງກວດສອບ</string>
+    <string name="disconnect">ຍົກເລີກການເຊື່ອມຕໍ່</string>
+    <string name="disconnected">ຖືກຍົກເລີກແລ້ວ</string>
+    <string name="disconnecting">ກຳລັງຍົກເລີກເຊື່ອມຕໍ່...</string>
+    <string name="disconnecting_1">ກຳລັງຍົກເລີກເຊື່ອມຕໍ່…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway ປິດການເຊື່ອຈະອະນາດຕ້ອງສືបខានកុយសុវ</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway ການເຊុងឈានសិនសុទ្ធ</string>
+    <string name="discord_login">ເຂុለឈាន Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth ເសម្រាប់ឈានគ្រាប់គ្រាប់</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 ເຂុሉឈានពិនិត្យ</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 ເຂុተឈានបិទស្អីត</string>
+    <string name="discord_bot_token">Token ບັẔ Discord</string>
+    <string name="discord_dark">Discord ແອញ</string>
+    <string name="discord_light">Discord ແອញ</string>
+    <string name="discord_login_was_cancelled">Discord ເຂុለឈានពិនិត្យ</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">RPC button ທຸກອັນຕ້ອງມີ label ແລະ URL</string>
+    <string name="enter_a_discord_bot_token">ໃສርឈាន bot ຂອບ Discord.</string>
+    <string name="enter_a_listenbrainz_user_token">ໃສឈាន token ຜູ່ໃຊ້ ListenBrainz.</string>
+</resources>

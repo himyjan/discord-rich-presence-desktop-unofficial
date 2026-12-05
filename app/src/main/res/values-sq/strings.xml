@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Mirë se vini</string>
+    <string name="features">Veçoritë</string>
+    <string name="account">Llogari</string>
+    <string name="display">Shfaq</string>
+    <string name="about">Rreth</string>
+    <string name="settings">Cilësimet</string>
+    <string name="advanced_settings">Cilësime të avansuara</string>
+    <string name="general_settings">Të përgjithshme</string>
+    <string name="language">Gjuha</string>
+    <string name="version">Versioni</string>
+    <string name="more">Më shumë</string>
+    <string name="coming_soon">Së shpejt</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Ndezur</string>
+    <string name="state_off">Fikët</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Po</string>
+    <string name="cancel">Anulo</string>
+    <string name="confirm">Konfirmo</string>
+    <string name="save">Ruaj</string>
+    <string name="delete">Fshij</string>
+    <string name="clear">Pastro</string>
+    <string name="clear_all_fields">Pastro të gjitha fushat</string>
+    <string name="copy">Kopjo</string>
+    <string name="copied_to_clipboard">Kopjuar në clipboard</string>
+    <string name="paste">Ngjit</string>
+    <string name="update">Përditëso</string>
+    <string name="restart">Rinis</string>
+    <string name="stop">Ndalo</string>
+    <string name="exit">Dil</string>
+    <string name="skip">Kapërce</string>
+    <string name="search">Kërko</string>
+    <string name="search_placeholder">Kërko…</string>
+    <string name="selected">Zgjedhur</string>
+    <string name="are_you_sure">Jeni i sigurt?</string>
+    <string name="retry">Provo përsëri</string>
+    <string name="learn_more">Mëso më shumë</string>
+    <string name="mandatory">I detyrueshëm</string>
+    <string name="optional">Opsional</string>
+    <string name="auto_scroll">Rrëshqitje automatike</string>
+    <string name="compact_mode">Modalitet i kompakt</string>
+    <string name="developer_mode">Modaliteti i zhvilluesit</string>
+    <string name="idling_notification">Nuk bën gjë…</string>
+    <string name="no_internet_connection">Pa lidhje interneti</string>
+    <string name="unknown_error">Ndodhi një gabim i papritur</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Shto RPC</string>
+    <string name="home_add_rpc_tooltip">Shto një instancë të re RPC (Media, Manuale ose Personalizuar)</string>
+    <string name="add_rpc_select_type">Zgjidhni llojin e RPC:</string>
+    <string name="choose_rpc">Zgjidhni një RPC</string>
+    <string name="rich_presence_active">Rich Presence aktiv</string>
+    <string name="stop_rpc">Ndalo RPC</string>
+    <string name="stop_rpc_toast">Të gjitha shërbimet u ndaluan</string>
+    <string name="service_enabled">Shërbimi është aktiv</string>
+    <string name="hide_on_pause">Fshih RPC gjatë pauzës</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Zbulimi i Aplikacioneve RPC</string>
+    <string name="app_detection_rpc_details">Kizzy ju lejon të ndani aktivitetin tuaj të tanishëm në Discord me Zbulimin e Aplikacioneve RPC duke zbuluar çfarë aplikacioni po përdorni në pajisjen tuaj.</string>
+    <string name="enable_app_detection_rpc">Aktivizo Zbulimin e Aplikacioneve RPC</string>
+    <string name="start_app_detection_rpc">Nis Zbulimin e Aplikacionit RPC</string>
+    <string name="start_app_detection_rpc_toast">Zbulimi i Aplikacionit RPC filloi</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC e medias</string>
+    <string name="media_rpc_details">Përdor kombinimin tuaj mediatik të tanishëm për Discord me Media RPC.</string>
+    <string name="enable_media_rpc">Aktivizo Media RPC</string>
+    <string name="start_media_rpc">Nis Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC filloi</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC personalizuar</string>
+    <string name="custom_rpc_details">Lejon krijimin e Rich Presence personalizuar me Custom RPC.</string>
+    <string name="enable_custom_rpc">Aktivizo Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC filloi</string>
+    <string name="custom_rpc_running">Custom RPC po ekzekutohet</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Lejon vendosjen e pranisë tuaj Discord duke përdorur parapërgatitje të parapërcaktuara me Console RPC.</string>
+    <string name="enable_console_rpc">Aktivizo Console RPC</string>
+    <string name="start_console_rpc_toast">Console RPC filloi</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC manuale</string>
+    <string name="manual_rpc_details">Kalo ndërmjet Zbulimit të Aplikacioneve RPC dhe Media RPC.</string>
+    <string name="enable_manual_rpc">Aktivizo Manual RPC</string>
+    <string name="start_manual_rpc">Nis Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC filloi</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Nis aplikacionin tani</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Emri: emri i lojës ose aplikacionit</string>
+    <string name="activity_type_label">Lloji: çfarë po bën lojtari (p.sh. “Duke luajtur”, “Duke parë”, “Duke dëgjuar”)</string>
+    <string name="custom_activity_type_desc">Mbivendos llojin e parazgjedhur të aktivitetit. Funksionon vetëm për median dhe RPC eksperimentale</string>
+    <string name="activity_type_invalid">Shkruani një lloj aktiviteti të vlefshëm (0-5, përveç 4)</string>
+    <string name="activity_type_not_rich_presence">Statusi Personalizuar (4) dhe Hang Status (6) nuk shfaqen si karta Rich Presence</string>
+    <string name="activity_details_label">Detajet: përshkrimi kryesor</string>
+    <string name="enter_details">Jepni detajet</string>
+    <string name="activity_state_label">Gjendja: statusi dytësor</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Po luaj një lojë</string>
+    <string name="activity_listening_title">Po dëgjon %1$s</string>
+    <string name="activity_watching_title">Po shikon %1$s</string>
+    <string name="activity_competiting_title">Po garat me %1$s</string>
+    <string name="activity_competitive">Garues</string>
+    <string name="activity_streaming_title">Po transmeton te %1$s</string>
+    <string name="activity_type_playing">Luaj</string>
+    <string name="activity_type_streaming">Transmetim</string>
+    <string name="activity_type_listening">Dëgjim</string>
+    <string name="activity_type_watching">Shikim</string>
+    <string name="activity_type_custom_status">Statusi Personalizuar</string>
+    <string name="activity_type_competing">Garë</string>
+    <string name="activity_type_hang_status">Statusi Hang</string>
+    <string name="activity_type_auto">Automatik</string>
+    <string name="activity_fallback_music">muzikë</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Automatik · %1$s</string>
+    <string name="auto_detect_activity_type">Zbulo automatikisht llojin e aktivitetit</string>
+    <string name="auto_detect_activity_type_desc">Aplikacionet e muzikës zbulojnë si muzikë dhe aplikacionet e video si video, kështu YouTube Music nuk shfaqet më si lojë. Lloji i zgjedhur për një aplikacion ka gjithmonë përparësi.</string>
+    <string name="activity_type_fallback_desc">Përdoret për aplikacionet që nuk njihen dhe për çdo aplikacion kur zbuloja automatike është e fikur.</string>
+    <string name="custom_activity_status">Gjendje e personalizuar e aktivitetit</string>
+    <string name="custom_activity_status_desc">Zëvendëson gjendjen standarde të aktivitetit</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Në linjë</string>
+    <string name="status_idle">Nuk bën gjë…</string>
+    <string name="status_dnd">Mos shqetëso</string>
+    <string name="status_invisible_offline">I padukshëm dhe shfaqet si offline</string>
+    <string name="status_offline">Jashtë linjë</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Grupi: shfaq madhësinë e grupit dhe kapacitetin</string>
+    <string name="party_max">Madhësia maksimale e grupit</string>
+    <string name="user_profile_party">(%1$d nga %2$d)</string>
+    <string name="party_invalid_number">Madhësia e grupit duhet të jetë numër i plotë</string>
+    <string name="party_less_than_zero">Madhësia e grupit duhet të jetë më e madhe se zero</string>
+    <string name="party_greater_than_max">Madhësia aktuale e grupit nuk duhet të kalojë madhësinë maksimale</string>
+    <string name="party_max_cannot_be_empty">Madhësia maksimale e grupit nuk mund të jetë bosh</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Aktivizo kohët</string>
+    <string name="activity_start_timestamps">Kohët e fillimit</string>
+    <string name="activity_stop_timestamps">Kohët e ndalimit</string>
+    <string name="start_timestamp_ms">Kohë fillimi (në milisekonda)</string>
+    <string name="end_timestamp_ms">Kohë fundi (në milisekonda)</string>
+    <string name="timestamp_mode">Mënyra e kohëve</string>
+    <string name="timestamp_mode_default">Media / Aplikacioni (parazgjedhja)</string>
+    <string name="timestamp_mode_current">Njësoj si koha aktuale e ditës</string>
+    <string name="timestamp_mode_custom">I personalizuar</string>
+    <string name="time_elapsed">%1$s kanë kaluar</string>
+    <string name="time_left">%1$s mbetën</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Platforma e aktivitetit</string>
+    <string name="platform_none_desktop">Asnjë (Desktop)</string>
+    <string name="platform_desktop">Kompjuter</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Butonat e RPC</string>
+    <string name="button1_label">Teksti i butonit të aktivitetit 1</string>
+    <string name="button1_url">URL-ja e butonit 1</string>
+    <string name="button2_label">Teksti i butonit të aktivitetit 2</string>
+    <string name="button2_url">URL-ja e butonit 2</string>
+    <string name="activity_button_max_character">Kufiri maksimal i karaktereve është 31</string>
+    <string name="use_custom_buttons">Përdor butonat e tua</string>
+    <string name="use_custom_buttons_desc">Përdor butonat e parapërcaktuar për t\'u shfaqur në Media RPC dhe Zbulimin e Aplikacioneve RPC.</string>
+    <string name="stream_url">URL-ja e transmetimit</string>
+    <string name="stream_url_info">Vetëm URL-të nga https://twitch.tv/ dhe https://youtube.com/ do të funksionojnë.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL e detajeve</string>
+    <string name="rpc_state_url">URL e statusit</string>
+    <string name="rpc_large_url">URL e imazhit të madh</string>
+    <string name="rpc_small_url">URL e imazhit të vogël</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Imazhi i madh i aktivitetit</string>
+    <string name="small_image">Imazhi i vogël i aktivitetit</string>
+    <string name="large_text">Teksti i madh i aktivitetit</string>
+    <string name="small_text">Teksti i vogël i aktivitetit</string>
+    <string name="browse_files">Shfleto skedarët</string>
+    <string name="upload_image">Ngarko imazhin</string>
+    <string name="show_cover_art">Shfaq kopertinën</string>
+    <string name="show_cover_art_desc">Shfaq kopertinën e albumit si imazh të madh</string>
+    <string name="rpc_hide_cover_art">Fshi Imazhet e Kopertinës</string>
+    <string name="rpc_hide_cover_art_desc">Shfaq vetëm tekst në të gjitha llojet e RPC (Media, Personalizuar, Konsolë, RPC Manuale). Kopertinat nuk do të shfaqen në Discord.</string>
+    <string name="rpc_default_cover_art_large">Kopertinë e Madhe të Parazgjedhur</string>
+    <string name="rpc_default_cover_art_large_desc">"URL e imazhit për t'u përdorur si kopertinë e madhe kur njoftimi nuk ka kopertinë"</string>
+    <string name="rpc_default_cover_art_small">Kopertinë të Vogël të Parazgjedhur</string>
+    <string name="rpc_default_cover_art_small_desc">"URL e imazhit për t'u përdorur si kopertinë e vogël kur njoftimi nuk ka kopertinë"</string>
+    <string name="use_low_res_icon">Përdor imazhe me rezolucion të ulët</string>
+    <string name="use_low_res_icon_desc">"Përdor një ikonë aplikacioni me rezolucion më të ulët për t'u shfaqur në RPC (aktivizojeni nëse RPC po dështon). Ky cilësim do të aplikohet gjithashtu për Aplikacionet."</string>
+    <string name="delete_saved_icon_urls">Fshi lidhjet e ikonave të ruajtura</string>
+    <string name="delete_saved_icon_urls_desc">Fshi URL-të e ikonave të aplikacionit të ruajtura në skedarë lokalë (Përdoreni vetëm kur është e nevojshme pasi do të dërgojë përsëri imazhe te serverat e Discord, që do të harxhojë më shumë të dhëna)</string>
+    <string name="use_imgur_desc">Përdor Imgur si proxy alternativ për imazhet.</string>
+    <string name="set_imgur_client_id">Cakto ID-ja e klientit Imgur</string>
+    <string name="set_imgur_client_id_desc">Nëse imazhet nuk shfaqen me Imgur, mund të provoni të vendosni ID-në tuaj të Klientit</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Paraparje e RPC</string>
+    <string name="config_name">Emri i konfigurimit</string>
+    <string name="config_name_empty">Emri i konfigurimit nuk mund të jetë bosh</string>
+    <string name="load_config">Ngarko nga skedarët</string>
+    <string name="save_config">Ruaj konfigurimin</string>
+    <string name="delete_configs">Fshi konfigurimin</string>
+    <string name="share_config">Ndaj konfigurimin</string>
+    <string name="select_a_config">Zgjidhni një konfigurim</string>
+    <string name="configs_directory">Direktoria e konfigurimeve</string>
+    <string name="custom_rpc_directory">Direktoria për ruajtjen e konfigurimeve Custom RPC</string>
+    <string name="select_directory">Zgjidhni direktorinë</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; u ruajt me sukses</string>
+    <string name="error_saving_config_toast">Gabim gjatë ruajtjes së konfigurimit</string>
+    <string name="delete_config_successfully_toast">%1$s u fshi me sukses</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Vendos konfigurimin e ekzekutimit të mëparshëm te Fushat e RPC personalizuar</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Vendos automatikisht fushat në RPC personalizuar nga ekzekutimi i fundit RPC</string>
+    <string name="copy_to_custom_rpc">Kopjo te RPC Personalizuar</string>
+    <string name="copy_to_custom_rpc_desc">Kopjo praninë mediatike/manuale të tanishme te redaktuesi i RPC Personalizuar</string>
+    <string name="copied_to_custom_rpc">Kopjuar te konfigurimi i RPC Personalizuar</string>
+    <string name="copy_to_custom_rpc_no_presence">"Nuk ka prani për t'u kopjuar"</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Tabela e RPC Personalizuar</string>
+    <string name="custom_rpc_board_open">Hap Tabelën e RPC Personalizuar</string>
+    <string name="custom_rpc_board_open_desc">Menaxho dhe aktivizo tabelat e pranive personalizuar</string>
+    <string name="custom_rpc_board_add">Shto Tabelë</string>
+    <string name="custom_rpc_board_edit">Redakto Tabelën</string>
+    <string name="custom_rpc_board_delete">Fshi Tabelën</string>
+    <string name="custom_rpc_board_activate">Aktivizo</string>
+    <string name="custom_rpc_board_deactivate">Çaktivizo</string>
+    <string name="custom_rpc_board_label">Etiketa e Tabelës</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC personalizuar</string>
+    <string name="rpc_tab_console_presets">RPC Konsolë</string>
+    <string name="rpc_tab_console_presets_desc">Zgjidhni një para-cilim për të konfiguruar shpejt Console RPC. Më pas mund t\'i rregulloni çdo vlerë në skedën Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">Kthehu te cilësimet e Custom RPC</string>
+    <string name="console_options_title">Opsionet e RPC Konsolë</string>
+    <string name="console_presets_title">Parapërgatitjet</string>
+    <string name="console_games_title">Lojërat</string>
+    <string name="console_preset_games">Loja të paracaktuara</string>
+    <string name="console_detected">Zbularo</string>
+    <string name="console_detected_in_game">Në lojë</string>
+    <string name="console_detected_games">Lojërat e Zbuluara</string>
+    <string name="console_detected_hint">Prekni për të përdorur këtë lojë për Console RPC</string>
+    <string name="console_game_selected">%1$s u zgjodh për RPC Konsolë</string>
+    <string name="console_auto_detect">Zbulo automatikisht DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Përfshi versionat e falsifikuara</string>
+    <string name="console_preset_name">Emri i parapërgatitjes</string>
+    <string name="console_preset_new">Parapërgatitje e Re</string>
+    <string name="console_preset_edit">Redakto parapërgatitjen</string>
+    <string name="console_preset_applied">Parapërgatitja u aplikua</string>
+    <string name="console_preset_delete_title">Fshi parapërgatitjen?</string>
+    <string name="console_preset_delete_desc">Parapërgatitja do të hiqet nga lista. Parapërgatitjet e integruara nuk mund të fshihen.</string>
+    <string name="console_preset_embedded">I Integruar</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Zgjedhja e aplikacionit</string>
+    <string name="app_preferences">Preferencat e aplikacionit</string>
+    <string name="app_preferences_desc">Zgjidhni cilat aplikacione të aktivizohen për Manual RPC</string>
+    <string name="turn_on_all_apps">Aktivizo të gjitha aplikacionet</string>
+    <string name="turn_on_all_apps_desc">Aktivizo RPC Median për të gjitha aplikacionet</string>
+    <string name="turn_off_all_apps">Çaktivizo të gjitha aplikacionet</string>
+    <string name="turn_off_all_apps_desc">Çaktivizo RPC Median për të gjitha aplikacionet</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Aktivizo emrin e artistit</string>
+    <string name="enable_album_name">Aktivizo emrin e albumit</string>
+    <string name="show_app_icon">Shfaq ikonën e aplikacionit</string>
+    <string name="show_channel_icon">Shfaq ikonën e kanalit</string>
+    <string name="show_channel_icon_desc">Shfaq avatarin e videos/kanalit si imazh të vogël (vetëm video/muzikë me një kanal)</string>
+    <string name="show_playback_state">Shfaq gjendjen e luajtjes</string>
+    <string name="show_song_as_title">Shfaq këngën si titull</string>
+    <string name="show_app_name_in_details">Shfaq Emrin e Aplikacionit në Detaje</string>
+    <string name="show_app_name_in_details_desc">Shto &quot; • emri i aplikacionit&quot; te rreshti i detajeve (rreshti 2) i pranisë RPC median</string>
+    <string name="media_rpc_use_apps_rpc">Shfaq Aplikacionet dhe Lojërat</string>
+    <string name="media_rpc_use_apps_rpc_desc">Kur nuk luhet media, shfaq aplikacionin ose lojën e hapur aktualisht si aktivitetin tuaj Discord</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Shto butonin e Medias</string>
+    <string name="use_youtube_button_desc">Shto automatikisht një buton të klikueshëm (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) kur luhet media</string>
+    <string name="link_to_artist_channel">Lidhje te kanali i artistit</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Lejo Manual RPC të zbulojë aplikacionet në ekzekutim</string>
+    <string name="manual_rpc_detect_media">Lejo Manual RPC të zbulojë luajtjen e medias</string>
+    <string name="manual_rpc_detect_artist">Lejo RPC Manuale të shfaqë emrin e artistit</string>
+    <string name="manual_rpc_detect_album">Lejo RPC Manuale të shfaqë emrin e albumit</string>
+    <string name="manual_rpc_title_toggle">Titulli</string>
+    <string name="manual_rpc_title_toggle_desc">Shfaq informacionin e këngës në titullin e aktivitetit në vend të emrit të aplikacionit</string>
+    <string name="title_source_song">Emri i këngës</string>
+    <string name="title_source_artist">Artisti</string>
+    <string name="rpc_settings_button_configs">Konfigurimi i butonave për Media RPC dhe Zbulimin e Aplikacioneve RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Emri i Aplikacionit</string>
+    <string name="completion_app_name_detected">Emri i aplikacionit të detektuar</string>
+    <string name="completion_media_title">Titulli i këngës/video</string>
+    <string name="completion_media_artist">Artisti kryesor</string>
+    <string name="completion_media_author">Autori kryesor</string>
+    <string name="completion_media_album">Emri i albumit</string>
+    <string name="completion_media_album_artist">Artisti i albumit</string>
+    <string name="completion_media_duration">Kohëzgjatja e këngës</string>
+    <string name="completion_media_writer">Autori i tekstit</string>
+    <string name="completion_media_composer">Kompozitori</string>
+    <string name="completion_battery">Niveli i baterisë</string>
+    <string name="completion_playback">Gjendja e luajtjes</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Kyçu përmes Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Kyçu përmes aplikacionit lokal Discord</string>
+    <string name="paste_account_token">Ngjitë manualisht tokenin e llogarisë</string>
+    <string name="logged_in">Hyrë</string>
+    <string name="logout">Dil</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ID-ja e aplikacionit</string>
+    <string name="custom_application_id">ID e personalizuar e aplikacionit Discord</string>
+    <string name="custom_application_id_desc">Zëvendëson ID-në standarde të aplikacionit Discord</string>
+    <string name="application_id_invalid">Ju lutemi shkruani një ID të vlefshme aplikacioni</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Metoda e lidhjes</string>
+    <string name="rpc_connection_method_desc">Zgjidhni se si Kizzy lidhet me Discord</string>
+    <string name="currently_using">Po përdoret aktualisht: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (llogaria juaj e Discord)</string>
+    <string name="rpc_connection_method_local">Aplikacioni lokal Discord (pa hyrje)</string>
+    <string name="discord_oauth2_authorize">Lidhu me Discord</string>
+    <string name="discord_oauth2_authorize_desc">Lejo Kizzy të shfaqë aktivitetin tuaj në profilin tënd të Discord</string>
+    <string name="discord_oauth2_client_id">ID e Klientit Discord OAuth</string>
+    <string name="discord_oauth2_client_id_desc">ID opsionale e aplikacionit Discord (Client ID) nga https://discord.com/developers/applications. Lëreni bosh për të përdorur lidhjen Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">Aplikacioni RPC %1$s</string>
+    <string name="tap_to_authorize_app">Prekni për të autorizuar aplikacionin %1$s</string>
+    <string name="authorized_app">I autorizuar • aplikacioni %1$s</string>
+    <string name="rpc_app_authorized_toast">Aplikacioni RPC %1$s u autorizua</string>
+    <string name="authorization_failed">Autorizimi dështoi</string>
+    <string name="unexpected_error">Gabim i papritur: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Profili i përdoruesit</string>
+    <string name="go_to_profile">Shko te profili</string>
+    <string name="user_profile_bio">RREJ MBI</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Ende pa bio.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Bio nuk është e disponueshme përmes Discord OAuth2. Hyni me një token llogarie për ta shfaqur.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Shiko Bio e Plotë</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Shpak Më Pak</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Hap Parapamjen RPC</string>
+    <string name="user_profile_special_button">Buton i veçantë</string>
+    <string name="user_profile_error">Profili i përdoruesit nuk u përditësua:</string>
+    <string name="no_internet_user_profile">Pa lidhje interneti. Provoni më vonë.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Tema e errët</string>
+    <string name="amoled_theme">Tema AMOLED</string>
+    <string name="follow_system">Ndiq sistemin</string>
+    <string name="dynamic_color">Ngjyrë dinamike</string>
+    <string name="dynamic_color_desc">Apliko ngjyrat nga sfondi</string>
+    <string name="primary_color">Ngjyra primare</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Stili i temës</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Zgjidhni sistemin e dizajnit të përdorur në aplikacion</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Konfigurimi fillestar</string>
+    <string name="setup_desc">Para se të vazhdoni rekomandohet të kryeni veprimet e nevojshme për të siguruar që të gjitha veçoritë e aplikacionit të funksionojnë.</string>
+    <string name="discord_setup_title">Para se të filloni</string>
+    <string name="discord_setup_desc">Sigurohuni që Discord lejon të shfaqet aktiviteti juaj në profilin tuaj.</string>
+    <string name="discord_step1_title">Hapi 1: Hapni cilësimet e privatësisë</string>
+    <string name="discord_step1_content">Hapni aplikacionin Discord → prekni ikonin "Ju" (foto e profilit) → prekni Cilësimet (⚙️) → rrisedh poshtë dhe prekni "Përmbajtja dhe Rrjetet sociale" (ose "Privatësia e aktivitetit" në versionet e vjetra të aplikacionit).</string>
+    <string name="discord_step2_title">Hapi 2: Aktivizoni ndarjen e aktivitetit</string>
+    <string name="discord_step2_content">Gjeni "Ndaj aktivitetin tim" dhe ndizeni. Te "Ku ndaj aktivitetin", zgjidhni "Ndaj në të gjitha serverët". Rrisedh deri te "Serverët e mi" dhe ndizeni serverët ku doni të shihet statusi juaj.</string>
+    <string name="discord_step3_title">Hapi 3: Kontrolloni statusin tuaj online</string>
+    <string name="discord_step3_content">Prekni statusin tuaj (nën emrin e përdoruesit) dhe zgjidhni Online, Jo i gjallë ose Mos më shqetëso. ⚠️ Mos përdorni I padukshëm — Discord fshih aktivitetin e Kizzy kur jeni i padukshëm.</string>
+    <string name="discord_tip_title">Nuk e gjeni "Ndaj aktivitetin tim"?</string>
+    <string name="discord_tip_content">Disa versione mobile të Discord-it fshehin këtë çelës. Hapni discord.com në Chrome → aktivizoni "Faqe desktopi" → hyni → Cilësimet (⚙️) → Privatësia e aktivitetit → ndizni "Ndaj aktivitetin tim".</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Leje e nevojshme</string>
+    <string name="permission_granted">Leje e dhënë</string>
+    <string name="permission_not_granted">Nuk është dhënë, trok për të lejuar</string>
+    <string name="grant_permission">Jep leje</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Aksesi në magazinë</string>
+    <string name="request_for_storage_access">Kërkohet leja e depozitimit për të funksionuar veçoritë e konfigurimit. Ju lutemi jepni lejen.</string>
+    <string name="text_after_permission_denied">Qasja në depo është e rëndësishme për këtë aplikacion për të ruajtur konfigurimet në drejtori publike. Ju lutemi jepni lejen.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Leje për njoftime</string>
+    <string name="usage_access">Nevojitet akses në përdorim</string>
+    <string name="usage_access_desc">Aplikacioni ka nevojë për akses në përdorim për të gjetur aplikacionin aktual</string>
+    <string name="allow_usage_access">Lejo qasjen në përdorim</string>
+    <string name="allow_usage_access_desc">Hapi 2: Hap cilësimet e Qasjes në Përdorim dhe aktivizo Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Qasja në përdorim kërkohet për Zbulimin e Aplikacioneve RPC. Ju lutemi jepni në Cilësimet.</string>
+    <string name="post_notification">Dërgo njoftim</string>
+    <string name="request_for_post_notification">Jepni leje për të shfaqur njoftime</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Optimizimi i Baterisë</string>
+    <string name="battery_optimization_desc">Mbaji Kizzy të punojë në sfond që Discord Rich Presence të ndalojë pas një kohe</string>
+    <string name="battery_optimization_unrestricted">Pa Kufizim</string>
+    <string name="battery_optimization_restricted">I Kufizuar</string>
+    <string name="background_data_usage">Përdorimi i të dhënave në sfond</string>
+    <string name="background_data_usage_desc">Lejo që Kizzy të përdorë të dhënat celulare në sfond në mënyrë që Prezenca e pasur të vazhdojë të funksionojë ndërsa aplikacioni është i mbyllur</string>
+    <string name="background_data_usage_allowed">E lejuar</string>
+    <string name="background_data_usage_restricted">I kufizuar</string>
+    <string name="background_data_open_settings">Hap cilësimet e të dhënave</string>
+    <string name="background_data_settings_error">Cilësimet e të dhënave të sfondit nuk mund të hapen në këtë pajisje</string>
+    <string name="background_data_fallback_hint">Nëse pajisja juaj hapi informacionin e aplikacionit, kërkoni për të dhënat e sfondit, përdorimin e të dhënave ose "Kursyesin e baterisë së baterisë/aplikacionit" dhe lejo aktivitetin në sfond</string>
+    <string name="use_a_vpn_desc">Hyrja në Discord mund të mos funksionojë në vendin tuaj pa VPN/DPI. Ju lutemi përdorni një VPN/DPI për të vazhduar.</string>
+    <string name="user_data_policy">Kjo aplikacion nuk mbledh asnjë të dhëna përdoruesi</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Regjistrat</string>
+    <string name="pause_logs">Pauzo regjistrat</string>
+    <string name="resume_logs">Rifillo regjistrat</string>
+    <string name="filter_logs">Filtro regjistrat</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Shko në krye</string>
+    <string name="jump_to_bottom">Shko në fund</string>
+    <string name="save_logs_to_file">Ruaj regjistrat në skedar</string>
+    <string name="logs_saved_toast">Regjistrat u ruajtën në %1$s</string>
+    <string name="logs_save_error">Ruajtja e regjistrave dështoi</string>
+    <string name="tap_to_collapse">Prek për të palosur</string>
+    <string name="app_crashed">Aplikacioni u rrëzua</string>
+    <string name="share_crash_logs">NDAJ REGJISTRAT</string>
+    <string name="share_crash_logs_desc">Ju lutemi dërgoni Regjistrimet në kanalin Discord me këtë stacktrace :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Historiku i ndryshimeve</string>
+    <string name="update_check_for_update">Po kontrollohen përditësimet…</string>
+    <string name="update_no_updates_available">Nuk ka përditësime të disponueshme</string>
+    <string name="update_installing">Po instalohet…</string>
+    <string name="update_download_error">Shkarkimi dështoi. Provo përsëri.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Duke shkarkuar delta</string>
+    <string name="ota_stage_applying_delta">Duke aplikuar delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Duke shkarkuar paketën fillestare</string>
+    <string name="ota_stage_applying_entry_delta">Duke aplikuar delta-n fillestare</string>
+    <string name="ota_stage_rebuilding_apk">Duke rindërtuar APK</string>
+    <string name="ota_stage_downloading_update">Duke shkarkuar përditësimin</string>
+    <string name="ota_stage_verifying_checksum">Duke verifikuar checksum-in</string>
+    <string name="ota_update_ready">Përditësimi gati</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) është gati për t\'u instaluar.</string>
+    <string name="ota_reconstructed_delta">Rindërtuar përmes patch-it delta ABI dhe i verifikuar.</string>
+    <string name="ota_full_apk_verified">APK e plotë u shkarkua dhe u verifikua.</string>
+    <string name="ota_install">Instalo</string>
+    <string name="ota_update_error">Gabim përditësimi</string>
+    <string name="update_status_ready">Gati</string>
+    <string name="update_status_preparing_delta">Duke përgatitur patch-in delta fillestar...</string>
+    <string name="update_status_downloading_full">Duke shkarkuar APK e plotë të lëshimit...</string>
+    <string name="update_status_patched_ready">APK e patch-uar gati për t\'u instaluar</string>
+    <string name="update_status_full_ready">APK e plotë gati për t\'u instaluar</string>
+    <string name="update_status_update_ready">Përditësimi gati për t\'u instaluar</string>
+    <string name="update_status_installing">Duke hapur instaluesin e paketave...</string>
+    <string name="update_status_failed">Përditësimi dështoi</string>
+    <string name="update_install_delta">Instalo delta</string>
+    <string name="update_install_apk">Instalo APK</string>
+    <string name="update_unable_launch_installer">Nuk mund të hapet instaluesi</string>
+    <string name="update_prepare_failed">Dështoi përgatitja e përditësimit</string>
+    <string name="update_enable_unknown_apps">Ju lutemi aktivizoni \'Instalo aplikacionet e panjohura\' për Kizzy, më pas provoni përsëri.</string>
+    <string name="update_entry_delta_fallback">Instalimi me delta fillestare nuk përfundoi; duke shkarkuar APK të plotë.</string>
+    <string name="apk_missing_or_unreadable">Skedari APK mungson ose nuk mund të lexohet: %1$s</string>
+    <string name="apk_fileprovider_error">Gabim i rrugës FileProvider: %1$s</string>
+    <string name="apk_no_installer">Nuk ka instalues paketash Android në këtë pajisje</string>
+    <string name="apk_permission_denied">Leja u refuzua gjatë hapjes së instaluesit APK</string>
+    <string name="apk_installer_launch_failed">Dështoi hapja e instaluesit APK</string>
+    <string name="apk_unknown_sources_error">Nuk mund të hapen cilësimet e burimeve të panjohura të aplikacioneve</string>
+    <string name="auto_check_update">Kontroll automatik për përditësim</string>
+    <string name="auto_check_update_desc">Kontrollo automatikisht versionet e reja të aplikacionit gjatë nisjes.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Shikoni repositorin e GitHub</string>
+    <string name="github_latest_release">&quot;Versioni më i ri &quot;</string>
+    <string name="github_latest_release_desc">Kërkoni version të ri dhe histori ndryshimesh</string>
+    <string name="github_discussions">Diskutime në GitHub</string>
+    <string name="github_discussions_desc">Bëni pyetje, raportoni gabime ose ndani përshtypje</string>
+    <string name="github_issue">Problem në GitHub</string>
+    <string name="github_issue_desc">Dërgo një problem për raportim të gabimit ose kërkesë funksioni</string>
+    <string name="privacy_policy">Politika e privatësisë</string>
+    <string name="privacy_policy_desc">Shikoni politikën e privatësisë</string>
+    <string name="credits">Falënderime</string>
+    <string name="credits_desc">Falënderime bibliotekave të përdorura dhe kontribuesve</string>
+    <string name="design_credits">Falënderime për dizajnin</string>
+    <string name="contributors">Kontribuesit</string>
+    <string name="drawer_subtitle_help">NDIHMË</string>
+    <string name="drawer_faq">FAQ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Aktivizo Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Emri i Përdoruesit</string>
+    <string name="lastfm_password">Fjalëkalimi</string>
+    <string name="lastfm_login">Hyr</string>
+    <string name="lastfm_logout">Dil</string>
+    <string name="lastfm_get_token">Merr Token</string>
+    <string name="lastfm_get_session">Merr Seancën</string>
+    <string name="lastfm_authenticated">Autentikuar</string>
+    <string name="lastfm_not_authenticated">Jo e autentikuar</string>
+    <string name="lastfm_show_password">Shfaq fjalëkalimin</string>
+    <string name="lastfm_hide_password">Fshih fjalëkalimin</string>
+    <string name="login_with_username_password">Hyr me emër përdoruesi/fjalëkalim</string>
+    <string name="lastfm_authorize_toast">Autorizohuni në shfletues, më pas klikoni Merr Seancën</string>
+    <string name="lastfm_enter_credentials">Fillimisht shkruani emrin e përdoruesit dhe fjalëkalimin</string>
+    <string name="lastfm_get_session_failed">Marrja e seancës në Last.fm dështoi: %1$s</string>
+    <string name="lastfm_login_failed">Hyrja në Last.fm dështoi</string>
+    <string name="lastfm_login_failed_detail">Hyrja në Last.fm dështoi: %1$s</string>
+    <string name="lastfm_logged_in">Hyrë në Last.fm</string>
+    <string name="lastfm_logged_in_as">Hyrë në Last.fm si %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Aktivizo Libre.fm</string>
+    <string name="librefm_api_key">Çelësi API Libre.fm</string>
+    <string name="librefm_secret">Sekreti API Libre.fm</string>
+    <string name="librefm_username">Emri i Përdoruesit Libre.fm</string>
+    <string name="librefm_password">Fjalëkalimi Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Aktivizo ListenBrainz</string>
+    <string name="listenbrainz_user_token">Token i Përdoruesit</string>
+    <string name="listenbrainz_user_token_desc">Merrni token-in tuaj nga https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Token i Përdoruesit ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Hapni profilin tuaj ListenBrainz përmes AuthTabIntent, kopjoni Token-in e Përdoruesit, më pas ngjitni atë më poshtë.</string>
+    <string name="open_listenbrainz_profile">Hap Profilin ListenBrainz</string>
+    <string name="connected_as">I lidhur si %1$s</string>
+    <string name="verify_and_save">Verifiko &amp; Ruaj</string>
+    <string name="listenbrainz_enter_token_first">Fillimisht shkruani token-in e përdoruesit tuaj ListenBrainz</string>
+    <string name="listenbrainz_token_saved">Token ListenBrainz u ruajt</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Shfaq Madhësinë Aktuale të Ekipit</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Renditja Discord</string>
+    <string name="discord_leaderboard_desc">Publiko renditjen te kanali Discord</string>
+    <string name="discord_leaderboard_enabled">Aktivizo Renditjen Discord</string>
+    <string name="discord_leaderboard_bot_token">Token Bote</string>
+    <string name="discord_leaderboard_bot_token_desc">Token bote Discord me qasje në kanal</string>
+    <string name="discord_leaderboard_channel_id">ID Kanali</string>
+    <string name="discord_leaderboard_channel_id_desc">ID e kanalit Discord për publikimet e renditjes</string>
+    <string name="discord_leaderboard_interval">Intervali i Përditësimit (minuta)</string>
+    <string name="discord_leaderboard_interval_desc">Sa shpesh të publikohen përditësimet e renditjes</string>
+    <string name="discord_leaderboard_max_entries">Maksimumi i Regjistrimeve</string>
+    <string name="discord_leaderboard_max_entries_desc">Numri maksimal i regjistrimeve për çdo publikim</string>
+    <string name="discord_leaderboard_title">Titulli i Renditjes</string>
+    <string name="discord_leaderboard_title_desc">Titulli i embed-it</string>
+    <string name="discord_leaderboard_description">Përshkrimi</string>
+    <string name="discord_leaderboard_description_desc">Përshkrimi i embed-it</string>
+    <string name="discord_leaderboard_submit_score">Dërgo Pikët</string>
+    <string name="discord_leaderboard_submit_score_desc">Dërgoni manualisht një pikë renditjeje</string>
+    <string name="discord_leaderboard_connection">Lidhja</string>
+    <string name="discord_leaderboard_embed">Bashkangjitur</string>
+    <string name="discord_leaderboard_updates">Përditësimet</string>
+    <string name="discord_leaderboard_top_entries">Regjistrimet Kryesore</string>
+    <string name="discord_leaderboard_no_entries">Ende pa pikë të dërguara.</string>
+    <string name="discord_leaderboard_post_now">Publiko Tani</string>
+    <string name="discord_leaderboard_post_now_desc">Dërgo renditjen aktuale te kanali i konfiguruar</string>
+    <string name="discord_leaderboard_post_success">Renditja u publikua</string>
+    <string name="discord_leaderboard_post_failed">Nuk u publikua renditja. Kontrolloni tokenin e botit, ID-në e kanalit dhe lejet.</string>
+    <string name="discord_leaderboard_no_scores">"Ende pa pikë për t'u publikuar."</string>
+    <string name="discord_leaderboard_config_missing">Shtoni një token bote dhe ID kanali për të nisur publikimin</string>
+    <string name="discord_leaderboard_invalid_value">Shkruani një vlerë të vlefshme</string>
+    <string name="discord_leaderboard_player_name">Emri i Lojtarit</string>
+    <string name="discord_leaderboard_score">Pikët</string>
+    <string name="discord_leaderboard_game_id_optional">ID Loje (opsionale)</string>
+    <string name="discord_leaderboard_score_saved">Pikët u dërguan</string>
+    <string name="discord_leaderboard_entry_points">%1$d pikë</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Një event në Gateway-in e Discord nuk mund të lexohet; ripërcjellje nëse është e mundshme.</string>
+    <string name="api_key">Kyç i API-së</string>
+    <string name="api_secret">Secret i API-së</string>
+    <string name="activity_details">Detaje Aktiviteti</string>
+    <string name="activity_large_image">Imazhi i Madh i Aktivitetit</string>
+    <string name="activity_large_text">Teksti i Madh i Aktivitetit</string>
+    <string name="activity_name">Emri i Aktivitetit</string>
+    <string name="activity_state">Shteti i Aktivitetit</string>
+    <string name="activity_type">Lloji i Aktivitetit</string>
+    <string name="all_rpc_modes_off">Të gjitha mode-rat e RPC të ngrirë</string>
+    <string name="app_detection">Detektimi i Aplikacioneve</string>
+    <string name="apply_custom_presence">Apliko Pjesën Personalizuar</string>
+    <string name="authorize">Autorizo</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorizoni Discord Rich Presence Desktop (UnOfficial) në shfletuesin tuaj, pastaj klikoni në Mbaroni Kyçjen.</string>
+    <string name="auto_detect">Detektim Automatik</string>
+    <string name="bot_gateway">Gateway Bot</string>
+    <string name="bot_gateway_is_ready">Gateway Bot është i gatshëm.</string>
+    <string name="bot_activity_updated">Aktiviteti i Bot-it përditësuar.</string>
+    <string name="bot_token">Token Bot-i</string>
+    <string name="browser_tabs">Tabet e Shfletuesit</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Shfletuesi hapet. Pritejme autorizimin e Discord...</string>
+    <string name="canceling_browser_sign_in">Anuloni Kyçjen në shfletues...</string>
+    <string name="channel">Kanal</string>
+    <string name="connect">Lidh</string>
+    <string name="connected_to_discord_desktop">Lidhur me desktop-in e Discord</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Lidhje me Gateway-in e Discord si një bot...</string>
+    <string name="connecting_to_discord_desktop">Lidhje me desktop-in e Discord...</string>
+    <string name="connecting">Lidhje…</string>
+    <string name="custom_rpc_applied">RPC Personalizuar aplikuar.</string>
+    <string name="dark">E errët</string>
+    <string name="desktop_rpc">RPC Desktop</string>
+    <string name="desktop_activity_updated">Aktiviteti i Desktop-it përditësuar.</string>
+    <string name="detect_now">Detekto tani</string>
+    <string name="detection">Detektimi</string>
+    <string name="detection_sources">Burimet e Detektimit</string>
+    <string name="disconnect">U Lidh</string>
+    <string name="disconnected">U lidhur</string>
+    <string name="disconnecting">U lidhur...</string>
+    <string name="disconnecting_1">U lidhur…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway mbyllte lidhjen; klienti do të provojë përsëri lidhjen.</string>
+    <string name="discord_gateway_connection_ended">Lidhja me Discord Gateway u mbaroi.</string>
+    <string name="discord_login">Kyçu me Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Sesiunea OAuth e Discordit ka skaduar; hyni përsëri.</string>
+    <string name="discord_oauth2_login_cancelled">Kyçja OAuth2 e Discordit u anulua.</string>
+    <string name="discord_oauth2_login_timed_out">Kyçja OAuth2 e Discordit skadu (kohë).</string>
+    <string name="discord_bot_token">Tokeni i botit Discord</string>
+    <string name="discord_dark">Tema e errët e Discordit</string>
+    <string name="discord_light">Tema e bardhë e Discordit</string>
+    <string name="discord_login_was_cancelled">Kyçja me Discord u anulua.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Çdo buton RPC duhet të ketë një etiketë dhe një URL.</string>
+    <string name="enable_app_detection">Aktivizo detektion e aplikacioneve</string>
+    <string name="enter_a_discord_bot_token">Shkruani tokenin e botit Discord.</string>
+    <string name="enter_a_listenbrainz_user_token">Shkruani tokenin e përdoruesit ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Shkruani detajet ose gjendjen e aktivitetit para lidhjes.</string>
+    <string name="enter_an_activity_name">Shkruani emrin e aktivitetit.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Shkruani para një ID numerik të aplikacionit Discord.</string>
+    <string name="field_urls">Fushat URL</string>
+    <string name="finish_sign_in">Plotësoni kyçjen</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Plotësoni para autorizimin i hapur në shfletuesin tuaj.</string>
+    <string name="follow_system_language">Sidoqanoni gjuhën e sistemit</string>
+    <string name="idle_press_detect_now">I pavdekshëm — klikoni Detektoni tani</string>
+    <string name="last_fm_api_key">Kyçje API Last.fm</string>
+    <string name="last_fm_api_secret">Kyçja e sekretë API Last.fm</string>
+    <string name="libre_fm_api_key">Kyçje API Libre.fm</string>
+    <string name="libre_fm_api_secret">Kyçja e sekretë API Libre.fm</string>
+    <string name="light">Lehtë</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz nuk përdor këtë flow autorizimi.</string>
+    <string name="listenbrainz_token_saved_1">Tokeni ListenBrainz ruajtur.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz përdor token përdoruesi në vend të autorizimit në shfletues.</string>
+    <string name="listening_to_music">Duke u dëgjuar muzikë</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">U kyçët si bot. Tokeni ruhet enkriptuar në depon e kredencialeve të sistemit operativ.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">U çkyçët; kredencialët e ruajtura të botit u hoqën.</string>
+    <string name="logging_out">Duke i çkyçur…</string>
+    <string name="login">Kyçu</string>
+    <string name="login_with_discord">Kyçu me Discord</string>
+    <string name="media_players">Lexues medie</string>
+    <string name="media_detection">Detektim medie</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Linja e kohës e medisë kalon kufirat e timestamp-it të Discordit.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — një reproduksion desktop i Kizzy Enhanced.</string>
+    <string name="native_now_playing">Redim natyror</string>
+    <string name="no_about_me_text_is_set_on_this_account">Nuk është vendosur asnjë tekst rreth veten në këtë llogari.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Nuk është vendosur asnjë avatar ose baner profil i personalizuar.</string>
+    <string name="no_media_detected_yet">Nuk është detektuar asnjë medie ende.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Nuk është detektuar asnjë medie. Lojni diçkë në një aplikacion ose shfletues të mbështetur.</string>
+    <string name="not_connected">I pa lidhur</string>
+    <string name="not_connected_1">I pa lidhur.</string>
+    <string name="not_logged_in">I pavlefuar</string>
+    <string name="not_signed_in">I pavlefuar</string>
+    <string name="numeric_application_id">ID numerik i aplikacionit</string>
+    <string name="open">Hap</string>
+    <string name="open_sign_in_link">Hap linkin e vlefjes</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Linki i vlefjes Discord u hap në shfletuesin tuaj.</string>
+    <string name="opening_browser">Në punë hapjen e shfletuesit…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Pozicioni i redaktimit mund të jetë me i madh se kohëzja e kënkës.</string>
+    <string name="profile">Profil</string>
+    <string name="profile_artwork_loaded_from_discord">Piktura e profilit u ngarkua nga Discord.</string>
+    <string name="rpc_settings">Cilësimet RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL-et e butonave RPC duhet të përdorin HTTP ose HTTPS.</string>
+    <string name="remember_bot_token">Mendohu tokenin e botit</string>
+    <string name="reset_to_english">Rivendosni në anglisht</string>
+    <string name="save_token">Ruaje tokenin</string>
+    <string name="saving">Duke ruajtur…</string>
+    <string name="scanning_for_media">Duke detektuar mediat…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling duhet të ketë titullin e kënkës dhe artistin.</string>
+    <string name="show_album_name">Shfaq emrin e albumit</string>
+    <string name="show_artist_name">Shfaq emrin e artistit</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Vlefte përsëri për ngarkimin e detajeve të profilit Discord.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Jeni largo nga Discord; tokeni OAuth2 u rrewat.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Jeni largo. Nuk u gjet asnjë sesion i ruajtur OAuth2.</string>
+    <string name="signing_out_of_discord">Largohet nga Discord...</string>
+    <string name="signing_out">Largohet…</string>
+    <string name="starting_discord_oauth2_login">Fillon hyrjeja OAuth2 në Discord...</string>
+    <string name="system_default">Parast i sistemit</string>
+    <string name="update_presence">Përditësoni prezencën</string>
+    <string name="user_token">Tokeni i përdoruesit</string>
+    <string name="asset_key_or_url">çelësi i asset-it ose URL</string>
+    <string name="hover_text">teksti me dorëz</string>
+</resources>

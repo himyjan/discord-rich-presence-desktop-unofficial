@@ -1,0 +1,58 @@
+[package]
+name = "discord-rich-presence-desktop-unofficial"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Unofficial Discord Rich Presence desktop client built with Rust and Slint"
+
+[dependencies]
+aes-gcm = "0.11"
+base64 = "0.23"
+battery = "0.7.8"
+chrono = "0.4"
+discord-rich-presence = "1.1"
+getrandom = "0.4.3"
+keyring = "4.2"
+md-5 = "0.10"
+png = "0.18"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+slint = { version = "1.19.1", default-features = false, features = ["std", "backend-winit", "renderer-software", "compat-1-18", "unstable-fontique-012", "image-default-formats"] }
+tempfile = "3.27"
+tokio = { version = "1", features = ["macros", "rt", "time", "net", "sync"] }
+twilight-gateway = { version = "0.18", default-features = false, features = ["rustls-native-roots"] }
+twilight-model = "0.18"
+ureq = { version = "2.12", default-features = false, features = ["tls"] }
+url = "2"
+webbrowser = "1"
+zeroize = "1"
+
+[build-dependencies]
+roxmltree = "0.21"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+slint-build = "1.19.1"
+
+# Native Now Playing readers (one per platform, compiled only for that target).
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2-app-kit = { version = "0.3", default-features = false, features = ["NSApplication", "NSImage", "NSResponder"] }
+objc2 = "0.6"
+objc2-foundation = "0.3"
+block2 = "0.6"
+dispatch2 = "0.3"
+libloading = "0.9"
+
+[target.'cfg(target_os = "windows")'.dependencies]
+windows = { version = "0.62", features = ["Media_Control", "Foundation", "Storage_Streams"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+zbus = "5"
+zvariant = "5"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

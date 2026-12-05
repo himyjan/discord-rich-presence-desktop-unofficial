@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Discord Rich Presence Desktop (UnOfficial)
+Comment=Desktop music presence and Discord Rich Presence
+Exec=discord-rich-presence-desktop-unofficial %u
+TryExec=discord-rich-presence-desktop-unofficial
+Icon=discord-rich-presence-desktop-unofficial
+Terminal=false
+Categories=AudioVideo;Player;
+MimeType=x-scheme-handler/kizzy;

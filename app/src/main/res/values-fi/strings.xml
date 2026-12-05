@@ -1,0 +1,764 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Pikatoiminto</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Tervetuloa</string>
+    <string name="features">Ominaisuudet</string>
+    <string name="account">Tili</string>
+    <string name="display">Näyttö</string>
+    <string name="about">Tietoja</string>
+    <string name="settings">Asetukset</string>
+    <string name="advanced_settings">Lisäasetukset</string>
+    <string name="general_settings">Yleiset</string>
+    <string name="language">Kieli</string>
+    <string name="version">Versio</string>
+    <string name="more">Lisää</string>
+    <string name="coming_soon">Tulossa pian</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Päällä</string>
+    <string name="state_off">Pois</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Kyllä</string>
+    <string name="cancel">Peruuta</string>
+    <string name="confirm">Vahvista</string>
+    <string name="save">Tallenna</string>
+    <string name="delete">Poista</string>
+    <string name="clear">Tyhjennä</string>
+    <string name="clear_all_fields">Tyhjennä kaikki kentät</string>
+    <string name="copy">Kopioi</string>
+    <string name="copied_to_clipboard">Kopioitu leikepöydälle</string>
+    <string name="paste">Liitä</string>
+    <string name="update">Päivitä</string>
+    <string name="restart">Käynnistä uudelleen</string>
+    <string name="stop">Pysäytä</string>
+    <string name="exit">Poistu</string>
+    <string name="skip">Ohita</string>
+    <string name="search">Hae</string>
+    <string name="search_placeholder">Etsi…</string>
+    <string name="selected">Valittu</string>
+    <string name="are_you_sure">Oletko varma?</string>
+    <string name="retry">Yritä uudelleen</string>
+    <string name="learn_more">Lue lisää</string>
+    <string name="mandatory">Pakollinen</string>
+    <string name="optional">Valinnainen</string>
+    <string name="auto_scroll">Automaattinen vieritys</string>
+    <string name="compact_mode">Kompakti tila</string>
+    <string name="developer_mode">Kehittäjätila</string>
+    <string name="idling_notification">Odotus…</string>
+    <string name="no_internet_connection">Ei internetyhteyttä</string>
+    <string name="unknown_error">Tuntematon virhe</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Lisää RPC</string>
+    <string name="home_add_rpc_tooltip">Lisää uusi RPC-instanssi (Media, Manuaali tai Mukautettu)</string>
+    <string name="add_rpc_select_type">Valitse RPC-tyyppi:</string>
+    <string name="choose_rpc">Valitse RPC</string>
+    <string name="rich_presence_active">Rich Presence aktiivinen</string>
+    <string name="stop_rpc">Pysäytä RPC</string>
+    <string name="stop_rpc_toast">Kaikki palvelut pysäytetty</string>
+    <string name="service_enabled">Palvelu käytössä</string>
+    <string name="hide_on_pause">Piilota RPC tauolla</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Sovelluksen tunnistus RPC</string>
+    <string name="app_detection_rpc_details">Kizzy antaa sinun jakaa nykyisen toimintasi Discordissa tunnistamalla, mitä sovellusta käytät laitteellasi sovelluksen tunnistus RPC:n kautta.</string>
+    <string name="enable_app_detection_rpc">Ota sovelluksen tunnistus RPC käyttöön</string>
+    <string name="start_app_detection_rpc">Käynnistä sovelluksen tunnistus RPC</string>
+    <string name="start_app_detection_rpc_toast">Sovelluksen tunnistus RPC käynnistetty</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Media-RPC</string>
+    <string name="media_rpc_details">Käyttää nykyistä mediaasi Discordissa Media RPC:llä.</string>
+    <string name="enable_media_rpc">Ota Media RPC käyttöön</string>
+    <string name="start_media_rpc">Käynnistä Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC käynnistetty</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Mukautettu RPC</string>
+    <string name="custom_rpc_details">Mahdollistaa mukautetun Rich Presencen luonnin Custom RPC:llä.</string>
+    <string name="enable_custom_rpc">Ota Custom RPC käyttöön</string>
+    <string name="start_custom_rpc_toast">Custom RPC käynnistetty</string>
+    <string name="custom_rpc_running">Mukautettu RPC on käynnissä</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Mahdollistaa Discord-läsnäolosi asettamisen valmiiden esiasetusten ja Console RPC:llä avulla.</string>
+    <string name="enable_console_rpc">Ota konsoli-RPC käyttöön</string>
+    <string name="start_console_rpc_toast">Console RPC käynnistetty</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Manuaali-RPC</string>
+    <string name="manual_rpc_details">Vaihda sovelluksen tunnistus RPC:n ja Media RPC:n välillä.</string>
+    <string name="enable_manual_rpc">Ota kokeellinen RPC käyttöön</string>
+    <string name="start_manual_rpc">Käynnistä Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC käynnistetty</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Käynnistä sovellus nyt</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Nimi: Pelin tai sovelluksen nimi</string>
+    <string name="activity_type_label">Tyyppi: Mitä pelaaja tekee (esim. “Pelaa”, “Katsoo”, “Kuuntelee”)</string>
+    <string name="custom_activity_type_desc">Ohittaa oletusarvoisen aktiviteettityypin. Toimii vain median ja kokeellisen RPC:n kanssa</string>
+    <string name="activity_type_invalid">Syötä kelvollinen toiminnan tyyppi (0-5, pois lukien 4)</string>
+    <string name="activity_type_not_rich_presence">Mukautettu tila (4) ja Hang-tila (6) eivät näyty Rich Presence -kortteina</string>
+    <string name="activity_details_label">Tiedot: Keskeinen kuvaus</string>
+    <string name="enter_details">Syötä tiedot</string>
+    <string name="activity_state_label">Tila: Toissijainen tila</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Pelataan peliä</string>
+    <string name="activity_listening_title">Kuunnellaan: %1$s</string>
+    <string name="activity_watching_title">Katsotaan: %1$s</string>
+    <string name="activity_competiting_title">Kilpailee lajissa %1$s</string>
+    <string name="activity_competitive">Kilpailullinen</string>
+    <string name="activity_streaming_title">Suoratoistaa kanavalla %1$s</string>
+    <string name="activity_type_playing">Pelaaminen</string>
+    <string name="activity_type_streaming">Suoratoisto</string>
+    <string name="activity_type_listening">Kuuntelu</string>
+    <string name="activity_type_watching">Katselu</string>
+    <string name="activity_type_custom_status">Mukautettu tila</string>
+    <string name="activity_type_competing">Kilpailu</string>
+    <string name="activity_type_hang_status">Hang-tila</string>
+    <string name="activity_type_auto">Automaattinen</string>
+    <string name="activity_fallback_music">musiikki</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Automaattinen · %1$s</string>
+    <string name="auto_detect_activity_type">Tunnista aktiivisuuden tyyppi automaattisesti</string>
+    <string name="auto_detect_activity_type_desc">Musiikkisovellukset tunnistetaan musiikiksi ja videosovellukset videoksi, joten YouTube Musicia ei enää näytetä pelinä. Yhdelle sovellukselle valittu tyyppi on aina etusijalla.</string>
+    <string name="activity_type_fallback_desc">Käytetään tunnistamattomille sovelluksille ja jokaiselle sovellukselle, kun automaattinen tunnistus on poistettu käytöstä.</string>
+    <string name="custom_activity_status">Mukautettu aktiviteettitila</string>
+    <string name="custom_activity_status_desc">Ohittaa oletusarvoisen aktiviteettitilan</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Verkossa</string>
+    <string name="status_idle">Lepotila</string>
+    <string name="status_dnd">Älä häiritse</string>
+    <string name="status_invisible_offline">Näkymätön ja näytetään offline-tilassa</string>
+    <string name="status_offline">Poissa verkosta</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Ryhmä: Näyttää ryhmän koon ja kapasiteetin</string>
+    <string name="party_max">Maksimiryhmän koko</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">Ryhmän koon oltava kokonaisluku</string>
+    <string name="party_less_than_zero">Ryhmän koon oltava suurempi kuin nolla</string>
+    <string name="party_greater_than_max">Nykyinen ryhmän koko ei saa ylittää enimmäiskokoa</string>
+    <string name="party_max_cannot_be_empty">Ryhmän enimmäiskoko ei voi olla tyhjä</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Ota aikaleimat käyttöön</string>
+    <string name="activity_start_timestamps">Alkuajan aikaleimat</string>
+    <string name="activity_stop_timestamps">Päättymisaikaleimat</string>
+    <string name="start_timestamp_ms">Alkuajan aikaleima (ms)</string>
+    <string name="end_timestamp_ms">Lopetusajan aikaleima (ms)</string>
+    <string name="timestamp_mode">Aikaleimamoodi</string>
+    <string name="timestamp_mode_default">Media / App (oletus)</string>
+    <string name="timestamp_mode_current">Sama kuin nykyinen kellonaika</string>
+    <string name="timestamp_mode_custom">Mukautettu</string>
+    <string name="time_elapsed">%1$s kulunut</string>
+    <string name="time_left">%1$s jäljellä</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Aktiviteettialusta</string>
+    <string name="platform_none_desktop">Ei mitään (työpöytä)</string>
+    <string name="platform_desktop">Työpöytä</string>
+    <string name="platform_web">Verkko</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC-painikkeet</string>
+    <string name="button1_label">Toiminnon painike 1 -teksti</string>
+    <string name="button1_url">Painikkeen 1 URL</string>
+    <string name="button2_label">Toiminnon painike 2 -teksti</string>
+    <string name="button2_url">Painikkeen 2 URL</string>
+    <string name="activity_button_max_character">Merkkimäärän enimmäisraja on 31</string>
+    <string name="use_custom_buttons">Käytä mukautettuja painikkeita</string>
+    <string name="use_custom_buttons_desc">Käytä ennalta määriteltyjä painikkeita Media- ja AppDetection RPC -näkymissä</string>
+    <string name="stream_url">Suoratoiston URL</string>
+    <string name="stream_url_info">Vain https://twitch.tv/ ja https://youtube.com/ -osoitteet toimivat.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">Tietojen URL</string>
+    <string name="rpc_state_url">Tilan URL</string>
+    <string name="rpc_large_url">Suuren kuvan URL</string>
+    <string name="rpc_small_url">Pienen kuvan URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Isot aktiviteettikuvat</string>
+    <string name="small_image">Pienet aktiviteettikuvat</string>
+    <string name="large_text">Toiminnan suuri teksti</string>
+    <string name="small_text">Toiminnan pieni teksti</string>
+    <string name="browse_files">Selaa tiedostoja</string>
+    <string name="upload_image">Lataa kuva</string>
+    <string name="show_cover_art">Näytä kansikuva</string>
+    <string name="show_cover_art_desc">Näytä albumin kansikuva suurena kuvana</string>
+    <string name="rpc_hide_cover_art">Piilota kansikuvat</string>
+    <string name="rpc_hide_cover_art_desc">Näytä vain teksti kaikissa RPC-tyypeissä (media, mukautettu, konsoli, kokeellinen). Kansikuvat eivät näy Discordissa.</string>
+    <string name="rpc_default_cover_art_large">Oletuksena suuri kansikuva</string>
+    <string name="rpc_default_cover_art_large_desc">Kuvan URL, jota käytetään suurena kansikuvana, kun ilmoituksessa ei ole kansikuvaa</string>
+    <string name="rpc_default_cover_art_small">Oletuksena pieni kansikuva</string>
+    <string name="rpc_default_cover_art_small_desc">Kuvan URL, jota käytetään pienenä kansikuvana, kun ilmoituksessa ei ole kansikuvaa</string>
+    <string name="use_low_res_icon">Käytä pienikokoisia kuvia</string>
+    <string name="use_low_res_icon_desc">Käytä matalan resoluution sovelluskuvaketta RPC:näyttöä varten (ota käyttöön, jos RPC kaatuu). Tämä asetus koskee myös sovelluksia.</string>
+    <string name="delete_saved_icon_urls">Poista tallennetut kuvake-URL:t</string>
+    <string name="delete_saved_icon_urls_desc">Poista tallennetut sovelluksen kuvake-URL:t paikallisista tiedostoista (käytä vain tarvittaessa, koska tämä lähettää kuvat uudelleen Discord-palvelimiin, mikä kuluttaa enemmän dataa)</string>
+    <string name="use_imgur_desc">Käytä Imguria vaihtoehtoisena kuvavälityspalvelimena.</string>
+    <string name="set_imgur_client_id">Aseta Imgur-asiakastunnus</string>
+    <string name="set_imgur_client_id_desc">Jos kuvat eivät näy Imgurin kautta, voit kokeilla asettaa oman asiakastunnuksesi</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">RPC-esikatselu</string>
+    <string name="config_name">Konfiguraation nimi</string>
+    <string name="config_name_empty">Asetuksen nimi ei voi olla tyhjä</string>
+    <string name="load_config">Lataa tiedostoista</string>
+    <string name="save_config">Tallenna asetukset</string>
+    <string name="delete_configs">Poista asetukset</string>
+    <string name="share_config">Jaa konfiguraatio</string>
+    <string name="select_a_config">Valitse konfiguraatio</string>
+    <string name="configs_directory">Asetuskansio</string>
+    <string name="custom_rpc_directory">Hakemisto mukautettujen RPC-asetusten tallentamiseen</string>
+    <string name="select_directory">Valitse kansio</string>
+    <string name="saved_config_toast">&amp;quot;%1$s&amp;quot; tallennettu onnistuneesti</string>
+    <string name="error_saving_config_toast">Virhe tallennettaessa asetusta</string>
+    <string name="delete_config_successfully_toast">%1$s poistettiin onnistuneesti</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Aseta edellisen käynnistyksen asetukset mukautetun RPC:n
+        kenttiin</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Aseta kentät automaattisesti mukautetussa RPC:ssä
+        edellisestä RPC-käynnistyksestä</string>
+    <string name="copy_to_custom_rpc">Kopioi mukautettuun RPC:hen</string>
+    <string name="copy_to_custom_rpc_desc">Kopioi nykyinen media/manuaalinen läsnäolo mukautetun RPC:n editoriin</string>
+    <string name="copied_to_custom_rpc">Kopioitu mukautetun RPC:n asetukseen</string>
+    <string name="copy_to_custom_rpc_no_presence">Ei kopioitavaa läsnäoloa</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Mukautettu RPC-taulu</string>
+    <string name="custom_rpc_board_open">Avaa mukautettu RPC-taulu</string>
+    <string name="custom_rpc_board_open_desc">Hallitse ja aktivoi mukautettuja läsnäolotauluja</string>
+    <string name="custom_rpc_board_add">Lisää taulu</string>
+    <string name="custom_rpc_board_edit">Muokkaa taulua</string>
+    <string name="custom_rpc_board_delete">Poista taulu</string>
+    <string name="custom_rpc_board_activate">Aktivoi</string>
+    <string name="custom_rpc_board_deactivate">Poista käytöstä</string>
+    <string name="custom_rpc_board_label">Taulun nimike</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Mukautettu RPC</string>
+    <string name="rpc_tab_console_presets">Konsoli-RPC</string>
+    <string name="rpc_tab_console_presets_desc">Valitse esiasetus, jotta Console RPC käynnistyy nopeasti. Voit hienosäätää jokaisen arvon myöhemmin Custom RPC -välilehdellä.</string>
+    <string name="rpc_tab_back_to_settings">Takaisin Custom RPC-asetuksiin</string>
+    <string name="console_options_title">Console RPC -asetukset</string>
+    <string name="console_presets_title">Esiasetukset</string>
+    <string name="console_games_title">Pelit</string>
+    <string name="console_preset_games">Ennalta määritetyt pelit</string>
+    <string name="console_detected">Tunnistettu</string>
+    <string name="console_detected_in_game">Pelissä</string>
+    <string name="console_detected_games">Tunnistetut pelit</string>
+    <string name="console_detected_hint">Napauta käyttääksesi tätä peliä Console RPC:lle</string>
+    <string name="console_game_selected">%1$s valittu konsoli-RPC:hen</string>
+    <string name="console_auto_detect">DroidDeck / Eden automaattinen tunnistus</string>
+    <string name="console_include_spoofed">Sisällytä väärennetyt koonnit</string>
+    <string name="console_preset_name">Esiasetuksen nimi</string>
+    <string name="console_preset_new">Uusi esiasetus</string>
+    <string name="console_preset_edit">Muokkaa esiasetusta</string>
+    <string name="console_preset_applied">Esiasetus käytössä</string>
+    <string name="console_preset_delete_title">Poistetaanko esiasetus?</string>
+    <string name="console_preset_delete_desc">Esiasetus poistetaan luettelosta. Sisäänrakennettuja esiasetuksia ei voi poistaa.</string>
+    <string name="console_preset_embedded">Upotettu</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Sovelluksen valinta</string>
+    <string name="app_preferences">Sovellusasetukset</string>
+    <string name="app_preferences_desc">Valitse, mitkä sovellukset on otettu käyttöön kokeellisessa RPC:ssä</string>
+    <string name="turn_on_all_apps">Ota kaikki sovellukset käyttöön</string>
+    <string name="turn_on_all_apps_desc">Ota media-RPC käyttöön kaikille sovelluksille</string>
+    <string name="turn_off_all_apps">Poista kaikki sovellukset käytöstä</string>
+    <string name="turn_off_all_apps_desc">Poista media-RPC käytöstä kaikilta sovelluksilta</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Ota taiteilijan nimi käyttöön</string>
+    <string name="enable_album_name">Ota albumnimi käyttöön</string>
+    <string name="show_app_icon">Näytä sovelluksen kuvake</string>
+    <string name="show_channel_icon">Näytä kanavan ikoni</string>
+    <string name="show_channel_icon_desc">Näytä videon/kanavan avatar pienenä kuvana (vain yhden kanavan video/musiikki)</string>
+    <string name="show_playback_state">Näytä toiston tila</string>
+    <string name="show_song_as_title">Näytä kappale otsikkona</string>
+    <string name="show_app_name_in_details">Näytä sovelluksen nimi tiedoissa</string>
+    <string name="show_app_name_in_details_desc">Lisää \&quot; • sovelluksen nimi\&quot; median RPC-läsnäolon tiedot-riviin (rivi 2)</string>
+    <string name="media_rpc_use_apps_rpc">Näytä sovellukset ja pelit</string>
+    <string name="media_rpc_use_apps_rpc_desc">Kun media ei ole käynnissä, näytä avoin sovellus tai peli Discord-toimintanasi</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Lisää mediapainike</string>
+    <string name="use_youtube_button_desc">Lisää automaattisesti napsautettava painike (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) mediaa toistettaessa</string>
+    <string name="link_to_artist_channel">Linkki artistin kanavalle</string>
+    <string name="link_to_artist_channel_desc">Lisää toinen painike, joka linkittää toistettavan median artistiin</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Salli kokeellinen RPC havaitsemaan käynnissä olevat sovellukset</string>
+    <string name="manual_rpc_detect_media">Salli kokeellinen RPC havaitsemaan median toiston</string>
+    <string name="manual_rpc_detect_artist">Salli manuaalisen RPC:n näyttää artistin nimi</string>
+    <string name="manual_rpc_detect_album">Salli manuaalisen RPC:n näyttää albumin nimi</string>
+    <string name="manual_rpc_title_toggle">Otsikko</string>
+    <string name="manual_rpc_title_toggle_desc">Näytä kappaleen tiedot aktiviteetin otsikkona sovelluksen nimen sijaan</string>
+    <string name="title_source_song">Kappaleen nimi</string>
+    <string name="title_source_artist">Taiteilija</string>
+    <string name="rpc_settings_button_configs">Median ja AppDetection RPC-painikkeen asetukset</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Tunnistettu sovelluksen nimi</string>
+    <string name="completion_app_name_detected">Tunnistetun sovelluksen nimi</string>
+    <string name="completion_media_title">Kappaleen/ videon nimi</string>
+    <string name="completion_media_artist">Pääesiintyjä</string>
+    <string name="completion_media_author">Päätekijä</string>
+    <string name="completion_media_album">Albumin nimi</string>
+    <string name="completion_media_album_artist">Albumin artisti</string>
+    <string name="completion_media_duration">Raitan kesto</string>
+    <string name="completion_media_writer">Kirjoittaja</string>
+    <string name="completion_media_composer">Säveltäjä</string>
+    <string name="completion_battery">Akun varaustaso</string>
+    <string name="completion_playback">Toistotila</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Kirjaudu sisään Discord Gatewayn kautta</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Kirjaudu sisään paikallisen Discord-sovelluksen kautta</string>
+    <string name="paste_account_token">Liitä tilisi tunniste manuaalisesti</string>
+    <string name="logged_in">Kirjautunut sisään</string>
+    <string name="logout">Kirjaudu ulos</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Sovelluksen tunnus</string>
+    <string name="custom_application_id">Mukautetun aktiviteetin sovelluksen tunnus</string>
+    <string name="custom_application_id_desc">Ohittaa oletus-Discordin sovelluksen tunnuksen</string>
+    <string name="application_id_invalid">Syötä kelvollinen sovelluksen tunnus</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Yhdistämistapa</string>
+    <string name="rpc_connection_method_desc">Valitse, miten Kizzy yhdistää Discordiin</string>
+    <string name="currently_using">Käytetään parhaillaan: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (Discord-tilisi)</string>
+    <string name="rpc_connection_method_local">Paikallinen Discord-sovellus (ei kirjautumista)</string>
+    <string name="discord_oauth2_authorize">Yhdistä Discordiin</string>
+    <string name="discord_oauth2_authorize_desc">Salli Kizzy:n näyttää aktiivisuutesi Discord-profiilissasi</string>
+    <string name="discord_oauth2_client_id">Discord OAuth -asiakkaan ID</string>
+    <string name="discord_oauth2_client_id_desc">Valinnainen Discord-sovelluksen tunnus (asiakastunnus) osoitteesta https://discord.com/developers/applications. Jätä tyhjäksi käyttääksesi Gateway-yhteyttä.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC-sovellus %1$s</string>
+    <string name="tap_to_authorize_app">Napauta valtuuttaaksesi sovellusta %1$s</string>
+    <string name="authorized_app">Valtuutettu • sovellus %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC-sovellus %1$s valtuutettu</string>
+    <string name="authorization_failed">Valtuutus epäonnistui</string>
+    <string name="unexpected_error">Odottamaton virhe: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Käyttäjäprofiili</string>
+    <string name="go_to_profile">Mene profiiliin</string>
+    <string name="user_profile_bio">MINUSTA</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Ei vielä kuvausta.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Kuvaus ei ole käytettävissä Discord OAuth2:n kautta. Kirjaudu sisään tilin tunnisteella näyttääksesi sen.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Näytä koko kuvaus</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Näytä vähemmän</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Avaa RPC-esikatselu</string>
+    <string name="user_profile_special_button">Erikoispainike</string>
+    <string name="user_profile_error">Käyttäjäprofiilin päivittäminen epäonnistui:</string>
+    <string name="no_internet_user_profile">Ei internetyhteyttä. Yritä myöhemmin uudelleen.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Tumma teema</string>
+    <string name="amoled_theme">AMOLED-teema</string>
+    <string name="follow_system">Seuraa järjestelmää</string>
+    <string name="dynamic_color">Dynaaminen väri</string>
+    <string name="dynamic_color_desc">Käytä taustakuvan värejä</string>
+    <string name="primary_color">Pääväri</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Teeman tyyli</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Valitse sovelluksessa käytettävä ulkoasujärjestelmä</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Asetukset</string>
+    <string name="setup_desc">Ennen jatkamista on suositeltavaa tehdä tarvittavat toimenpiteet
+        varmistaaksesi, että kaikki sovelluksen ominaisuudet toimivat.</string>
+    <string name="discord_setup_title">Ennen aloittamista</string>
+    <string name="discord_setup_desc">Varmista, että Discord sallii aktiivisuutesi näyttämisen profiilissasi.</string>
+    <string name="discord_step1_title">Vaihe 1: Avaa yksityisyysasetukset</string>
+    <string name="discord_step1_content">Avaa Discord-sovellus → napauta oma &quot;Sinä&quot;-kuvaketta (profiilikuva) → napauta Asetukset (⚙️) → vieritä alas ja napauta &quot;Sisältö ja sosiaaliset&quot; (tai &quot;Aktiivisuuden yksityisyys&quot; vanhemmissa sovellusversioissa).</string>
+    <string name="discord_step2_title">Vaihe 2: Ota aktiivisuuden jakaminen käyttöön</string>
+    <string name="discord_step2_content">Etsi &quot;Jaa aktiivisuuteni&quot; ja kytke se päälle. Osiossa &quot;Missä jaan aktiivisuuteni&quot; valitse &quot;Jaa kaikilla palvelimilla&quot;. Vieritä kohtaan &quot;Omat palvelimet&quot; ja kytke päälle palvelimet, joissa haluat tilan näkyvän.</string>
+    <string name="discord_step3_title">Vaihe 3: Tarkista verkkotilasi</string>
+    <string name="discord_step3_content">Napauta tilaasi (käyttäjänimesi alla) ja valitse Online, Jouten tai Älä häiritse. ⚠️ Älä käytä Näkymätöntä — Discord piilottaa Kizzy-toiminnan, kun olet näkymätön.</string>
+    <string name="discord_tip_title">Etkö löydä &quot;Jaa aktiivisuuteni&quot;?</string>
+    <string name="discord_tip_content">Jotkin Discordin mobiiliversiot piilottavat tämän kytkimen. Avaa discord.com Chromessa → ota käyttöön työpöytäverkkosivusto → kirjaudu sisään → Asetukset (⚙️) → Aktiivisuuden yksityisyys → ota käyttöön &quot;Jaa aktiivisuuteni&quot;.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Lupa vaaditaan</string>
+    <string name="permission_granted">Myönnetty</string>
+    <string name="permission_not_granted">Ei myönnetty – napsauta salliaksesi</string>
+    <string name="grant_permission">Anna lupa</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Tallennusoikeus</string>
+    <string name="request_for_storage_access">Tallennusoikeus on tarpeen, jotta asetustoiminnot toimivat. Anna lupa.</string>
+    <string name="text_after_permission_denied">Tallennusoikeus on tärkeää, jotta tämä sovellus voi tallentaa asetukset julkisiin kansioihin. Anna lupaa.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Ilmoitusoikeus</string>
+    <string name="usage_access">Käyttöoikeus vaaditaan</string>
+    <string name="usage_access_desc">Käyttöoikeus on tarpeen, jotta sovellus voi hakea käynnissä olevan sovelluksen</string>
+    <string name="allow_usage_access">Salli käyttöoikeus</string>
+    <string name="allow_usage_access_desc">Vaihe 2: Avaa käyttöoikeusasetukset ja ota Kizzy-Enhanced käyttöön.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Sovelluksen tunnistus RPC edellyttää käyttöoikeutta. Myönnä se asetuksissa.</string>
+    <string name="post_notification">Julkaise ilmoitus</string>
+    <string name="request_for_post_notification">Myönnä lupa ilmoitusten näyttämiseen</string>
+    <string name="request_for_notification_access">Sovellus tarvitsee ilmoituskäyttöoikeuden median tietojen lukemiseen. Avautuvasta asetusluettelosta etsi ja napauta \&quot;Kizzy-Enhanced\&quot; ja ota kytkin käyttöön.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Akun optimointi</string>
+    <string name="battery_optimization_desc">Pidä Kizzy käynnissä taustalla, jotta Discord Rich Presence ei pysähdy ajan myötä</string>
+    <string name="battery_optimization_unrestricted">Rajoittamaton</string>
+    <string name="battery_optimization_restricted">Rajoitettu</string>
+    <string name="background_data_usage">Taustatietojen käyttö</string>
+    <string name="background_data_usage_desc">Salli Kizzyn käyttää mobiilidataa taustalla, jotta Rich Presence jatkaa toimintaansa sovelluksen ollessa suljettuna</string>
+    <string name="background_data_usage_allowed">Sallittu</string>
+    <string name="background_data_usage_restricted">Rajoitettu</string>
+    <string name="background_data_open_settings">Avaa tietoasetukset</string>
+    <string name="background_data_settings_error">Taustatietojen asetuksia ei voi avata tällä laitteella</string>
+    <string name="background_data_fallback_hint">Jos laitteesi avasi Sovellustiedot, etsi Taustatiedot, Datan käyttö tai Akun / sovelluksen virransäästö ja salli taustatoiminta</string>
+    <string name="use_a_vpn_desc">Discordiin kirjautuminen ei välttämättä toimi maassasi ilman VPN:ää/DPI:ta.
+        Käytä VPN:ää/DPI:ta jatkaaksesi.</string>
+    <string name="user_data_policy">Tämä sovellus ei kerää käyttäjätietoja</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Lokit</string>
+    <string name="pause_logs">Keskeytä lokit</string>
+    <string name="resume_logs">Jatka lokeja</string>
+    <string name="filter_logs">Suodata lokeja</string>
+    <string name="log_level_verbose">Yksityiskohtainen</string>
+    <string name="log_level_debug">Vianjäljitys</string>
+    <string name="log_level_info">Tieto</string>
+    <string name="log_level_warn">Varoitus</string>
+    <string name="log_level_error">Virhe</string>
+    <string name="jump_to_top">Siirry alkuun</string>
+    <string name="jump_to_bottom">Siirry loppuun</string>
+    <string name="save_logs_to_file">Tallenna lokit tiedostoon</string>
+    <string name="logs_saved_toast">Lokit tallennettiin tiedostoon %1$s</string>
+    <string name="logs_save_error">Lokien tallentaminen epäonnistui</string>
+    <string name="tap_to_collapse">Napauta taittaaksesi</string>
+    <string name="app_crashed">Sovellus kaatui</string>
+    <string name="share_crash_logs">Jaa lokit</string>
+    <string name="share_crash_logs_desc">Lähetä lokit Discord-kanavalle seuraavan
+        pinonjäljityksen kanssa:</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Muutosloki</string>
+    <string name="update_check_for_update">Tarkistetaan päivityksiä…</string>
+    <string name="update_no_updates_available">Ei päivityksiä saatavilla</string>
+    <string name="update_installing">Asennetaan…</string>
+    <string name="update_download_error">Lataus epäonnistui. Yritä uudelleen.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Ladataan deltaa</string>
+    <string name="ota_stage_applying_delta">Sovelletaan deltaa</string>
+    <string name="ota_stage_downloading_entry_bundle">Ladataan entry-pakettia</string>
+    <string name="ota_stage_applying_entry_delta">Sovelletaan entry-deltaa</string>
+    <string name="ota_stage_rebuilding_apk">Rakennetaan APK uudelleen</string>
+    <string name="ota_stage_downloading_update">Ladataan päivitystä</string>
+    <string name="ota_stage_verifying_checksum">Tarkistetaan tarkistussummaa</string>
+    <string name="ota_update_ready">Päivitys valmis</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) on valmis asennettavaksi.</string>
+    <string name="ota_reconstructed_delta">Rakennettu uudelleen ABI-delta-patkilla &amp; tarkistettu.</string>
+    <string name="ota_full_apk_verified">Koko APK ladattu &amp; tarkistettu.</string>
+    <string name="ota_install">Asenna</string>
+    <string name="ota_update_error">Päivitysvirhe</string>
+    <string name="update_status_ready">Valmis</string>
+    <string name="update_status_preparing_delta">Valmistellaan entry-delta-patkia...</string>
+    <string name="update_status_downloading_full">Ladataan kokonaista julkaisu-APK:ta...</string>
+    <string name="update_status_patched_ready">Paikattu APK on valmis asennettavaksi</string>
+    <string name="update_status_full_ready">Koko APK on valmis asennettavaksi</string>
+    <string name="update_status_update_ready">Päivitys on valmis asennettavaksi</string>
+    <string name="update_status_installing">Avataan pakettiasenninta...</string>
+    <string name="update_status_failed">Päivitys epäonnistui</string>
+    <string name="update_install_delta">Asenna delta</string>
+    <string name="update_install_apk">Asenna APK</string>
+    <string name="update_unable_launch_installer">Asennusohjelmaa ei voi käynnistää</string>
+    <string name="update_prepare_failed">Päivityksen valmistelu epäonnistui</string>
+    <string name="update_enable_unknown_apps">Ota Kizzylle käyttöön ”Asenna tuntemattomia sovelluksia” ja yritä uudelleen.</string>
+    <string name="update_entry_delta_fallback">Entry-delta-asennus ei valmistunut; ladataan koko APK.</string>
+    <string name="apk_missing_or_unreadable">APK-tiedosto puuttuu tai sitä ei voi lukea: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider-polkuvirhe: %1$s</string>
+    <string name="apk_no_installer">Tällä laitteella ei ole Android-pakettiasenninta</string>
+    <string name="apk_permission_denied">Lupa evätty APK-asennusohjelmaa käynnistettäessä</string>
+    <string name="apk_installer_launch_failed">APK-asennusohjelmaa ei voitu käynnistää</string>
+    <string name="apk_unknown_sources_error">Tuntemattomien sovellusten asetuksia ei voi avata</string>
+    <string name="auto_check_update">Tarkista päivitykset automaattisesti</string>
+    <string name="auto_check_update_desc">Tarkista sovelluksen uudet versiot automaattisesti käynnistyksessä.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Katso GitHub-varasto</string>
+    <string name="github_latest_release">&amp;quot;Uusin versio &amp;quot;</string>
+    <string name="github_latest_release_desc">Etsi uusin versio ja muutoksien loki</string>
+    <string name="github_discussions">GitHub-keskustelut</string>
+    <string name="github_discussions_desc">Esitä kysymyksiä, ilmoita virheistä tai jaa palautetta</string>
+    <string name="github_issue">GitHub-ongelma</string>
+    <string name="github_issue_desc">Lähetä ongelma virheilmoitusta tai ominaisuuspyyntöä varten</string>
+    <string name="privacy_policy">Tietosuoja</string>
+    <string name="privacy_policy_desc">Näytä tietosuojaseloste</string>
+    <string name="credits">Krediter</string>
+    <string name="credits_desc">Kiitokset käytetyille kirjastoille ja avustajille</string>
+    <string name="design_credits">Suunnittelun kiitokset</string>
+    <string name="contributors">Avustajat</string>
+    <string name="drawer_subtitle_help">APUA</string>
+    <string name="drawer_faq">UKK</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Ota Last.fm käyttöön</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Käyttäjätunnus</string>
+    <string name="lastfm_password">Salasana</string>
+    <string name="lastfm_login">Kirjaudu sisään</string>
+    <string name="lastfm_logout">Kirjaudu ulos</string>
+    <string name="lastfm_get_token">Hanki tunniste</string>
+    <string name="lastfm_get_session">Hanki istunto</string>
+    <string name="lastfm_authenticated">Tunnistautunut</string>
+    <string name="lastfm_not_authenticated">Ei tunnistautunut</string>
+    <string name="lastfm_show_password">Näytä salasana</string>
+    <string name="lastfm_hide_password">Piilota salasana</string>
+    <string name="login_with_username_password">Kirjaudu käyttäjätunnuksella ja salasanalla</string>
+    <string name="lastfm_authorize_toast">Valtuuta selaimessa ja napauta sitten Hanki istunto</string>
+    <string name="lastfm_enter_credentials">Syötä ensin käyttäjätunnus ja salasana</string>
+    <string name="lastfm_get_session_failed">Last.fm:n istunnon hankinta epäonnistui: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm-kirjautuminen epäonnistui</string>
+    <string name="lastfm_login_failed_detail">Last.fm-kirjautuminen epäonnistui: %1$s</string>
+    <string name="lastfm_logged_in">Kirjauduttu sisään Last.fm:ään</string>
+    <string name="lastfm_logged_in_as">Kirjauduttu sisään Last.fm:ään käyttäjänä %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Ota Libre.fm käyttöön</string>
+    <string name="librefm_api_key">Libre.fm API -avain</string>
+    <string name="librefm_secret">Libre.fm API -salaisuus</string>
+    <string name="librefm_username">Libre.fm-käyttäjätunnus</string>
+    <string name="librefm_password">Libre.fm-salasana</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Ota ListenBrainz käyttöön</string>
+    <string name="listenbrainz_user_token">Käyttäjätunniste</string>
+    <string name="listenbrainz_user_token_desc">Hanki tunnuksesi osoitteesta https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz-käyttäjätunniste</string>
+    <string name="listenbrainz_setup_desc">Avaa ListenBrainz-profiilisi AuthTabIntentin kautta, kopioi käyttäjätunnisteesi ja liitä se sitten tähän.</string>
+    <string name="open_listenbrainz_profile">Avaa ListenBrainz-profiili</string>
+    <string name="connected_as">Yhdistetty käyttäjänä %1$s</string>
+    <string name="verify_and_save">Tarkista &amp; tallenna</string>
+    <string name="listenbrainz_enter_token_first">Syötä ensin ListenBrainz-käyttäjätunnisteesi</string>
+    <string name="listenbrainz_token_saved">ListenBrainz-tunniste tallennettu</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Näytä ryhmän nykyinen koko</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord-tulostaulukko</string>
+    <string name="discord_leaderboard_desc">Julkaise tulostaulukko Discord-kanavalle</string>
+    <string name="discord_leaderboard_enabled">Ota Discord-tulostaulukko käyttöön</string>
+    <string name="discord_leaderboard_bot_token">Bottitunniste</string>
+    <string name="discord_leaderboard_bot_token_desc">Discord-botin tunniste, jolla on kanavakäyttöoikeus</string>
+    <string name="discord_leaderboard_channel_id">Kanavan ID</string>
+    <string name="discord_leaderboard_channel_id_desc">Discord-kanavan ID tulostaulukkojulkaisuille</string>
+    <string name="discord_leaderboard_interval">Päivitysväli (minuuttia)</string>
+    <string name="discord_leaderboard_interval_desc">Kuinka usein tulostaulukon päivitykset julkaistaan</string>
+    <string name="discord_leaderboard_max_entries">Enimmäismerkinnät</string>
+    <string name="discord_leaderboard_max_entries_desc">Merkintöjen enimmäismäärä julkaisua kohden</string>
+    <string name="discord_leaderboard_title">Tulostaulukon otsikko</string>
+    <string name="discord_leaderboard_title_desc">Upotuksen otsikko</string>
+    <string name="discord_leaderboard_description">Kuvaus</string>
+    <string name="discord_leaderboard_description_desc">Upotuksen kuvaus</string>
+    <string name="discord_leaderboard_submit_score">Lähetä pisteet</string>
+    <string name="discord_leaderboard_submit_score_desc">Lähetä tulostaulukkopisteet manuaalisesti</string>
+    <string name="discord_leaderboard_connection">Yhteys</string>
+    <string name="discord_leaderboard_embed">Upotus</string>
+    <string name="discord_leaderboard_updates">Päivitykset</string>
+    <string name="discord_leaderboard_top_entries">Parhaat merkinnät</string>
+    <string name="discord_leaderboard_no_entries">Pisteitä ei ole vielä lähetetty.</string>
+    <string name="discord_leaderboard_post_now">Julkaise nyt</string>
+    <string name="discord_leaderboard_post_now_desc">Lähetä nykyinen tulostaulukko määritetylle kanavalle</string>
+    <string name="discord_leaderboard_post_success">Tulostaulukko julkaistu</string>
+    <string name="discord_leaderboard_post_failed">Tulostaulukon julkaiseminen epäonnistui. Tarkista bottitunniste, kanavan ID ja käyttöoikeudet.</string>
+    <string name="discord_leaderboard_no_scores">Julkaistavia pisteitä ei ole vielä.</string>
+    <string name="discord_leaderboard_config_missing">Lisää bottitunniste ja kanavan ID aloittaaksesi julkaisemisen</string>
+    <string name="discord_leaderboard_invalid_value">Syötä kelvollinen arvo</string>
+    <string name="discord_leaderboard_player_name">Pelaajan nimi</string>
+    <string name="discord_leaderboard_score">Pisteet</string>
+    <string name="discord_leaderboard_game_id_optional">Pelin ID (valinnainen)</string>
+    <string name="discord_leaderboard_score_saved">Pisteet lähetetty</string>
+    <string name="discord_leaderboard_entry_points">%1$d pistettä</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway -tapahtumaa ei voitu lukea; yhdistetään uudelleen, jos mahdollista.</string>
+    <string name="api_key">API-avain</string>
+    <string name="api_secret">API-salaisuus</string>
+    <string name="activity_details">Aktiviteetin tiedot</string>
+    <string name="activity_large_image">Suuri aktiviteettikuva</string>
+    <string name="activity_large_text">Suuri aktiviteettiteksti</string>
+    <string name="activity_name">Aktiviteetin nimi</string>
+    <string name="activity_state">Aktiviteetin tila</string>
+    <string name="activity_type">Aktiviteetin tyyppi</string>
+    <string name="all_rpc_modes_off">Kaikki RPC-tilat pois päältä</string>
+    <string name="app_detection">Sovelluksen havaitseminen</string>
+    <string name="apply_custom_presence">Ota käyttöön mukautettu läsnäolo</string>
+    <string name="artist_album">Taiteilija · Albumi</string>
+    <string name="authorize">Valtuuta</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Valtuuta Discord Rich Presence Desktop (UnOfficial) selaimessasi, klikkaa sitten 'Lopeta kirjautuminen'.</string>
+    <string name="auto_detect">Automaattinen havaitseminen</string>
+    <string name="bot_gateway_is_ready">Bot Gateway on valmis.</string>
+    <string name="bot_activity_updated">Botin aktiviteetti päivitetty.</string>
+    <string name="bot_token">Botin tokeni</string>
+    <string name="browser_tabs">Selaimen välilehdet</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Selain avattu. Odotetaan Discord-valtuutusta...</string>
+    <string name="canceling_browser_sign_in">Selaimen kirjautumisen peruutus...</string>
+    <string name="channel">Kanava</string>
+    <string name="connect">Yhdistä</string>
+    <string name="connected_to_discord_desktop">Yhdistetty Discord-työpöytään.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Yhdistetään Discord Gatewayhin botina...</string>
+    <string name="connecting_to_discord_desktop">Yhdistetään Discord-työpöytään...</string>
+    <string name="connecting">Yhdistetään…</string>
+    <string name="custom_rpc_applied">Mukautettu RPC otettu käyttöön.</string>
+    <string name="dark">Tumma</string>
+    <string name="desktop_rpc">Työpöytä RPC</string>
+    <string name="desktop_activity_updated">Työpöydän aktiviteetti päivitetty.</string>
+    <string name="detect_now">Havaitse nyt</string>
+    <string name="detection">Havaitseminen</string>
+    <string name="detection_sources">Havaitsemisen lähteet</string>
+    <string name="disconnect">Katkaise yhteys</string>
+    <string name="disconnected">Yhteys katkaistu.</string>
+    <string name="disconnecting">Yhteyttä katkaistaan...</string>
+    <string name="disconnecting_1">Yhteyttä katkaistaan…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect</string>
+    <string name="discord_gateway_connection_ended">discord_gateway_connection_ended</string>
+    <string name="discord_login">discord_login</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">discord_oauth_session_has_expired_sign_in_again</string>
+    <string name="discord_oauth2_login_cancelled">discord_oauth2_login_cancelled</string>
+    <string name="discord_oauth2_login_timed_out">discord_oauth2_login_timed_out</string>
+    <string name="discord_bot_token">discord_bot_token</string>
+    <string name="discord_dark">discord_dark</string>
+    <string name="discord_light">discord_light</string>
+    <string name="discord_login_was_cancelled">discord_login_was_cancelled</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">each_rpc_button_needs_both_a_label_and_a_url</string>
+    <string name="enable_app_detection">enable_app_detection</string>
+    <string name="enter_a_discord_bot_token">enter_a_discord_bot_token</string>
+    <string name="enter_a_listenbrainz_user_token">enter_a_listenbrainz_user_token</string>
+    <string name="enter_activity_details_or_state_before_connecting">enter_activity_details_or_state_before_connecting</string>
+    <string name="enter_an_activity_name">enter_an_activity_name</string>
+    <string name="enter_the_numeric_discord_application_id_first">enter_the_numeric_discord_application_id_first</string>
+    <string name="field_urls">field_urls</string>
+    <string name="finish_sign_in">finish_sign_in</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">finish_the_authorization_currently_open_in_your_browser_first</string>
+    <string name="follow_system_language">follow_system_language</string>
+    <string name="idle_press_detect_now">idle_press_detect_now</string>
+    <string name="last_fm_api_key">last_fm_api_key</string>
+    <string name="last_fm_api_secret">last_fm_api_secret</string>
+    <string name="libre_fm_api_key">libre_fm_api_key</string>
+    <string name="libre_fm_api_secret">libre_fm_api_secret</string>
+    <string name="light">light</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">listenbrainz_does_not_use_this_authorization_flow</string>
+    <string name="listenbrainz_token_saved_1">listenbrainz_token_saved_1</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">listenbrainz_uses_a_user_token_instead_of_browser_authorization</string>
+    <string name="listening_to_music">listening_to_music</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">logged_out_saved_bot_credentials_were_removed</string>
+    <string name="logging_out">logging_out</string>
+    <string name="login">login</string>
+    <string name="login_with_discord">login_with_discord</string>
+    <string name="media_players">media_players</string>
+    <string name="media_detection">media_detection</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">media_timeline_exceeds_discord_s_timestamp_limits</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">music_presence_a_desktop_reproduction_of_kizzy_enhanced</string>
+    <string name="native_now_playing">native_now_playing</string>
+    <string name="no_about_me_text_is_set_on_this_account">Tälle tilille ei ole asetettu tietoja minusta -tekstiä.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Mukautettua avatar- tai profiilibanneria ei ole asetettu.</string>
+    <string name="no_media_detected_yet">Mediata ei ole vielä havaittu.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Mediata ei ole havaittu. Toista jotain tuetussa sovelluksessa tai selaimessa.</string>
+    <string name="not_connected">Yhteyttä ei ole</string>
+    <string name="not_connected_1">Yhteyttä ei ole.</string>
+    <string name="not_logged_in">Ei ole kirjautunut sisään</string>
+    <string name="not_signed_in">Tallennettua istuntoa ei ole</string>
+    <string name="numeric_application_id">Sovelluksen numeerinen tunnus</string>
+    <string name="open">Avaa</string>
+    <string name="open_sign_in_link">Avaa kirjautumislinkki</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discordin kirjautumislinkki on avattu selaimessasi.</string>
+    <string name="opening_browser">Avataan selainta…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Toiston paikka ei voi ylittää raidan kestoa.</string>
+    <string name="profile">Profiili</string>
+    <string name="profile_artwork_loaded_from_discord">Profiilin kuva ladattu Discordin kautta.</string>
+    <string name="rpc_settings">RPC-asetukset</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC-painikkeiden URL-osoitteiden on käytettävä HTTP:tä tai HTTPS:tä.</string>
+    <string name="remember_bot_token">Muista botin tunnus</string>
+    <string name="reset_to_english">Palauta englanniksi</string>
+    <string name="save_token">Tunnus talteen</string>
+    <string name="saving">Tallennetaan…</string>
+    <string name="scanning_for_media">Skannataan medioita…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling vaatii sekä raidatunnuksen että artistin.</string>
+    <string name="show_album_name">Näytä albumin nimi</string>
+    <string name="show_artist_name">Näytä artistin nimi</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Kirjaudu sisään uudelleen Discord-profiilin tietojen lataamiseksi.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Olet kirjautunut ulos Discordista; OAuth2-tunnus on peruttu.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Olet kirjautunut ulos. Tallennettua OAuth2-istuntoa ei löytynyt.</string>
+    <string name="signing_out_of_discord">Kirjaudutaan ulos Discordista...</string>
+    <string name="signing_out">Kirjaudutaan ulos…</string>
+    <string name="starting_discord_oauth2_login">Käynnistetään Discord OAuth2-kirjautumista...</string>
+    <string name="system_default">Järjestelmän oletusarvo</string>
+    <string name="update_presence">Päivitä läsnäolo</string>
+    <string name="user_token">Käyttäjätunnus</string>
+    <string name="asset_key_or_url">asset-avain tai URL</string>
+    <string name="hover_text">hover-teksti</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings tunnus</string>
+</resources>

@@ -1,0 +1,761 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Express</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Bienvenue</string>
+    <string name="features">Fonctionnalités</string>
+    <string name="account">Compte</string>
+    <string name="display">Affichage</string>
+    <string name="about">À propos</string>
+    <string name="settings">Réglages</string>
+    <string name="advanced_settings">Paramètres avancés</string>
+    <string name="general_settings">Général</string>
+    <string name="language">Langue</string>
+    <string name="version">Version</string>
+    <string name="more">Plus</string>
+    <string name="coming_soon">Bientôt disponible</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Activé</string>
+    <string name="state_off">Désactivé</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Oui</string>
+    <string name="cancel">Annuler</string>
+    <string name="confirm">Confirmer</string>
+    <string name="save">Enregistrer</string>
+    <string name="delete">Supprimer</string>
+    <string name="clear">Effacer</string>
+    <string name="clear_all_fields">Effacer tous les champs</string>
+    <string name="copy">Copier</string>
+    <string name="copied_to_clipboard">Copié dans le presse-papiers</string>
+    <string name="paste">Coller</string>
+    <string name="update">Mettre à jour</string>
+    <string name="restart">Redémarrer</string>
+    <string name="stop">Arrêter</string>
+    <string name="exit">Quitter</string>
+    <string name="skip">Passer</string>
+    <string name="search">Rechercher</string>
+    <string name="search_placeholder">Rechercher…</string>
+    <string name="selected">Sélectionné</string>
+    <string name="are_you_sure">Êtes-vous sûr ?</string>
+    <string name="retry">Réessayer</string>
+    <string name="learn_more">En savoir plus</string>
+    <string name="mandatory">Obligatoire</string>
+    <string name="optional">Facultatif</string>
+    <string name="auto_scroll">Défilement automatique</string>
+    <string name="compact_mode">Mode compact</string>
+    <string name="developer_mode">Mode développeur</string>
+    <string name="idling_notification">Inactif…</string>
+    <string name="no_internet_connection">Aucune connexion Internet</string>
+    <string name="unknown_error">Une erreur inattendue est survenue</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Ajouter un RPC</string>
+    <string name="home_add_rpc_tooltip">Ajouter une nouvelle instance RPC (Média, Manuelle ou Personnalisée)</string>
+    <string name="add_rpc_select_type">Sélectionnez le type de RPC :</string>
+    <string name="choose_rpc">Choisir un RPC</string>
+    <string name="rich_presence_active">Rich Presence actif</string>
+    <string name="stop_rpc">Arrêter RPC</string>
+    <string name="stop_rpc_toast">Tous les services sont arrêtés</string>
+    <string name="service_enabled">Service activé</string>
+    <string name="hide_on_pause">Masquer RPC en pause</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Détection d\'application RPC</string>
+    <string name="app_detection_rpc_details">Kizzy vous permet de partager votre activité actuelle sur Discord avec la détection d\'application RPC en détectant l\'application que vous utilisez sur votre appareil.</string>
+    <string name="enable_app_detection_rpc">Activer la détection d\'applications RPC</string>
+    <string name="start_app_detection_rpc">Démarrer la détection des applications RPC</string>
+    <string name="start_app_detection_rpc_toast">Notification de démarrage de la détection des applications RPC</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC média</string>
+    <string name="media_rpc_details">Utilise votre média actuel pour Discord avec Media RPC.</string>
+    <string name="enable_media_rpc">Activer Media RPC</string>
+    <string name="start_media_rpc">Démarrer Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC démarré</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC personnalisé</string>
+    <string name="custom_rpc_details">Permet de créer une Rich Presence personnalisée avec Custom RPC.</string>
+    <string name="enable_custom_rpc">Activer Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC démarré</string>
+    <string name="custom_rpc_running">"\"Le RPC personnalisé est en cours d\'exécution\""</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Permet de définir votre présence Discord à l\'aide de préréglages prédéfinis et de Console RPC.</string>
+    <string name="enable_console_rpc">Activer le RPC console</string>
+    <string name="start_console_rpc_toast">Console RPC démarré</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC manuel</string>
+    <string name="manual_rpc_details">Alternez entre la détection d\'application RPC et Media RPC.</string>
+    <string name="enable_manual_rpc">Activer Manual RPC</string>
+    <string name="start_manual_rpc">Démarrer Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC démarré</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">"\"Démarrer l\'application maintenant\""</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Nom : nom du jeu ou de l\'application</string>
+    <string name="activity_type_label">Type : ce que fait le joueur (p. ex., “Jouer”, “Regarder”, “Écouter”)</string>
+    <string name="custom_activity_type_desc">Remplace le type dapos;activité par défaut. Fonctionne uniquement pour Media et Manual RPC</string>
+    <string name="activity_type_invalid">"\"Saisissez un type d\'activité valide (0-5, sauf 4)\""</string>
+    <string name="activity_type_not_rich_presence">Le statut personnalisé (4) et le statut Hang (6) ne sont pas affichés comme cartes Rich Presence</string>
+    <string name="activity_details_label">Détails : description principale</string>
+    <string name="enter_details">Saisir les détails</string>
+    <string name="activity_state_label">État : statut secondaire</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Joue à un jeu</string>
+    <string name="activity_listening_title">Écoute de %1$s</string>
+    <string name="activity_watching_title">Visionnage de %1$s</string>
+    <string name="activity_competiting_title">En compétition sur %1$s</string>
+    <string name="activity_competitive">Compétitif</string>
+    <string name="activity_streaming_title">Diffusion sur %1$s</string>
+    <string name="activity_type_playing">Jeu</string>
+    <string name="activity_type_streaming">Diffusion en direct</string>
+    <string name="activity_type_listening">Écoute</string>
+    <string name="activity_type_watching">Visionnage</string>
+    <string name="activity_type_custom_status">Statut personnalisé</string>
+    <string name="activity_type_competing">Compétition</string>
+    <string name="activity_type_hang_status">Statut Hang</string>
+    <string name="activity_type_auto">Automatique</string>
+    <string name="activity_fallback_music">musique</string>
+    <string name="activity_fallback_video">vidéo</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Automatique · %1$s</string>
+    <string name="auto_detect_activity_type">"\"Détecter automatiquement le type d\'activité\""</string>
+    <string name="auto_detect_activity_type_desc">"\"Les applications musicales sont détectées comme musique et les applications vidéo comme vidéo, si bien que YouTube Music n\'est plus affiché comme un jeu. Le type choisi pour une seule application est toujours prioritaire.\""</string>
+    <string name="activity_type_fallback_desc">Sert pour les applications non reconnues et pour chaque application lorsque la détection automatique est désactivée.</string>
+    <string name="custom_activity_status">Statut dapos;activité personnalisé</string>
+    <string name="custom_activity_status_desc">Remplace le statut dapos;activité par défaut</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">En ligne</string>
+    <string name="status_idle">Inactif</string>
+    <string name="status_dnd">Ne pas déranger</string>
+    <string name="status_invisible_offline">Invisible et affiché comme hors ligne</string>
+    <string name="status_offline">Hors ligne</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Groupe : affiche la taille et la capacité du groupe</string>
+    <string name="party_max">Taille maximale du groupe</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">La taille du groupe doit être un nombre entier</string>
+    <string name="party_less_than_zero">La taille du groupe doit être supérieure à zéro</string>
+    <string name="party_greater_than_max">La taille actuelle du groupe ne doit pas dépasser la taille maximale</string>
+    <string name="party_max_cannot_be_empty">La taille maximale du groupe ne peut pas être vide</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Activer les horodatages</string>
+    <string name="activity_start_timestamps">Horodatages de début</string>
+    <string name="activity_stop_timestamps">Horodatages de fin</string>
+    <string name="start_timestamp_ms">Horodatage de début (millisecondes)</string>
+    <string name="end_timestamp_ms">Horodatage de fin (millisecondes)</string>
+    <string name="timestamp_mode">Mode horodatage</string>
+    <string name="timestamp_mode_default">Médias / Application (par défaut)</string>
+    <string name="timestamp_mode_current">"\"Identique à l\'heure actuelle\""</string>
+    <string name="timestamp_mode_custom">Personnalisé</string>
+    <string name="time_elapsed">%1$s écoulé</string>
+    <string name="time_left">%1$s restant</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Plateforme dapos;activité</string>
+    <string name="platform_none_desktop">Aucun (ordinateur de bureau)</string>
+    <string name="platform_desktop">Ordinateur de bureau</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Boutons RPC</string>
+    <string name="button1_label">Texte du bouton 1 dapos;activité</string>
+    <string name="button1_url">URL du bouton 1</string>
+    <string name="button2_label">Texte du bouton 2 dapos;activité</string>
+    <string name="button2_url">URL du bouton 2</string>
+    <string name="activity_button_max_character">Limite maximale de caractères : 31</string>
+    <string name="use_custom_buttons">Utiliser des boutons personnalisés</string>
+    <string name="use_custom_buttons_desc">Utiliser des boutons prédéfinis pour afficher dans Media RPC et AppDetection RPC.</string>
+    <string name="stream_url">URL du flux</string>
+    <string name="stream_url_info">Seuls les URLs https://twitch.tv/ et https://youtube.com/ fonctionnent.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL des détails</string>
+    <string name="rpc_state_url">"\"URL de l\'état\""</string>
+    <string name="rpc_large_url">URL de la grande image</string>
+    <string name="rpc_small_url">URL de la petite image</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Grande image dapos;activité</string>
+    <string name="small_image">Petite image dapos;activité</string>
+    <string name="large_text">Grand texte dapos;activité</string>
+    <string name="small_text">Petit texte dapos;activité</string>
+    <string name="browse_files">Parcourir les fichiers</string>
+    <string name="upload_image">Télécharger une image</string>
+    <string name="show_cover_art">Afficher la pochette</string>
+    <string name="show_cover_art_desc">"\"Afficher la pochette de l\'album comme grande image\""</string>
+    <string name="rpc_hide_cover_art">Masquer les pochettes</string>
+    <string name="rpc_hide_cover_art_desc">"\"\"Afficher uniquement le texte pour tous les types de RPC (média, personnalisé, console, manuel). Les pochettes n'apparaîtront pas sur Discord.\"\""</string>
+    <string name="rpc_default_cover_art_large">Grande pochette par défaut</string>
+    <string name="rpc_default_cover_art_large_desc">"\"URL de l\'image à utiliser comme grande pochette lorsque la notification n\'a pas de pochette\""</string>
+    <string name="rpc_default_cover_art_small">Petite pochette par défaut</string>
+    <string name="rpc_default_cover_art_small_desc">"\"URL de l\'image à utiliser comme petite pochette lorsque la notification n\'a pas de pochette\""</string>
+    <string name="use_low_res_icon">Utiliser des images basse résolution</string>
+    <string name="use_low_res_icon_desc">Utiliser une icône dapos;application de basse résolution pour lapos;affichage dans Discord RPC (activer si le RPC plante). Ce paramètre sapos;applique également aux applications.</string>
+    <string name="delete_saved_icon_urls">Supprimer les URL dapos;icônes enregistrées</string>
+    <string name="delete_saved_icon_urls_desc">Supprimer les URL dapos;icônes dapos;applications enregistrées dans les fichiers locaux (utilisez uniquement si nécessaire, car cela renverra les images aux serveurs Discord, consommant davantage de données)</string>
+    <string name="use_imgur_desc">"\"Utilisez Imgur comme proxy d\'images alternatif.\""</string>
+    <string name="set_imgur_client_id">Définir lapos;ID client Imgur</string>
+    <string name="set_imgur_client_id_desc">Si les images ne sapos;affichent pas avec Imgur, vous pouvez essayer de définir votre propre ID client</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Aperçu RPC</string>
+    <string name="config_name">Nom de la configuration</string>
+    <string name="config_name_empty">Le nom de la configuration ne peut pas être vide</string>
+    <string name="load_config">Charger depuis les fichiers</string>
+    <string name="save_config">Enregistrer la configuration</string>
+    <string name="delete_configs">Supprimer la configuration</string>
+    <string name="share_config">Partager la configuration</string>
+    <string name="select_a_config">Sélectionner une configuration</string>
+    <string name="configs_directory">Répertoire de configuration</string>
+    <string name="custom_rpc_directory">Répertoire de stockage des configurations RPC personnalisées</string>
+    <string name="select_directory">Sélectionner le dossier</string>
+    <string name="saved_config_toast">&amp;amp;quot;%1$s&amp;amp;quot; enregistré avec succès</string>
+    <string name="error_saving_config_toast">"\"Erreur lors de l\'enregistrement de la configuration\""</string>
+    <string name="delete_config_successfully_toast">%1$s a été supprimé avec succès</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Définir la configuration précédente dans les champs Custom RPC</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Définir automatiquement les champs Custom RPC à partir de la dernière exécution de RPC</string>
+    <string name="copy_to_custom_rpc">Copier vers le RPC personnalisé</string>
+    <string name="copy_to_custom_rpc_desc">"\"Copier la présence média/manuelle actuelle dans l\'éditeur de RPC personnalisé\""</string>
+    <string name="copied_to_custom_rpc">Copié dans la configuration du RPC personnalisé</string>
+    <string name="copy_to_custom_rpc_no_presence">Aucune présence à copier</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Tableau de RPC personnalisé</string>
+    <string name="custom_rpc_board_open">Ouvrir le tableau de RPC personnalisé</string>
+    <string name="custom_rpc_board_open_desc">Gérer et activer les tableaux de présence personnalisés</string>
+    <string name="custom_rpc_board_add">Ajouter un tableau</string>
+    <string name="custom_rpc_board_edit">Modifier le tableau</string>
+    <string name="custom_rpc_board_delete">Supprimer le tableau</string>
+    <string name="custom_rpc_board_activate">Activer</string>
+    <string name="custom_rpc_board_deactivate">Désactiver</string>
+    <string name="custom_rpc_board_label">Libellé du tableau</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC personnalisé</string>
+    <string name="rpc_tab_console_presets">RPC console</string>
+    <string name="rpc_tab_console_presets_desc">"\"Choisissez un préréglage pour configurer rapidement le Console RPC. Vous pourrez ensuite ajuster chaque valeur dans l\'onglet Custom RPC.\""</string>
+    <string name="rpc_tab_back_to_settings">Retour aux paramètres Custom RPC</string>
+    <string name="console_options_title">Options du Console RPC</string>
+    <string name="console_presets_title">Préréglages</string>
+    <string name="console_games_title">Jeux</string>
+    <string name="console_preset_games">Jeux prédéfinis</string>
+    <string name="console_detected">Détecté</string>
+    <string name="console_detected_in_game">En jeu</string>
+    <string name="console_detected_games">Jeux détectés</string>
+    <string name="console_detected_hint">Touchez pour utiliser ce jeu avec Console RPC</string>
+    <string name="console_game_selected">%1$s sélectionné pour le RPC console</string>
+    <string name="console_auto_detect">Détection automatique de DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Inclure les versions falsifiées</string>
+    <string name="console_preset_name">Nom du préréglage</string>
+    <string name="console_preset_new">Nouveau préréglage</string>
+    <string name="console_preset_edit">Modifier le préréglage</string>
+    <string name="console_preset_applied">Préréglage appliqué</string>
+    <string name="console_preset_delete_title">Supprimer le préréglage ?</string>
+    <string name="console_preset_delete_desc">Le préréglage sera retiré de la liste. Les préréglages intégrés ne peuvent pas être supprimés.</string>
+    <string name="console_preset_embedded">Intégré</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Sélection dapos;application</string>
+    <string name="app_preferences">Préférences dapos;application</string>
+    <string name="app_preferences_desc">Sélectionner quelles applications sont activées pour Manual RPC</string>
+    <string name="turn_on_all_apps">Activer toutes les applications</string>
+    <string name="turn_on_all_apps_desc">Activer le RPC média pour toutes les applications</string>
+    <string name="turn_off_all_apps">Désactiver toutes les applications</string>
+    <string name="turn_off_all_apps_desc">Désactiver le RPC média pour toutes les applications</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Activer le nom de lapos;artiste</string>
+    <string name="enable_album_name">Activer le nom de lapos;album</string>
+    <string name="show_app_icon">Afficher lapos;icône de lapos;application</string>
+    <string name="show_channel_icon">"\"Afficher l\'icône de la chaîne\""</string>
+    <string name="show_channel_icon_desc">"\"Afficher l\'avatar de la vidéo/de la chaîne comme petite image (uniquement pour les vidéos/musiques d\'une seule chaîne)\""</string>
+    <string name="show_playback_state">"\"Afficher l\'état de lecture\""</string>
+    <string name="show_song_as_title">Afficher la chanson comme titre</string>
+    <string name="show_app_name_in_details">"\"Afficher le nom de l\'application dans les détails\""</string>
+    <string name="show_app_name_in_details_desc">"\"Ajoutez \\\" • nom de l\'application\\\" à la ligne de détails (ligne 2) de la présence RPC média\""</string>
+    <string name="media_rpc_use_apps_rpc">Afficher les applications et les jeux</string>
+    <string name="media_rpc_use_apps_rpc_desc">"\"Lorsqu\'aucun média n\'est en lecture, affichez l\'application ou le jeu ouvert comme activité Discord\""</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Ajouter un bouton multimédia</string>
+    <string name="use_youtube_button_desc">Ajouter automatiquement un bouton cliquable (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) lors de la lecture de médias</string>
+    <string name="link_to_artist_channel">"\"Lien vers la chaîne de l\'artiste\""</string>
+    <string name="link_to_artist_channel_desc">"\"Ajoute un second bouton qui renvoie à l\'artiste du média en cours de lecture\""</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Autoriser Manual RPC à détecter les applications en cours dapos;exécution</string>
+    <string name="manual_rpc_detect_media">Autoriser Manual RPC à détecter la lecture de médias</string>
+    <string name="manual_rpc_detect_artist">"\"Autoriser le RPC manuel à afficher le nom de l\'artiste\""</string>
+    <string name="manual_rpc_detect_album">"\"Autoriser le RPC manuel à afficher le nom de l\'album\""</string>
+    <string name="manual_rpc_title_toggle">Titre</string>
+    <string name="manual_rpc_title_toggle_desc">Afficher les informations de la chanson dans le titre de lapos;activité plutôt que le nom de lapos;application</string>
+    <string name="title_source_song">Titre de la chanson</string>
+    <string name="title_source_artist">Artiste</string>
+    <string name="rpc_settings_button_configs">Configuration des boutons pour Media RPC et AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Nom de lapos;application détectée</string>
+    <string name="completion_app_name_detected">"\"Nom de l\'application détectée\""</string>
+    <string name="completion_media_title">Titre de la chanson/vidéo</string>
+    <string name="completion_media_artist">Artiste principal</string>
+    <string name="completion_media_author">Auteur principal</string>
+    <string name="completion_media_album">Nom de lapos;album</string>
+    <string name="completion_media_album_artist">"\"Artiste de l\'album\""</string>
+    <string name="completion_media_duration">Durée de la piste</string>
+    <string name="completion_media_writer">Auteur</string>
+    <string name="completion_media_composer">Compositeur</string>
+    <string name="completion_battery">Niveau de la batterie</string>
+    <string name="completion_playback">État de lecture</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Se connecter avec Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Se connecter avec l\'application Discord locale</string>
+    <string name="paste_account_token">Collez votre jeton de compte manuellement</string>
+    <string name="logged_in">Connecté</string>
+    <string name="logout">Déconnexion</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">ID de lapos;application</string>
+    <string name="custom_application_id">ID dapos;application dapos;activité personnalisé</string>
+    <string name="custom_application_id_desc">Remplace lapos;ID dapos;application Discord par défaut</string>
+    <string name="application_id_invalid">Veuillez saisir un ID d\'application valide</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Méthode de connexion</string>
+    <string name="rpc_connection_method_desc">Choisissez comment Kizzy se connecte à Discord</string>
+    <string name="currently_using">Utilisé actuellement : %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (votre compte Discord)</string>
+    <string name="rpc_connection_method_local">Application Discord locale (pas de connexion)</string>
+    <string name="discord_oauth2_authorize">Se connecter à Discord</string>
+    <string name="discord_oauth2_authorize_desc">Autorisez Kizzy à afficher votre activité sur votre profil Discord</string>
+    <string name="discord_oauth2_client_id">ID client Discord OAuth</string>
+    <string name="discord_oauth2_client_id_desc">ID d\'application Discord (Client ID) facultatif depuis https://discord.com/developers/applications. Laissez vide pour utiliser la connexion Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">Application RPC %1$s</string>
+    <string name="tap_to_authorize_app">Touchez pour autoriser l\'application %1$s</string>
+    <string name="authorized_app">Autorisé • application %1$s</string>
+    <string name="rpc_app_authorized_toast">Application RPC %1$s autorisée</string>
+    <string name="authorization_failed">Échec de l\'autorisation</string>
+    <string name="unexpected_error">Erreur inattendue : %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Profil utilisateur</string>
+    <string name="go_to_profile">Aller au profil</string>
+    <string name="user_profile_bio">À PROPOS DE MOI</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Aucune bio pour le moment.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">"\"La bio n\'est pas disponible via Discord OAuth2. Connectez-vous avec un jeton de compte pour l\'afficher.\""</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Voir la bio complète</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Afficher moins</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">"\"Ouvrir l\'aperçu du RPC\""</string>
+    <string name="user_profile_special_button">Bouton spécial</string>
+    <string name="user_profile_error">Impossible de mettre à jour le profil utilisateur :</string>
+    <string name="no_internet_user_profile">Aucune connexion Internet. Réessayez plus tard.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Thème sombre</string>
+    <string name="amoled_theme">Thème AMOLED</string>
+    <string name="follow_system">Suivre le système</string>
+    <string name="dynamic_color">Couleur dynamique</string>
+    <string name="dynamic_color_desc">Appliquer les couleurs du fond dapos;écran</string>
+    <string name="primary_color">Couleur primaire</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Style du thème</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">"\"Choisissez le système de design utilisé dans toute l\'application\""</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Configuration</string>
+    <string name="setup_desc">Avant de continuer, il est recommandé dapos;effectuer les actions nécessaires pour sapos;assurer que toutes les fonctionnalités de lapos;application fonctionnent.</string>
+    <string name="discord_setup_title">Avant de commencer</string>
+    <string name="discord_setup_desc">"\"Assurez-vous que Discord autorise l\'affichage de votre activité sur votre profil.\""</string>
+    <string name="discord_step1_title">Étape 1 : Ouvrir les paramètres de confidentialité</string>
+    <string name="discord_step1_content">"\"Ouvrez l\'application Discord → touchez votre icône « Vous » (photo de profil) → touchez Paramètres (⚙️) → faites défiler vers le bas et touchez « Contenu et social » (ou « Confidentialité de l\'activité » sur les anciennes versions).\""</string>
+    <string name="discord_step2_title">"\"Étape 2 : Activer le partage d\'activité\""</string>
+    <string name="discord_step2_content">"\"Trouvez « Partager mon activité » et activez-la. Sous « Où je partage mon activité », choisissez « Partager sur tous les serveurs ». Faites défiler jusqu\'à « Mes serveurs » et activez les serveurs où vous voulez que votre statut apparaisse.\""</string>
+    <string name="discord_step3_title">Étape 3 : Vérifiez votre statut en ligne</string>
+    <string name="discord_step3_content">"\"Touchez votre statut (sous votre nom d\'utilisateur) et choisissez En ligne, Inactif ou Ne pas déranger. ⚠️ N\'utilisez pas Invisible : Discord masque l\'activité de Kizzy lorsque vous êtes Invisible.\""</string>
+    <string name="discord_tip_title">Vous ne trouvez pas « Partager mon activité » ?</string>
+    <string name="discord_tip_content">"\"Certaines versions mobiles de Discord masquent ce bouton. Ouvrez discord.com dans Chrome → activez « Site pour ordinateur » → connectez-vous → Paramètres (⚙️) → Confidentialité de l\'activité → activez « Partager mon activité ».\""</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Autorisation requise</string>
+    <string name="permission_granted">Autorisé</string>
+    <string name="permission_not_granted">Non accordé, cliquez pour autoriser</string>
+    <string name="grant_permission">Accorder lapos;autorisation</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Accès au stockage</string>
+    <string name="request_for_storage_access">Lapos;accès au stockage est nécessaire pour que les fonctionnalités de configuration fonctionnent. Veuillez accorder lapos;autorisation.</string>
+    <string name="text_after_permission_denied">Lapos;accès au stockage est important pour que cette application enregistre des configurations dans des répertoires publics. Veuillez accorder lapos;autorisation.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Autorisation dapos;accès aux notifications</string>
+    <string name="usage_access">Accès à lapos;utilisation requis</string>
+    <string name="usage_access_desc">Lapos;accès à lapos;utilisation est nécessaire pour que lapos;application obtienne lapos;application en cours dapos;exécution</string>
+    <string name="allow_usage_access">"\"Autoriser l\'accès à l\'utilisation\""</string>
+    <string name="allow_usage_access_desc">"\"Étape 2 : ouvrez les paramètres d\'accès à l\'utilisation et activez Kizzy-Enhanced.\""</string>
+    <string name="usage_access_required_for_app_detection_rpc">L\'accès à l\'utilisation est nécessaire pour la détection des applications RPC. Veuillez l\'accorder dans les paramètres.</string>
+    <string name="post_notification">Publier une notification</string>
+    <string name="request_for_post_notification">"\"Accorder l\'autorisation d\'afficher les notifications\""</string>
+    <string name="request_for_notification_access">"\"L\'accès aux notifications est nécessaire pour que l\'application extraie les informations multimédia. Dans la liste des paramètres qui s\'ouvre, trouvez et touchez \\\"Kizzy-Enhanced\\\", puis activez l\'interrupteur.\""</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Optimisation de la batterie</string>
+    <string name="battery_optimization_desc">"\"Gardez Kizzy actif en arrière-plan pour que la Rich Presence Discord ne s\'arrête pas au bout d\'un moment\""</string>
+    <string name="battery_optimization_unrestricted">Non restreint</string>
+    <string name="battery_optimization_restricted">Restreint</string>
+    <string name="background_data_usage">Utilisation des données en arrière-plan</string>
+    <string name="background_data_usage_desc">Autoriser Kizzy à utiliser les données mobiles en arrière-plan pour que Rich Presence continue de fonctionner pendant que l\'application est fermée</string>
+    <string name="background_data_usage_allowed">Autorisé</string>
+    <string name="background_data_usage_restricted">Restreint</string>
+    <string name="background_data_open_settings">Paramètres des données ouvertes</string>
+    <string name="background_data_settings_error">Impossible d\'ouvrir les paramètres des données en arrière-plan sur cet appareil</string>
+    <string name="background_data_fallback_hint">Si votre appareil a ouvert les informations sur l\'application, recherchez les données en arrière-plan, l\'utilisation des données ou l\'économiseur de batterie / application et autorisez l\'activité en arrière-plan.</string>
+    <string name="use_a_vpn_desc">La connexion à Discord peut ne pas fonctionner dans votre pays sans VPN/DPI.
+        Veuillez utiliser un VPN/DPI pour continuer.</string>
+    <string name="user_data_policy">Cette application ne collecte aucune donnée utilisateur</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Journaux</string>
+    <string name="pause_logs">Mettre les journaux en pause</string>
+    <string name="resume_logs">Reprendre les journaux</string>
+    <string name="filter_logs">Filtrer les journaux</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">Aller en haut</string>
+    <string name="jump_to_bottom">Aller en bas</string>
+    <string name="save_logs_to_file">Enregistrer les journaux dans un fichier</string>
+    <string name="logs_saved_toast">Journaux enregistrés dans %1$s</string>
+    <string name="logs_save_error">"\"Échec de l\'enregistrement des journaux\""</string>
+    <string name="tap_to_collapse">Appuyer pour réduire</string>
+    <string name="app_crashed">Application crashée</string>
+    <string name="share_crash_logs">Partager les logs</string>
+    <string name="share_crash_logs_desc">Veuillez envoyer les journaux dans le salon Discord avec la
+        trace de la pile suivante :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Journal des modifications</string>
+    <string name="update_check_for_update">Vérification des mises à jour…</string>
+    <string name="update_no_updates_available">Aucune mise à jour disponible</string>
+    <string name="update_installing">Installation en cours…</string>
+    <string name="update_download_error">Échec du téléchargement. Veuillez réessayer.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Téléchargement du Delta</string>
+    <string name="ota_stage_applying_delta">Application du Delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Téléchargement du Entry Bundle</string>
+    <string name="ota_stage_applying_entry_delta">Application de l\'Entry Delta</string>
+    <string name="ota_stage_rebuilding_apk">Reconstruction de l\'APK</string>
+    <string name="ota_stage_downloading_update">Téléchargement de la mise à jour</string>
+    <string name="ota_stage_verifying_checksum">Vérification de la somme de contrôle</string>
+    <string name="ota_update_ready">Mise à jour prête</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) est prêt à être installé.</string>
+    <string name="ota_reconstructed_delta">Reconstruit via le correctif delta ABI &amp; vérifié.</string>
+    <string name="ota_full_apk_verified">APK complet téléchargé &amp; vérifié.</string>
+    <string name="ota_install">Installer</string>
+    <string name="ota_update_error">Erreur de mise à jour</string>
+    <string name="update_status_ready">Prêt</string>
+    <string name="update_status_preparing_delta">Préparation du correctif entry-delta...</string>
+    <string name="update_status_downloading_full">Téléchargement de l\'APK complet de la version...</string>
+    <string name="update_status_patched_ready">APK patché prêt à installer</string>
+    <string name="update_status_full_ready">APK complet prêt à installer</string>
+    <string name="update_status_update_ready">Mise à jour prête à installer</string>
+    <string name="update_status_installing">Ouverture de l\'installateur de paquets...</string>
+    <string name="update_status_failed">Échec de la mise à jour</string>
+    <string name="update_install_delta">Installer le Delta</string>
+    <string name="update_install_apk">Installer l\'APK</string>
+    <string name="update_unable_launch_installer">Impossible de lancer l\'installateur</string>
+    <string name="update_prepare_failed">Échec de la préparation de la mise à jour</string>
+    <string name="update_enable_unknown_apps">Veuillez activer « Installer des applications inconnues » pour Kizzy, puis réessayer.</string>
+    <string name="update_entry_delta_fallback">L\'installation entry-delta n\'a pas été terminée ; téléchargement de l\'APK complet.</string>
+    <string name="apk_missing_or_unreadable">Le fichier APK est manquant ou illisible : %1$s</string>
+    <string name="apk_fileprovider_error">Erreur de chemin FileProvider : %1$s</string>
+    <string name="apk_no_installer">Aucun installateur de paquets Android disponible sur cet appareil</string>
+    <string name="apk_permission_denied">Autorisation refusée lors du lancement de l\'installateur APK</string>
+    <string name="apk_installer_launch_failed">Échec du lancement de l\'installateur APK</string>
+    <string name="apk_unknown_sources_error">Impossible d\'ouvrir les paramètres des applications inconnues</string>
+    <string name="auto_check_update">Vérification automatique des mises à jour</string>
+    <string name="auto_check_update_desc">Vérifie automatiquement les nouvelles versions de l\'application au démarrage.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Voir le dépôt GitHub</string>
+    <string name="github_latest_release">&amp;amp;quot;Dernière version &amp;amp;quot;</string>
+    <string name="github_latest_release_desc">Rechercher la nouvelle version et le journal des modifications</string>
+    <string name="github_discussions">Discussions GitHub</string>
+    <string name="github_discussions_desc">Posez des questions, signalez des bugs ou partagez vos retours</string>
+    <string name="github_issue">Problème GitHub</string>
+    <string name="github_issue_desc">Soumettre un ticket pour signaler un bug ou demander une fonctionnalité</string>
+    <string name="privacy_policy">Politique de confidentialité</string>
+    <string name="privacy_policy_desc">Consulter la politique de confidentialité</string>
+    <string name="credits">Crédits</string>
+    <string name="credits_desc">Crédits aux bibliothèques utilisées et contributeurs</string>
+    <string name="design_credits">Crédits de design</string>
+    <string name="contributors">Contributeurs</string>
+    <string name="drawer_subtitle_help">AIDE</string>
+    <string name="drawer_faq">FAQ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Activer Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">"\"Nom d\'utilisateur\""</string>
+    <string name="lastfm_password">Mot de passe</string>
+    <string name="lastfm_login">Se connecter</string>
+    <string name="lastfm_logout">Se déconnecter</string>
+    <string name="lastfm_get_token">Obtenir un jeton</string>
+    <string name="lastfm_get_session">Obtenir une session</string>
+    <string name="lastfm_authenticated">Authentifié</string>
+    <string name="lastfm_not_authenticated">Non authentifié</string>
+    <string name="lastfm_show_password">Afficher le mot de passe</string>
+    <string name="lastfm_hide_password">Masquer le mot de passe</string>
+    <string name="login_with_username_password">Se connecter avec nom d\'utilisateur/mot de passe</string>
+    <string name="lastfm_authorize_toast">Autorisez dans le navigateur, puis cliquez sur Obtenir une session</string>
+    <string name="lastfm_enter_credentials">Saisissez d\'abord le nom d\'utilisateur et le mot de passe</string>
+    <string name="lastfm_get_session_failed">Échec de l\'obtention de session Last.fm : %1$s</string>
+    <string name="lastfm_login_failed">Échec de la connexion à Last.fm</string>
+    <string name="lastfm_login_failed_detail">Échec de la connexion à Last.fm : %1$s</string>
+    <string name="lastfm_logged_in">Connecté à Last.fm</string>
+    <string name="lastfm_logged_in_as">Connecté à Last.fm en tant que %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Activer Libre.fm</string>
+    <string name="librefm_api_key">Clé API Libre.fm</string>
+    <string name="librefm_secret">Secret API Libre.fm</string>
+    <string name="librefm_username">"\"Nom d\'utilisateur Libre.fm\""</string>
+    <string name="librefm_password">Mot de passe Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Activer ListenBrainz</string>
+    <string name="listenbrainz_user_token">Jeton utilisateur</string>
+    <string name="listenbrainz_user_token_desc">Récupérez votre jeton depuis https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Jeton utilisateur ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Ouvrez votre profil ListenBrainz via AuthTabIntent, copiez votre jeton utilisateur, puis collez-le ci-dessous.</string>
+    <string name="open_listenbrainz_profile">Ouvrir le profil ListenBrainz</string>
+    <string name="connected_as">Connecté en tant que %1$s</string>
+    <string name="verify_and_save">Vérifier &amp; Enregistrer</string>
+    <string name="listenbrainz_enter_token_first">Saisissez d\'abord votre jeton utilisateur ListenBrainz</string>
+    <string name="listenbrainz_token_saved">Jeton ListenBrainz enregistré</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Afficher la taille actuelle du groupe</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Classement Discord</string>
+    <string name="discord_leaderboard_desc">Publier le classement dans un salon Discord</string>
+    <string name="discord_leaderboard_enabled">Activer le classement Discord</string>
+    <string name="discord_leaderboard_bot_token">Jeton du bot</string>
+    <string name="discord_leaderboard_bot_token_desc">Jeton de bot Discord avec accès au salon</string>
+    <string name="discord_leaderboard_channel_id">ID du salon</string>
+    <string name="discord_leaderboard_channel_id_desc">ID du salon Discord pour les publications du classement</string>
+    <string name="discord_leaderboard_interval">Intervalle de mise à jour (minutes)</string>
+    <string name="discord_leaderboard_interval_desc">Fréquence de publication des mises à jour du classement</string>
+    <string name="discord_leaderboard_max_entries">"\"Nombre maximal d\'entrées\""</string>
+    <string name="discord_leaderboard_max_entries_desc">"\"Nombre maximal d\'entrées par publication\""</string>
+    <string name="discord_leaderboard_title">Titre du classement</string>
+    <string name="discord_leaderboard_title_desc">"\"Titre de l\'intégration\""</string>
+    <string name="discord_leaderboard_description">Description</string>
+    <string name="discord_leaderboard_description_desc">"\"Description de l\'intégration\""</string>
+    <string name="discord_leaderboard_submit_score">Soumettre un score</string>
+    <string name="discord_leaderboard_submit_score_desc">Soumettre manuellement un score au classement</string>
+    <string name="discord_leaderboard_connection">Connexion</string>
+    <string name="discord_leaderboard_embed">Intégration</string>
+    <string name="discord_leaderboard_updates">Mises à jour</string>
+    <string name="discord_leaderboard_top_entries">Meilleures entrées</string>
+    <string name="discord_leaderboard_no_entries">Aucun score soumis pour le moment.</string>
+    <string name="discord_leaderboard_post_now">Publier maintenant</string>
+    <string name="discord_leaderboard_post_now_desc">Envoyer le classement actuel au salon configuré</string>
+    <string name="discord_leaderboard_post_success">Classement publié</string>
+    <string name="discord_leaderboard_post_failed">"\"Impossible de publier le classement. Vérifiez le jeton du bot, l\'ID du salon et les autorisations.\""</string>
+    <string name="discord_leaderboard_no_scores">Aucun score à publier pour le moment.</string>
+    <string name="discord_leaderboard_config_missing">Ajoutez un jeton de bot et un ID de salon pour commencer à publier</string>
+    <string name="discord_leaderboard_invalid_value">Saisissez une valeur valide</string>
+    <string name="discord_leaderboard_player_name">Nom du joueur</string>
+    <string name="discord_leaderboard_score">Points</string>
+    <string name="discord_leaderboard_game_id_optional">ID du jeu (facultatif)</string>
+    <string name="discord_leaderboard_score_saved">Score soumis</string>
+    <string name="discord_leaderboard_entry_points">%1$d points</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Un événement Discord Gateway n'a pas pu être lu ; reconnexion si possible.</string>
+    <string name="api_key">Clé API</string>
+    <string name="api_secret">Secret API</string>
+    <string name="activity_details">Détails de l'activité</string>
+    <string name="activity_large_image">Grande image d'activité</string>
+    <string name="activity_large_text">Grand texte d'activité</string>
+    <string name="activity_name">Nom de l'activité</string>
+    <string name="activity_state">État de l'activité</string>
+    <string name="activity_type">Type d'activité</string>
+    <string name="all_rpc_modes_off">Tous les modes RPC désactivés</string>
+    <string name="app_detection">Détection d'application</string>
+    <string name="apply_custom_presence">Appliquer une présence personnalisée</string>
+    <string name="artist_album">Artiste · Album</string>
+    <string name="authorize">Autoriser</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Autorisez Discord Rich Presence Desktop (UnOfficial) dans votre navigateur, puis cliquez sur 'Terminer la connexion'.</string>
+    <string name="auto_detect">Détection automatique</string>
+    <string name="bio">Biographie</string>
+    <string name="bot_gateway_is_ready">Bot Gateway est prêt.</string>
+    <string name="bot_activity_updated">Activité du bot mise à jour.</string>
+    <string name="bot_token">Token du bot</string>
+    <string name="browser_tabs">Onglets du navigateur</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Navigateur ouvert. En attente de l'autorisation Discord...</string>
+    <string name="canceling_browser_sign_in">Annulation de la connexion au navigateur...</string>
+    <string name="channel">Canal</string>
+    <string name="connect">Se connecter</string>
+    <string name="connected_to_discord_desktop">Connecté au bureau Discord.</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Connexion au Discord Gateway en tant que bot...</string>
+    <string name="connecting_to_discord_desktop">Connexion au bureau Discord...</string>
+    <string name="connecting">Connexion…</string>
+    <string name="custom_rpc_applied">RPC personnalisé appliqué.</string>
+    <string name="dark">Sombre</string>
+    <string name="desktop_rpc">RPC bureau</string>
+    <string name="desktop_activity_updated">Activité du bureau mise à jour.</string>
+    <string name="detect_now">Détecter maintenant</string>
+    <string name="detection">Détection</string>
+    <string name="detection_sources">Sources de détection</string>
+    <string name="disconnect">Se déconnecter</string>
+    <string name="disconnected">Déconnecté.</string>
+    <string name="disconnecting">Déconnexion...</string>
+    <string name="disconnecting_1">Déconnexion…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway a fermé la connexion ; le client tentera de se reconnecter.</string>
+    <string name="discord_gateway_connection_ended">La connexion Discord Gateway est terminée.</string>
+    <string name="discord_login">Connexion à Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">La session Discord OAuth a expiré ; reconnectez-vous.</string>
+    <string name="discord_oauth2_login_cancelled">Connexion Discord OAuth2 annulée.</string>
+    <string name="discord_oauth2_login_timed_out">La connexion Discord OAuth2 a expiré.</string>
+    <string name="discord_bot_token">Jeton du bot Discord</string>
+    <string name="discord_dark">Discord sombre</string>
+    <string name="discord_light">Discord clair</string>
+    <string name="discord_login_was_cancelled">La connexion Discord a été annulée.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Chaque bouton RPC nécessite un libellé et une URL.</string>
+    <string name="enable_app_detection">Activer la détection d'applications</string>
+    <string name="enter_a_discord_bot_token">Saisissez un jeton de bot Discord.</string>
+    <string name="enter_a_listenbrainz_user_token">Saisissez un jeton utilisateur ListenBrainz.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Saisissez les détails ou l'état de l'activité avant de vous connecter.</string>
+    <string name="enter_an_activity_name">Saisissez un nom d'activité.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Saisissez d'abord l'ID numérique de l'application Discord.</string>
+    <string name="field_urls">URL des champs</string>
+    <string name="finish_sign_in">Terminer la connexion</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Terminez d'abord l'autorisation ouverte dans votre navigateur.</string>
+    <string name="follow_system_language">Suivre la langue du système</string>
+    <string name="idle_press_detect_now">Inactif — appuyez sur Détecter maintenant</string>
+    <string name="last_fm_api_key">Clé API Last.fm</string>
+    <string name="last_fm_api_secret">Secret API Last.fm</string>
+    <string name="libre_fm_api_key">Clé API Libre.fm</string>
+    <string name="libre_fm_api_secret">Secret API Libre.fm</string>
+    <string name="light">Clair</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz n'utilise pas ce flux d'autorisation.</string>
+    <string name="listenbrainz_token_saved_1">Jeton ListenBrainz enregistré.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz utilise un jeton utilisateur au lieu de l'autorisation du navigateur.</string>
+    <string name="listening_to_music">Écoute de musique</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Connecté en tant que bot. Le jeton est stocké de manière chiffrée dans le magasin d'identifiants du système d'exploitation.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Déconnecté ; les identifiants du bot enregistrés ont été supprimés.</string>
+    <string name="logging_out">Déconnexion…</string>
+    <string name="login">Connexion</string>
+    <string name="login_with_discord">Se connecter avec Discord</string>
+    <string name="media_players">Lecteurs multimédia</string>
+    <string name="media_detection">Détection de médias</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">La chronologie des médias dépasse les limites d'horodatage de Discord.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — une version de bureau de Kizzy Enhanced.</string>
+    <string name="native_now_playing">Lecture native maintenant</string>
+    <string name="no_about_me_text_is_set_on_this_account">Aucun texte « à propos » n'est défini pour ce compte.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Aucun avatar ni bannière de profil personnalisé n'est défini.</string>
+    <string name="no_media_detected_yet">Aucun média détecté pour l'instant.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Aucun média détecté. Lancez quelque chose dans une application ou un navigateur pris en charge.</string>
+    <string name="not_connected">Non connecté</string>
+    <string name="not_connected_1">Non connecté.</string>
+    <string name="not_logged_in">Non connecté(e)</string>
+    <string name="not_signed_in">Aucune session enregistrée</string>
+    <string name="numeric_application_id">ID numérique de l'application</string>
+    <string name="open">Ouvrir</string>
+    <string name="open_sign_in_link">Ouvrir le lien de connexion</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Le lien de connexion Discord a été ouvert dans votre navigateur.</string>
+    <string name="opening_browser">Ouverture du navigateur…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">La position de lecture ne peut pas dépasser la durée de la piste.</string>
+    <string name="profile">Profil</string>
+    <string name="profile_artwork_loaded_from_discord">L'image de profil chargée depuis Discord.</string>
+    <string name="rpc_settings">Paramètres RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">Les URL des boutons RPC doivent utiliser HTTP ou HTTPS.</string>
+    <string name="remember_bot_token">Se souvenir du token du bot</string>
+    <string name="reset_to_english">Réinitialiser en anglais</string>
+    <string name="save_token">Enregistrer le token</string>
+    <string name="saving">Enregistrement…</string>
+    <string name="scanning_for_media">Analyse des médias…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Le scrobbling nécessite à la fois le titre et l'artiste de la piste.</string>
+    <string name="show_album_name">Afficher le nom de l'album</string>
+    <string name="show_artist_name">Afficher le nom de l'artiste</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Connectez-vous à nouveau pour charger les détails du profil Discord.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Déconnecté de Discord ; le token OAuth2 a été révoqué.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Déconnecté. Aucune session OAuth2 enregistrée trouvée.</string>
+    <string name="signing_out_of_discord">Déconnexion de Discord...</string>
+    <string name="signing_out">Déconnexion…</string>
+    <string name="starting_discord_oauth2_login">Démarrage de la connexion OAuth2 Discord...</string>
+    <string name="system_default">Valeur par défaut du système</string>
+    <string name="update_presence">Mettre à jour la présence</string>
+    <string name="user_token">Token utilisateur</string>
+    <string name="asset_key_or_url">clé d'asset ou URL</string>
+    <string name="hover_text">texte au survol</string>
+</resources>

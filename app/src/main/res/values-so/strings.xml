@@ -1,0 +1,744 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Soo dhowow</string>
+    <string name="features">Tilmaamaha</string>
+    <string name="account">Akoonka</string>
+    <string name="display">Bandhigga</string>
+    <string name="about">Ku saabsan</string>
+    <string name="settings">Dejinta</string>
+    <string name="advanced_settings">Dejinta horumarka</string>
+    <string name="general_settings">Guud</string>
+    <string name="language">Luqadda</string>
+    <string name="version">Nooca</string>
+    <string name="more">Wax badan</string>
+    <string name="coming_soon">Soo socda</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Damisan</string>
+    <string name="state_off">Damisan</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Haa</string>
+    <string name="cancel">Jooji</string>
+    <string name="confirm">Xaqiiji</string>
+    <string name="save">Keydi</string>
+    <string name="delete">Tirtir</string>
+    <string name="clear">Nadiifi</string>
+    <string name="clear_all_fields">Nadiifi dhammaan goobaha</string>
+    <string name="copy">Koobiyeey</string>
+    <string name="copied_to_clipboard">Lagu guulaystay in la koobiyo</string>
+    <string name="paste">Ku dhaji</string>
+    <string name="update">Cusboonaysiin</string>
+    <string name="restart">Dib u bilow</string>
+    <string name="stop">Jooji</string>
+    <string name="exit">Ka bax</string>
+    <string name="skip">Ka bood</string>
+    <string name="search">Raadi</string>
+    <string name="search_placeholder">Raadi…</string>
+    <string name="selected">La doortay</string>
+    <string name="are_you_sure">Ma hubtaa?</string>
+    <string name="retry">Isku day mar kale</string>
+    <string name="learn_more">Wax badan ka baro</string>
+    <string name="mandatory">Lagama maarmaan</string>
+    <string name="optional">Ikhtiyaari</string>
+    <string name="auto_scroll">Si toos ah u dhaqaaji</string>
+    <string name="compact_mode">Hab kooban</string>
+    <string name="developer_mode">Habka horumariyaha</string>
+    <string name="idling_notification">Daal…</string>
+    <string name="no_internet_connection">Ma jiro xiriir internet</string>
+    <string name="unknown_error">Cillad aan la filayn ayaa dhacday</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Ku dar RPC</string>
+    <string name="home_add_rpc_tooltip">Ku dar RPC cusub (Maadad, Gacmeed ama Gaar ah)</string>
+    <string name="add_rpc_select_type">Dooro nooca RPC:</string>
+    <string name="choose_rpc">Dooro RPC</string>
+    <string name="rich_presence_active">Rich Presence waa shaqeeyaa</string>
+    <string name="stop_rpc">Jooji RPC</string>
+    <string name="stop_rpc_toast">Dhammaan adeegyada waa la joojiyay</string>
+    <string name="service_enabled">Adeegga wuu damisan yahay</string>
+    <string name="hide_on_pause">Qari RPC marka la joojiyo</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Ogaanshaha barnaamijka RPC</string>
+    <string name="app_detection_rpc_details">Kizzy waxay kuu ogolaaneysaa inaad wadaagto firfircoonidaada hadda Discord-ka adigoo ogaanaya barnaamijka aad isticmaalayso qalabkaaga oo leh Ogaanshaha barnaamijka RPC.</string>
+    <string name="enable_app_detection_rpc">Daawo ogaanshaha barnaamijka RPC</string>
+    <string name="start_app_detection_rpc">Bilow ogaanshaha barnaamijka RPC</string>
+    <string name="start_app_detection_rpc_toast">Ogaanshaha barnaamijka RPC wuu bilaabay</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">RPC maadad</string>
+    <string name="media_rpc_details">Waxay isticmaashaa isku-darkaaga maadada hadda ee Discord-ka adoo isticmaalaya RPC maadad.</string>
+    <string name="enable_media_rpc">Daawo RPC maadad</string>
+    <string name="start_media_rpc">Bilow RPC maadad</string>
+    <string name="start_media_rpc_toast">RPC maadad wuu bilaabay</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">RPC gaar ah</string>
+    <string name="custom_rpc_details">Waxay u ogolaaneysaa abuurista Rich Presence gaar ah adoo isticmaalaya Custom RPC.</string>
+    <string name="enable_custom_rpc">Daawo RPC gaar ah</string>
+    <string name="start_custom_rpc_toast">Bilow ogeysiiska Custom RPC</string>
+    <string name="custom_rpc_running">RPC gaar ah wuu shaqeynayaa</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Waxay u ogolaaneysaa in la dejiso firfircoonidaada Discord-ka habyada horudhac iyo Console RPC isticmaalaya.</string>
+    <string name="enable_console_rpc">Daawo RPC konsol</string>
+    <string name="start_console_rpc_toast">Bilow ogeysiiska Console RPC</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">RPC gacmeed</string>
+    <string name="manual_rpc_details">U beddel inta u dhaxaysa Ogaanshaha barnaamijka RPC iyo RPC maadad.</string>
+    <string name="enable_manual_rpc">Daawo RPC gacmeed</string>
+    <string name="start_manual_rpc">Bilow RPC gacmeed</string>
+    <string name="start_manual_rpc_toast">RPC gacmeed wuu bilaabay</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Bilow barnaamijka hadda</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Magac: magaca ciyaarta ama barnaamijka</string>
+    <string name="activity_type_label">Nooc: waxa ciyaaryahanku sameynayo (tusaale ahaan “Ciyaaraya”, “Daawanaya”, “Dhageysanaya”)</string>
+    <string name="custom_activity_type_desc">Wuxuu ka sarreeyaa nooca firfircoonida caadiga ah. Wuxuu u shaqeeyaa maadad iyo RPC tijaabo kaliya</string>
+    <string name="activity_type_invalid">Gali nooc firfircoon oo sax ah (0-5, 4 laga reebayo)</string>
+    <string name="activity_type_not_rich_presence">Xaaladda gaar ah (4) iyo Xaaladda Daqiiqad (6) lama soo saaro kaararka Rich Presence</string>
+    <string name="activity_details_label">Faahfaahin: sharaxaadda ugu muhiimsan</string>
+    <string name="enter_details">Geli faahfaahin</string>
+    <string name="activity_state_label">Xaalad: xaalad labaad</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Ciyaaraya ciyaar</string>
+    <string name="activity_listening_title">Dhageysanaya %1$s</string>
+    <string name="activity_watching_title">Daawanaya %1$s</string>
+    <string name="activity_competiting_title">Tartamaya %1$s</string>
+    <string name="activity_competitive">Tartan</string>
+    <string name="activity_streaming_title">Baahinaya %1$s</string>
+    <string name="activity_type_playing">Ciyaar</string>
+    <string name="activity_type_streaming">Baahin</string>
+    <string name="activity_type_listening">Dhageysi</string>
+    <string name="activity_type_watching">Daawasho</string>
+    <string name="activity_type_custom_status">Xaalad gaar ah</string>
+    <string name="activity_type_competing">Tartan</string>
+    <string name="activity_type_hang_status">Xaaladda Daqiiqad</string>
+    <string name="activity_type_auto">Si toos ah</string>
+    <string name="activity_fallback_music">muusig</string>
+    <string name="activity_fallback_video">video</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Otomatik · %1$s</string>
+    <string name="auto_detect_activity_type">Sii oto ah oo nooca waxa aan qabto</string>
+    <string name="auto_detect_activity_type_desc">Codsiyada muusikada ayaa lagu soo aqoonsadaa sida muusik, codsiyada wanaan ayaa lagu soo aqoonsadaa sida wanaan, sidaas darteed YouTube Music ma lama sheegiyo ciyaar. Noocyada loo dooro hal codsi had iyo jeer way mudan tahay.</string>
+    <string name="activity_type_fallback_desc">Waxaa lagu isticmaalaa codsiyada aan la aqoonsan karin, iyo codsi kasta marka oo sii oto ah oo ogaanshaha la damiyo.</string>
+    <string name="custom_activity_status">Xaalad gaar oo firfircoonida</string>
+    <string name="custom_activity_status_desc">Wuxuu ka sarreeyaa xaaladda firfircoonida caadiga ah</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">La xiray</string>
+    <string name="status_idle">Daal</string>
+    <string name="status_dnd">Ha I dhibin</string>
+    <string name="status_invisible_offline">"\"La'aan oo la muujiyay sida khadka-dhexe\""</string>
+    <string name="status_offline">Aan la xirin</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Koox: waxay muujinaysa cabbirka kooxda iyo awoodda</string>
+    <string name="party_max">Cabbirka ugu badan ee kooxda</string>
+    <string name="user_profile_party">(%1$d ka mid ah %2$d)</string>
+    <string name="party_invalid_number">Cabbirka kooxda waa inuu noqdaa tirada oo dhan</string>
+    <string name="party_less_than_zero">Cabbirka kooxda waa inuu ka weynaa eber</string>
+    <string name="party_greater_than_max">Cabbirka kooxda hadda ma dhaafi karo cabbirka ugu badan</string>
+    <string name="party_max_cannot_be_empty">Cabbirka ugu badan ee kooxda ma noqon karo madhan</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Daawo xilliyada</string>
+    <string name="activity_start_timestamps">Bilowga xilliyada</string>
+    <string name="activity_stop_timestamps">Joojinta xilliyada</string>
+    <string name="start_timestamp_ms">Bilowga xilliga (millisekoon)</string>
+    <string name="end_timestamp_ms">Dhammaadka xilliga (millisekoon)</string>
+    <string name="timestamp_mode">Habka xilliga</string>
+    <string name="timestamp_mode_default">Maadad / Barnaamij (caadi)</string>
+    <string name="timestamp_mode_current">Sida wakhtiga hadda ee maalinta</string>
+    <string name="timestamp_mode_custom">Gaar ah</string>
+    <string name="time_elapsed">%1$s wuu dhaafay</string>
+    <string name="time_left">%1$s ayaa harsan</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Lambarka firfircoonida</string>
+    <string name="platform_none_desktop">Midna (Kombuyuutar)</string>
+    <string name="platform_desktop">Kombuyuutar</string>
+    <string name="platform_web">Web</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">Badanno RPC</string>
+    <string name="button1_label">Qoraalka badhan 1</string>
+    <string name="button1_url">URL-ga badhan 1</string>
+    <string name="button2_label">Qoraalka badhan 2</string>
+    <string name="button2_url">URL-ga badhan 2</string>
+    <string name="activity_button_max_character">Xaddiga xarafka ugu badan waa 31</string>
+    <string name="use_custom_buttons">Isticmaal badanno gaar ah</string>
+    <string name="use_custom_buttons_desc">Isticmaal badanno horudhac si loogu muujiyo RPC Maadad iyo Ogaansho Barnaamij RPC</string>
+    <string name="stream_url">URL-ga baahinta</string>
+    <string name="stream_url_info">Kaliya URL-yada https://twitch.tv/ iyo https://youtube.com/ ayaa shaqeyn doona.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">URL faahfaahinta</string>
+    <string name="rpc_state_url">URL xaaladda</string>
+    <string name="rpc_large_url">URL-ga sawirka weyn</string>
+    <string name="rpc_small_url">URL-ga sawirka yar</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Sawir weyn ee firfircoonida</string>
+    <string name="small_image">Sawir yar ee firfircoonida</string>
+    <string name="large_text">Qoraal weyn oo firfircoonida</string>
+    <string name="small_text">Qoraal yar oo firfircoonida</string>
+    <string name="browse_files">Fiiri faylasha</string>
+    <string name="upload_image">Soo rar sawir</string>
+    <string name="show_cover_art">Muuji daboolka</string>
+    <string name="show_cover_art_desc">Muuji daboolka albumka sida sawir weyn</string>
+    <string name="rpc_hide_cover_art">Qari sawirrada daboolka</string>
+    <string name="rpc_hide_cover_art_desc">Muuji qoraalka kaliya dhammaan noocyada RPC (Maadad, Gaar, Konsol, Tijaabo). Daboolku kuma muuqan doono Discord-ka.</string>
+    <string name="rpc_default_cover_art_large">Dabool weyn oo caadi ah</string>
+    <string name="rpc_default_cover_art_large_desc">URL sawir ah oo loo isticmaalo dabool weyn marka ogeysiiska uusan lahayn dabool</string>
+    <string name="rpc_default_cover_art_small">Dabool yar oo caadi ah</string>
+    <string name="rpc_default_cover_art_small_desc">URL sawir ah oo loo isticmaalo dabool yar marka ogeysiiska uusan lahayn dabool</string>
+    <string name="use_low_res_icon">Isticmaal sawirro tayo-sare-leh</string>
+    <string name="use_low_res_icon_desc">Isticmaal lambarka barnaamijka tayo hooseeya si loogu muujiyo RPC (dami haddii RPC jabayo). Dejintan waxa sidoo kale loo isticmaali doonaa Barnaamijyada.</string>
+    <string name="delete_saved_icon_urls">Tirtir xiriiriyaha lambarrada keydsan</string>
+    <string name="delete_saved_icon_urls_desc">Tirtir URL-yada lambarrada barnaamijka ee ku keydsan faylasha maxalliga (Isticmaal kaliya haddii loo baahan yahay maxaa yeelay waxay sawirro ku diri doonaan serbarada Discord, taas oo qaadi doonta macluumaad badan)</string>
+    <string name="use_imgur_desc">Isticmaal Imgur sida badal prosaykshin sawir ah.</string>
+    <string name="set_imgur_client_id">Deji Lambarka Macmiilka Imgur</string>
+    <string name="set_imgur_client_id_desc">Haddii aan sawirro la muujin Imgur, waad isku dayi kartaa inaad dejiso Lambarkaaga Macmiilka</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Horudhac RPC</string>
+    <string name="config_name">Magaca habyada</string>
+    <string name="config_name_empty">Magaca habyada ma noqon karo madhan</string>
+    <string name="load_config">Ka soo rar faylasha</string>
+    <string name="save_config">Keydi Qaabeynta</string>
+    <string name="delete_configs">Tirtir Qaabeynta</string>
+    <string name="share_config">Wadaag habyada</string>
+    <string name="select_a_config">Dooro qaabeyn</string>
+    <string name="configs_directory">Dariiqa habyada</string>
+    <string name="custom_rpc_directory">Dariiqa lagu keydiyo habyada RPC gaar ah</string>
+    <string name="select_directory">Dooro dariiq</string>
+    <string name="saved_config_toast">&amp;quot;%1$s&amp;quot; si guul leh ayaa la keydiyay</string>
+    <string name="error_saving_config_toast">Khalad ku keydinta habyada</string>
+    <string name="delete_config_successfully_toast">%1$s si guul leh ayaa la tirtiray</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Deji habka socodka hore ee goobaha RPC gaar ah</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Si toos ah u deji goobaha RPC gaar ah ee ka mid ah RPC-gii ugu dambeeyay</string>
+    <string name="copy_to_custom_rpc">Koobiyeey RPC gaar ah</string>
+    <string name="copy_to_custom_rpc_desc">Koobiyeey firfircoonida maadada/gacmeed hadda ee saxiixa RPC gaar ah</string>
+    <string name="copied_to_custom_rpc">La koobiyeeyay habyada RPC gaar ah</string>
+    <string name="copy_to_custom_rpc_no_presence">Ma jiro firfircoon la koobiyeeyo</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">Guddiga RPC gaar ah</string>
+    <string name="custom_rpc_board_open">Fur guddiga RPC gaar ah</string>
+    <string name="custom_rpc_board_open_desc">Maaree oo damis guddiga firfircoonida gaar ah</string>
+    <string name="custom_rpc_board_add">Ku dar guddi</string>
+    <string name="custom_rpc_board_edit">Habay guddiga</string>
+    <string name="custom_rpc_board_delete">Tirtir guddiga</string>
+    <string name="custom_rpc_board_activate">Damis</string>
+    <string name="custom_rpc_board_deactivate">Damis</string>
+    <string name="custom_rpc_board_label">Caddaynta guddiga</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">RPC gaar ah</string>
+    <string name="rpc_tab_console_presets">RPC console</string>
+    <string name="rpc_tab_console_presets_desc">Dooroor wax ka doorasho preset si degdeg ah ina loo diyaariyo Console RPC. Waxaad dambe ku hagaaji kartaa qiyasta kasta tabka Custom RPC.</string>
+    <string name="rpc_tab_back_to_settings">U laabo tabayada Custom RPC</string>
+    <string name="console_options_title">Doorashooyinka RPC konsol</string>
+    <string name="console_presets_title">Habyada</string>
+    <string name="console_games_title">Ciyaaraha</string>
+    <string name="console_preset_games">Ciyaaraha hore uu diyaar garay</string>
+    <string name="console_detected">Waa la soo aqoonsaday</string>
+    <string name="console_detected_in_game">Ciyaarta gudaha</string>
+    <string name="console_detected_games">Ciyaaraha la arkay</string>
+    <string name="console_detected_hint">Si u ujeeddo ugu isticmaal ciyaartaan Console RPC</string>
+    <string name="console_game_selected">%1$s waa la doortay RPC konsol</string>
+    <string name="console_auto_detect">Sii oto ah oo DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Ku dar qalab been abuur ah</string>
+    <string name="console_preset_name">Magaca habyada</string>
+    <string name="console_preset_new">Habyo cusub</string>
+    <string name="console_preset_edit">Habay habyada</string>
+    <string name="console_preset_applied">Habyada waa la daba dhigay</string>
+    <string name="console_preset_delete_title">Ma tirtiraa habyada?</string>
+    <string name="console_preset_delete_desc">Habyada waa laga saari doonaa liiska. Habayada dhexdhexaadka ah lama tirtiri karo.</string>
+    <string name="console_preset_embedded">Dhex-dhexaad ah</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Doorashada barnaamijka</string>
+    <string name="app_preferences">Doorashooyinka barnaamijka</string>
+    <string name="app_preferences_desc">Dooro barnaamijyada la damiyay ee RPC gacmeed</string>
+    <string name="turn_on_all_apps">Damis dhammaan barnaamijyada</string>
+    <string name="turn_on_all_apps_desc">Damis RPC maadad dhammaan barnaamijyada</string>
+    <string name="turn_off_all_apps">Damis dhammaan barnaamijyada</string>
+    <string name="turn_off_all_apps_desc">Damis RPC maadad dhammaan barnaamijyada</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Daawo magaca fanaanka</string>
+    <string name="enable_album_name">Daawo magaca albumka</string>
+    <string name="show_app_icon">Muuji lambarka barnaamijka</string>
+    <string name="show_channel_icon">Muuji lambarka kanalka</string>
+    <string name="show_channel_icon_desc">Muuji avatar-ka muuqaalka/kanalka sida sawir yar (muuqaal/maadad hal-kanal kaliya)</string>
+    <string name="show_playback_state">Muuji xaaladda ciyaarista</string>
+    <string name="show_song_as_title">Muuji heesta cinwaan ahaan</string>
+    <string name="show_app_name_in_details">Muuji magaca barnaamijka faahfaahinta</string>
+    <string name="show_app_name_in_details_desc">Ku dar &amp;quot; • magaca barnaamijka&amp;quot; qoraalka faahfaahinta (qoraalka 2) ee firfircoonida RPC maadad</string>
+    <string name="media_rpc_use_apps_rpc">Muuji barnaamijyada iyo ciyaaraha</string>
+    <string name="media_rpc_use_apps_rpc_desc">Marka ma jiro maadad la ciyaarayo, muuji barnaamijka ama ciyaarta furan hadda sida firfircoonidaada Discord</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Ku dar badan maadad</string>
+    <string name="use_youtube_button_desc">Si toos ah u ku dar badan riix-kar (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) marka la ciyaarayo maadad</string>
+    <string name="link_to_artist_channel">Xiriir kanalka fanaanka</string>
+    <string name="link_to_artist_channel_desc">Wuxuu ku daraa badan labaad oo xiriiraya fanaanka maadada la ciyaarayo</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">U ogolow RPC gacmeed inuu ogaado barnaamijyada shaqeynaya</string>
+    <string name="manual_rpc_detect_media">U ogolow RPC gacmeed inuu ogaado ciyaarista maadada</string>
+    <string name="manual_rpc_detect_artist">U ogolow RPC gacmeed inuu muujiyo magaca fanaanka</string>
+    <string name="manual_rpc_detect_album">U ogolow RPC gacmeed inuu muujiyo magaca albumka</string>
+    <string name="manual_rpc_title_toggle">Cinwaan</string>
+    <string name="manual_rpc_title_toggle_desc">Muuji macluumaadka heesta cinwaanka firfircoonida halkii magaca barnaamijka</string>
+    <string name="title_source_song">Magaca heesta</string>
+    <string name="title_source_artist">Fanaan</string>
+    <string name="rpc_settings_button_configs">Habaynta badan ee RPC Maadad iyo Ogaansho Barnaamij RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Magaca barnaamijka</string>
+    <string name="completion_app_name_detected">Magaca barnaamijka la arkay</string>
+    <string name="completion_media_title">Cinwaanka heesta/muuqaalka</string>
+    <string name="completion_media_artist">Fanaanka ugu weyn</string>
+    <string name="completion_media_author">Qoraa ugu weyn</string>
+    <string name="completion_media_album">Magaca albumka</string>
+    <string name="completion_media_album_artist">Fanaanka albumka</string>
+    <string name="completion_media_duration">Muddada heesta</string>
+    <string name="completion_media_writer">Qoraa</string>
+    <string name="completion_media_composer">Suugaan-qoraa</string>
+    <string name="completion_battery">Heerka batari</string>
+    <string name="completion_playback">Xaaladda ciyaarista</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Galmo Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Galmo applicationka Discord-ka ku xiran</string>
+    <string name="paste_account_token">Ku dheji akoon tokenkaaga si gacmeed</string>
+    <string name="logged_in">Galay</string>
+    <string name="logout">Ka bax</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Lambarka codsiga</string>
+    <string name="custom_application_id">Lambarka codsiga firfircoonida gaar ah</string>
+    <string name="custom_application_id_desc">Wuxuu ka sarreeyaa Lambarka codsiga Discord caadiga ah</string>
+    <string name="application_id_invalid">Fadlan gal Lambarka Codsiga ee sax ah</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Habraac ku xiriirka</string>
+    <string name="rpc_connection_method_desc">Dooro sida Kizzy ugu xiriiro Discord</string>
+    <string name="currently_using">Waxa hadda la isticmaalayo: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (miisaankaada Discord)</string>
+    <string name="rpc_connection_method_local">App-ka Discord ee deegaanka (gelitaan la\'aan)</string>
+    <string name="discord_oauth2_authorize">Ku xiriir Discord</string>
+    <string name="discord_oauth2_authorize_desc">U oggolow in Kizzy uu muujinayo dhaqdhaqaaqiiintaada profilkaaga Discord</string>
+    <string name="discord_oauth2_client_id">Lambarka Macmiilka Discord OAuth</string>
+    <string name="discord_oauth2_client_id_desc">Lambarka Codsiga Discord ee ikhtiyaari ah (Client ID) laga bilaabo https://discord.com/developers/applications. Ka tag madhan si aad u isticmaasho xiriirka Gateway.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">Barnaamijka RPC %1$s</string>
+    <string name="tap_to_authorize_app">Taabaci si aad u ogolaato barnaamijka %1$s</string>
+    <string name="authorized_app">La oggolaaday • barnaamij %1$s</string>
+    <string name="rpc_app_authorized_toast">Barnaamijka RPC %1$s waa la oggolaaday</string>
+    <string name="authorization_failed">Ogolaanshuhu wuu fashilmay</string>
+    <string name="unexpected_error">Cillad aan la filayn: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Profile isticmaalaha</string>
+    <string name="go_to_profile">U gudub profile</string>
+    <string name="user_profile_bio">Qoyska</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Weli bio ma jiro.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Bio lama heli karo Discord OAuth2. Gal akoon token si aad u muujiso.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Eeg bio buuxda</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Muuji yar</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Fur horudhaca RPC</string>
+    <string name="user_profile_special_button">Badan gaar ah</string>
+    <string name="user_profile_error">Waa lama cusboonaysiin karin profile-ka isticmaalaha:</string>
+    <string name="no_internet_user_profile">Ma jiro xiriir internet. Isku day mar dambe.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Mawduuca Madow</string>
+    <string name="amoled_theme">Mawduuc AMOLED</string>
+    <string name="follow_system">Raac nidaamka</string>
+    <string name="dynamic_color">Midab firfircoon</string>
+    <string name="dynamic_color_desc">Cabbir midabyada ka soo horjeeda daaqadaha</string>
+    <string name="primary_color">Midabka ugu muhiimsan</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Habka mawduuca</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Dooro nidaamka naqshadeynta loo isticmaalo barnaamijka oo dhan</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Dejinta</string>
+    <string name="setup_desc">Ka hor inta aanad sii socodin waa inaad qaadato tallaabooyinka lagama maarmaanka ah si aad u hubiso in dhammaan hawlaha barnaamijku shaqeynayaan.</string>
+    <string name="discord_setup_title">Ka hor bilow</string>
+    <string name="discord_setup_desc">Hubi in Discord u ogolaado in xaaladaada lagu soo bandhigo profilkaaga.</string>
+    <string name="discord_step1_title">Talla 1: Fur dejinta asturnaanta</string>
+    <string name="discord_step1_content">Samee codsiga Discord → sii astaanta &quot;Adiga&quot; (sawirka profilka) → sii Dejinta (⚙️) → sii hoos u wareeg oo sii &quot;Isku dhafan iyo bulshada&quot; (ama &quot;Asturnaanta waxa aan qabto&quot; noocyada hore uu codsiga).</string>
+    <string name="discord_step2_title">Talla 2: Fur wadaaga waxa aan qabto</string>
+    <string name="discord_step2_content">Raadi &quot;Wadaag waxa aan sameeyay&quot; oo fur. Hoos waxa &quot;Halkee aan waxaaga wadaago&quot; ku dooro &quot;Wadaag server kasta&quot;. Sii hoos u wareeg &quot;Server-yadaada&quot; oo server-yada aad rabto in xaaladaadu ka muuqato fur.</string>
+    <string name="discord_step3_title">Talla 3: Hubi xaaladaadaada on-leey</string>
+    <string name="discord_step3_content">Taabeeji xaaladaada (ka hoos ka magaca isticmaale) oo dooro On-leey, Areesan ama Ha uga muhiim. ⚠️ Ha isticmaalin Astaanta ma la muuqaan karo — Discord wuxuu qarsoonaya dhaqdhaqaaqii Kizzy markii aad ma la muuqaan karo.</string>
+    <string name="discord_tip_title">Ma heli karto &quot;Wadaag waxa aan sameeyay&quot;?</string>
+    <string name="discord_tip_content">Noocyada moobil ee Discord qaar ayaa tus qarsoonaya. Samee discord.com Chrome ka → fur Desktop site → gal → Dejinta (⚙️) → Asturnaanta waxa aan qabto → fur &quot;Wadaag waxa aan sameeyay&quot;.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Ogolaansho waa lagama maarmaan</string>
+    <string name="permission_granted">La siiyay</string>
+    <string name="permission_not_granted">Lama siiyay, Riix si aad u ogolaato</string>
+    <string name="grant_permission">Sii ogolaanshaha</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Helitaanka kayd</string>
+    <string name="request_for_storage_access">U baahan tahay ogolaansho kayd si habyadu u shaqeeyaan. Fadlan sii ogolaanshaha.</string>
+    <string name="text_after_permission_denied">Helitaanka kaydka waa muhiim si barnaamijkan ugu keydiyo habyahan gudaha dariiqooyinka dadweynaha. Fadlan sii ogolaanshaha.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Ogolaanshaha helitaanka ogeysiisyada</string>
+    <string name="usage_access">Helitaanka isticmaal waa lagama maarmaan</string>
+    <string name="usage_access_desc">Tallaabada 1: Ka fur Macluumaadka Barnaamijka (⋮ → Aamusi qalabka xaddidan), kadibna Tallaabada 2: daawo Helitaanka Isticmaal.</string>
+    <string name="allow_usage_access">U ogolow helitaanka isticmaal</string>
+    <string name="allow_usage_access_desc">Tallaabada 2: Ka fur dejinta Helitaanka Isticmaal oo daawo Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Ogaanshaha barnaamijka RPC wuu u baahan yahay Helitaanka Isticmaal. Fadlan sii dejinta.</string>
+    <string name="post_notification">Daabac ogeysiis</string>
+    <string name="request_for_post_notification">Sii ogolaansho si loogu muujiyo ogeysiis</string>
+    <string name="request_for_notification_access">Helitaanka ogeysiisyada waa u baahan yahay si barnaamijku u soo saaro macluumaadka maadada. Liiska dejinta ee furmaya, raadi oo riix &amp;quot;Kizzy-Enhanced&amp;quot;, kadibna daawo furaha.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Habaynta batari</string>
+    <string name="battery_optimization_desc">Ilali Kizzy inay ka shaqeyso gadaal si Discord Rich Presence uusan u joogsan muddo kadib</string>
+    <string name="battery_optimization_unrestricted">Aan la xirin</string>
+    <string name="battery_optimization_restricted">La xiray</string>
+    <string name="background_data_usage">Isticmaalka xogta asalka ah</string>
+    <string name="background_data_usage_desc">Oggolow Kizzy inuu isticmaalo xogta moobaylka ee gadaasha si Rich Presence uu u sii shaqeeyo inta abka uu xiran yahay</string>
+    <string name="background_data_usage_allowed">La ogolyahay</string>
+    <string name="background_data_usage_restricted">La xaddiday</string>
+    <string name="background_data_open_settings">Fur goobaha xogta</string>
+    <string name="background_data_settings_error">Awood uma laha in la furo xogta asalka ee qalabkan</string>
+    <string name="background_data_fallback_hint">Haddii qalabkaagu furay macluumaadka App, raadi xogta asalka ah, isticmaalka xogta, ama kaydiyaha baytari / App oo ogolow dhaqdhaqaaqa asalka</string>
+    <string name="use_a_vpn_desc">"\"Galitaanka Discord-ka wuu u shaqeyn karaa waddanadaaga VPN/DPI la'aan. Fadlan isticmaal VPN/DPI si aad u sii socoto.\""</string>
+    <string name="user_data_policy">Barnaamijkan ma uruuriyo xog isticmaale kasta</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Diiwaannada</string>
+    <string name="pause_logs">Jooji diiwaannada</string>
+    <string name="resume_logs">Sii wad diiwaannada</string>
+    <string name="filter_logs">Kala saar diiwaannada</string>
+    <string name="log_level_verbose">FAAHFAAHAN</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">MACLUUMAAD</string>
+    <string name="log_level_warn">DIGNIIN</string>
+    <string name="log_level_error">KHALAD</string>
+    <string name="jump_to_top">U bood sare</string>
+    <string name="jump_to_bottom">U bood hoos</string>
+    <string name="save_logs_to_file">Kaydi di qoraal</string>
+    <string name="logs_saved_toast">Qoraallada waa la keydiyay %1$s</string>
+    <string name="logs_save_error">Qoraallada lama keydin karo</string>
+    <string name="tap_to_collapse">Riix si aad u xirto</string>
+    <string name="app_crashed">Barnaamijka wuu jabay</string>
+    <string name="share_crash_logs">WADAAG LOG-ADA</string>
+    <string name="share_crash_logs_desc">Fadlan soo dir Log-ka kanalka Discord-ka xog-qaadid-sidan hooseeya :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Log isbeddelada</string>
+    <string name="update_check_for_update">Wuxuu hubinayaa cusboonaysiin…</string>
+    <string name="update_no_updates_available">Cusboonaysiin ma jiro</string>
+    <string name="update_installing">Ku rakibaya…</string>
+    <string name="update_download_error">Soo dejintu way fashilantay. Isku day mar dambe.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Soo dejinta Delta</string>
+    <string name="ota_stage_applying_delta">Ku dhajinta Delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Soo dejinta Entry Bundle</string>
+    <string name="ota_stage_applying_entry_delta">Ku dhajinta Entry Delta</string>
+    <string name="ota_stage_rebuilding_apk">Dib u dhiseynta APK</string>
+    <string name="ota_stage_downloading_update">Soo dejinta cusboonaysiinta</string>
+    <string name="ota_stage_verifying_checksum">Xaqiijinta checksum</string>
+    <string name="ota_update_ready">Cusboonaysiin diyaar ah</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) waa diyaar u rakibidda.</string>
+    <string name="ota_reconstructed_delta">Dib u dhiseynta delta ABI &amp; waa la xaqiijiyay.</string>
+    <string name="ota_full_apk_verified">APK buuxa waa la soo dejiyay &amp; waa la xaqiijiyay.</string>
+    <string name="ota_install">Ku rakib</string>
+    <string name="ota_update_error">Khaladka cusboonaysiinta</string>
+    <string name="update_status_ready">Diyaar</string>
+    <string name="update_status_preparing_delta">Wuxuu diyaarinayaa entry-delta patch...</string>
+    <string name="update_status_downloading_full">Wuxuu soo dejinayaa APK buuxa ee soo dejinta...</string>
+    <string name="update_status_patched_ready">APK la habeeyay waa diyaar u rakibidda</string>
+    <string name="update_status_full_ready">APK buuxa waa diyaar u rakibidda</string>
+    <string name="update_status_update_ready">Cusboonaysiin diyaar u rakibidda</string>
+    <string name="update_status_installing">Wuxuu furayaa qalabka rakibidda...</string>
+    <string name="update_status_failed">Cusboonaysiintu way fashilantay</string>
+    <string name="update_install_delta">Ku rakib Delta</string>
+    <string name="update_install_apk">Ku rakib APK</string>
+    <string name="update_unable_launch_installer">Lama furin karo rakiiyaha</string>
+    <string name="update_prepare_failed">Diyaarinta cusboonaysiinta way fashilantay</string>
+    <string name="update_enable_unknown_apps">Fadlan u oggolow \'Install unknown apps\' ee Kizzy, kadibna isku day mar kale.</string>
+    <string name="update_entry_delta_fallback">Rakibidda entry-delta ma dhammaan; soo dejinta APK buuxa.</string>
+    <string name="apk_missing_or_unreadable">Faylka APK ma jiro ama lama akhriyi karo: %1$s</string>
+    <string name="apk_fileprovider_error">Khaladka waddada FileProvider: %1$s</string>
+    <string name="apk_no_installer">Ma jiro rakiiye pakej Android oo qalabkan ku jira</string>
+    <string name="apk_permission_denied">Ogolaansho waa la diiday marka la furayo rakiiyaha APK</string>
+    <string name="apk_installer_launch_failed">Lama furin karo rakiiyaha APK</string>
+    <string name="apk_unknown_sources_error">Awood uma laha in la furo dejinta Unknown App Sources</string>
+    <string name="auto_check_update">Si toos ah u hubi cusboonaysiinta</string>
+    <string name="auto_check_update_desc">Si toos ah u hubi noocyada cusub ee barnaamijka marka barnaamijku bilaabmo.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">AKHRISO (README)</string>
+    <string name="github_readme_desc">Fiiri Kaydka GitHub</string>
+    <string name="github_latest_release">&amp;quot;Sii daynta ugu dambeysa &amp;quot;</string>
+    <string name="github_latest_release_desc">Raadi nooc cusub iyo log isbeddelada</string>
+    <string name="github_discussions">Doodaha GitHub</string>
+    <string name="github_discussions_desc">Weydii su\'aalo, u dir khalad, ama wadaag jawaab-celin</string>
+    <string name="github_issue">Dhibaoto GitHub</string>
+    <string name="github_issue_desc">U dir dhibaato warbixin khalad ama codsasho hawl</string>
+    <string name="privacy_policy">Siyaasadda Gaarka ah</string>
+    <string name="privacy_policy_desc">Fiiri Siyaasadaha Asturnaanta</string>
+    <string name="credits">Abaalmarinada</string>
+    <string name="credits_desc">Mahadcelin maktabadaha la isticmaalay iyo dhiirigeliyaasha</string>
+    <string name="design_credits">Mahadcelin naqshad</string>
+    <string name="contributors">Dhiirigeliyaal</string>
+    <string name="drawer_subtitle_help">CAWI</string>
+    <string name="drawer_faq">"\"Su'aalo\""</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Daawo Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Magaca isticmaalaha</string>
+    <string name="lastfm_password">Furaha</string>
+    <string name="lastfm_login">Gal</string>
+    <string name="lastfm_logout">Ka bax</string>
+    <string name="lastfm_get_token">Hel token</string>
+    <string name="lastfm_get_session">Hel falanqayn</string>
+    <string name="lastfm_authenticated">La xaqiijiyay</string>
+    <string name="lastfm_not_authenticated">Lama xaqiijin</string>
+    <string name="lastfm_show_password">Muuji furaha</string>
+    <string name="lastfm_hide_password">Qari furaha</string>
+    <string name="login_with_username_password">Gal adoo isticmaalaya Magaca Isticmaalaha/Furaha</string>
+    <string name="lastfm_authorize_toast">U oggolow biraawsarka, kadibna riix Hel falanqayn</string>
+    <string name="lastfm_enter_credentials">Gal markhore magaca isticmaalaha iyo furaha</string>
+    <string name="lastfm_get_session_failed">Last.fm hel falanqayn way fashilantay: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm galita way fashilantay</string>
+    <string name="lastfm_login_failed_detail">Last.fm galita way fashilantay: %1$s</string>
+    <string name="lastfm_logged_in">La galay Last.fm</string>
+    <string name="lastfm_logged_in_as">La galay Last.fm adoo isticmaalaya %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Daawo Libre.fm</string>
+    <string name="librefm_api_key">Furaha API ee Libre.fm</string>
+    <string name="librefm_secret">Sirta API ee Libre.fm</string>
+    <string name="librefm_username">Magaca isticmaalaha Libre.fm</string>
+    <string name="librefm_password">Furaha Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Daawo ListenBrainz</string>
+    <string name="listenbrainz_user_token">Token isticmaalaha</string>
+    <string name="listenbrainz_user_token_desc">Hel token-kaaga ka https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">Token Isticmaalaha ListenBrainz</string>
+    <string name="listenbrainz_setup_desc">Fur profile-kaaga ListenBrainz adoo isticmaalaya AuthTabIntent, koobiyeey Token Isticmaalahaaga, kadibna halkan ku dhaji.</string>
+    <string name="open_listenbrainz_profile">Fur Profile-ka ListenBrainz</string>
+    <string name="connected_as">La xiriiray %1$s</string>
+    <string name="verify_and_save">Xaqiiji oo Keydi</string>
+    <string name="listenbrainz_enter_token_first">Gal markhore token-ka isticmaalaha ListenBrainz</string>
+    <string name="listenbrainz_token_saved">Token-ka ListenBrainz waa la keydiyay</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Muuji cabbirka kooxda hadda</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Liiska horyaalka Discord</string>
+    <string name="discord_leaderboard_desc">Daabac liiska horyaalka kanalka Discord</string>
+    <string name="discord_leaderboard_enabled">Daawo liiska horyaalka Discord</string>
+    <string name="discord_leaderboard_bot_token">Token bota</string>
+    <string name="discord_leaderboard_bot_token_desc">Token bota Discord oo leh helitaanka kanal</string>
+    <string name="discord_leaderboard_channel_id">Lambarka kanalka</string>
+    <string name="discord_leaderboard_channel_id_desc">Lambarka kanalka Discord ee daabacaadaha liiska horyaalka</string>
+    <string name="discord_leaderboard_interval">Muddada cusboonaysiinta (daqiiqado)</string>
+    <string name="discord_leaderboard_interval_desc">Intee jeer ayaa la daabacaa cusboonaysiinada liiska horyaalka</string>
+    <string name="discord_leaderboard_max_entries">Gelitaannada ugu badan</string>
+    <string name="discord_leaderboard_max_entries_desc">Tirada ugu badan ee gelitaannada daabacaad kasta</string>
+    <string name="discord_leaderboard_title">Cinwaanka liiska horyaalka</string>
+    <string name="discord_leaderboard_title_desc">Cinwaanka geliyay</string>
+    <string name="discord_leaderboard_description">Faahfaahin</string>
+    <string name="discord_leaderboard_description_desc">Faahfaahinta geliyay</string>
+    <string name="discord_leaderboard_submit_score">Dir dhibcaha</string>
+    <string name="discord_leaderboard_submit_score_desc">Si gacmeed u dir dhibcaha liiska horyaalka</string>
+    <string name="discord_leaderboard_connection">Xiriir</string>
+    <string name="discord_leaderboard_embed">Geli</string>
+    <string name="discord_leaderboard_updates">Cusboonaysiino</string>
+    <string name="discord_leaderboard_top_entries">Gelitaannada ugu sarreeya</string>
+    <string name="discord_leaderboard_no_entries">Weli dhibco lama dirin.</string>
+    <string name="discord_leaderboard_post_now">Daabac hadda</string>
+    <string name="discord_leaderboard_post_now_desc">U dir liiska horyaalka hadda kanalka la habeeyay</string>
+    <string name="discord_leaderboard_post_success">Liiska horyaalka waa la daabacay</string>
+    <string name="discord_leaderboard_post_failed">Liiska horyaalka lama daabaci karo. Hubi token-ka bota, lambarka kanalka iyo ogolaanshaha.</string>
+    <string name="discord_leaderboard_no_scores">Weli dhibco daabacaad ma jiraan.</string>
+    <string name="discord_leaderboard_config_missing">Ku dar token bot iyo lambarka kanal si aad u bilowdo daabacaad</string>
+    <string name="discord_leaderboard_invalid_value">Gali qiime sax ah</string>
+    <string name="discord_leaderboard_player_name">Magaca ciyaartoyga</string>
+    <string name="discord_leaderboard_score">Dhibco</string>
+    <string name="discord_leaderboard_game_id_optional">Lambarka ciyaarta (ikhtiyaari)</string>
+    <string name="discord_leaderboard_score_saved">Dhibcuhu waa la diray</string>
+    <string name="discord_leaderboard_entry_points">%1$d dhibco</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Hadhaynta Discord Gateway ayaa la weeraray; la qaybgalan karo haddii la qabo.</string>
+    <string name="api_key">Kalka API-ga</string>
+    <string name="api_secret">Sirka API-ga</string>
+    <string name="activity_details">Tusaashada faahfaahinta</string>
+    <string name="activity_large_image">Sawirka weyn faahfaahinta</string>
+    <string name="activity_large_text">Tixrada weyn faahfaahinta</string>
+    <string name="activity_name">Magaca faahfaahinta</string>
+    <string name="activity_state">Halka faahfaahinta</string>
+    <string name="activity_type">Jinsaha faahfaahinta</string>
+    <string name="all_rpc_modes_off">Modaha RPC oo kasta la off xiran</string>
+    <string name="app_detection">Tagaamo Aabkuuchka</string>
+    <string name="apply_custom_presence">Oggan Taag ah</string>
+    <string name="artist_album">Qaraami · Albamka</string>
+    <string name="authorize">Rukhso</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Discord Rich Presence Desktop (UnOfficial)-ka rukhso uga la webigga, iska dhicin Finish sign-in.</string>
+    <string name="auto_detect">Oga Tagaamo</string>
+    <string name="bot_gateway">Gaadiidka Botka</string>
+    <string name="bot_gateway_is_ready">Gaadiidka Botka wuu qaybgalay.</string>
+    <string name="bot_activity_updated">Faahfaahinka Botka ka horey geeyey.</string>
+    <string name="bot_token">Toogaha Botka</string>
+    <string name="browser_tabs">Tabka Webiga</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Webiga wuu qabtay. La gudbiyay rukhso-ka Discord...</string>
+    <string name="canceling_browser_sign_in">La raddo sign-in-ka webiga...</string>
+    <string name="channel">Chanallka</string>
+    <string name="connect">Qaybgal</string>
+    <string name="connected_to_discord_desktop">Lagu qaybgalay Discord desktop</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">La qaybgalay Gateway-ka Discord si bot u...</string>
+    <string name="connecting_to_discord_desktop">La qaybgalay desktop-ka Discord...</string>
+    <string name="connecting">Qaybgalay…</string>
+    <string name="custom_rpc_applied">Custom RPC ka dhigay.</string>
+    <string name="dark">Gelin</string>
+    <string name="desktop_rpc">RPC-ka desktop-ka</string>
+    <string name="desktop_activity_updated">Faahfaahinka desktop-ka ka horey geeyey.</string>
+    <string name="detect_now">Tagaa hadda</string>
+    <string name="detection">Tagaan</string>
+    <string name="detection_sources">Hawlaha tagaan</string>
+    <string name="disconnect">Qabta</string>
+    <string name="disconnected">Qabtay</string>
+    <string name="disconnecting">La qabtay...</string>
+    <string name="disconnecting_1">La qabtay…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway connection-ka la qabtay; client-ka u againay xiriir.</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway connection-ka dhifay.</string>
+    <string name="discord_login">Discord lagsoo celin</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth session-ka dhacay; celi againay.</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 login iyaadhaa.</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 login waqti kaca.</string>
+    <string name="discord_dark">Discord geeli</string>
+    <string name="discord_light">Discord barwaaqo</string>
+    <string name="discord_login_was_cancelled">Discord login iyaadhaa.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Halkan ka RPC button-ku uu haystaa label iyo URL.</string>
+    <string name="enable_app_detection">App detection ka howlin</string>
+    <string name="enter_a_discord_bot_token">Fadlan geli Discord bot token</string>
+    <string name="enter_a_listenbrainz_user_token">Fadlan geli ListenBrainz user token</string>
+    <string name="enter_activity_details_or_state_before_connecting">Fadlan geli activity details ama state kor linking-ka</string>
+    <string name="enter_an_activity_name">Fadlan geli activity magaca</string>
+    <string name="enter_the_numeric_discord_application_id_first">Fadlan geli Discord Application ID numeric-ka hore</string>
+    <string name="field_urls">Fields URLs</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Finish authorization browser-ka hore</string>
+    <string name="follow_system_language">Follow language system-ka</string>
+    <string name="idle_press_detect_now">Idle — Detect now dir</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz ma isticmaalay authorization flow-kaas</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz token-ka ka koobanay</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz user token-ka isticmaalay browser authorization-ka ka socda</string>
+    <string name="listening_to_music">Is muuqata dhex-dhexaantay</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Logged in as bot. Token-ka OS credential store-ka encrypted-ka ah.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Logged out; saved bot credentials removed.</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Media timeline-ka Discord timestamp limits u dhex-</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — desktop reproduction Kizzy Enhanced.</string>
+    <string name="no_about_me_text_is_set_on_this_account">Wax kama qaban karin aftan ka kooban tani xisaabka.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Avatar ka xusan ah ama bannar-ka profile lama qaban karin.</string>
+    <string name="no_media_detected_yet">Media lama helin hadda.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Media lama helin. Duwan xog shaqayn doona macluumaadka ah ama web-guri.</string>
+    <string name="not_connected">Ma la xusan</string>
+    <string name="not_connected_1">Ma la xusan.</string>
+    <string name="not_logged_in">Ma la soo noqdo</string>
+    <string name="not_signed_in">Ma la soo noqdo</string>
+    <string name="numeric_application_id">Lambdaan ID-ka isticmaalaha</string>
+    <string name="open">Furi</string>
+    <string name="open_sign_in_link">Furi link-ka soo noqan</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Link-ka soo noqan Discord waa furiyay web-gurigaaga.</string>
+    <string name="opening_browser">Web-guriga ka soo furiyo…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Talaabada duwanla'aan ma jiran xataa muddada lagu duwan doona.</string>
+    <string name="profile_artwork_loaded_from_discord">Sawirka profile waa loo soo helay Discord.</string>
+    <string name="rpc_settings">Soo noqaan RPC</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL-ka soo noqan RPC waxa loo baahan yahay HTTP ama HTTPS.</string>
+    <string name="remember_bot_token">Xidhna tokenka bota</string>
+    <string name="reset_to_english">Ingiriiski ka banaan</string>
+    <string name="save_token">Ku sanduu tokenka</string>
+    <string name="saving">Ku sanduusan…</string>
+    <string name="scanning_for_media">Media ka helaya…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling waa inay u tahay title-ka track-ka iyo artistka.</string>
+    <string name="show_album_name">Sameey magaca albamu</string>
+    <string name="show_artist_name">Sameey magaca artistka</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Discord profile-ka caddayn soo noqda si aad u helinaysid.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Discord ka ka galay; token-ka OAuth2 ugu dambeystay.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Ka galay. Session-ka OAuth2 ee ku sanduutay lama helin.</string>
+    <string name="signing_out_of_discord">Discord ka ka galaya...</string>
+    <string name="signing_out">Ka gala…</string>
+    <string name="starting_discord_oauth2_login">Discord OAuth2 signing in baya...</string>
+    <string name="update_presence">Ku ajira hojadda</string>
+    <string name="user_token">Token-ka isticmaalaha</string>
+    <string name="asset_key_or_url">key-ka asset-ka ama URL</string>
+    <string name="hover_text">teksta waa uu ku dhowaa</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings tokenka</string>
+</resources>

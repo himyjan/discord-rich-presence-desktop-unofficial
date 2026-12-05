@@ -1,0 +1,761 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy 快捷开关</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">欢迎</string>
+    <string name="features">功能</string>
+    <string name="account">账户</string>
+    <string name="display">显示</string>
+    <string name="about">关于</string>
+    <string name="settings">设置</string>
+    <string name="advanced_settings">高级设置</string>
+    <string name="general_settings">常规</string>
+    <string name="language">语言</string>
+    <string name="version">版本</string>
+    <string name="more">更多</string>
+    <string name="coming_soon">即将推出</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">开启</string>
+    <string name="state_off">关闭</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">是</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确认</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="clear">清除</string>
+    <string name="clear_all_fields">清除所有字段</string>
+    <string name="copy">复制</string>
+    <string name="copied_to_clipboard">已复制到剪贴板</string>
+    <string name="paste">粘贴</string>
+    <string name="update">更新</string>
+    <string name="restart">重新启动</string>
+    <string name="stop">停止</string>
+    <string name="exit">退出</string>
+    <string name="skip">跳过</string>
+    <string name="search">搜索</string>
+    <string name="search_placeholder">搜索…</string>
+    <string name="selected">已选择</string>
+    <string name="are_you_sure">您确定吗？</string>
+    <string name="retry">重试</string>
+    <string name="learn_more">了解更多</string>
+    <string name="mandatory">必填</string>
+    <string name="optional">可选</string>
+    <string name="auto_scroll">自动滚动</string>
+    <string name="compact_mode">紧凑模式</string>
+    <string name="developer_mode">开发者模式</string>
+    <string name="idling_notification">空闲中…</string>
+    <string name="no_internet_connection">无网络连接</string>
+    <string name="unknown_error">发生了意外错误</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">添加 RPC</string>
+    <string name="home_add_rpc_tooltip">添加新 RPC 实例（媒体、手动或自定义）</string>
+    <string name="add_rpc_select_type">选择 RPC 类型：</string>
+    <string name="choose_rpc">选择一个 RPC</string>
+    <string name="rich_presence_active">Rich Presence 已启用</string>
+    <string name="stop_rpc">停止 RPC</string>
+    <string name="stop_rpc_toast">所有服务已停止</string>
+    <string name="service_enabled">服务已启用</string>
+    <string name="hide_on_pause">暂停时隐藏 RPC</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">应用程序检测 RPC</string>
+    <string name="app_detection_rpc_details">Kizzy 允许您通过应用程序检测 RPC 检测您在设备上使用的应用程序，并将当前活动分享到 Discord。</string>
+    <string name="enable_app_detection_rpc">启用应用程序检测 RPC</string>
+    <string name="start_app_detection_rpc">开始应用程序检测 RPC</string>
+    <string name="start_app_detection_rpc_toast">应用程序检测 RPC 已启动</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">媒体 RPC</string>
+    <string name="media_rpc_details">通过 Media RPC 为 Discord 使用您当前的媒体组合。</string>
+    <string name="enable_media_rpc">启用 Media RPC</string>
+    <string name="start_media_rpc">启动 Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC 已启动</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">自定义 RPC</string>
+    <string name="custom_rpc_details">允许通过 Custom RPC 创建自定义丰富在线状态。</string>
+    <string name="enable_custom_rpc">启用 Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC 已启动</string>
+    <string name="custom_rpc_running">Custom RPC 正在运行</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">允许使用预设模板和 Console RPC 设置您的 Discord 在线状态。</string>
+    <string name="enable_console_rpc">启用主机 RPC</string>
+    <string name="start_console_rpc_toast">Console RPC 已启动</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">手动 RPC</string>
+    <string name="manual_rpc_details">在应用程序检测 RPC 和 Media RPC 之间切换。</string>
+    <string name="enable_manual_rpc">启用 Manual RPC</string>
+    <string name="start_manual_rpc">启动 Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC 已启动</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">立即启动应用</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">名称：游戏或应用名称</string>
+    <string name="activity_type_label">类型：玩家正在做什么（例如“正在玩游戏”、“正在看”、“正在听”）</string>
+    <string name="custom_activity_type_desc">覆盖默认活动类型。仅适用于媒体和实验性 RPC</string>
+    <string name="activity_type_invalid">输入有效的活动类型（0-5，不包括 4）</string>
+    <string name="activity_type_not_rich_presence">自定义状态（4）和 Hang 状态（6）不会渲染为丰富在线状态卡片</string>
+    <string name="activity_details_label">详情：主要描述</string>
+    <string name="enter_details">输入详细信息</string>
+    <string name="activity_state_label">状态：次要状态</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">正在玩游戏</string>
+    <string name="activity_listening_title">正在收听 %1$s</string>
+    <string name="activity_watching_title">正在观看 %1$s</string>
+    <string name="activity_competiting_title">正在参与 %1$s 竞争</string>
+    <string name="activity_competitive">竞争中</string>
+    <string name="activity_streaming_title">正在 %1$s 直播</string>
+    <string name="activity_type_playing">游玩中</string>
+    <string name="activity_type_streaming">直播中</string>
+    <string name="activity_type_listening">收听中</string>
+    <string name="activity_type_watching">观看中</string>
+    <string name="activity_type_custom_status">自定义状态</string>
+    <string name="activity_type_competing">竞赛中</string>
+    <string name="activity_type_hang_status">Hang 状态</string>
+    <string name="activity_type_auto">自动</string>
+    <string name="activity_fallback_music">音乐</string>
+    <string name="activity_fallback_video">视频</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">自动 · %1$s</string>
+    <string name="auto_detect_activity_type">自动检测活动类型</string>
+    <string name="auto_detect_activity_type_desc">音乐应用会被识别为音乐，视频应用会被识别为视频，因此 YouTube Music 不再显示为游戏。为单个应用选择的类型始终优先。</string>
+    <string name="activity_type_fallback_desc">用于无法识别的应用，以及关闭自动检测后的所有应用。</string>
+    <string name="custom_activity_status">自定义活动状态</string>
+    <string name="custom_activity_status_desc">覆盖默认活动状态</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">在线</string>
+    <string name="status_idle">空闲</string>
+    <string name="status_dnd">请勿打扰</string>
+    <string name="status_invisible_offline">隐身并显示为离线</string>
+    <string name="status_offline">离线</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">群组：显示群组大小和容量</string>
+    <string name="party_max">最大群组大小</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">群组大小必须是整数</string>
+    <string name="party_less_than_zero">群组大小必须大于零</string>
+    <string name="party_greater_than_max">当前群组大小不得超过最大群组大小</string>
+    <string name="party_max_cannot_be_empty">最大群组大小不能为空</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">启用时间戳</string>
+    <string name="activity_start_timestamps">开始时间戳</string>
+    <string name="activity_stop_timestamps">停止时间戳</string>
+    <string name="start_timestamp_ms">开始时间戳（毫秒）</string>
+    <string name="end_timestamp_ms">结束时间戳（毫秒）</string>
+    <string name="timestamp_mode">时间戳模式</string>
+    <string name="timestamp_mode_default">媒体 / 应用程序（默认）</string>
+    <string name="timestamp_mode_current">与当前一天中的时间相同</string>
+    <string name="timestamp_mode_custom">自定义</string>
+    <string name="time_elapsed">%1$s 已过去</string>
+    <string name="time_left">%1$s 剩余</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">活动平台</string>
+    <string name="platform_none_desktop">无（桌面）</string>
+    <string name="platform_desktop">桌面</string>
+    <string name="platform_web">网络</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC 按钮</string>
+    <string name="button1_label">活动按钮 1 文本</string>
+    <string name="button1_url">按钮 1 URL</string>
+    <string name="button2_label">活动按钮 2 文本</string>
+    <string name="button2_url">按钮 2 URL</string>
+    <string name="activity_button_max_character">最大字符限制为 31</string>
+    <string name="use_custom_buttons">使用自定义按钮</string>
+    <string name="use_custom_buttons_desc">使用预定义按钮在 Media RPC 和应用程序检测 RPC 中显示。</string>
+    <string name="stream_url">流媒体 URL</string>
+    <string name="stream_url_info">只有 https://twitch.tv/ 和 https://youtube.com/ 的 URL 才能正常工作。</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">详情 URL</string>
+    <string name="rpc_state_url">状态 URL</string>
+    <string name="rpc_large_url">大图 URL</string>
+    <string name="rpc_small_url">小图 URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">活动大图</string>
+    <string name="small_image">活动小图</string>
+    <string name="large_text">活动大文本</string>
+    <string name="small_text">活动小文本</string>
+    <string name="browse_files">浏览文件</string>
+    <string name="upload_image">上传图片</string>
+    <string name="show_cover_art">显示封面</string>
+    <string name="show_cover_art_desc">将专辑封面显示为大图</string>
+    <string name="rpc_hide_cover_art">隐藏封面图片</string>
+    <string name="rpc_hide_cover_art_desc">在所有 RPC 类型（媒体、自定义、主机、实验性）中仅显示文本。封面上不会显示在 Discord 上。</string>
+    <string name="rpc_default_cover_art_large">默认大封面</string>
+    <string name="rpc_default_cover_art_large_desc">当通知没有封面时，用作大封面的图片 URL</string>
+    <string name="rpc_default_cover_art_small">默认小封面</string>
+    <string name="rpc_default_cover_art_small_desc">当通知没有封面时，用作小封面的图片 URL</string>
+    <string name="use_low_res_icon">使用低分辨率图像</string>
+    <string name="use_low_res_icon_desc">使用低分辨率应用图标显示在 RPC 中（如果 RPC 崩溃请启用）。此设置也应用于应用程序。</string>
+    <string name="delete_saved_icon_urls">删除保存的图标 URL</string>
+    <string name="delete_saved_icon_urls_desc">删除本地文件中保存的应用程序图标 URL（仅在需要时使用，因为这会将图像再次发送到 Discord 服务器，消耗更多数据）</string>
+    <string name="use_imgur_desc">使用 Imgur 作为替代图片代理。</string>
+    <string name="set_imgur_client_id">设置 Imgur 客户端 ID</string>
+    <string name="set_imgur_client_id_desc">如果使用 Imgur 时图片不显示，可以尝试设置您自己的客户端 ID</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">预览 RPC</string>
+    <string name="config_name">配置名称</string>
+    <string name="config_name_empty">配置名称不能为空</string>
+    <string name="load_config">从文件加载</string>
+    <string name="save_config">保存配置</string>
+    <string name="delete_configs">删除配置</string>
+    <string name="share_config">分享配置</string>
+    <string name="select_a_config">选择一个配置</string>
+    <string name="configs_directory">配置目录</string>
+    <string name="custom_rpc_directory">存储自定义 RPC 配置的目录</string>
+    <string name="select_directory">选择目录</string>
+    <string name="saved_config_toast">已成功保存“%1$s”</string>
+    <string name="error_saving_config_toast">保存配置时出错</string>
+    <string name="delete_config_successfully_toast">已成功删除 %1$s</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">将以前的运行配置设置到 Custom RPC 字段</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">自动从上次 RPC 运行中设置 Custom RPC 字段</string>
+    <string name="copy_to_custom_rpc">复制到自定义 RPC</string>
+    <string name="copy_to_custom_rpc_desc">将当前媒体/手动在线状态复制到自定义 RPC 编辑器</string>
+    <string name="copied_to_custom_rpc">已复制到自定义 RPC 配置</string>
+    <string name="copy_to_custom_rpc_no_presence">没有可复制的在线状态</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">自定义 RPC 面板</string>
+    <string name="custom_rpc_board_open">打开自定义 RPC 面板</string>
+    <string name="custom_rpc_board_open_desc">管理和启用自定义在线状态面板</string>
+    <string name="custom_rpc_board_add">添加面板</string>
+    <string name="custom_rpc_board_edit">编辑面板</string>
+    <string name="custom_rpc_board_delete">删除面板</string>
+    <string name="custom_rpc_board_activate">启用</string>
+    <string name="custom_rpc_board_deactivate">停用</string>
+    <string name="custom_rpc_board_label">面板标签</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">自定义 RPC</string>
+    <string name="rpc_tab_console_presets">主机 RPC</string>
+    <string name="rpc_tab_console_presets_desc">选择一个预设以快速设置 Console RPC。之后你可以在 Custom RPC 标签页中微调每个值。</string>
+    <string name="rpc_tab_back_to_settings">返回 Custom RPC 设置</string>
+    <string name="console_options_title">Console RPC 选项</string>
+    <string name="console_presets_title">预设</string>
+    <string name="console_games_title">游戏</string>
+    <string name="console_preset_games">预设游戏</string>
+    <string name="console_detected">已检测到</string>
+    <string name="console_detected_in_game">在游戏中</string>
+    <string name="console_detected_games">检测到的游戏</string>
+    <string name="console_detected_hint">点击以将此游戏用于 Console RPC</string>
+    <string name="console_game_selected">已选择 %1$s 用于主机 RPC</string>
+    <string name="console_auto_detect">自动检测 DroidDeck / Eden</string>
+    <string name="console_include_spoofed">包含伪造版本</string>
+    <string name="console_preset_name">预设名称</string>
+    <string name="console_preset_new">新建预设</string>
+    <string name="console_preset_edit">编辑预设</string>
+    <string name="console_preset_applied">预设已应用</string>
+    <string name="console_preset_delete_title">删除预设？</string>
+    <string name="console_preset_delete_desc">该预设将从列表中移除。内置预设无法删除。</string>
+    <string name="console_preset_embedded">内置</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">应用程序选择</string>
+    <string name="app_preferences">应用程序偏好设置</string>
+    <string name="app_preferences_desc">选择启用 Manual RPC 的应用程序</string>
+    <string name="turn_on_all_apps">打开所有应用</string>
+    <string name="turn_on_all_apps_desc">为所有应用开启媒体 RPC</string>
+    <string name="turn_off_all_apps">关闭所有应用</string>
+    <string name="turn_off_all_apps_desc">为所有应用关闭媒体 RPC</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">启用艺术家名称</string>
+    <string name="enable_album_name">启用专辑名称</string>
+    <string name="show_app_icon">显示应用图标</string>
+    <string name="show_channel_icon">显示频道图标</string>
+    <string name="show_channel_icon_desc">将视频/频道头像作为小图显示（仅限单频道视频/音乐）</string>
+    <string name="show_playback_state">显示播放状态</string>
+    <string name="show_song_as_title">将歌曲显示为标题</string>
+    <string name="show_app_name_in_details">在详情中显示应用名称</string>
+    <string name="show_app_name_in_details_desc">在媒体 RPC 在线状态的详情行（第 2 行）追加 \&quot; • 应用名称\&quot;</string>
+    <string name="media_rpc_use_apps_rpc">显示应用和游戏</string>
+    <string name="media_rpc_use_apps_rpc_desc">当没有媒体播放时，将当前打开的应用或游戏显示为您的 Discord 活动</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">添加媒体按钮</string>
+    <string name="use_youtube_button_desc">播放媒体时自动添加可点击按钮（YouTube、Spotify、
+        Apple Music、Deezer、SoundCloud、StreetVoice、YMusic）</string>
+    <string name="link_to_artist_channel">链接到艺术家频道</string>
+    <string name="link_to_artist_channel_desc">添加第二个按钮，链接到正在播放媒体的艺术家</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">允许 Manual RPC 检测运行中的应用程序</string>
+    <string name="manual_rpc_detect_media">允许 Manual RPC 检测媒体播放</string>
+    <string name="manual_rpc_detect_artist">允许手动 RPC 显示艺术家名称</string>
+    <string name="manual_rpc_detect_album">允许手动 RPC 显示专辑名称</string>
+    <string name="manual_rpc_title_toggle">标题</string>
+    <string name="manual_rpc_title_toggle_desc">在活动标题中显示歌曲信息而不是应用程序名称</string>
+    <string name="title_source_song">歌曲名称</string>
+    <string name="title_source_artist">艺术家</string>
+    <string name="rpc_settings_button_configs">Media RPC 和应用程序检测 RPC 按钮配置</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">检测到的应用程序名称</string>
+    <string name="completion_app_name_detected">检测到的应用名称</string>
+    <string name="completion_media_title">歌曲/视频标题</string>
+    <string name="completion_media_artist">主要艺术家</string>
+    <string name="completion_media_author">主要作者</string>
+    <string name="completion_media_album">专辑名称</string>
+    <string name="completion_media_album_artist">专辑艺术家</string>
+    <string name="completion_media_duration">曲目时长</string>
+    <string name="completion_media_writer">作者</string>
+    <string name="completion_media_composer">作曲家</string>
+    <string name="completion_battery">电池电量</string>
+    <string name="completion_playback">播放状态</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">通过 Discord 网关登录</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">使用本地 Discord 应用登录</string>
+    <string name="paste_account_token">手动粘贴您的账户令牌</string>
+    <string name="logged_in">已登录</string>
+    <string name="logout">注销</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">应用程序 ID</string>
+    <string name="custom_application_id">自定义活动应用程序 ID</string>
+    <string name="custom_application_id_desc">替换默认 Discord 应用程序 ID</string>
+    <string name="application_id_invalid">请输入有效的应用程序 ID</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">连接方式</string>
+    <string name="rpc_connection_method_desc">选择 Kizzy 如何连接到 Discord</string>
+    <string name="currently_using">当前使用：%1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth（你的 Discord 账号）</string>
+    <string name="rpc_connection_method_local">本地 Discord 应用（无需登录）</string>
+    <string name="discord_oauth2_authorize">连接到 Discord</string>
+    <string name="discord_oauth2_authorize_desc">允许 Kizzy 在你的 Discord 个人资料上显示你的活动状态</string>
+    <string name="discord_oauth2_client_id">Discord OAuth 客户端 ID</string>
+    <string name="discord_oauth2_client_id_desc">可选的 Discord 应用程序 ID（Client ID）来自以下地址：https://discord.com/developers/applications. 留空则使用 Gateway 连接。</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC 应用 %1$s</string>
+    <string name="tap_to_authorize_app">点按以授权应用 %1$s</string>
+    <string name="authorized_app">已授权 • 应用 %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC 应用 %1$s 已授权</string>
+    <string name="authorization_failed">授权失败</string>
+    <string name="unexpected_error">意外错误：%1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">用户配置文件</string>
+    <string name="go_to_profile">前往个人资料</string>
+    <string name="user_profile_bio">关于我</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">尚无简介。</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">无法通过 Discord OAuth2 获取简介。请使用账户令牌登录以显示。</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">查看完整简介</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">收起</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">打开 RPC 预览</string>
+    <string name="user_profile_special_button">特殊按钮</string>
+    <string name="user_profile_error">无法更新用户资料：</string>
+    <string name="no_internet_user_profile">无网络连接。请稍后重试。</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">深色主题</string>
+    <string name="amoled_theme">AMOLED 主题</string>
+    <string name="follow_system">跟随系统</string>
+    <string name="dynamic_color">动态颜色</string>
+    <string name="dynamic_color_desc">应用壁纸颜色</string>
+    <string name="primary_color">主色调</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">主题样式</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">选择应用中使用的设计系统</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">设置</string>
+    <string name="setup_desc">在继续之前，建议执行必要操作，以确保应用程序的所有功能都能正常工作。</string>
+    <string name="discord_setup_title">开始之前</string>
+    <string name="discord_setup_desc">确保 Discord 允许在您的个人资料中显示你的活动。</string>
+    <string name="discord_step1_title">第 1 步：打开隐私设置</string>
+    <string name="discord_step1_content">打开 Discord 应用 → 点击你的“你”图标（头像）→ 点击“设置”(⚙️) → 向下滚动并点击“内容与社交”（旧版应用中为“活动隐私”）。</string>
+    <string name="discord_step2_title">第 2 步：开启活动分享</string>
+    <string name="discord_step2_content">找到“分享我的活动”并将其开启。在“我在何处分享活动”下，选择“在所有服务器中分享”。向下滚动到“我的服务器”，并开启你希望显示状态的服务器。</string>
+    <string name="discord_step3_title">第 3 步：检查你的在线状态</string>
+    <string name="discord_step3_content">点击你的状态（在你用户名下方），然后选择在线、空闲或请勿打扰。⚠️ 请勿使用隐身 — 当你处于隐身状态时，Discord 会隐藏 Kizzy 的活动。</string>
+    <string name="discord_tip_title">找不到“分享我的活动”？</string>
+    <string name="discord_tip_content">部分 Discord 移动版会隐藏此开关。在 Chrome 中打开 discord.com → 启用“桌面版网站” → 登录 → 设置 (⚙️) → 活动隐私 → 开启“分享我的活动”。</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">需要权限</string>
+    <string name="permission_granted">已授予</string>
+    <string name="permission_not_granted">未授予，点击允许</string>
+    <string name="grant_permission">授予权限</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">存储访问权限</string>
+    <string name="request_for_storage_access">存储访问权限是必需的，以便配置功能正常工作。请授予权限。</string>
+    <string name="text_after_permission_denied">存储访问权限对于此应用在公共目录中保存配置很重要。请授予权限。</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">通知访问权限</string>
+    <string name="usage_access">需要使用权限</string>
+    <string name="usage_access_desc">应用程序需要使用权限来获取当前运行的应用程序</string>
+    <string name="allow_usage_access">允许使用情况访问</string>
+    <string name="allow_usage_access_desc">第 2 步：打开“使用情况访问权限”设置并开启 Kizzy-Enhanced。</string>
+    <string name="usage_access_required_for_app_detection_rpc">应用程序检测 RPC 需要使用情况访问权限。请在设置中授予权限。</string>
+    <string name="post_notification">发布通知</string>
+    <string name="request_for_post_notification">授予权限以显示通知</string>
+    <string name="request_for_notification_access">应用需要通知访问权限才能提取媒体信息。在打开的设置列表中，找到并点按 \&quot;Kizzy-Enhanced\&quot;，然后启用开关。</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">电池优化</string>
+    <string name="battery_optimization_desc">让 Kizzy 在后台运行，以免 Discord 丰富在线状态过一会儿就停止</string>
+    <string name="battery_optimization_unrestricted">不受限制</string>
+    <string name="battery_optimization_restricted">受限</string>
+    <string name="background_data_usage">后台数据使用</string>
+    <string name="background_data_usage_desc">允许 Kizzy 在后台使用移动数据，以便 Rich Presence 在应用程序关闭时继续工作</string>
+    <string name="background_data_usage_allowed">允许</string>
+    <string name="background_data_usage_restricted">受限</string>
+    <string name="background_data_open_settings">打开数据设置</string>
+    <string name="background_data_settings_error">无法打开该设备上的后台数据设置</string>
+    <string name="background_data_fallback_hint">如果您的设备打开了应用程序信息，请查找后台数据、数据使用情况或电池/应用程序节电程序并允许后台活动</string>
+    <string name="use_a_vpn_desc">在您的国家/地区，没有 VPN/DPI 时 Discord 登录可能无法使用。
+        请使用 VPN/DPI 以继续。</string>
+    <string name="user_data_policy">此应用程序不收集任何用户数据</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">日志</string>
+    <string name="pause_logs">暂停日志</string>
+    <string name="resume_logs">继续日志</string>
+    <string name="filter_logs">筛选日志</string>
+    <string name="log_level_verbose">VERBOSE</string>
+    <string name="log_level_debug">DEBUG</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_warn">WARN</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="jump_to_top">跳到顶部</string>
+    <string name="jump_to_bottom">跳到底部</string>
+    <string name="save_logs_to_file">将日志保存到文件</string>
+    <string name="logs_saved_toast">日志已保存到 %1$s</string>
+    <string name="logs_save_error">保存日志失败</string>
+    <string name="tap_to_collapse">点按折叠</string>
+    <string name="app_crashed">应用程序崩溃</string>
+    <string name="share_crash_logs">分享日志</string>
+    <string name="share_crash_logs_desc">请将日志发送到 Discord 频道，并附上以下堆栈信息：</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">变更日志</string>
+    <string name="update_check_for_update">正在检查更新…</string>
+    <string name="update_no_updates_available">没有可用更新</string>
+    <string name="update_installing">正在安装…</string>
+    <string name="update_download_error">下载失败。请重试。</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">正在下载增量</string>
+    <string name="ota_stage_applying_delta">正在应用增量</string>
+    <string name="ota_stage_downloading_entry_bundle">正在下载入口包</string>
+    <string name="ota_stage_applying_entry_delta">正在应用入口增量</string>
+    <string name="ota_stage_rebuilding_apk">正在重新构建 APK</string>
+    <string name="ota_stage_downloading_update">正在下载更新</string>
+    <string name="ota_stage_verifying_checksum">正在验证校验和</string>
+    <string name="ota_update_ready">更新就绪</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) 已可安装。</string>
+    <string name="ota_reconstructed_delta">已通过 ABI 增量补丁重建并验证。</string>
+    <string name="ota_full_apk_verified">已下载完整 APK 并验证。</string>
+    <string name="ota_install">安装</string>
+    <string name="ota_update_error">更新错误</string>
+    <string name="update_status_ready">就绪</string>
+    <string name="update_status_preparing_delta">正在准备入口增量补丁...</string>
+    <string name="update_status_downloading_full">正在下载完整发布 APK...</string>
+    <string name="update_status_patched_ready">已修补的 APK 可安装</string>
+    <string name="update_status_full_ready">完整 APK 可安装</string>
+    <string name="update_status_update_ready">更新可安装</string>
+    <string name="update_status_installing">正在打开软件包安装程序...</string>
+    <string name="update_status_failed">更新失败</string>
+    <string name="update_install_delta">安装增量</string>
+    <string name="update_install_apk">安装 APK</string>
+    <string name="update_unable_launch_installer">无法启动安装程序</string>
+    <string name="update_prepare_failed">准备更新失败</string>
+    <string name="update_enable_unknown_apps">请为 Kizzy 启用“安装未知应用”，然后重试。</string>
+    <string name="update_entry_delta_fallback">入口增量安装未完成；正在下载完整 APK。</string>
+    <string name="apk_missing_or_unreadable">APK 文件缺失或无法读取：%1$s</string>
+    <string name="apk_fileprovider_error">FileProvider 路径错误：%1$s</string>
+    <string name="apk_no_installer">此设备上没有可用的 Android 软件包安装程序</string>
+    <string name="apk_permission_denied">启动 APK 安装程序时权限被拒绝</string>
+    <string name="apk_installer_launch_failed">启动 APK 安装程序失败</string>
+    <string name="apk_unknown_sources_error">无法打开未知来源应用设置</string>
+    <string name="auto_check_update">自动检查更新</string>
+    <string name="auto_check_update_desc">启动时自动检查应用新版本。</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">查看 GitHub 仓库</string>
+    <string name="github_latest_release">最新版本</string>
+    <string name="github_latest_release_desc">查找新版本和变更日志</string>
+    <string name="github_discussions">GitHub 讨论</string>
+    <string name="github_discussions_desc">提出问题、报告错误或分享反馈</string>
+    <string name="github_issue">GitHub 问题</string>
+    <string name="github_issue_desc">提交问题反馈或功能请求</string>
+    <string name="privacy_policy">隐私政策</string>
+    <string name="privacy_policy_desc">查看隐私政策</string>
+    <string name="credits">致谢</string>
+    <string name="credits_desc">感谢使用的库和贡献者</string>
+    <string name="design_credits">设计致谢</string>
+    <string name="contributors">贡献者</string>
+    <string name="drawer_subtitle_help">帮助</string>
+    <string name="drawer_faq">常见问题</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">启用 Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">用户名</string>
+    <string name="lastfm_password">密码</string>
+    <string name="lastfm_login">登录</string>
+    <string name="lastfm_logout">退出登录</string>
+    <string name="lastfm_get_token">获取令牌</string>
+    <string name="lastfm_get_session">获取会话</string>
+    <string name="lastfm_authenticated">已认证</string>
+    <string name="lastfm_not_authenticated">未认证</string>
+    <string name="lastfm_show_password">显示密码</string>
+    <string name="lastfm_hide_password">隐藏密码</string>
+    <string name="login_with_username_password">使用用户名/密码登录</string>
+    <string name="lastfm_authorize_toast">在浏览器中授权，然后点击获取会话</string>
+    <string name="lastfm_enter_credentials">请先输入用户名和密码</string>
+    <string name="lastfm_get_session_failed">Last.fm 获取会话失败：%1$s</string>
+    <string name="lastfm_login_failed">Last.fm 登录失败</string>
+    <string name="lastfm_login_failed_detail">Last.fm 登录失败：%1$s</string>
+    <string name="lastfm_logged_in">已登录 Last.fm</string>
+    <string name="lastfm_logged_in_as">已以 %1$s 身份登录 Last.fm</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">启用 Libre.fm</string>
+    <string name="librefm_api_key">Libre.fm API 密钥</string>
+    <string name="librefm_secret">Libre.fm API 密钥</string>
+    <string name="librefm_username">Libre.fm 用户名</string>
+    <string name="librefm_password">Libre.fm 密码</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">启用 ListenBrainz</string>
+    <string name="listenbrainz_user_token">用户令牌</string>
+    <string name="listenbrainz_user_token_desc">获取您的令牌：https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz 用户令牌</string>
+    <string name="listenbrainz_setup_desc">通过 AuthTabIntent 打开您的 ListenBrainz 个人资料，复制您的用户令牌，然后将其粘贴到下方。</string>
+    <string name="open_listenbrainz_profile">打开 ListenBrainz 个人资料</string>
+    <string name="connected_as">已连接为 %1$s</string>
+    <string name="verify_and_save">验证 &amp; 保存</string>
+    <string name="listenbrainz_enter_token_first">请先输入您的 ListenBrainz 用户令牌</string>
+    <string name="listenbrainz_token_saved">ListenBrainz 令牌已保存</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">显示当前队伍大小</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord 排行榜</string>
+    <string name="discord_leaderboard_desc">将排行榜发布到 Discord 频道</string>
+    <string name="discord_leaderboard_enabled">启用 Discord 排行榜</string>
+    <string name="discord_leaderboard_bot_token">机器人令牌</string>
+    <string name="discord_leaderboard_bot_token_desc">具有频道访问权限的 Discord 机器人令牌</string>
+    <string name="discord_leaderboard_channel_id">频道 ID</string>
+    <string name="discord_leaderboard_channel_id_desc">用于排行榜发布的 Discord 频道 ID</string>
+    <string name="discord_leaderboard_interval">更新间隔（分钟）</string>
+    <string name="discord_leaderboard_interval_desc">发布排行榜更新的频率</string>
+    <string name="discord_leaderboard_max_entries">最大条目数</string>
+    <string name="discord_leaderboard_max_entries_desc">每次发布的最大条目数</string>
+    <string name="discord_leaderboard_title">排行榜标题</string>
+    <string name="discord_leaderboard_title_desc">嵌入标题</string>
+    <string name="discord_leaderboard_description">描述</string>
+    <string name="discord_leaderboard_description_desc">嵌入描述</string>
+    <string name="discord_leaderboard_submit_score">提交分数</string>
+    <string name="discord_leaderboard_submit_score_desc">手动提交排行榜分数</string>
+    <string name="discord_leaderboard_connection">连接</string>
+    <string name="discord_leaderboard_embed">嵌入</string>
+    <string name="discord_leaderboard_updates">更新</string>
+    <string name="discord_leaderboard_top_entries">顶级条目</string>
+    <string name="discord_leaderboard_no_entries">尚未提交任何分数。</string>
+    <string name="discord_leaderboard_post_now">立即发布</string>
+    <string name="discord_leaderboard_post_now_desc">将当前排行榜发送到已配置的频道</string>
+    <string name="discord_leaderboard_post_success">排行榜已发布</string>
+    <string name="discord_leaderboard_post_failed">无法发布排行榜。请检查机器人令牌、频道 ID 和权限。</string>
+    <string name="discord_leaderboard_no_scores">尚无可发布的分数。</string>
+    <string name="discord_leaderboard_config_missing">添加机器人令牌和频道 ID 以开始发布</string>
+    <string name="discord_leaderboard_invalid_value">输入有效值</string>
+    <string name="discord_leaderboard_player_name">玩家名称</string>
+    <string name="discord_leaderboard_score">分数</string>
+    <string name="discord_leaderboard_game_id_optional">游戏 ID（可选）</string>
+    <string name="discord_leaderboard_score_saved">分数已提交</string>
+    <string name="discord_leaderboard_entry_points">%1$d 分</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">无法读取 Discord Gateway 事件；如有可能正在重新连接。</string>
+    <string name="api_key">API 密钥</string>
+    <string name="api_secret">API 私钥</string>
+    <string name="activity_details">活动详情</string>
+    <string name="activity_large_image">活动大图</string>
+    <string name="activity_large_text">活动大文本</string>
+    <string name="activity_name">活动名称</string>
+    <string name="activity_state">活动状态</string>
+    <string name="activity_type">活动类型</string>
+    <string name="all_rpc_modes_off">所有 RPC 模式已关闭</string>
+    <string name="app_detection">应用检测</string>
+    <string name="apply_custom_presence">应用自定义状态</string>
+    <string name="artist_album">艺术家 · 专辑</string>
+    <string name="authorize">授权</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">在浏览器中授权 Discord Rich Presence Desktop (UnOfficial)，然后单击“完成登录”。</string>
+    <string name="auto_detect">自动检测</string>
+    <string name="bot_gateway">机器人网关</string>
+    <string name="bot_gateway_is_ready">机器人网关已就绪。</string>
+    <string name="bot_activity_updated">机器人活动已更新。</string>
+    <string name="bot_token">机器人令牌</string>
+    <string name="browser_tabs">浏览器标签页</string>
+    <string name="browser_opened_waiting_for_discord_authorization">浏览器已打开。正在等待 Discord 授权...</string>
+    <string name="canceling_browser_sign_in">正在取消浏览器登录...</string>
+    <string name="channel">频道</string>
+    <string name="connect">连接</string>
+    <string name="connected_to_discord_desktop">已连接到 Discord 桌面端</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">正在连接到 Discord 网关（作为机器人）...</string>
+    <string name="connecting_to_discord_desktop">正在连接到 Discord 桌面端...</string>
+    <string name="connecting">正在连接…</string>
+    <string name="custom_rpc_applied">自定义 RPC 已应用。</string>
+    <string name="dark">深色</string>
+    <string name="desktop_rpc">桌面 RPC</string>
+    <string name="desktop_activity_updated">桌面活动已更新。</string>
+    <string name="detect_now">立即检测</string>
+    <string name="detection">检测</string>
+    <string name="detection_sources">检测来源</string>
+    <string name="disconnect">断开连接</string>
+    <string name="disconnected">已断开连接</string>
+    <string name="disconnecting">正在断开连接...</string>
+    <string name="disconnecting_1">正在断开连接…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway 已关闭连接；客户端将尝试重新连接。</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway 连接已结束。</string>
+    <string name="discord_login">使用 Discord 登录</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth 会话已过期；请重新登录。</string>
+    <string name="discord_oauth2_login_cancelled">Discord OAuth2 登录已取消。</string>
+    <string name="discord_oauth2_login_timed_out">Discord OAuth2 登录已超时。</string>
+    <string name="discord_bot_token">Discord 机器人令牌</string>
+    <string name="discord_dark">Discord 深色主题</string>
+    <string name="discord_light">Discord 浅色主题</string>
+    <string name="discord_login_was_cancelled">Discord 登录已取消。</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">每个 RPC 按钮都需要标签和 URL。</string>
+    <string name="enable_app_detection">启用应用检测</string>
+    <string name="enter_a_discord_bot_token">请输入 Discord 机器人令牌。</string>
+    <string name="enter_a_listenbrainz_user_token">请输入 ListenBrainz 用户令牌。</string>
+    <string name="enter_activity_details_or_state_before_connecting">连接前请输入活动详情或状态。</string>
+    <string name="enter_an_activity_name">请输入活动名称。</string>
+    <string name="enter_the_numeric_discord_application_id_first">首先输入数字 Discord 应用 ID。</string>
+    <string name="field_urls">字段 URL</string>
+    <string name="finish_sign_in">完成登录</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">请先完成浏览器中打开的授权。</string>
+    <string name="follow_system_language">跟随系统语言</string>
+    <string name="idle_press_detect_now">空闲 — 点击“立即检测”</string>
+    <string name="last_fm_api_key">Last.fm API 密钥</string>
+    <string name="last_fm_api_secret">Last.fm API 密文</string>
+    <string name="libre_fm_api_key">Libre.fm API 密钥</string>
+    <string name="libre_fm_api_secret">Libre.fm API 密文</string>
+    <string name="light">浅色</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz 不使用此授权流程。</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz 令牌已保存。</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz 使用用户令牌而非浏览器授权。</string>
+    <string name="listening_to_music">正在听音乐</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">已以机器人身份登录。令牌已加密存储在操作系统凭据存储中。</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">已登出；保存的机器人凭据已删除。</string>
+    <string name="logging_out">正在登出…</string>
+    <string name="login">登录</string>
+    <string name="login_with_discord">使用 Discord 登录</string>
+    <string name="media_players">媒体播放器</string>
+    <string name="media_detection">媒体检测</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">媒体时间线超过了 Discord 的时间戳限制。</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — Kizzy Enhanced 的桌面复刻版。</string>
+    <string name="native_now_playing">原生播放中</string>
+    <string name="no_about_me_text_is_set_on_this_account">此账号未设置关于我的文本。</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">未设置自定义头像或个人资料横幅。</string>
+    <string name="no_media_detected_yet">尚未检测到媒体。</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">未检测到媒体。请在受支持的应用或浏览器中播放内容。</string>
+    <string name="not_connected">未连接</string>
+    <string name="not_connected_1">未连接。</string>
+    <string name="not_logged_in">未登录</string>
+    <string name="not_signed_in">未登录</string>
+    <string name="numeric_application_id">数字应用 ID</string>
+    <string name="open">打开</string>
+    <string name="open_sign_in_link">打开登录链接</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord 登录链接已在您的浏览器中打开。</string>
+    <string name="opening_browser">正在打开浏览器…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">播放位置不能超过曲目时长。</string>
+    <string name="profile">个人资料</string>
+    <string name="profile_artwork_loaded_from_discord">个人资料图片已从 Discord 加载。</string>
+    <string name="rpc_settings">RPC 设置</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC 按钮 URL 必须使用 HTTP 或 HTTPS。</string>
+    <string name="remember_bot_token">记住机器人令牌</string>
+    <string name="reset_to_english">重置为英语</string>
+    <string name="save_token">保存令牌</string>
+    <string name="saving">保存中…</string>
+    <string name="scanning_for_media">正在扫描媒体…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling 需要曲目标题和艺术家。</string>
+    <string name="show_album_name">显示专辑名称</string>
+    <string name="show_artist_name">显示艺术家名称</string>
+    <string name="sign_in_again_to_load_discord_profile_details">请重新登录以加载 Discord 个人资料详细信息。</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">已退出 Discord；OAuth2 令牌已撤销。</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">已退出。未找到已保存的 OAuth2 会话。</string>
+    <string name="signing_out_of_discord">正在退出 Discord...</string>
+    <string name="signing_out">正在退出…</string>
+    <string name="starting_discord_oauth2_login">正在启动 Discord OAuth2 登录...</string>
+    <string name="system_default">系统默认</string>
+    <string name="update_presence">更新状态</string>
+    <string name="user_token">用户令牌</string>
+    <string name="asset_key_or_url">资产密钥或 URL</string>
+    <string name="hover_text">悬停文本</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings 令牌</string>
+</resources>

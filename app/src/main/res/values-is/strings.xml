@@ -1,0 +1,770 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">Velkomin(n)</string>
+    <string name="features">Eiginleikar</string>
+    <string name="account">Notandaaður</string>
+    <string name="display">Sýna</string>
+    <string name="about">Um</string>
+    <string name="settings">Stillingar</string>
+    <string name="advanced_settings">Ítarlegar stillingar</string>
+    <string name="general_settings">Almennt</string>
+    <string name="language">Tungumál</string>
+    <string name="version">Útgáfa</string>
+    <string name="more">Meira</string>
+    <string name="coming_soon">Kemur fljótlega</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">Kveikt</string>
+    <string name="state_off">Slökkt</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">Já</string>
+    <string name="cancel">Hætta við</string>
+    <string name="confirm">Staðfesta</string>
+    <string name="save">Vista</string>
+    <string name="delete">Eyða</string>
+    <string name="clear">Hreinsa</string>
+    <string name="clear_all_fields">Hreinsa öll svæðin</string>
+    <string name="copy">Afrita</string>
+    <string name="copied_to_clipboard">Afritað á klippiborð</string>
+    <string name="paste">Líma</string>
+    <string name="update">Uppfæra</string>
+    <string name="restart">Endurræsa</string>
+    <string name="stop">Stöðva</string>
+    <string name="exit">Hætta</string>
+    <string name="skip">Sleppa</string>
+    <string name="search">Leita</string>
+    <string name="search_placeholder">Leita…</string>
+    <string name="selected">Valið</string>
+    <string name="are_you_sure">Ertu viss?</string>
+    <string name="retry">Reyndu aftur</string>
+    <string name="learn_more">Læra meira</string>
+    <string name="mandatory">Skyldandi</string>
+    <string name="optional">Valfrjálst</string>
+    <string name="auto_scroll">Sjálfkrafið skrunið</string>
+    <string name="compact_mode">Þjappað stilling</string>
+    <string name="developer_mode">Þróunarhamur</string>
+    <string name="idling_notification">Hegða ekki…</string>
+    <string name="no_internet_connection">Engin nettenging</string>
+    <string name="unknown_error">Óvænt villa kom fyrir</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">Bæta við RPC</string>
+    <string name="home_add_rpc_tooltip">Bæta við nýrri RPC-færslu (miðlun, handvirkt eða sérsniðið)</string>
+    <string name="add_rpc_select_type">Veldu RPC-tegund:</string>
+    <string name="choose_rpc">Veldu RPC</string>
+    <string name="rich_presence_active">Rich Presence virkt</string>
+    <string name="stop_rpc">Stöðva RPC</string>
+    <string name="stop_rpc_toast">Öll þjónusta stöðvað</string>
+    <string name="service_enabled">Þjónusta virk</string>
+    <string name="hide_on_pause">Fela RPC þegar í bið</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">Greining forrita RPC</string>
+    <string name="app_detection_rpc_details">Kizzy gerir þér kleift að deila núverandi athöfn þinni á Discord með því að greina hvaða forrit þú ert að nota á tækinu þínu með greiningu forrita RPC.</string>
+    <string name="enable_app_detection_rpc">Kveikja á greiningu forrita RPC</string>
+    <string name="start_app_detection_rpc">Ræsa greiningu forrita RPC</string>
+    <string name="start_app_detection_rpc_toast">Greining forrita RPC hófst</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">Miðla RPC</string>
+    <string name="media_rpc_details">Notar núverandi margmiðlunarsamsetningu þína fyrir Discord með Media RPC.</string>
+    <string name="enable_media_rpc">Kveikja á Media RPC</string>
+    <string name="start_media_rpc">Ræsa Media RPC</string>
+    <string name="start_media_rpc_toast">Media RPC hófst</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">Sérsniðið RPC</string>
+    <string name="custom_rpc_details">Gerir kleift að búa til sérsniðna ríka nærveru með Custom RPC.</string>
+    <string name="enable_custom_rpc">Kveikja á Custom RPC</string>
+    <string name="start_custom_rpc_toast">Custom RPC hófst</string>
+    <string name="custom_rpc_running">Custom RPC er í gangi</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">Gerir kleift að setja Discord-nærveru með fyrirfram skilgreindum stillingum og Console RPC.</string>
+    <string name="enable_console_rpc">Kveikja á Console RPC</string>
+    <string name="start_console_rpc_toast">Console RPC hófst</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">Handvirkt RPC</string>
+    <string name="manual_rpc_details">Skipta á milli greiningar forrita RPC og Media RPC.</string>
+    <string name="enable_manual_rpc">Kveikja á Manual RPC</string>
+    <string name="start_manual_rpc">Ræsa Manual RPC</string>
+    <string name="start_manual_rpc_toast">Manual RPC hófst</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">Ræsa appinu núna</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">Heiti: heiti leiks eða forrits</string>
+    <string name="activity_type_label">Tegund: hvað leikmaðurinn er að gera (t.d., “Spilar”, “Horfir á”, “Hlýðir á”)</string>
+    <string name="custom_activity_type_desc">Yfirskrifar sjálfgefdna tegund athafnar. Virkar aðeins fyrir
+        margmiðlun og tilrauna-RPC</string>
+    <string name="activity_type_invalid">Sláðu inn gilda tegund athafnar (0-5, utan 4)</string>
+    <string name="activity_type_not_rich_presence">Sérstök staða (4) og Hang-staða (6) birtast ekki sem spjöld með ríkri nærveru</string>
+    <string name="activity_details_label">Nánar: aðal lýsing</string>
+    <string name="enter_details">Sláðu inn nánari upplýsingar</string>
+    <string name="activity_state_label">Ástand: annarleg staða</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">Spilar leik</string>
+    <string name="activity_listening_title">Hlýðir á %1$s</string>
+    <string name="activity_watching_title">Bíður á %1$s</string>
+    <string name="activity_competiting_title">Ér í samkeppni við %1$s</string>
+    <string name="activity_competitive">Keppni</string>
+    <string name="activity_streaming_title">Streymir á %1$s</string>
+    <string name="activity_type_playing">Spilar</string>
+    <string name="activity_type_streaming">Útsending</string>
+    <string name="activity_type_listening">Hlýðir</string>
+    <string name="activity_type_watching">Horfir</string>
+    <string name="activity_type_custom_status">Sérsniðin staða</string>
+    <string name="activity_type_competing">Keppir</string>
+    <string name="activity_type_hang_status">Hang-staða</string>
+    <string name="activity_type_auto">Sjálfkrafa</string>
+    <string name="activity_fallback_music">tónlist</string>
+    <string name="activity_fallback_video">myndskeið</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">Sjálfkrafa · %1$s</string>
+    <string name="auto_detect_activity_type">Greining virknistegundar</string>
+    <string name="auto_detect_activity_type_desc">Tónlistarforrit greinast sem tónlist og myndbandsforrit sem myndband, svo YouTube Music er ekki lengur sýnt sem leikur. Tegund sem valin er fyrir eitt forrit hefur alltaf forgang.</string>
+    <string name="activity_type_fallback_desc">Notað fyrir forrit sem eru ekki þekkt, og fyrir hvert forrit þegar sjálfvirk greiningu er slökkt.</string>
+    <string name="custom_activity_status">Sérstök staða athafnar</string>
+    <string name="custom_activity_status_desc">Sérstök staða tekur fram yfir sjálfgefni stöðu</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">Á netkerfi</string>
+    <string name="status_idle">Hegða ekki</string>
+    <string name="status_dnd">Ónáðgaðu ekki</string>
+    <string name="status_invisible_offline">Ósýnilegt og sýnt sem utan netkerfis</string>
+    <string name="status_offline">Utan netkerfis</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">Hópur: sýnir stærð og getu hóps</string>
+    <string name="party_max">Hámarksstærð hóps</string>
+    <string name="user_profile_party">(%1$d af %2$d)</string>
+    <string name="party_invalid_number">Stærð hóps verður að vera heiltölur</string>
+    <string name="party_less_than_zero">Stærð hóps verður að vera meiri en núll</string>
+    <string name="party_greater_than_max">Núverandi stærð hóps má ekki fara yfir hámarksstærð</string>
+    <string name="party_max_cannot_be_empty">Hámarksstærð hóps má ekki vera tóm</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">Kveikja á tímasetningar</string>
+    <string name="activity_start_timestamps">Upphafstími</string>
+    <string name="activity_stop_timestamps">Endatími</string>
+    <string name="start_timestamp_ms">Upphafstími (í millisekúndum)</string>
+    <string name="end_timestamp_ms">Lokatími (í millisekúndum)</string>
+    <string name="timestamp_mode">Tímasetningar</string>
+    <string name="timestamp_mode_default">Miðill / Forrit (sjálfgefið)</string>
+    <string name="timestamp_mode_current">Sama og núverandi klukkustund dags</string>
+    <string name="timestamp_mode_custom">Sérstakt</string>
+    <string name="time_elapsed">%1$s liðið</string>
+    <string name="time_left">%1$s eftir</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">Pallur athafnar</string>
+    <string name="platform_none_desktop">Ekkert (skjáborð)</string>
+    <string name="platform_desktop">Skjáborð</string>
+    <string name="platform_web">Vefur</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC hnappir</string>
+    <string name="button1_label">Texti á hnappi 1</string>
+    <string name="button1_url">URL hnappa 1</string>
+    <string name="button2_label">Texti á hnappi 2</string>
+    <string name="button2_url">URL hnappa 2</string>
+    <string name="activity_button_max_character">Hámarksgrens í stöfum er 31</string>
+    <string name="use_custom_buttons">Notaðu eigin hnappi</string>
+    <string name="use_custom_buttons_desc">Nota fyrirfram skilgreinda hnappa fyrir RPC margmiðlunar og greiningar forrita RPC</string>
+    <string name="stream_url">Streymisvefslóð</string>
+    <string name="stream_url_info">Aðeins slóðir frá https://twitch.tv/ og https://youtube.com/ virka.</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">Vefslóð smáatriða</string>
+    <string name="rpc_state_url">Vefslóð stöðu</string>
+    <string name="rpc_large_url">Vefslóð stórrar myndar</string>
+    <string name="rpc_small_url">Vefslóð lítillar myndar</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">Stórt mynd af athafninni</string>
+    <string name="small_image">Lítið mynd af athafninni</string>
+    <string name="large_text">Stór texti af athafninni</string>
+    <string name="small_text">Lítill texti af athafninni</string>
+    <string name="browse_files">Fletta í skrár</string>
+    <string name="upload_image">Hlaða upp mynd</string>
+    <string name="show_cover_art">Sýna umslag</string>
+    <string name="show_cover_art_desc">Sýna albúmsumslagið sem stóra mynd</string>
+    <string name="rpc_hide_cover_art">Fela umslagsmyndir</string>
+    <string name="rpc_hide_cover_art_desc">Sýna aðeins texta í öllum RPC-tegundum (margmiðlun, sérsniðið, leikjatölva, tilraunir). Umslagsmyndir birtast ekki á Discord.</string>
+    <string name="rpc_default_cover_art_large">Sjálfgefin stór umslagsmynd</string>
+    <string name="rpc_default_cover_art_large_desc">Vefslóð myndar til nota sem stór umslagsmynd þegar tilkynningin er án umslagsmyndar</string>
+    <string name="rpc_default_cover_art_small">Sjálfgefin lítil umslagsmynd</string>
+    <string name="rpc_default_cover_art_small_desc">Vefslóð myndar til nota sem lítil umslagsmynd þegar tilkynningin er án umslagsmyndar</string>
+    <string name="use_low_res_icon">Notaðu myndir í lágri upplausn</string>
+    <string name="use_low_res_icon_desc">Notaðu táknmynd forrits með lægri upplausn til birtingar á RPC (kveiktu
+        á þessu ef RPC hrynur). Þessi stilling verður einnig notuð fyrir forrit.</string>
+    <string name="delete_saved_icon_urls">Eyða vistaðum táknum á táknum</string>
+    <string name="delete_saved_icon_urls_desc">Eyddu vefslóðum táknmynda forrita sem vistaðar eru í staðbundnum skrám (Notaðu
+        þetta aðeins þegar þörf krefur, því það sendir myndir aftur til Discord-þjóna, sem eyðir meira
+        gögnum)</string>
+    <string name="use_imgur_desc">Notaðu Imgur sem valkost myndarpróksi.</string>
+    <string name="set_imgur_client_id">Settu Imgur biðlarauðkenni</string>
+    <string name="set_imgur_client_id_desc">Ef myndir birtast ekki með Imgur geturðu reynt að
+        stilla eigið auðkenni biðlara</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Forsýnd RPC</string>
+    <string name="config_name">Nafn stillingar</string>
+    <string name="config_name_empty">Nafn stillingar má ekki vera tómt</string>
+    <string name="load_config">Hlaða úr skráum</string>
+    <string name="save_config">Vista stillingu</string>
+    <string name="delete_configs">Eyða stillingu</string>
+    <string name="share_config">Deildu stillingu</string>
+    <string name="select_a_config">Veldu stillingu</string>
+    <string name="configs_directory">Mappa stillinga</string>
+    <string name="custom_rpc_directory">Mappa til að vista Custom RPC stillingar</string>
+    <string name="select_directory">Veldu möppu</string>
+    <string name="saved_config_toast">&quot;%1$s&quot; vistað með góðum árangri</string>
+    <string name="error_saving_config_toast">Villa við að vista stillingu</string>
+    <string name="delete_config_successfully_toast">%1$s var eytt</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">Setja stillingar fyrri keyrslu í
+        sérsniðna RPC-reiti</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">Setja sjálfkrafa reiti í sérsniðið RPC
+        úr síðustu keyrslu</string>
+    <string name="copy_to_custom_rpc">Afrita í sérsniðið RPC</string>
+    <string name="copy_to_custom_rpc_desc">Afrita núverandi margmiðlunar-/handvirka nærveru í ritil fyrir sérsniðið RPC</string>
+    <string name="copied_to_custom_rpc">Afritað í stillingu fyrir sérsniðið RPC</string>
+    <string name="copy_to_custom_rpc_no_presence">Engin nærvera til að afrita</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">RPC-tafla</string>
+    <string name="custom_rpc_board_open">Opna RPC-töflu</string>
+    <string name="custom_rpc_board_open_desc">Stjórna og virkja sérsniðnar nærverutöflur</string>
+    <string name="custom_rpc_board_add">Bæta við töflu</string>
+    <string name="custom_rpc_board_edit">Breyta töflu</string>
+    <string name="custom_rpc_board_delete">Eyða töflu</string>
+    <string name="custom_rpc_board_activate">Virkja</string>
+    <string name="custom_rpc_board_deactivate">Slökkva</string>
+    <string name="custom_rpc_board_label">Merki töflunnar</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">Sérsniðið RPC</string>
+    <string name="rpc_tab_console_presets">RPC leikjatölvu</string>
+    <string name="rpc_tab_console_presets_desc">Veldu forupreinstillingu til að setja Console RPC fljótt upp. Þú getur fínstilt hvert gildi síðar á Custom RPC flipanum.</string>
+    <string name="rpc_tab_back_to_settings">Til baka á Custom RPC stillingum</string>
+    <string name="console_options_title">Valkostir fyrir RPC leikjatölvu</string>
+    <string name="console_presets_title">Stillingar</string>
+    <string name="console_games_title">Leikir</string>
+    <string name="console_preset_games">Fyrirstillt leiki</string>
+    <string name="console_detected">Greint</string>
+    <string name="console_detected_in_game">Í leik</string>
+    <string name="console_detected_games">Greindir leikir</string>
+    <string name="console_detected_hint">Ýttu til að nota þennan leik fyrir Console RPC</string>
+    <string name="console_game_selected">%1$s valið fyrir RPC leikjatölvu</string>
+    <string name="console_auto_detect">Greining DroidDeck / Eden</string>
+    <string name="console_include_spoofed">Lokaðu falsbyggingum</string>
+    <string name="console_preset_name">Heiti stillingar</string>
+    <string name="console_preset_new">Ný stilling</string>
+    <string name="console_preset_edit">Breyta stillingu</string>
+    <string name="console_preset_applied">Stilling sett</string>
+    <string name="console_preset_delete_title">Eyða stillingu?</string>
+    <string name="console_preset_delete_desc">Stillingin verður fjarlægð af listanum. Ekki er hægt að eyða innbyggðum stillingum.</string>
+    <string name="console_preset_embedded">Innbyggt</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">Val á forriti</string>
+    <string name="app_preferences">App stillingar</string>
+    <string name="app_preferences_desc">Veldu hvaða forrit eru virk fyrir Manual RPC</string>
+    <string name="turn_on_all_apps">Kveikja á öllum forritum</string>
+    <string name="turn_on_all_apps_desc">Kveikja á RPC margmiðlunar fyrir öll forrit</string>
+    <string name="turn_off_all_apps">Slökkva á öllum forritum</string>
+    <string name="turn_off_all_apps_desc">Slökkva á RPC margmiðlunar fyrir öll forrit</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">Kveikja á nafn listamaðar</string>
+    <string name="enable_album_name">Kveikja á albúmsnafni</string>
+    <string name="show_app_icon">Sýna forritstákn</string>
+    <string name="show_channel_icon">Sýna tákn rásar</string>
+    <string name="show_channel_icon_desc">Sýna myndbands- eða rásartákn sem litla mynd (aðeins fyrir myndbönd/tónlist frá einni rás)</string>
+    <string name="show_playback_state">Sýna afspilunarstöðu</string>
+    <string name="show_song_as_title">Sýna lag sem titil</string>
+    <string name="show_app_name_in_details">Sýna heiti forrits í smáatriðum</string>
+    <string name="show_app_name_in_details_desc">Bæta \&quot; • heiti forrits\&quot; við smáatriðalínuna (línu 2) í nærveru RPC margmiðlunar</string>
+    <string name="media_rpc_use_apps_rpc">Sýna forrit og leiki</string>
+    <string name="media_rpc_use_apps_rpc_desc">Þegar engin miðill er að spila skaltu sýna opna forritið eða leikinn sem Discord-athöfnina þína</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Bæta við miðla hnappi</string>
+    <string name="use_youtube_button_desc">Bæta sjálfkrafa við smellanlegum hnappi (YouTube, Spotify,
+        Apple Music, Deezer, SoundCloud, StreetVoice, YMusic) þegar miðill er spilaður</string>
+    <string name="link_to_artist_channel">Tengill á rás listamaðar</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Leyfa Manual RPC að greina keyrandi forrit</string>
+    <string name="manual_rpc_detect_media">Leyfa Manual RPC að greina efnisafspilun</string>
+    <string name="manual_rpc_detect_artist">Leyfa handvirku RPC að sýna nafn listamanns</string>
+    <string name="manual_rpc_detect_album">Leyfa handvirku RPC að sýna nafn plötunnar</string>
+    <string name="manual_rpc_title_toggle">Titill</string>
+    <string name="manual_rpc_title_toggle_desc">Sýna upplýsingar um lag í titli athafnar
+        í stað heitis forrits</string>
+    <string name="title_source_song">Nafn lags</string>
+    <string name="title_source_artist">Listamaður</string>
+    <string name="rpc_settings_button_configs">Hnappastilling fyrir Media og AppDetection RPC</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">Heiti forrits</string>
+    <string name="completion_app_name_detected">Nafn greindra forrits</string>
+    <string name="completion_media_title">Titill lags/myndskeiðs</string>
+    <string name="completion_media_artist">Aðal listamaður</string>
+    <string name="completion_media_author">Aðalhöfundur</string>
+    <string name="completion_media_album">Nafn albúms</string>
+    <string name="completion_media_album_artist">Listamaður albúms</string>
+    <string name="completion_media_duration">Lengd lags</string>
+    <string name="completion_media_writer">Textahöfundur</string>
+    <string name="completion_media_composer">Tónsetningarmaður</string>
+    <string name="completion_battery">Staða rafhlaða</string>
+    <string name="completion_playback">Staða afspilunar</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">Innskráning í Discord Gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">Innskráning í staðbundnum Discord forriti</string>
+    <string name="paste_account_token">Límdu auðkenni reiknings handvirkt</string>
+    <string name="logged_in">Innskráð</string>
+    <string name="logout">Skrá út</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">Forritsauðkenni</string>
+    <string name="custom_application_id">Sérstokkt Discord forritsauðkenni</string>
+    <string name="custom_application_id_desc">Sérstokkt auðkenni tekur fram yfir sjálfgefið auðkenni</string>
+    <string name="application_id_invalid">Sláðu inn gilt forritsauðkenni</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">Tengingarháttur</string>
+    <string name="rpc_connection_method_desc">Veldu hvernig Kizzy tengist Discord</string>
+    <string name="currently_using">Nota nú: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (Discord aðgangurinn þinn)</string>
+    <string name="rpc_connection_method_local">Staðbundin Discord-app (án innskráningar)</string>
+    <string name="discord_oauth2_authorize">Tengjast Discord</string>
+    <string name="discord_oauth2_authorize_desc">Leyfðu Kizzy að sýna virkni þína á Discord profilinu þínu</string>
+    <string name="discord_oauth2_client_id">Discord OAuth auðkenni biðlara</string>
+    <string name="discord_oauth2_client_id_desc">Valfrjálst Discord Application ID (Client ID) frá https://discord.com/developers/applications. Skildu eftir autt til að nota Gateway tengingu.</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC forrit %1$s</string>
+    <string name="tap_to_authorize_app">Ýttu til að heimilda forrit %1$s</string>
+    <string name="authorized_app">Heimilað • forrit %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC forrit %1$s heimilað</string>
+    <string name="authorization_failed">Heimildun mistókst</string>
+    <string name="unexpected_error">Óvænt villa: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">Notandasnið</string>
+    <string name="go_to_profile">Fara á notandasnið</string>
+    <string name="user_profile_bio">UM MIG</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">Engin æviágrip enn.</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">Æviágrip er ekki í boði í gegnum Discord OAuth2. Skráðu þig inn með auðkenni reiknings til að birta það.</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">Sjá fullt æviágrip</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">Sýna minna</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">Opna RPC-forskoðun</string>
+    <string name="user_profile_special_button">Sérstakur hnappur</string>
+    <string name="user_profile_error">Ekki tókst að uppfæra notandasnið:</string>
+    <string name="no_internet_user_profile">Engin nettenging. Reyndu seinna.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">Dökkt þema</string>
+    <string name="amoled_theme">AMOLED þema</string>
+    <string name="follow_system">Fylgja kerfinu</string>
+    <string name="dynamic_color">Líflegt lit</string>
+    <string name="dynamic_color_desc">Beita litum úr bakgrunni</string>
+    <string name="primary_color">Aðallitur</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">Stíll þema</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">Veldu hönnunarkerfið sem notað er í öllu forritinu</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">Uppsetning</string>
+    <string name="setup_desc">Áður en haldið er áfram er mælt með því að gera nauðsynlegar
+        aðgerðir til að tryggja að allir eiginleikar forritsins virki.</string>
+    <string name="discord_setup_title">Áður en þú byrjar</string>
+    <string name="discord_setup_desc">Gakktu úr skugga um að Discord leyfi þér að sýna virkni þína á snöf profileinu þínu.</string>
+    <string name="discord_step1_title">Skref 1: Opnaðu einkalagstillingar</string>
+    <string name="discord_step1_content">Opnaðu Discord appið → ýttu á þín tákn (mynd af prófíl) → ýttu á Settings (⚙️) → skrunaðu niður og ýttu á Content &amp; Social (eða Activity Privacy á eldri útgáfum appiðs).</string>
+    <string name="discord_step2_title">Skref 2: Kveiktu á deilingu virkni</string>
+    <string name="discord_step2_content">Finndu Share my activity og kveiktu á því. Undir Where I Share Activity veldu Share in all servers. Skrunaðu niður að My Servers og kveiktu á þeim miðlarþjónum þar sem þú vilt að staða þín sjáist.</string>
+    <string name="discord_step3_title">Skref 3: Athugaðu stöðu þína á neti</string>
+    <string name="discord_step3_content">Ýttu á stöðuna þína (undir notandanafninu þínu) og veldu Á neti, Hegða ekki eða Neyrðu á rökkun. ⚠️ Ekki nota Ósýnilegt — Discord felur Kizzy virkni þegar þú ert Ósýnilegur.</string>
+    <string name="discord_tip_title">Finnst ekki "Share my activity"?</string>
+    <string name="discord_tip_content">Sumar farsíður Discord skrúla þennan rofa. Opnaðu discord.com í Chrome → kveiktu á Desktop site → skráðu inn → Settings (⚙️) → Activity Privacy → kveiktu á Share my activity.</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">Leyfi nauðsynlegt</string>
+    <string name="permission_granted">Veitt</string>
+    <string name="permission_not_granted">Ekki veitt, ýttu til að veita</string>
+    <string name="grant_permission">Veita heimild</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">Aðgangur að geymslu</string>
+    <string name="request_for_storage_access">Leyfi fyrir geymslu er nauðsynlegt til að stillingarnar
+        virki. Vinsamlegast veittu leyfið.</string>
+    <string name="text_after_permission_denied">Aðgangur að geymslu er mikilvægur til að forritið geti vistað
+        stillingar í opinberum möppum. Vinsamlegast veittu leyfið.</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">Leyfi fyrir tilkynningum</string>
+    <string name="usage_access">Aðgangur að notkun nauðsynlegur</string>
+    <string name="usage_access_desc">Forritið þarf aðgang að notkun til að finna hvaða forrit er keypt í dag</string>
+    <string name="allow_usage_access">Leyfa aðgang að notkun</string>
+    <string name="allow_usage_access_desc">Skref 2: Opnaðu stillingar fyrir aðgang að notkun og kveiktu á Kizzy-Enhanced.</string>
+    <string name="usage_access_required_for_app_detection_rpc">Aðgangur að notkun er nauðsynlegur fyrir greiningu forrita RPC. Vinsamlegast veittu hann í stillingum.</string>
+    <string name="post_notification">Bóka tilkynningu</string>
+    <string name="request_for_post_notification">Veitu heimild til að sýna tilkynningu</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">Hagræðing rafhlöðu</string>
+    <string name="battery_optimization_desc">Haltu Kizzy keyrandi í bakgrunni þannig að rík nærvera Discord stöðvast ekki eftir smá stund</string>
+    <string name="battery_optimization_unrestricted">Ótakmarkað</string>
+    <string name="battery_optimization_restricted">Takmarkað</string>
+    <string name="background_data_usage">Notkun bakgrunnsgagna</string>
+    <string name="background_data_usage_desc">Leyfðu Kizzy að nota farsímagögn í bakgrunni svo Rich Presence haldi áfram að virka á meðan appið er lokað</string>
+    <string name="background_data_usage_allowed">Leyfilegt</string>
+    <string name="background_data_usage_restricted">Takmörkuð</string>
+    <string name="background_data_open_settings">Opnaðu gagnastillingar</string>
+    <string name="background_data_settings_error">Ekki er hægt að opna bakgrunnsgagnastillingar á þessu tæki</string>
+    <string name="background_data_fallback_hint">Ef tækið þitt opnaði forritaupplýsingar skaltu leita að bakgrunnsgögnum, gagnanotkun eða rafhlöðusparnaði / rafhlöðusparnaði og leyfa bakgrunnsvirkni</string>
+    <string name="use_a_vpn_desc">Innskráning á Discord gæti ekki virkað í landinu þínu án VPN/DPI. Vinsamlegast notaðu VPN/DPI til að halda áfram.</string>
+    <string name="user_data_policy">Þetta forrit safnar ekki notendaupplýsingum</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">Skrár</string>
+    <string name="pause_logs">Gera hlé á skrám</string>
+    <string name="resume_logs">Hætta hléi á skrám</string>
+    <string name="filter_logs">Sía skrár</string>
+    <string name="log_level_verbose">Ítarlegt</string>
+    <string name="log_level_debug">Villuleit</string>
+    <string name="log_level_info">Upplýsing</string>
+    <string name="log_level_warn">Viðvörun</string>
+    <string name="log_level_error">Villa</string>
+    <string name="jump_to_top">Fara efst</string>
+    <string name="jump_to_bottom">Fara neðst</string>
+    <string name="save_logs_to_file">Vista skrár í skrá</string>
+    <string name="logs_saved_toast">Skrár vistaðar í %1$s</string>
+    <string name="logs_save_error">Ekki tókst að vista skrár</string>
+    <string name="tap_to_collapse">Smelltu til að fella saman</string>
+    <string name="app_crashed">Appið hrundi</string>
+    <string name="share_crash_logs">DEILDU SKRÁNUM</string>
+    <string name="share_crash_logs_desc">Vinsamlegast sendu annálana í Discord-rás með eftirfarandi
+        stefnulísu :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">Breytingarskrá</string>
+    <string name="update_check_for_update">Athuga með uppfærslu…</string>
+    <string name="update_no_updates_available">Engin uppfærsla í boði</string>
+    <string name="update_installing">Setur upp…</string>
+    <string name="update_download_error">Niðurhal tókst ekki. Reyndu aftur.</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Sækir delta</string>
+    <string name="ota_stage_applying_delta">Beitir delta</string>
+    <string name="ota_stage_downloading_entry_bundle">Sækir upphafspakka</string>
+    <string name="ota_stage_applying_entry_delta">Beitir delta á upphafspakka</string>
+    <string name="ota_stage_rebuilding_apk">Endurbyggir APK</string>
+    <string name="ota_stage_downloading_update">Sækir uppfærslu</string>
+    <string name="ota_stage_verifying_checksum">Staðfestir prófunarsummu</string>
+    <string name="ota_update_ready">Uppfærsla tilbúin</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) er tilbúið til uppsetningar.</string>
+    <string name="ota_reconstructed_delta">Endurbyggt með ABI delta-plástri &amp; staðfest.</string>
+    <string name="ota_full_apk_verified">Heilt APK sótt &amp; staðfest.</string>
+    <string name="ota_install">Setja upp</string>
+    <string name="ota_update_error">Villa við uppfærslu</string>
+    <string name="update_status_ready">Tilbúið</string>
+    <string name="update_status_preparing_delta">Undirbýr delta-plástur...</string>
+    <string name="update_status_downloading_full">Sækir fullt uppfærslu-APK...</string>
+    <string name="update_status_patched_ready">Plástrað APK tilbúið til uppsetningar</string>
+    <string name="update_status_full_ready">Heilt APK tilbúið til uppsetningar</string>
+    <string name="update_status_update_ready">Uppfærsla tilbúin til uppsetningar</string>
+    <string name="update_status_installing">Opnar uppsetjara...</string>
+    <string name="update_status_failed">Uppfærsla mistókst</string>
+    <string name="update_install_delta">Setja upp delta</string>
+    <string name="update_install_apk">Setja upp APK</string>
+    <string name="update_unable_launch_installer">Gat ekki ræst uppsetjara</string>
+    <string name="update_prepare_failed">Mistókst að undirbúa uppfærslu</string>
+    <string name="update_enable_unknown_apps">Vinsamlegast kveiktu á \'Setja upp óþekkt forrit\' fyrir Kizzy og reyndu aftur.</string>
+    <string name="update_entry_delta_fallback">Uppsetning upphafspakka með delta kláraðist ekki; sækir heilt APK.</string>
+    <string name="apk_missing_or_unreadable">APK skrá vantar eða er ólæsileg: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider slóðarvilla: %1$s</string>
+    <string name="apk_no_installer">Enginn Android pakkningasetjari í boði á þessu tæki</string>
+    <string name="apk_permission_denied">Heimild neitað við ræsingu APK uppsetjara</string>
+    <string name="apk_installer_launch_failed">Mistókst að ræsa APK uppsetjara</string>
+    <string name="apk_unknown_sources_error">Gat ekki opnað stillingar óþekktra forrita</string>
+    <string name="auto_check_update">Sjálfvirk leit að uppfærslu</string>
+    <string name="auto_check_update_desc">Athugar nýjar útgáfur forritsins sjálfkrafa við ræsingu.</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">README</string>
+    <string name="github_readme_desc">Skoðaðu GitHub geymið</string>
+    <string name="github_latest_release">&quot;Nýjasta útgáfa &quot;</string>
+    <string name="github_latest_release_desc">Leitaðu að nýrri útgáfu og breytingarskrá</string>
+    <string name="github_discussions">GitHub umræður</string>
+    <string name="github_discussions_desc">Spurðu spurninga, tilgreindu villur eða deildu viðbrögðum</string>
+    <string name="github_issue">GitHub-mál</string>
+    <string name="github_issue_desc">Sendu mál fyrir villu eða nýja eiginleika</string>
+    <string name="privacy_policy">Persónuverndarstefna</string>
+    <string name="privacy_policy_desc">Skoðaðu persónuverndarstefnuna</string>
+    <string name="credits">Viðskipti</string>
+    <string name="credits_desc">Viðskipti til notaðra bókasafna og þátttakenda</string>
+    <string name="design_credits">Hönnun viðskipti</string>
+    <string name="contributors">Þátttakendur</string>
+    <string name="drawer_subtitle_help">HJÁLP</string>
+    <string name="drawer_faq">Algengar spurningar</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Virkja Last.fm</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">Notandanafn</string>
+    <string name="lastfm_password">Lykilorð</string>
+    <string name="lastfm_login">Skrá inn</string>
+    <string name="lastfm_logout">Skrá út</string>
+    <string name="lastfm_get_token">Fá auðkenni</string>
+    <string name="lastfm_get_session">Fá lotu</string>
+    <string name="lastfm_authenticated">Auðkennt</string>
+    <string name="lastfm_not_authenticated">Ekki auðkennt</string>
+    <string name="lastfm_show_password">Sýna lykilorð</string>
+    <string name="lastfm_hide_password">Fela lykilorð</string>
+    <string name="login_with_username_password">Skrá inn með notandanafni/lykilorði</string>
+    <string name="lastfm_authorize_toast">Heimilaðu í vafra og smeldtu síðan á Fá lotu</string>
+    <string name="lastfm_enter_credentials">Sláðu fyrst inn notandanafn og lykilorð</string>
+    <string name="lastfm_get_session_failed">Last.fm mistókst að fá lotu: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm innskráning mistókst</string>
+    <string name="lastfm_login_failed_detail">Last.fm innskráning mistókst: %1$s</string>
+    <string name="lastfm_logged_in">Skráð inn á Last.fm</string>
+    <string name="lastfm_logged_in_as">Skráð inn á Last.fm sem %1$s</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Virkja Libre.fm</string>
+    <string name="librefm_api_key">API-lykill Libre.fm</string>
+    <string name="librefm_secret">API-leyndarmál Libre.fm</string>
+    <string name="librefm_username">Notandanafn Libre.fm</string>
+    <string name="librefm_password">Lykilorð Libre.fm</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">Virkja ListenBrainz</string>
+    <string name="listenbrainz_user_token">Auðkenni notanda</string>
+    <string name="listenbrainz_user_token_desc">Sæktu auðkennið þitt af https://listenbrainz.org/profile/.</string>
+    <string name="listenbrainz_setup_title">ListenBrainz notendaauðkenni</string>
+    <string name="listenbrainz_setup_desc">Opnaðu ListenBrainz prófið þitt með AuthTabIntent, afritaðu notendaauðkennið og límdu það hér fyrir neðan.</string>
+    <string name="open_listenbrainz_profile">Opna ListenBrainz próf</string>
+    <string name="connected_as">Tengt sem %1$s</string>
+    <string name="verify_and_save">Staðfesta &amp; vista</string>
+    <string name="listenbrainz_enter_token_first">Sláðu fyrst inn ListenBrainz notendaauðkenni</string>
+    <string name="listenbrainz_token_saved">ListenBrainz notendaauðkenni vistað</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">Sýna núverandi fjölda í hópi</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord-stigatafla</string>
+    <string name="discord_leaderboard_desc">Birta stigatöflu í Discord-rás</string>
+    <string name="discord_leaderboard_enabled">Virkja Discord-stigatöflu</string>
+    <string name="discord_leaderboard_bot_token">Auðkenni vélmennis</string>
+    <string name="discord_leaderboard_bot_token_desc">Auðkenni Discord-vélmennis með aðgang að rás</string>
+    <string name="discord_leaderboard_channel_id">Rásarauðkenni</string>
+    <string name="discord_leaderboard_channel_id_desc">Discord-rásarauðkenni fyrir birtingu stigatöflu</string>
+    <string name="discord_leaderboard_interval">Uppfærslubil (mínútur)</string>
+    <string name="discord_leaderboard_interval_desc">Hversu oft á að birta uppfærslur á stigatöflu</string>
+    <string name="discord_leaderboard_max_entries">Hámarksfjöldi færslna</string>
+    <string name="discord_leaderboard_max_entries_desc">Hámarksfjöldi færslna í hverri birtingu</string>
+    <string name="discord_leaderboard_title">Titill stigatöflunnar</string>
+    <string name="discord_leaderboard_title_desc">Titill innfeldrar birtingar</string>
+    <string name="discord_leaderboard_description">Lýsing</string>
+    <string name="discord_leaderboard_description_desc">Lýsing innfeldrar birtingar</string>
+    <string name="discord_leaderboard_submit_score">Senda inn stig</string>
+    <string name="discord_leaderboard_submit_score_desc">Senda inn stig handvirkt</string>
+    <string name="discord_leaderboard_connection">Tenging</string>
+    <string name="discord_leaderboard_embed">Innfeld birting</string>
+    <string name="discord_leaderboard_updates">Uppfærslur</string>
+    <string name="discord_leaderboard_top_entries">Efstir færslur</string>
+    <string name="discord_leaderboard_no_entries">Engin stig enn send inn.</string>
+    <string name="discord_leaderboard_post_now">Birta nú</string>
+    <string name="discord_leaderboard_post_now_desc">Senda núverandi stigatöflu í stillta rás</string>
+    <string name="discord_leaderboard_post_success">Stigatöflunni birt</string>
+    <string name="discord_leaderboard_post_failed">Ekki tókst að birta stigatöfluna. Athugaðu auðkenni vélmennis, rásarauðkenni og leyfi.</string>
+    <string name="discord_leaderboard_no_scores">Engin stig til að birta enn.</string>
+    <string name="discord_leaderboard_config_missing">Bættu við auðkenni vélmennis og rásarauðkenni til að birta</string>
+    <string name="discord_leaderboard_invalid_value">Sláðu inn gilt gildi</string>
+    <string name="discord_leaderboard_player_name">Nafn leikmanns</string>
+    <string name="discord_leaderboard_score">Stig</string>
+    <string name="discord_leaderboard_game_id_optional">Leikjauðkenni (valfrítt)</string>
+    <string name="discord_leaderboard_score_saved">Stig sent inn</string>
+    <string name="discord_leaderboard_entry_points">%1$d stig</string>
+    <string name="no_about_me_text_is_set_on_this_account">Enginn um-mynd texti er stilltur á þessum reikningi.</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">Enginn persónuflutningur eða profilbanner er stilltur.</string>
+    <string name="no_media_detected_yet">Enginn miðlunur fundinn ennþá.</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">Enginn miðlunur fundinn. Spilaðu nokkuð í stuðningda forriti eða vafra.</string>
+    <string name="not_connected">Ekki tengd</string>
+    <string name="not_connected_1">Ekki tengd.</string>
+    <string name="not_logged_in">Ekki skráð inn</string>
+    <string name="not_signed_in">Ekki skráð inn</string>
+    <string name="numeric_application_id">Númerleg Application ID</string>
+    <string name="open">Opna</string>
+    <string name="open_sign_in_link">Opna skráningartengil</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Opnaði Discord skráningartengilinn í vafranum þínum.</string>
+    <string name="opening_browser">Opnar vafra…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">Staðsetning uppspyrslu getur ekki liðið yfir lengd spórs.</string>
+    <string name="profile">Profil</string>
+    <string name="profile_artwork_loaded_from_discord">Myndaverk profils lastað frá Discord.</string>
+    <string name="rpc_settings">RPC stillingar</string>
+    <string name="rpc_button_urls_must_use_http_or_https">URL hnappa RPC verður nota HTTP eða HTTPS.</string>
+    <string name="remember_bot_token">Hugsaðu bot token</string>
+    <string name="reset_to_english">Endurstilla á ensku</string>
+    <string name="save_token">Vista token</string>
+    <string name="saving">Vistar…</string>
+    <string name="scanning_for_media">Skenni eftir miðlun…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling þarf baði spórtitil og listamann.</string>
+    <string name="show_album_name">Sýna nafn albúms</string>
+    <string name="show_artist_name">Sýna nafn listamanns</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Skráðu þig inn aftur til að nálgast Discord upplýsingar.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Skráð út af Discord; OAuth2 token var afturkallað.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">Skráð út. Engin vistað OAuth2 session fannst.</string>
+    <string name="signing_out_of_discord">Skráning út af Discord...</string>
+    <string name="signing_out">Skráning út…</string>
+    <string name="starting_discord_oauth2_login">Byrja Discord OAuth2 skráningu...</string>
+    <string name="system_default">Tækja sjálfstillt</string>
+    <string name="update_presence">Uppfæra presence</string>
+    <string name="user_token">Notenda token</string>
+    <string name="asset_key_or_url">lykill eða URL</string>
+    <string name="hover_text">hniftexti</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Atburður Discord Gateway gat ekki verið lesinn; endurtenging tilgreint ef hægt er.</string>
+    <string name="api_key">Lykill API</string>
+    <string name="api_secret">Lykilord API</string>
+    <string name="activity_details">Nánar um virkni</string>
+    <string name="activity_large_image">Stór mynd virkni</string>
+    <string name="activity_large_text">Stór texti virkni</string>
+    <string name="activity_name">Nafn virkni</string>
+    <string name="activity_state">Stöða virkni</string>
+    <string name="activity_type">Tegund virkni</string>
+    <string name="all_rpc_modes_off">Allir RPC hættir slökktir</string>
+    <string name="app_detection">Upptækna forrit</string>
+    <string name="apply_custom_presence">Veldu sérstakar stöður</string>
+    <string name="artist_album">Listamaður · Tónplata</string>
+    <string name="authorize">Samþykkir</string>
+    <string name="authorize_music_presence_in_your_browser_then_click_finish_sign_in">Samþykktu Discord Rich Presence Desktop (UnOfficial) í vafranum þínum, síðan smelltu á "Lokið á innskráningu".</string>
+    <string name="auto_detect">Sjálfvirk uppköst</string>
+    <string name="bot_gateway_is_ready">Bot Gateway er klár.</string>
+    <string name="bot_activity_updated">Bot stöður uppfærðar.</string>
+    <string name="bot_token">Bot lykill</string>
+    <string name="browser_tabs">Flaðor vafrar</string>
+    <string name="browser_opened_waiting_for_discord_authorization">Vafar opnað. Biðum eftir samþykki Discord...</string>
+    <string name="canceling_browser_sign_in">Hættir við innskráningu í vafranum...</string>
+    <string name="channel">Rás</string>
+    <string name="connect">Tengdu</string>
+    <string name="connected_to_discord_desktop">Tengst í vinnustöl Discord</string>
+    <string name="connecting_to_discord_gateway_as_a_bot">Tengist við Discord Gateway sem bot...</string>
+    <string name="connecting_to_discord_desktop">Tengist við vinnustöl Discord...</string>
+    <string name="connecting">Tengist…</string>
+    <string name="custom_rpc_applied">Sérstakir RPC hleðslar.</string>
+    <string name="dark">Myrkrt</string>
+    <string name="desktop_rpc">Vinnstöl RPC</string>
+    <string name="desktop_activity_updated">Vinnstöl virkni uppfærð.</string>
+    <string name="detect_now">Athugaðu nú</string>
+    <string name="detection">Upptækna</string>
+    <string name="detection_sources">Upptæknaheimildir</string>
+    <string name="disconnect">Nær tengingu</string>
+    <string name="disconnected">Ótengd</string>
+    <string name="disconnecting">Nær tengingu...</string>
+    <string name="disconnecting_1">Nær tengingu…</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway lokaði tengingu; kerfið mun reyna að endurtengja.</string>
+    <string name="discord_gateway_connection_ended">Tenging við Discord Gateway lók.</string>
+    <string name="discord_login">Innskráning við Discord</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">OAuth-sesiun Discord runnið úr; skráðu þig inn aftur.</string>
+    <string name="discord_oauth2_login_cancelled">Innskráning OAuth2 Discord hafist.</string>
+    <string name="discord_oauth2_login_timed_out">Innskráning OAuth2 Discord tapað í tímamarki.</string>
+    <string name="discord_dark">Discord myrkt</string>
+    <string name="discord_light">Discord ljóst</string>
+    <string name="discord_login_was_cancelled">Innskráning við Discord hafist.</string>
+    <string name="each_rpc_button_needs_both_a_label_and_a_url">Hver hnapp RPC þarf nafn og URL.</string>
+    <string name="enable_app_detection">Kveikja á App-greiningu</string>
+    <string name="enter_a_discord_bot_token">Sláðu inn Discord bot token.</string>
+    <string name="enter_a_listenbrainz_user_token">Sláðu inn ListenBrainz notendatoken.</string>
+    <string name="enter_activity_details_or_state_before_connecting">Sláðu inn upplýsingar um átti eða staðu áður en tengast.</string>
+    <string name="enter_an_activity_name">Sláðu inn áttanafn.</string>
+    <string name="enter_the_numeric_discord_application_id_first">Sláðu inn tölugreinan Discord Application ID fyrst.</string>
+    <string name="field_urls">Reitir URL</string>
+    <string name="finish_sign_in">Ljúka innskráningu</string>
+    <string name="finish_the_authorization_currently_open_in_your_browser_first">Ljúka leyfileysinu sem opið er í vafra þínum fyrst.</string>
+    <string name="follow_system_language">Fylgjð tungu kerfisins</string>
+    <string name="idle_press_detect_now">Ofsótt — ýttu á Greiningu núna</string>
+    <string name="last_fm_api_key">Lykill API Last.fm</string>
+    <string name="last_fm_api_secret">Rúnar API Last.fm</string>
+    <string name="libre_fm_api_key">Lykill API Libre.fm</string>
+    <string name="libre_fm_api_secret">Rúnar API Libre.fm</string>
+    <string name="light">Ljóst</string>
+    <string name="listenbrainz_does_not_use_this_authorization_flow">ListenBrainz notar ekki þennan leyfileysaraðferð.</string>
+    <string name="listenbrainz_token_saved_1">ListenBrainz token vistuð.</string>
+    <string name="listenbrainz_uses_a_user_token_instead_of_browser_authorization">ListenBrainz notar notendatoken í stað vafraleyfileysingar.</string>
+    <string name="listening_to_music">Hljóðspil</string>
+    <string name="logged_in_as_bot_the_token_is_stored_encrypted_in_the_os_credential_store">Innskráð sem bot. Token er vistuð auðkennd í OS skráavörunni.</string>
+    <string name="logged_out_saved_bot_credentials_were_removed">Útskráð; vistaðir bot skráningar fjarlægðir.</string>
+    <string name="logging_out">Útskráning…</string>
+    <string name="login">Innskráning</string>
+    <string name="login_with_discord">Innskráning með Discord</string>
+    <string name="media_players">Miðlar</string>
+    <string name="media_detection">Míðagreining</string>
+    <string name="media_timeline_exceeds_discord_s_timestamp_limits">Míðatímalína er yfir Discord tímamörkum stempla.</string>
+    <string name="music_presence_a_desktop_reproduction_of_kizzy_enhanced">Discord Rich Presence Desktop (UnOfficial) — skjáborðsútgáfa af Kizzy Enhanced.</string>
+    <string name="native_now_playing">Spilar núna</string>
+</resources>

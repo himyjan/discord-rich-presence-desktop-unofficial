@@ -1,0 +1,695 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===================================================================== -->
+    <!-- App Identity, Navigation & Common Actions                              -->
+    <!-- ===================================================================== -->
+
+    <!-- App branding and launcher / tile labels -->
+    <string name="qs_tile_label">Kizzy Quickie</string>
+
+    <!-- Navigation destinations and section labels -->
+    <string name="welcome">ကြိုဆိုပါသည်</string>
+    <string name="features">လုပ်ဆောင်မှုများ</string>
+    <string name="account">အကောင့်</string>
+    <string name="display">ပြရုပ်</string>
+    <string name="about">အကြောင်းအရာ</string>
+    <string name="settings">ဆက်တင်များ</string>
+    <string name="advanced_settings">အဆင့်မြင့် ဆက်တင်များ</string>
+    <string name="general_settings">ယေဘုတ်</string>
+    <string name="language">ဘာသာစကားများ</string>
+    <string name="version">ဗားရှင်</string>
+    <string name="more">ပိုမို</string>
+    <string name="coming_soon">မကြာမီ</string>
+
+    <!-- Toggle and state labels -->
+    <string name="state_on">အဖွင့်</string>
+    <string name="state_off">အပိတ်</string>
+
+    <!-- Common actions, confirmations, and status messages -->
+    <string name="yes">ဟုတ်</string>
+    <string name="cancel">မလုပ်တော့ပါ</string>
+    <string name="confirm">လုပ်မည်</string>
+    <string name="save">သိမ်းပါ</string>
+    <string name="delete">ဖျက်ပါ</string>
+    <string name="clear">ရှင်းလင်းပါ</string>
+    <string name="clear_all_fields">အားလုံးကို ရှင်းလင်းပါ</string>
+    <string name="copy">ကူးယူရန်</string>
+    <string name="copied_to_clipboard">ကလုံးသို့ ကူးယူပြီးပါပြီ</string>
+    <string name="paste">ကူးထည့်ပါ</string>
+    <string name="update">အဆင့်မြှင့်တင်ပါ</string>
+    <string name="restart">ပြန်လည်စတင်ပါ</string>
+    <string name="stop">ရပ်ပါ</string>
+    <string name="exit">ထွက်ပါ</string>
+    <string name="skip">ကျော်ပါ</string>
+    <string name="search">ရှာဖွေ့ပါ</string>
+    <string name="search_placeholder">ရှာဖွေ့ရန်…</string>
+    <string name="selected">ရွေးချယ်ထားသည်</string>
+    <string name="are_you_sure">မှတ်ပါသလား?</string>
+    <string name="retry">ထပ်ကြိုးစားပါ</string>
+    <string name="learn_more">ပိုမသိပါ</string>
+    <string name="mandatory">မဖြစ်မနေရမည်</string>
+    <string name="optional">ရွေးချယ်နိုင်သော</string>
+    <string name="auto_scroll">အလိုအလျောက် လှိမ့်ခြင်း</string>
+    <string name="compact_mode">ကျဉ်းမွေ့သော မုဒ်</string>
+    <string name="developer_mode">ဖွံ့ဖြိုးရေးသမား မုဒ်</string>
+    <string name="idling_notification">အလုပ်မလုပ်…</string>
+    <string name="no_internet_connection">အင်တာနက် ချိတ်မှု မရှိပါ</string>
+    <string name="unknown_error">မမျှောင်သော အမှားတစ်ခု ဖြစ်ပွားခဲ့သည်</string>
+
+    <!-- ===================================================================== -->
+    <!-- RPC Modes, Instances & Home Screen                                    -->
+    <!-- ===================================================================== -->
+
+    <!-- Built-in RPC instance labels and home controls -->
+    <string name="home_add_rpc">RPC ထည့်ရန်</string>
+    <string name="home_add_rpc_tooltip">RPC အသစ် ထည့်ရန် (မီဒီယာ၊ ကိုယ်တိုင် သို့မဟုတ် စိတ်ကြိုက်)</string>
+    <string name="add_rpc_select_type">RPC အမျိုးအစား ရွေးပါ:</string>
+    <string name="choose_rpc">RPC တစ်ခု ရွေးပါ</string>
+    <string name="rich_presence_active">Rich Presence အသုံးပြုနေသည်</string>
+    <string name="stop_rpc">RPC ရပ်ပါ</string>
+    <string name="stop_rpc_toast">ဝန်ဆောင်မှုအားလုံး ရပ်ပြီးပါပြီ</string>
+    <string name="service_enabled">ဝန်ဆောင်မှု ဖွင့်ပါသည်</string>
+    <string name="hide_on_pause">ခဏနေသည်တွင် RPC ကို ဖျော့ပါ</string>
+
+    <!-- App Detection RPC -->
+    <string name="app_detection_rpc">အက်ပ်ရှာဖွေ့ခြင်း RPC</string>
+    <string name="app_detection_rpc_details">Kizzy က သင့်စက်ပေါ်မှာ ဘယ်အက်ပ်ကို သုံးနေလဲဆိုတာကို ရှာဖွေပြီး သင့်ရဲ့ လက်ရှိလှုပ်ရှားမှုကို Discord မှာ အက်ပ်ရှာဖွေ့ခြင်း RPC ဖြင့် မျှဝေခွင့်ပေးပါတယ်။</string>
+    <string name="enable_app_detection_rpc">App Detection RPC ကိုသုံးပါ</string>
+    <string name="start_app_detection_rpc">အက်ပ်ရှာဖွေခြင်း RPC စတင်ရန်</string>
+    <string name="start_app_detection_rpc_toast">အက်ပ်ရှာဖွေ့ခြင်း RPC စတင်ပြီးပါပြီ</string>
+
+    <!-- Media RPC -->
+    <string name="media_rpc">မီဒီယာ RPC</string>
+    <string name="media_rpc_details">သင့်ရဲ့ လက်ရှိ မီဒီယာပေါင်းစပ်မှုကို Discord အတွက် Media RPC နဲ့ သုံးပါတယ်။</string>
+    <string name="enable_media_rpc">Media Rpc ကိုသုံးပါ</string>
+    <string name="start_media_rpc">Media RPC စတင်ပါ</string>
+    <string name="start_media_rpc_toast">Media RPC စတင်ပြီးပါပြီ</string>
+
+    <!-- Custom RPC -->
+    <string name="custom_rpc">စိတ်ကြိုက် RPC</string>
+    <string name="custom_rpc_details">စိတ်ကြိုက် ကြွယ်ဝသော ရှိနေမှုအခြေအနေကို Custom RPC နဲ့ ဖန်တီးခွင့်ပေးပါတယ်။</string>
+    <string name="enable_custom_rpc">Custom Rpc ကိုသုံးပါ</string>
+    <string name="start_custom_rpc_toast">Custom RPC စတင်ပြီးပါပြီ</string>
+    <string name="custom_rpc_running">Custom RPC လည်းဆောင်နေသည်</string>
+
+    <!-- Console RPC -->
+    <string name="console_rpc_details">ကြိုတင်သတ်မှတ်ထားတဲ့ ပုံစံတွေကို သုံးပြီး Discord မှာ သင့်ရဲ့ ရှိနေမှုအခြေအနေကို Console RPC နဲ့ သတ်မှတ်ခွင့်ပေးပါတယ်။</string>
+    <string name="enable_console_rpc">Console Rpc ကိုသုံးပါ</string>
+    <string name="start_console_rpc_toast">Console RPC စတင်ပြီးပါပြီ</string>
+
+    <!-- Manual RPC -->
+    <string name="manual_rpc">ကိုယ်တိုင် RPC</string>
+    <string name="manual_rpc_details">အက်ပ်ရှာဖွေ့ခြင်း RPC နဲ့ Media RPC ကြားလည်ပတ်ပါ။</string>
+    <string name="enable_manual_rpc">Manual RPC ဖွင့်ပါ</string>
+    <string name="start_manual_rpc">Manual RPC စတင်ပါ</string>
+    <string name="start_manual_rpc_toast">Manual RPC စတင်ပြီးပါပြီ</string>
+
+    <!-- Quick start action -->
+    <string name="start_app_now">အက်ပ်ကို ယခုစတင်ပါ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Activity Fields, Types, Platforms & Presence Metadata                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Core activity text fields and validation -->
+    <string name="activity_name_label">အမည်: ဂိမ်း သို့မဟုတ် အက်ပ် အမည်</string>
+    <string name="activity_type_label">အမျိုးအစား: ကစားသမား ပြုလုပ်နေသည့် အရာ (ဥပမာ: “ကစားနေသည်”, “ကြည့်ရှုနေသည်”, “နားထောင်နေသည်”)</string>
+    <string name="custom_activity_type_desc">မူလ လှုပ်ရှားမှုအမျိုးအစားကို ပြောင်းလဲပေးသည်။ မီဒီယာနှင့် စမ်းသပ်ဆဲ RPC အတွက်သာ အလုပ်လုပ်သည်။</string>
+    <string name="activity_type_invalid">မှန်ကန်တဲ့ လှုပ်ရှားမှုအမျိုးအစား ထည့်ပါ (0-5, 4 မှအပ)</string>
+    <string name="activity_type_not_rich_presence">စိတ်ကြိုက် အခြေအနေ (4) နှင့် ဆွဲထားသည့် အခြေအနေ (6) တွေကို ကြွယ်ဝသော ရှိနေမှုအခြေအနေ ကတ်အဖြစ် မပြသပါ</string>
+    <string name="activity_details_label">အသေးစိတ်: အဓိက ဖော်ပြချက်</string>
+    <string name="enter_details">အသေးစိတ်များ ထည့်ပါ</string>
+    <string name="activity_state_label">အခြေအနေ: ဒုတိယ အခြေအနေ</string>
+
+    <!-- Activity type display templates -->
+    <string name="activity_playing_title">ဂိမ်းတစ်ခု ကိုယ်ရေးနေသည်</string>
+    <string name="activity_listening_title">%1$s ကို နေးကြားနေသည်</string>
+    <string name="activity_watching_title">%1$s ကို ကြည့်နေသည်</string>
+    <string name="activity_competiting_title">%1$s နှင့် ပြိုင်နေသည်</string>
+    <string name="activity_competitive">ပြိုင်ဆိုင်မှုရှိသော</string>
+    <string name="activity_streaming_title">%1$s တွင် ထုတ်လ့ဉနေယင်</string>
+    <string name="activity_type_playing">ကစားနေသည်</string>
+    <string name="activity_type_streaming">တိုက်ရိုက်ထုတ်လွှင့်သည်</string>
+    <string name="activity_type_listening">နားထောင်နေသည်</string>
+    <string name="activity_type_watching">ကြည့်နေသည်</string>
+    <string name="activity_type_custom_status">စိတ်ကြိုက် အခြေအနေ</string>
+    <string name="activity_type_competing">ပြိုင်ဆိုင်မှု</string>
+    <string name="activity_type_hang_status">ဆွဲထားသည့် အခြေအနေ</string>
+    <string name="activity_type_auto">အလိုအလျောက်</string>
+    <string name="activity_fallback_music">ဂီတ</string>
+    <string name="activity_fallback_video">ဗီဒီယို</string>
+
+    <!-- Activity type auto-detection and overrides -->
+    <string name="auto_detect_template">အလိုအလျောက် · %1$s</string>
+    <string name="auto_detect_activity_type">လှုပ်ရှားမှုအမျိုးအစားကို အလိုအလျောက် ရှာဖွေရန်</string>
+    <string name="auto_detect_activity_type_desc">ဂီတရိုင်းအက်ပ်များကို ဂီတ၊ ဗီဒီယိုအက်ပ်များကို ဗီဒီယိုအဖြစ် ရှာဖွေသည့်ကြောင့် YouTube Music ကို ယခုအခါ ဂိမ်းအဖြစ် မပြပါ။ လုံးဝတစ်ခုချင်းအတွက် ရွေးချယ်သော အမျိုးအစားသည် အမြဲတွင် ဦးစွာရှိပါသည်။</string>
+    <string name="activity_type_fallback_desc">မသိမ်းနိုင်သော အက်ပ်များအတွက်နှင့် အလိုအလျောက်ရှာဖွေခြင်း ပိတ်ထားသည့်အခါ လှုပ်ရှားမှုအမျိုးအစားပြောင်း အက်ပ်တိုင်းအတွက် အသုံးပြုသည်။</string>
+    <string name="custom_activity_status">သီးသန့်ပြင်ဆင်သော လုပ်ဆောင်မှုအခြေအနေ</string>
+    <string name="custom_activity_status_desc">ပုံမှန်လုပ်ဆောင်မှုအခြေအနေကို အစားထိုးပါသည်</string>
+
+    <!-- Discord online / presence status options -->
+    <string name="status_online">အွန်လိုင်း</string>
+    <string name="status_idle">အလုပ်မလုပ်</string>
+    <string name="status_dnd">မနိုင်ပါ</string>
+    <string name="status_invisible_offline">မမြင်ရပ်ပြီး offline အဖြစ် ပြသပါ</string>
+    <string name="status_offline">အော့ဖ်လိုင်း</string>
+
+    <!-- Party size labels and validation -->
+    <string name="party_current_label">အသင်း: အသင်းအရွယ်အစားနှင့် ပမာဏ ပြပါသည်</string>
+    <string name="party_max">အများဆုံးအသင်းယွန်း အရွယ်</string>
+    <string name="user_profile_party">(%1$d / %2$d)</string>
+    <string name="party_invalid_number">အသင်းယွန်း အရွယ်သည် ကိန်းပါကို ပိုးဖြစ်ရမည်</string>
+    <string name="party_less_than_zero">အသင်းယွန်း အရွယ်သည် သုံးကောင်ထက်သည် ကြီးမြန်ရမည်</string>
+    <string name="party_greater_than_max">လက်ရှည်အသင်းယွန်း အရွယ်သည် အများဆုံးအရွယ်ကို မကျော်နိုင်ပါ</string>
+    <string name="party_max_cannot_be_empty">အများဆုံးအသင်းယွန်း အရွယ် မလုံးဖြစ်နိုင်ပါ</string>
+
+    <!-- Timestamps and elapsed/remaining labels -->
+    <string name="enable_timestamps">အချိန်ပြစာကို သုံးပါ</string>
+    <string name="activity_start_timestamps">လုပ်ဆောင်မှု စမည့် အချိန်</string>
+    <string name="activity_stop_timestamps">လုပ်ဆောင်မှု ဆုံးမည့် အချိန်</string>
+    <string name="start_timestamp_ms">စတင်သော အချိန်တိုင်း (မိလီစက္ကန့်)</string>
+    <string name="end_timestamp_ms">အဆုံးသော အချိန်တိုင်း (မိလီစက္ကန့်)</string>
+    <string name="timestamp_mode">အချိန်တိုင်းမုဒ်</string>
+    <string name="timestamp_mode_default">မီဒီယာ / အက်ပ် (ပုံမှန်)</string>
+    <string name="timestamp_mode_current">လက်ရှိအချိန်နှင့် တူညီပါ</string>
+    <string name="timestamp_mode_custom">သီးသန့်ပြင်ဆင်</string>
+    <string name="time_elapsed">%1$s ကုန်ပြီး</string>
+    <string name="time_left">%1$s ကျန်သေးသည်</string>
+
+    <!-- Supported platforms -->
+    <string name="activity_platform">လုပ်ဆောင်မှု ပလက်ဖောင်</string>
+    <string name="platform_none_desktop">မရှိ (Desktop)</string>
+    <string name="platform_desktop">ကွန်ပျူတာ</string>
+    <string name="platform_web">ဝက်ဘ်</string>
+
+    <!-- Buttons and URLs -->
+    <string name="rpc_buttons">RPC ခလုတ်များ</string>
+    <string name="button1_label">လုပ်ဆောင်မှု ခလုတ် ၁ ၏ စာ</string>
+    <string name="button1_url">ခလုတ် ၁ ၏ လင့်ခ်</string>
+    <string name="button2_label">လုပ်ဆောင်မှု ခလုတ် ၂ ၏ စာ</string>
+    <string name="button2_url">ခလုတ် ၂ ၏ လင့်ခ်</string>
+    <string name="activity_button_max_character">အများဆုံး စာလုံးသည် ၃၁ ဖြစ်သည်</string>
+    <string name="use_custom_buttons">စိတ်ကြိုက်ခလုတ်များကို အသုံးပြုမည်</string>
+    <string name="use_custom_buttons_desc">မီဒီယာနဲ့ အက်ပ်ရှာဖွေခြင်း RPC မှာ ပြသဖို့ ကြိုတင်သတ်မှတ်ထားတဲ့ ခလုတ်တွေကို သုံးရန်</string>
+    <string name="stream_url">စတြင်း URL</string>
+    <string name="stream_url_info">https://twitch.tv/ နှင့် https://youtube.com/ လင်းများသာ အလုပ်ပါမည်။</string>
+
+    <!-- Deep-link URLs for activity fields and assets -->
+    <string name="rpc_details_url">အသေးစိတ် URL</string>
+    <string name="rpc_state_url">အခြေအနေ URL</string>
+    <string name="rpc_large_url">ပုံကြီး URL</string>
+    <string name="rpc_small_url">ပုံလေး URL</string>
+
+    <!-- Cover art, image pickers, cache controls, and image proxies -->
+    <string name="large_image">လုပ်ဆောင်မှု ဓာတ်ပုံ အကြီး</string>
+    <string name="small_image">လုပ်ဆောင်မှု ဓာတ်ပုံ အသေ</string>
+    <string name="large_text">လုပ်ဆောင်မှု စာအသေး</string>
+    <string name="small_text">လုပ်ဆောင်မှု စာအကြီး</string>
+    <string name="browse_files">ဖိုင်များ ရှာဖွေ့ရန်</string>
+    <string name="upload_image">ပုံ တင်ပါ</string>
+    <string name="show_cover_art">အကျဉ်းပုံပြပါ</string>
+    <string name="show_cover_art_desc">အလာ်ဘ်အကျဉ်းပုံကို ကြီးမြတ်ပုံအဖြစ် ပြပါ</string>
+    <string name="rpc_hide_cover_art">ကာဗာအနုပညာပုံများကို ဝှက်ရန်</string>
+    <string name="rpc_hide_cover_art_desc">RPC အမျိုးအစားအားလုံး (မီဒီယာ၊ စိတ်ကြိုက်၊ ကွန်ဆိုးလ်၊ စမ်းသပ်ဆဲ) မှာ စာသားကိုသာ ပြသပါ။ ကာဗာပုံတွေ Discord မှာ မပေါ်တော့ပါ။</string>
+    <string name="rpc_default_cover_art_large">မူလ ကြီးမားသော ကာဗာအနုပညာ</string>
+    <string name="rpc_default_cover_art_large_desc">အကြောင်းကြားချက်မှာ ကာဗာအနုပညာမပါရင် ကြီးမားတဲ့ ကာဗာအနုပညာအဖြစ် သုံးမယ့် ပုံ URL</string>
+    <string name="rpc_default_cover_art_small">မူလ သေးငယ်သော ကာဗာအနုပညာ</string>
+    <string name="rpc_default_cover_art_small_desc">အကြောင်းကြားချက်မှာ ကာဗာအနုပညာမပါရင် သေးငယ်တဲ့ ကာဗာအနုပညာအဖြစ် သုံးမယ့် ပုံ URL</string>
+    <string name="use_low_res_icon">Low Resolution ပုံများကို သုံးပါ</string>
+    <string name="use_low_res_icon_desc">RPC ပေါ်မှာ ပြသဖို့ ပုံရိပ်အနိမ့်ဆုံး အက်ပ်အိုင်ကွန်ကို သုံးပါ (RPC ပျက်နေရင် ဒီရွေးချယ်စရာကို ဖွင့်ပါ)။
+        ဒီဆက်တင်ကို အက်ပ်တွေမှာလည်း ကျင့်သုံးပါမယ်။</string>
+    <string name="delete_saved_icon_urls">သိမ်းဆည်းထားသော icon လင့်ခ်များကို ဖျက်ပါ</string>
+    <string name="delete_saved_icon_urls_desc">ဖိုင်တွေထဲမှာ သိမ်းထားတဲ့ အက်ပ်အိုင်ကွန် URL တွေကို ဖျက်ပါ (လိုအပ်သည့်အခါမျှ သုံးပါ။
+        ဘာလို့လဲဆိုတော့ ပုံတွေကို Discord ဆာဗာဆီ ပြန်ပို့မှာဖြစ်လို့
+        ဒေတာ ပိုသုံးမှာဖြစ်ပါတယ်)</string>
+    <string name="use_imgur_desc">အခြားပုံ proxy အဖြစ် Imgur ကို သုံးပါ။</string>
+    <string name="set_imgur_client_id">Imgur Client ID သတ်မှတ်ပါ</string>
+    <string name="set_imgur_client_id_desc">Imgur သုံးပြီး ပုံတွေမပြလျှင် ကိုယ်ပိုင် ကလိုင့် ID ကို သတ်မှတ်ကြည့်နိုင်ပါတယ်</string>
+
+    <!-- ===================================================================== -->
+    <!-- Custom RPC, Configs & Console Presets                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Config management dialogs and directory settings -->
+    <string name="preview_rpc">Rpc စမ်းကြည့်ပါ</string>
+    <string name="config_name">ပုံစံအမည်</string>
+    <string name="config_name_empty">ပုံစံအမည် မလုံးဖြစ်နိုင်ပါ</string>
+    <string name="load_config">ဖိုင်မှ ယူပါ</string>
+    <string name="save_config">အချက်အလက်များအား သိမ်းဆည်းပါ</string>
+    <string name="delete_configs">အချက်အလက်များအား ဖျောက်ဖျက်ပါ</string>
+    <string name="share_config">config ကိုမျှဝေမည်။</string>
+    <string name="select_a_config">အချက်အလက် ရွေးချယ်ပါ</string>
+    <string name="configs_directory">ပုံစံများ ဖိုင်တွဲ</string>
+    <string name="custom_rpc_directory">Custom RPC ပုံစံများ သိမ်းဆည်းရန် ဖိုင်တွဲ</string>
+    <string name="select_directory">ဖိုင်တွဲရွေးပါ</string>
+    <string name="saved_config_toast">Saved \"%1$s\" successfully</string>
+    <string name="error_saving_config_toast">ပုံစံသိမ်းတွင် အမှား</string>
+    <string name="delete_config_successfully_toast">%1$s ကို အောင်မြင်စွာ ဖျက်ပြီးပါပြီ</string>
+
+    <!-- Previous run and presence copying helpers -->
+    <string name="set_previous_run_config_in_custom_rpc">အရင်လုပ်ဆောင်ခဲ့တဲ့ ဖွဲ့စည်းပုံကို စိတ်ကြိုက် RPC အကွက်တွေထဲ ထားရှိရန်</string>
+    <string name="set_previous_run_config_in_custom_rpc_desc">နောက်ဆုံး RPC ကနေ စိတ်ကြိုက် RPC အကွက်တွေကို အလိုအလျောက် ဖြည့်ပေးရန်</string>
+    <string name="copy_to_custom_rpc">စိတ်ကြိုက် RPC ထဲကို ကူးယူရန်</string>
+    <string name="copy_to_custom_rpc_desc">လက်ရှိ မီဒီယာ/ကိုယ်တိုင် ရှိနေမှုအခြေအနေကို စိတ်ကြိုက် RPC အယ်ဒီတာထဲကို ကူးယူပါ</string>
+    <string name="copied_to_custom_rpc">စိတ်ကြိုက် RPC ဖွဲ့စည်းပုံထဲကို ကူးယူပြီး</string>
+    <string name="copy_to_custom_rpc_no_presence">ကူးယူမယ့် ရှိနေမှုအခြေအနေ မရှိပါ</string>
+
+    <!-- Custom RPC Board -->
+    <string name="custom_rpc_board">စိတ်ကြိုက် RPC ဘုတ်</string>
+    <string name="custom_rpc_board_open">စိတ်ကြိုက် RPC ဘုတ်ကို ဖွင့်ရန်</string>
+    <string name="custom_rpc_board_open_desc">စိတ်ကြိုက် ရှိနေမှုအခြေအနေ ဘုတ်တွေကို စီမံခန့်ခွဲပြီး အသက်သွင်းရန်</string>
+    <string name="custom_rpc_board_add">ဘုတ်ထည့်ရန်</string>
+    <string name="custom_rpc_board_edit">ဘုတ်ပြင်ဆင်ရန်</string>
+    <string name="custom_rpc_board_delete">ဘုတ်ဖျက်ရန်</string>
+    <string name="custom_rpc_board_activate">အသက်သွင်းရန်</string>
+    <string name="custom_rpc_board_deactivate">အသက်ပြန်ဖြုတ်ရန်</string>
+    <string name="custom_rpc_board_label">ဘုတ်အညွှန်းစာသား</string>
+
+    <!-- Console RPC tabs, options, game detection, and presets -->
+    <string name="rpc_tab_custom_settings">စိတ်ကြိုက် RPC</string>
+    <string name="rpc_tab_console_presets">ကွန်ဆိုးလ် RPC</string>
+    <string name="rpc_tab_console_presets_desc">Console RPC ကို အမြန်ဆုံး သတ်မှတ်ရန် preset တစ်ခု ရွေးပါ။ နောက်ပိုင်းမှာ Custom RPC tab တွင် တန်ဖိုးတိုင်းကို ချိန်ညှိနိုင်သည်။</string>
+    <string name="rpc_tab_back_to_settings">Custom RPC ဆက်တင်ချက်များသို့ ပြန်သွားပါ</string>
+    <string name="console_options_title">ကွန်ဆိုးလ် RPC ရွေးချယ်စရာများ</string>
+    <string name="console_presets_title">ပုံစံများ</string>
+    <string name="console_games_title">ဂိမ်းများ</string>
+    <string name="console_preset_games">ကြိုတင်သတ်မှုရှိ ဂိမ်းများ</string>
+    <string name="console_detected">ရှာဖွေတွေ့ပါသည်</string>
+    <string name="console_detected_in_game">ဂိမ်းအတွင်း</string>
+    <string name="console_detected_games">တွေ့ရှိထားသော ဂိမ်းများ</string>
+    <string name="console_detected_hint">Console RPC အတွက် ဤဂိမ်းကို သုံးရန် နှိပ်ပါ</string>
+    <string name="console_game_selected">%1$s ကို ကွန်ဆိုးလ် RPC အတွက် ရွေးချယ်ထားသည်</string>
+    <string name="console_auto_detect">DroidDeck / Eden ကို အလိုအလျောက် ရှာဖွေရန်</string>
+    <string name="console_include_spoofed">လှောင်ပုံစံများ ထည့်သွင်းရန်</string>
+    <string name="console_preset_name">ပုံစံအမည်</string>
+    <string name="console_preset_new">ပုံစံအသစ်</string>
+    <string name="console_preset_edit">ပုံစံ ပြင်ဆင်ရန်</string>
+    <string name="console_preset_applied">ပုံစံ ကျင့်သုံးပြီး</string>
+    <string name="console_preset_delete_title">ပုံစံကို ဖျက်မလား?</string>
+    <string name="console_preset_delete_desc">ပုံစံကို စာရင်းကနေ ဖယ်ရှားပါမယ်။ မူလပုံစံတွေကို မဖျက်နိုင်ပါ။</string>
+    <string name="console_preset_embedded">အတွင်းပါဝင်</string>
+
+    <!-- ===================================================================== -->
+    <!-- Media Detection, App Selection & Template Variables                   -->
+    <!-- ===================================================================== -->
+
+    <!-- App filtering and bulk media RPC toggles -->
+    <string name="app_selection">အက်ပ်ရွေးခြင်း</string>
+    <string name="app_preferences">အက်ပ် ဆက်တင်များ</string>
+    <string name="app_preferences_desc">Manual RPC အတွက် ဖွင့်ထားရမည့် အက်ပ်များကို ရွေးပါ</string>
+    <string name="turn_on_all_apps">အက်ပ်အားလုံးကို ဖွင့်ရန်</string>
+    <string name="turn_on_all_apps_desc">အက်ပ်အားလုံးအတွက် မီဒီယာ RPC ကို ဖွင့်ရန်</string>
+    <string name="turn_off_all_apps">အက်ပ်အားလုံးကို ပိတ်ရန်</string>
+    <string name="turn_off_all_apps_desc">အက်ပ်အားလုံးအတွက် မီဒီယာ RPC ကို ပိတ်ရန်</string>
+
+    <!-- Media metadata and display toggles -->
+    <string name="enable_artist_name">အနုပညာရှင်နာမည်ကို သုံးပါ</string>
+    <string name="enable_album_name">အလာ်ဘ်အမည် ဖွင့်ပါ</string>
+    <string name="show_app_icon">အက်ပ်အိုင်ကွန် ပြပါ</string>
+    <string name="show_channel_icon">ချန်နယ်အိုင်ကွန်ကို ပြသရန်</string>
+    <string name="show_channel_icon_desc">ဗီဒီယို/ချန်နယ်ရဲ့ ကိုယ်ပုံပုံကို သေးငယ်သောပုံအဖြစ် ပြသရန် (ချန်နယ်တစ်ခုတည်းသော ဗီဒီယို/ဂီတသီးသန့်)</string>
+    <string name="show_playback_state">ဖွင့်ခြင်းအခြေအနေ ပြပါ</string>
+    <string name="show_song_as_title">သီချင်းကို အမည်အဖြစ် ပြပါ</string>
+    <string name="show_app_name_in_details">အသေးစိတ်အချက်အလက်ထဲမှာ အက်ပ်အမည်ကို ပြသရန်</string>
+    <string name="show_app_name_in_details_desc">မီဒီယာ RPC ရှိနေမှုအခြေအနေရဲ့ အသေးစိတ်စာကြောင်း (စာကြောင်း 2) ထဲကို \&quot; • အက်ပ်အမည်\&quot; ထည့်ပေးရန်</string>
+    <string name="media_rpc_use_apps_rpc">အက်ပ်များနှင့် ဂိမ်းများကို ပြသရန်</string>
+    <string name="media_rpc_use_apps_rpc_desc">မီဒီယာမဖွင့်ထားချိန်မှာ လက်ရှိဖွင့်ထားတဲ့ အက်ပ် ဒါမှမဟုတ် ဂိမ်းကို သင့်ရဲ့ Discord လှုပ်ရှားမှုအဖြစ် ပြသပါ</string>
+
+    <!-- Automatic media and artist links -->
+    <string name="use_youtube_button">Media ခလုတ် ထည့်ပါ</string>
+    <string name="use_youtube_button_desc">မီဒီယာဖွင့်နေချိန်မှာ နှိပ်လို့ရတဲ့ ခလုတ်ကို အလိုအလျောက် ထည့်ပေးပါ (YouTube, Spotify, Apple Music, Deezer, SoundCloud, StreetVoice, YMusic)</string>
+    <string name="link_to_artist_channel">အနုပညာရှင်၏ channel သို့ လင်းမှီး</string>
+    <string name="link_to_artist_channel_desc">Button links to artist channel instead of track/video</string>
+
+    <!-- Manual RPC detection and title source options -->
+    <string name="manual_rpc_detect_apps">Manual RPC က လည်းဆောင်နေသော အက်ပ်များကို ရှာဖွေ့ခွင့်ပေးပါ</string>
+    <string name="manual_rpc_detect_media">Manual RPC က မီဒီယာဖွင့်ခြင်းကို ရှာဖွေ့ခွင့်ပေးပါ</string>
+    <string name="manual_rpc_detect_artist">ကိုယ်တိုင် RPC က အနုပညာရှင်အမည်ကို ပြသခွင့်ပြုရန်</string>
+    <string name="manual_rpc_detect_album">ကိုယ်တိုင် RPC က အယ်လ်ဘမ်အမည်ကို ပြသခွင့်ပြုရန်</string>
+    <string name="manual_rpc_title_toggle">အမည်</string>
+    <string name="manual_rpc_title_toggle_desc">အက်ပ်အမည်အစား လှုပ်ရှားမှုခေါင်းစဉ်မှာ သီချင်းအချက်အလက်ကို ပြသရန်</string>
+    <string name="title_source_song">သီချင်းအမည်</string>
+    <string name="title_source_artist">အနုပညာရှင်</string>
+    <string name="rpc_settings_button_configs">Media နှင့် AppDetection RPC အတွက် ခလုတ် ဆက်တင်များ</string>
+
+    <!-- Template variables and completion labels -->
+    <string name="completion_app_name_short">အက်ပ်အမည်</string>
+    <string name="completion_app_name_detected">တွေ့ရှိသော အက်ပ်အမည်</string>
+    <string name="completion_media_title">သီချင်း/ဗီဒီယို အမည်</string>
+    <string name="completion_media_artist">အဓိက အနုပညာရှင်</string>
+    <string name="completion_media_author">အဓိက စာရေးသူ</string>
+    <string name="completion_media_album">အလာ်ဘ်အမည်</string>
+    <string name="completion_media_album_artist">အလာ်ဘ်အနုပညာရှင်</string>
+    <string name="completion_media_duration">သီချင်းအရှည်</string>
+    <string name="completion_media_writer">စာရေးသူ</string>
+    <string name="completion_media_composer">ဂျင်းစီ</string>
+    <string name="completion_battery">ဘက်တီးအဆင့်</string>
+    <string name="completion_playback">ဖွင့်ခြင်းအခြေအနေ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Account, OAuth & User Profile                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- Auth, logout, and Discord application IDs -->
+    <!-- Login via Discord Gateway (WebView; no token required upfront) -->
+    <string name="login_with_discord_gateway">စစBurmese script attempt Discord gateway</string>
+    <!-- Login via Discord OAuth2 (AuthTabIntent; requires Discord OAuth2 authorization) -->
+    <string name="login_with_discord_oauth2">Login with Discord OAuth2</string>
+    <string name="login_with_local_discord_app">စစBurmese script attempt local Discord app</string>
+    <string name="paste_account_token">သင့်အကောင့်တိုကင်ကို ကိုယ်တိုင် ကူးထည့်ပါ</string>
+    <string name="logged_in">လော့ဂ်အင်ဝင်ထားပြီး</string>
+    <string name="logout">ထွက်ပါ</string>
+    <string name="logout_clear_scrobbling" tools:ignore="MissingTranslation">Also remove scrobbling logins (Last.fm, Libre.fm, ListenBrainz)</string>
+    <string name="application_id">အပလီကေးရှင်း ID</string>
+    <string name="custom_application_id">သီးသန့်ပြင်ဆင်သော Discord Application ID</string>
+    <string name="custom_application_id_desc">ပုံမှန် Discord Application ID ကို အစားထိုးပါသည်</string>
+    <string name="application_id_invalid">မှန်ကန်သော အပလီကေးရှင်း ID ထည့်ပါ</string>
+
+    <!-- Connection method and OAuth2 -->
+    <string name="rpc_connection_method">ချိတ်ဆက်နည်းလမ်း</string>
+    <string name="rpc_connection_method_desc">Kizzy သည် Discord ကို မည်လိုချိတ်မည်ကို ရွေးပါ</string>
+    <string name="currently_using">လက်ရှိ အသုံးပြုနေသည်: %1$s</string>
+    <string name="rpc_connection_method_oauth2">OAuth (သင့် Discord အကောင့်)</string>
+    <string name="rpc_connection_method_local">ဒေသတွင်း Discord အက်ပ် (လော်ဂင်မရှိ)</string>
+    <string name="discord_oauth2_authorize">Discord နှင့် ချိတ်ပါ</string>
+    <string name="discord_oauth2_authorize_desc">သင့် Discord အမှာတစ်ခုတွင် လှုပ်ရှားမှုကို ပြသို့ Kizzy ကို ခွင့်ပြုပါ</string>
+    <string name="discord_oauth2_client_id">Discord OAuth ကလိုင့် ID</string>
+    <string name="discord_oauth2_client_id_desc">ရွေးချယ်နိုင်သော Discord Application ID (Client ID) ကို https://discord.com/developers/applications မှ ရယူပါ။ Gateway ချိတ်ဆက်မှု သုံးရန် ကွက်လပ်ထားပါ။</string>
+    <!-- Multi-slot OAuth2 application authorization -->
+    <string name="rpc_app_title">RPC အက်ပ် %1$s</string>
+    <string name="tap_to_authorize_app">အက်ပ် %1$s ကို ခွင့်ပြုရန် နှိပ်ပါ</string>
+    <string name="authorized_app">ခွင့်ပြုပြီး • အက်ပ် %1$s</string>
+    <string name="rpc_app_authorized_toast">RPC အက်ပ် %1$s ခွင့်ပြုပြီး</string>
+    <string name="authorization_failed">ခွင့်ပြုချက် ရယူမှု မအောင်မြင်ပါ</string>
+    <string name="unexpected_error">မမျှောင်သော အမှား: %1$s</string>
+
+    <!-- Profile view, bio, RPC preview, and status strings -->
+    <string name="user_profile">အသုံးပြုသူ ပရိုဖိုင်</string>
+    <string name="go_to_profile">ပရိုဖိုင်သို့သွားပါ</string>
+    <string name="user_profile_bio">အကျွန်အကြော်</string>
+    <string name="user_profile_no_bio" tools:ignore="MissingTranslation">အသေးစိတ်အချက်အလက် မရှိသေးပါ။</string>
+    <string name="user_profile_bio_oauth_note" tools:ignore="MissingTranslation">ကိုယ်ရေးအကျဉ်းကို Discord OAuth2 မှတဆင့် ရနိုင်မှာမဟုတ်ပါ။ ပြသဖို့အတွက် အကောင့်ရဲ့ တိုကင်နဲ့ လော့ဂ်အင်ဝင်ပါ။</string>
+    <string name="profile_view_full_bio" tools:ignore="MissingTranslation">ကိုယ်ရေးအကျဉ်းအပြည့်အစုံ ကြည့်ရန်</string>
+    <string name="profile_show_less" tools:ignore="MissingTranslation">အနည်းငယ်သာ ပြရန်</string>
+    <string name="profile_open_rpc_preview" tools:ignore="MissingTranslation">RPC ကြိုတင်ကြည့်ရှုမှုကို ဖွင့်ရန်</string>
+    <string name="user_profile_special_button">အထူးခလုတ်</string>
+    <string name="user_profile_error">အသုံးပြုသူ ပရိုဖိုင်ကို မအောင်မြင်နိုင်ပါ။</string>
+    <string name="no_internet_user_profile">အင်တာနက် ချိတ်မှု မရှိပါ။ နောက်တစ်ချနှန်ထပ် ကြိုးစားပါ။</string>
+
+    <!-- ===================================================================== -->
+    <!-- Theme, Appearance & Setup Guide                                       -->
+    <!-- ===================================================================== -->
+
+    <!-- Theme modes and accent colors -->
+    <string name="dark_theme">အမှောင် အပြင်အဆင်</string>
+    <string name="amoled_theme">Amoled အပြင်အဆင်</string>
+    <string name="follow_system">System ကိုလိုက်နာပါ</string>
+    <string name="dynamic_color">Dynamic အရောင်</string>
+    <string name="dynamic_color_desc">Wallpaper မှအရောင်များကို သုံးပါ</string>
+    <string name="primary_color">Primary အရောင်</string>
+
+    <!-- Design system styles -->
+    <string name="theme_style" tools:ignore="MissingTranslation">အပြင်အဆင် ပုံစံ</string>
+    <string name="theme_style_desc" tools:ignore="MissingTranslation">အက်ပ်တစ်ခုလုံးမှာ သုံးထားတဲ့ ဒီဇိုင်းစနစ်ကို ရွေးပါ</string>
+
+    <!-- Onboarding and Discord activity privacy setup -->
+    <string name="setup">ပြင်ဆင်မည်</string>
+    <string name="setup_desc">ဆက်လက်မလုပ်ဆောင်မီ အက်ပ်ရဲ့ လုပ်ဆောင်ချက်အားလုံး အလုပ်လုပ်ကြောင်း သေချာစေဖို့ လိုအပ်တဲ့ လုပ်ဆောင်ချက်တွေကို လုပ်ဆောင်ဖို့ အကြံပြုအပ်ပါတယ်။</string>
+    <string name="discord_setup_title">မစတင်မီ</string>
+    <string name="discord_setup_desc">Discord က သင့်ပရိုဖိုင်တွင် လှုပ်ရှားမှုကို ပြသနိုင်ရန် ခွင့်ပေးကြောင်း သေချာပါ။</string>
+    <string name="discord_step1_title">အဆင့် ၁ - သိကျန်းရေးဆက်တင်များ ဖွင့်ရန်</string>
+    <string name="discord_step1_content">Discord အက်ပ်ကို ဖွင့်ပါ → သင့် "သင်" (ပရိုဖိုင်ပုံ) အိုကောက်ကို နှိပ်ပါ → ဆက်တင်များ (⚙️) ကို နှိပ်ပါ → အောက်သို့ လှိမ့်ပြီး "အကြောင်းအရာနှင့် လူမှုဆက်ဆံရေး" (သို့မဟုတ် အက်ပ်ဗားဟောင်းများတွင် "Activity Privacy") ကို နှိပ်ပါ။</string>
+    <string name="discord_step2_title">အဆင့် ၂ - လှုပ်ရှားမှု မျှဝေမှု ဖွင့်ရန်</string>
+    <string name="discord_step2_content">"Share my activity" ကို ရှာပြီး ON ဖြစ်အောင် ဖွင့်ပါ။ "Where I Share Activity" အောက်တွင် "Share in all servers" ကို ရွေးပါ။ "My Servers" သို့ လှိမ့်ပြီး သင့်အခြေအနေ မြင်ရစ်ရန် လိုချင်သော ဆာဗ်ဆာများကို ON ဖြစ်အောင် ဖွင့်ပါ။</string>
+    <string name="discord_step3_title">အဆင့် ၃ - အွန်လိုင်အခြေအနေကို စစ်ဆေးပါ</string>
+    <string name="discord_step3_content">သင့်အခြေအနေ (သင့်အမည်အောက်တွင်) ကို နှိပ်ပါ။ Online၊ အလုပ်မလုပ် သို့မဟုတ် မနိုင်ပူခွင်း ဆိုရှာပါ။ ⚠️ မမြင်ရသော အခြေအနေကို မသုံးပါစေ — မမြင်ရသည့်အခါ Discord သည် Kizzy လှုပ်ရှားမှုကို ဖျောက်ပေးပါမည်။</string>
+    <string name="discord_tip_title">"Share my activity" ကို မတွေ့ရှိပါဘူးလား?</string>
+    <string name="discord_tip_content">Discord မိုဘိုင်းဗားရှိ ယခင်ဗားများသည် ဤ toggle ကို ဖျောက်ထားပါသည်။ Chrome တွင် discord.com ဖွင့်ပါ → Desktop site ကို ဖွင့်ပါ → ဝင်ပါ → ဆက်တင်များ (⚙️) → Activity Privacy → "Share my activity" ကို ဖွင့်ပါ။</string>
+
+    <!-- ===================================================================== -->
+    <!-- Permissions, Background Execution & Logs                              -->
+    <!-- ===================================================================== -->
+
+    <!-- Generic permission states -->
+    <string name="permission_required">ခွင့်ပြုချက်လိုအပ်သည်</string>
+    <string name="permission_granted">ခွင့်ပြုချက် အောင်မြင်စွာ ရရှိပါသည်။</string>
+    <string name="permission_not_granted">ခွင့်ပြုချက်ပေးရန် ဤနေရာကိုနှိပ်ပါ။</string>
+    <string name="grant_permission">ခွင့်ပြုချက်ပေးသည်</string>
+
+    <!-- Storage permission -->
+    <string name="storage_access">သိမ်းဆည်းမှုခွင့်ပြု</string>
+    <string name="request_for_storage_access">ဖွဲ့စည်းမှု လုပ်ဆောင်ချက်တွေ အလုပ်လုပ်ဖို့ သိုလှောင်ခွင့် လိုအပ်ပါတယ်။
+        ကျေးဇူးပြု၍ ခွင့်ပြုပေးပါ။</string>
+    <string name="text_after_permission_denied">ဖွဲ့စည်းပုံဖိုင်တွေကို အများသုံး ဖိုလ်ဒါတွေမှာ သိမ်းဆည်းဖို့အတွက် ဒီအက်ပ်အတွက် သိုလှောင်ခွင့် အရေးကြီးပါတယ်။
+        ကျေးဇူးပြု၍ ခွင့်ပြုပေးပါ။</string>
+
+    <!-- Notification access and usage stats permissions -->
+    <string name="notification_access">အကြောင်းအရာခွင့်ပြု ခွင့်ပေးခြင်း</string>
+    <string name="usage_access">Usage Access လိုအပ်သည်</string>
+    <string name="usage_access_desc">App ကို run ရန် Usage Access လိုအပ်သည်။</string>
+    <string name="allow_usage_access">အသုံးပြုမှု ဝင်ရောက်ခွင့်ကို ခွင့်ပြုရန်</string>
+    <string name="allow_usage_access_desc">အဆင့် 2: အသုံးပြုမှု ဝင်ရောက်ခွင့် ဆက်တင်တွေကိုဖွင့်ပြီး Kizzy-Enhanced ကို ဖွင့်ထားပါ။</string>
+    <string name="usage_access_required_for_app_detection_rpc">အက်ပ်ရှာဖွေခြင်း RPC အတွက် အသုံးပြုမှု ဝင်ရောက်ခွင့် လိုအပ်ပါတယ်။ ဆက်တင်ထဲမှာ ခွင့်ပြုပေးပါ။</string>
+    <string name="post_notification">အကြောင်းအရာပို့ပါ</string>
+    <string name="request_for_post_notification">အကြောင်းအရာပြသရန် ခွင့်ပြုပါ</string>
+    <string name="request_for_notification_access">Notification Access is needed for app to extract
+        media information.</string>
+
+    <!-- Background execution, battery, network, VPN, and privacy notes -->
+    <string name="battery_optimization">ဘက်ထရီ အကောင်းဆုံးဖြစ်အောင် လုပ်ခြင်း</string>
+    <string name="battery_optimization_desc">Discord ရဲ့ ကြွယ်ဝသော ရှိနေမှုအခြေအနေ ခဏကြာပြီးနောက် မရပ်တန့်စေဖို့ Kizzy ကို နောက်ခံတွင် ဆက်လက်လုပ်ဆောင်ထားပါ</string>
+    <string name="battery_optimization_unrestricted">ကန့်သတ်မှုကင်းသည်</string>
+    <string name="battery_optimization_restricted">ကန့်သတ်ထားသည်</string>
+    <string name="background_data_usage">နောက်ခံ ဒေတာ အသုံးပြုမှု</string>
+    <string name="background_data_usage_desc">Allow Kizzy to use mobile data in the background so Rich Presence keeps working while the app is closed</string>
+    <string name="background_data_usage_allowed">ခွင့်ပြုထားသည်</string>
+    <string name="background_data_usage_restricted">ကန့်သတ်ထားသည်</string>
+    <string name="background_data_open_settings">ဒေတာ ဆက်တင်များ ဖွင့်ရန်</string>
+    <string name="background_data_settings_error">Unable to open background data settings on this device</string>
+    <string name="background_data_fallback_hint">If your device opened App info, look for Background data, Data usage, or Battery / App battery saver and allow background activity</string>
+    <string name="use_a_vpn_desc">VPN/DPI မသုံးရင် သင့်နိုင်ငံမှာ Discord လော့ဂ်အင် အလုပ်မလုပ်နိုင်ပါ။
+        ဆက်လုပ်ဖို့ VPN/DPI ကို သုံးပါ။</string>
+    <string name="user_data_policy">ဤ app သည် မည်သည့်အသုံးပြုသူ ဒေတာကိုမျှ မစုဆောင်းပါ</string>
+
+    <!-- Log viewer and crash log sharing -->
+    <string name="logs">မှတ်တမ်းများ</string>
+    <string name="pause_logs">မှတ်တမ်းများ ရပ်ထားရန်</string>
+    <string name="resume_logs">မှတ်တမ်းများ ပြန်လည်စတင်ရန်</string>
+    <string name="filter_logs">မှတ်တမ်းများ စစ်ထုတ်ရန်</string>
+    <string name="log_level_verbose">အသေးစိတ်</string>
+    <string name="log_level_debug">အမှားရှာခြင်း</string>
+    <string name="log_level_info">အချက်အလက်</string>
+    <string name="log_level_warn">သတိပေးချက်</string>
+    <string name="log_level_error">အမှား</string>
+    <string name="jump_to_top">အပေါ်ဆုံးသို့ သွားရန်</string>
+    <string name="jump_to_bottom">အောက်ဆုံးသို့ သွားရန်</string>
+    <string name="save_logs_to_file">မှတ်တမ်းများကိုဖိုင်သိုးရန်</string>
+    <string name="logs_saved_toast">မှတ်တမ်းများကို %1$s တွင် သိုးပြီးပါပြီ</string>
+    <string name="logs_save_error">မှတ်တမ်းများ သိုးပြီးမရပါ</string>
+    <string name="tap_to_collapse">ချုံ့ရန် နှိပ်ပါ</string>
+    <string name="app_crashed">App ပျက်သွားသည်</string>
+    <string name="share_crash_logs">LOGS များကို မျှဝေပါ</string>
+    <string name="share_crash_logs_desc">အောက်ပါ အမှားဖြစ်ပွားရာ လမ်းကြောင်းမှတ်တမ်း ပါတဲ့ မှတ်တမ်းတွေကို Discord ချန်နယ်ထဲ ပို့ပေးပါခင်ဗျာ :</string>
+
+    <!-- ===================================================================== -->
+    <!-- Updates, About & Help                                                 -->
+    <!-- ===================================================================== -->
+
+    <!-- App updates and changelog -->
+    <string name="change_log">မှတ်တမ်းအပြောင်းအလဲများ</string>
+    <string name="update_check_for_update">အဆင့်မြှင့်များ စစ်ဆေးနေသည်…</string>
+    <string name="update_no_updates_available">အဆင့်မြှင့်များ မရှိပါ</string>
+    <string name="update_installing">ထည့်အတွင်းနေသည်…</string>
+    <string name="update_download_error">ဒေါင်းလုဒ်မှု မအောင်မြင်ပါ။ ထပ်ကြိုးစားပါ။</string>
+    <!-- OTA preparation stages, dialogs, status card, and failure reasons -->
+    <string name="ota_stage_downloading_delta">Delta ကို ဒေါင်းလုဒ်ဆွဲနေသည်</string>
+    <string name="ota_stage_applying_delta">Delta ကို သုံးနေသည်</string>
+    <string name="ota_stage_downloading_entry_bundle">အဝင် အထုပ်ကို ဒေါင်းလုဒ်ဆွဲနေသည်</string>
+    <string name="ota_stage_applying_entry_delta">အဝင် Delta ကို သုံးနေသည်</string>
+    <string name="ota_stage_rebuilding_apk">APK ကို ပြန်လည်တည်ဆောက်နေသည်</string>
+    <string name="ota_stage_downloading_update">အပ်ဒိတ် ဒေါင်းလုဒ်ဆွဲနေသည်</string>
+    <string name="ota_stage_verifying_checksum">Checksum ကို စစ်ဆေးနေသည်</string>
+    <string name="ota_update_ready">အပ်ဒိတ် အဆင်သင့်ပါပြီ</string>
+    <string name="ota_ready_to_install">%1$s (%2$d) ထည့်သွင်းရန် အဆင်သင့် ဖြစ်ပါပြီ။</string>
+    <string name="ota_reconstructed_delta">ABI delta patch ဖြင့် ပြန်လည်တည်ဆောက် &amp; စစ်ဆေးပြီးပါပြီ။</string>
+    <string name="ota_full_apk_verified">APK အပြည့်အစုံ ဒေါင်းလုဒ် &amp; စစ်ဆေးပြီးပါပြီ။</string>
+    <string name="ota_install">ထည့်သွင်းရန်</string>
+    <string name="ota_update_error">အပ်ဒိတ် အမှား</string>
+    <string name="update_status_ready">အဆင်သင့်</string>
+    <string name="update_status_preparing_delta">အဝင် delta patch ပြင်ဆင်နေသည်...</string>
+    <string name="update_status_downloading_full">အပြည့်အစုံ release APK ဒေါင်းလုဒ်ဆွဲနေသည်...</string>
+    <string name="update_status_patched_ready">Patch ထားသော APK ထည့်သွင်းရန် အဆင်သင့်</string>
+    <string name="update_status_full_ready">အပြည့်အစုံ APK ထည့်သွင်းရန် အဆင်သင့်</string>
+    <string name="update_status_update_ready">အပ်ဒိတ် ထည့်သွင်းရန် အဆင်သင့်</string>
+    <string name="update_status_installing">ပက်ကေ့ဂျာ ထည့်သွင်းမှုကို ဖွင့်နေသည်...</string>
+    <string name="update_status_failed">အပ်ဒိတ် မအောင်မြင်ပါ</string>
+    <string name="update_install_delta">Delta ထည့်သွင်းရန်</string>
+    <string name="update_install_apk">APK ထည့်သွင်းရန်</string>
+    <string name="update_unable_launch_installer">ထည့်သွင်းမှုကို မစတင်နိုင်ပါ</string>
+    <string name="update_prepare_failed">အပ်ဒိတ် ပြင်ဆင်ရန် မအောင်မြင်ပါ</string>
+    <string name="update_enable_unknown_apps">Kizzy အတွက် \'အသိမမှတ်သော အက်ပ်များ ထည့်သွင်းရန်\' ကို ဖွင့်ပြီးမှ ထပ်ကြိုးစားပါ။</string>
+    <string name="update_entry_delta_fallback">အဝင် delta ထည့်သွင်းမှု မပြီးသေးပါ၊ အပြည့်အစုံ APK ကို ဒေါင်းလုဒ်ဆွဲနေသည်။</string>
+    <string name="apk_missing_or_unreadable">APK ဖိုင် မရှိပါ သို့မဟုတ် ဖတ်၍မရပါ: %1$s</string>
+    <string name="apk_fileprovider_error">FileProvider လမ်းကြောင်း အမှား: %1$s</string>
+    <string name="apk_no_installer">ဤစက်တွင် Android ပက်ကေ့ဂျာ ထည့်သွင်းမှု မရှိပါ</string>
+    <string name="apk_permission_denied">APK ထည့်သွင်းမှု ဖွင့်ရာတွင် ခွင့်ပြုချက် ငြင်းပယ်ခံရသည်</string>
+    <string name="apk_installer_launch_failed">APK ထည့်သွင်းမှု မစတင်နိုင်ပါ</string>
+    <string name="apk_unknown_sources_error">အသိမမှတ်သော အက်ပ် အရင်းအမစ် ဆက်တင်များ မဖွင့်နိုင်ပါ</string>
+    <string name="auto_check_update">အဆင့်မြှင့်တင်မှုများ အလိုအလျောက် စစ်ဆေးရန်</string>
+    <string name="auto_check_update_desc">အက်ပ် စတင်ဖွင့်သောအခါ အက်ပ်ဗားရှင်းအသစ်များကို အလိုအလျောက် စစ်ဆေးပေးပါမည်။</string>
+
+    <!-- Repository, legal, credits, and help links -->
+    <string name="github_readme">ဖတ်ရှုရန်</string>
+    <string name="github_readme_desc">GitHub repository အားကြည့်ရှုပါ</string>
+    <string name="github_latest_release">"နောက်ဆုံးပေါ် release "</string>
+    <string name="github_latest_release_desc">နောက်ဆုံးပေါ် version နှင့် changelog အားကြည့်ရှုပါ</string>
+    <string name="github_discussions">GitHub ဆွေးနွေးမှုများ</string>
+    <string name="github_discussions_desc">မေးခွန်းများ မေးပါ၊ bug များ တင်ပြပါ သို့မဟုတ် အကြံပြုချက် မျှဝေပါ</string>
+    <string name="github_issue">GitHub ပြဿနာ</string>
+    <string name="github_issue_desc">Bug report (သို့) feature request အတွက် issue တင်ပါ</string>
+    <string name="privacy_policy">ကိုယ်ရေးအချက်အလက်မူဝါဒ</string>
+    <string name="privacy_policy_desc">ကိုယ်ရေးအချက်အလက်မူဝါဒအား ကြည့်ရှုပါ</string>
+    <string name="credits">ခရက်ဒစ်</string>
+    <string name="credits_desc">ယူသုံးထားသော libraries နှင့် contributors အတွက် ခရက်ဒစ်</string>
+    <string name="design_credits">ဒီဇိုင်းခရက်ဒစ်မျာ</string>
+    <string name="contributors">ပံ့ပိုးကူညီသူများ</string>
+    <string name="drawer_subtitle_help">အကူညီ</string>
+    <string name="drawer_faq">အမေးအဖြေများ</string>
+
+    <!-- ===================================================================== -->
+    <!-- Scrobbling (Last.fm, Libre.fm, ListenBrainz)                          -->
+    <!-- ===================================================================== -->
+
+    <!-- Last.fm integration -->
+    <string name="lastfm_enabled">Last.fm ကို ဖွင့်ရန်</string>
+    <string name="lastfm_api_key">API Key</string>
+    <string name="lastfm_secret">Secret</string>
+    <string name="lastfm_username">အသုံးပြုသူအမည်</string>
+    <string name="lastfm_password">စကားဝှက်</string>
+    <string name="lastfm_login">လော့ဂ်အင်ဝင်ရန်</string>
+    <string name="lastfm_logout">လော့ဂ်အင်ထွက်ရန်</string>
+    <string name="lastfm_get_token">တိုကင် ရယူရန်</string>
+    <string name="lastfm_get_session">ဆက်ရှင် ရယူရန်</string>
+    <string name="lastfm_authenticated">စစ်မှန်ကြောင်း ပြီးဆုံးပြီ</string>
+    <string name="lastfm_not_authenticated">စစ်မှန်ကြောင်း မပြီးဆုံးသေးပါ</string>
+    <string name="lastfm_show_password">စကားဝှက်ကို ပြသရန်</string>
+    <string name="lastfm_hide_password">စကားဝှက်ကို ဝှက်ရန်</string>
+    <string name="login_with_username_password">အသုံးပြုသူအမည်/စကားဝှက်ဖြင့် လော့ဂ်အင် ဝင်ရန်</string>
+    <string name="lastfm_authorize_toast">ဘရောက်ဇာတွင် ခွင့်ပြုပြီး ထို့နောက် ဆက်ရှင် ရယူရန် ကို နှိပ်ပါ</string>
+    <string name="lastfm_enter_credentials">အသုံးပြုသူအမည်နှင့် စကားဝှက် အရင်ထည့်ပါ</string>
+    <string name="lastfm_get_session_failed">Last.fm ဆက်ရှင် ရယူမှု မအောင်မြင်ပါ: %1$s</string>
+    <string name="lastfm_login_failed">Last.fm လော့ဂ်အင် ဝင်၍ မရပါ</string>
+    <string name="lastfm_login_failed_detail">Last.fm လော့ဂ်အင် ဝင်၍ မရပါ: %1$s</string>
+    <string name="lastfm_logged_in">Last.fm သို့ လော့ဂ်အင်ဝင်ပြီး</string>
+    <string name="lastfm_logged_in_as">Last.fm သို့ %1$s အဖြစ် လော့ဂ်အင်ဝင်ပြီး</string>
+
+    <!-- Libre.fm integration -->
+    <string name="librefm_enabled">Libre.fm ကို ဖွင့်ရန်</string>
+    <string name="librefm_api_key">Libre.fm API ကီး</string>
+    <string name="librefm_secret">Libre.fm API လျှို့ဝှက်ကုဒ်</string>
+    <string name="librefm_username">Libre.fm အသုံးပြုသူအမည်</string>
+    <string name="librefm_password">Libre.fm စကားဝှက်</string>
+
+    <!-- ListenBrainz integration -->
+    <string name="listenbrainz_enabled">ListenBrainz ကို ဖွင့်ရန်</string>
+    <string name="listenbrainz_user_token">အသုံးပြုသူ တိုကင်</string>
+    <string name="listenbrainz_user_token_desc">https://listenbrainz.org/profile/ မှ သင့်တိုကင်ကို ရယူပါ။</string>
+    <string name="listenbrainz_setup_title">ListenBrainz အသုံးပြုသူ တိုကင်</string>
+    <string name="listenbrainz_setup_desc">AuthTabIntent မှတဆင့် သင့် ListenBrainz ပရိုဖိုင်ကို ဖွင့်ပြီး သင့်အသုံးပြုသူ တိုကင်ကို ကူးယူကာ အောက်တွင် ကူးထည့်ပါ။</string>
+    <string name="open_listenbrainz_profile">ListenBrainz ပရိုဖိုင် ဖွင့်ရန်</string>
+    <string name="connected_as">%1$s အဖြစ် ချိတ်ဆက်ထားသည်</string>
+    <string name="verify_and_save">စစ်ဆေး &amp; သိမ်းပါ</string>
+    <string name="listenbrainz_enter_token_first">သင့် ListenBrainz အသုံးပြုသူ တိုကင်ကို အရင်ထည့်ပါ</string>
+    <string name="listenbrainz_token_saved">ListenBrainz တိုကင် သိမ်းဆည်းပြီး</string>
+
+    <!-- Shared scrobbling display labels -->
+    <string name="scrobble_show_party_current">လက်ရှိ အုပ်စုအရွယ်အစား ပြသရန်</string>
+
+    <!-- ===================================================================== -->
+    <!-- Discord Leaderboard                                                   -->
+    <!-- ===================================================================== -->
+
+    <!-- Leaderboard configuration, posting, and score submission -->
+    <string name="discord_leaderboard">Discord ထိပ်ဆုံးစာရင်း</string>
+    <string name="discord_leaderboard_desc">ထိပ်ဆုံးစာရင်းကို Discord ချန်နယ်ထဲ တင်ရန်</string>
+    <string name="discord_leaderboard_enabled">Discord ထိပ်ဆုံးစာရင်းကို ဖွင့်ရန်</string>
+    <string name="discord_leaderboard_bot_token">ဘော့တ် တိုကင်</string>
+    <string name="discord_leaderboard_bot_token_desc">ချန်နယ်ဝင်ရောက်ခွင့်ရှိတဲ့ Discord ဘော့တ် တိုကင်</string>
+    <string name="discord_leaderboard_channel_id">ချန်နယ် ID</string>
+    <string name="discord_leaderboard_channel_id_desc">ထိပ်ဆုံးစာရင်းတင်ဖို့ Discord ချန်နယ် ID</string>
+    <string name="discord_leaderboard_interval">အပ်ဒိတ်ကြားကာလ (မိနစ်)</string>
+    <string name="discord_leaderboard_interval_desc">ထိပ်ဆုံးစာရင်းကို ဘယ်နှကြိမ် တင်မလဲ</string>
+    <string name="discord_leaderboard_max_entries">အမြင့်ဆုံး စာရင်းဝင်အရေအတွက်</string>
+    <string name="discord_leaderboard_max_entries_desc">တစ်ကြိမ်တင်မှာ အမြင့်ဆုံး စာရင်းဝင်အရေအတွက်</string>
+    <string name="discord_leaderboard_title">ထိပ်ဆုံးစာရင်း ခေါင်းစဉ်</string>
+    <string name="discord_leaderboard_title_desc">ထည့်သွင်းကတ် ခေါင်းစဉ်</string>
+    <string name="discord_leaderboard_description">ဖော်ပြချက်</string>
+    <string name="discord_leaderboard_description_desc">ထည့်သွင်းကတ် ဖော်ပြချက်</string>
+    <string name="discord_leaderboard_submit_score">ရမှတ်တင်ပါ</string>
+    <string name="discord_leaderboard_submit_score_desc">ထိပ်ဆုံးစာရင်းရမှတ်ကို ကိုယ်တိုင်တင်ပါ</string>
+    <string name="discord_leaderboard_connection">ချိတ်ဆက်မှု</string>
+    <string name="discord_leaderboard_embed">ထည့်သွင်းကတ်</string>
+    <string name="discord_leaderboard_updates">အပ်ဒိတ်များ</string>
+    <string name="discord_leaderboard_top_entries">ထိပ်ဆုံး စာရင်းဝင်များ</string>
+    <string name="discord_leaderboard_no_entries">ရမှတ်များ မတင်ရသေးပါ။</string>
+    <string name="discord_leaderboard_post_now">အခုတင်လိုက်ပါ</string>
+    <string name="discord_leaderboard_post_now_desc">လက်ရှိ ထိပ်ဆုံးစာရင်းကို သတ်မှတ်ထားတဲ့ ချန်နယ်ထဲ ပို့ပါ</string>
+    <string name="discord_leaderboard_post_success">ထိပ်ဆုံးစာရင်း တင်ပြီး</string>
+    <string name="discord_leaderboard_post_failed">ထိပ်ဆုံးစာရင်း မတင်နိုင်ပါ။ ဘော့တ် တိုကင်၊ ချန်နယ် ID နဲ့ ခွင့်ပြုချက်တွေကို စစ်ဆေးပါ။</string>
+    <string name="discord_leaderboard_no_scores">တင်မယ့်ရမှတ် မရှိသေးပါ။</string>
+    <string name="discord_leaderboard_config_missing">တင်ခြင်းစတင်ဖို့ ဘော့တ် တိုကင် နဲ့ ချန်နယ် ID ထည့်ပါ</string>
+    <string name="discord_leaderboard_invalid_value">မှန်ကန်တဲ့ တန်ဖိုး ထည့်ပါ</string>
+    <string name="discord_leaderboard_player_name">ကစားသမားအမည်</string>
+    <string name="discord_leaderboard_score">ရမှတ်</string>
+    <string name="discord_leaderboard_game_id_optional">ဂိမ်း ID (ရွေးချယ်စရာ)</string>
+    <string name="discord_leaderboard_score_saved">ရမှတ်တင်ပြီး</string>
+    <string name="discord_leaderboard_entry_points">%1$d ရမှတ်</string>
+    <string name="no_about_me_text_is_set_on_this_account">ဒီ arrangement text မရှိပါ။</string>
+    <string name="no_custom_avatar_or_profile_banner_is_set">custom avatar élève banner မရှိပါ။</string>
+    <string name="no_media_detected_yet">media detection မရှိပါ။</string>
+    <string name="no_media_detected_play_something_in_a_supported_app_or_browser">media detection မရှိပါ။ supported app browser ဥئذ middle play hs.</string>
+    <string name="not_connected">connection မလ Burmese</string>
+    <string name="not_connected_1">connection မလ Burmese။</string>
+    <string name="not_logged_in">login မလ Burmese</string>
+    <string name="not_signed_in">login မလ Burmese</string>
+    <string name="numeric_application_id">Application ID number</string>
+    <string name="open">open hs</string>
+    <string name="open_sign_in_link">login link open hs</string>
+    <string name="opened_the_discord_sign_in_link_in_your_browser">Discord login link browser ဥဟ Bur open hs</string>
+    <string name="opening_browser">browser opening…</string>
+    <string name="playback_position_cannot_exceed_the_track_duration">playback position track duration hs cannot exceed.</string>
+    <string name="profile">profile hs</string>
+    <string name="profile_artwork_loaded_from_discord">profile artwork Discord မှ loaded hs.</string>
+    <string name="rpc_button_urls_must_use_http_or_https">RPC button URLs HTTP or HTTPS use hs.</string>
+    <string name="remember_bot_token">bot token remember hs</string>
+    <string name="save_token">token save hs</string>
+    <string name="saving">saving…</string>
+    <string name="scanning_for_media">media scanning…</string>
+    <string name="scrobbling_needs_both_a_track_title_and_artist">Scrobbling track title artist hs needs.</string>
+    <string name="show_album_name">Album name show hs</string>
+    <string name="show_artist_name">Artist name show hs</string>
+    <string name="sign_in_again_to_load_discord_profile_details">Discord profile load hs sign in again.</string>
+    <string name="signed_out_of_discord_the_oauth2_token_was_revoked">Discord signing out; OAuth2 token revoked hs.</string>
+    <string name="signed_out_no_saved_oauth2_session_was_found">signed out. saved OAuth2 session မဓ Bur.</string>
+    <string name="signing_out_of_discord">signing out of Discord...</string>
+    <string name="signing_out">signing out…</string>
+    <string name="starting_discord_oauth2_login">starting Discord OAuth2 login...</string>
+    <string name="system_default">system default hs</string>
+    <string name="user_token">user token hs</string>
+    <string name="listenbrainz_org_settings_token">listenbrainz.org/settings token hs</string>
+    <string name="a_discord_gateway_event_could_not_be_read_reconnecting_if_possible">Discord Gateway အကြ sufficient ma thwa ba ma; လOkay sufficient ba ma.</string>
+    <string name="api_key">API ကီ</string>
+    <string name="api_secret">API မဲ sufficient</string>
+    <string name="activity_details">စ Yangpa Details</string>
+    <string name="activity_large_image">စ Yangpa Large Image</string>
+    <string name="activity_large_text">စ Yangpa Large Text</string>
+    <string name="activity_name">စ Yangpa Name</string>
+    <string name="activity_state">စ Yangpa State</string>
+    <string name="activity_type">စ Yangpa Type</string>
+    <string name="channel">လံ Okay</string>
+    <string name="connect">လOkay</string>
+    <string name="discord_gateway_closed_the_connection_the_client_will_attempt_to_reconnect">Discord Gateway က Flynnсона가ทం…</string>
+    <string name="discord_gateway_connection_ended">Discord Gateway studentinyein…</string>
+    <string name="discord_login">ဒီဆို�.mm login</string>
+    <string name="discord_oauth_session_has_expired_sign_in_again">Discord OAuth session…</string>
+</resources>
