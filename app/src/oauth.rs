@@ -28,6 +28,7 @@ const TOKEN_URL: &str = "https://discord.com/api/v10/oauth2/token";
 const USER_URL: &str = "https://discord.com/api/v10/users/@me";
 const REVOKE_URL: &str = "https://discord.com/api/v10/oauth2/token/revoke";
 const CALLBACK_TIMEOUT: Duration = Duration::from_secs(180);
+const MAX_OAUTH_RESPONSE_BYTES: u64 = 64 * 1024;
 const MAX_PROFILE_IMAGE_BYTES: u64 = 4 * 1024 * 1024;
 const MAX_PROFILE_IMAGE_DIMENSION: u32 = 2048;
 
@@ -417,15 +418,18 @@ fn parse_relay_callback(path: &str, expected_state: &str) -> Result<Zeroizing<St
 fn post_form(url: &str, form: &[(&str, &str)]) -> Result<TokenResponse, String> {
     let response = agent()
         .post(url)
-        .set("Accept", "application/json")
-        .send_form(form)
+        .header("Accept", "application/json")
+        .send_form(form.iter().copied())
         .map_err(|error| http_error("OAuth token request", error))?;
     let body = Zeroizing::new(
         response
-            .into_string()
+            .into_body()
+            .into_with_config()
+            .limit(MAX_OAUTH_RESPONSE_BYTES)
+            .read_to_vec()
             .map_err(|error| format!("Could not read Discord OAuth token response: {error}"))?,
     );
-    serde_json::from_str(&body)
+    serde_json::from_slice(&body)
         .map_err(|error| format!("Discord returned an invalid OAuth token response: {error}"))
 }
 
@@ -433,14 +437,17 @@ fn get_current_user(token: &str) -> Result<DiscordUser, String> {
     let authorization = Zeroizing::new(format!("Bearer {token}"));
     let response = agent()
         .get(USER_URL)
-        .set("Authorization", &authorization)
-        .set("Accept", "application/json")
+        .header("Authorization", authorization.as_str())
+        .header("Accept", "application/json")
         .call()
         .map_err(|error| http_error("Discord identity request", error))?;
     let body = response
-        .into_string()
+        .into_body()
+        .into_with_config()
+        .limit(MAX_OAUTH_RESPONSE_BYTES)
+        .read_to_vec()
         .map_err(|error| format!("Could not read Discord identity response: {error}"))?;
-    serde_json::from_str(&body)
+    serde_json::from_slice(&body)
         .map_err(|error| format!("Discord returned an invalid identity response: {error}"))
 }
 
@@ -507,6 +514,7 @@ fn fetch_profile_image(
         .map_err(|error| http_error("Discord profile image request", error))?;
     let mut bytes = Vec::new();
     response
+        .into_body()
         .into_reader()
         .take(MAX_PROFILE_IMAGE_BYTES + 1)
         .read_to_end(&mut bytes)
@@ -703,17 +711,19 @@ fn refresh_session(session: &mut Session) -> Result<(), String> {
 fn post_empty_form(url: &str, form: &[(&str, &str)]) -> Result<(), String> {
     agent()
         .post(url)
-        .send_form(form)
+        .send_form(form.iter().copied())
         .map(|_| ())
         .map_err(|error| http_error("Discord token revocation", error))
 }
 
 fn agent() -> ureq::Agent {
-    ureq::AgentBuilder::new()
-        .timeout_connect(Duration::from_secs(10))
-        .timeout_read(Duration::from_secs(15))
-        .timeout_write(Duration::from_secs(15))
+    ureq::Agent::config_builder()
+        .timeout_global(Some(Duration::from_secs(30)))
+        .timeout_connect(Some(Duration::from_secs(10)))
+        .timeout_per_read(Some(Duration::from_secs(15)))
+        .timeout_per_write(Some(Duration::from_secs(15)))
         .build()
+        .into()
 }
 
 fn save_session(session: &Session) -> Result<(), String> {
@@ -822,8 +832,8 @@ fn respond(stream: &mut TcpStream, status: u16, message: &str) -> Result<(), Str
 
 fn http_error(action: &str, error: ureq::Error) -> String {
     match error {
-        ureq::Error::Status(status, _) => format!("{action} failed with HTTP {status}."),
-        ureq::Error::Transport(error) => format!("{action} failed: {error}"),
+        ureq::Error::StatusCode(status) => format!("{action} failed with HTTP {status}."),
+        error => format!("{action} failed: {error}"),
     }
 }
 

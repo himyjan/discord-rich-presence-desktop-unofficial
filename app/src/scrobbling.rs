@@ -727,10 +727,10 @@ fn signed_form_response(
             .collect::<Vec<_>>();
         let response = agent()
             .post(endpoint)
-            .set("Accept", "application/json")
-            .send_form(&form)
+            .header("Accept", "application/json")
+            .send_form(form)
             .map_err(|error| scrobbling_request_error(provider, error))?;
-        read_response(response)
+        read_response(response.into_body())
     })();
     for value in fields.values_mut() {
         value.zeroize();
@@ -754,10 +754,10 @@ fn signed_get_response(
             .extend_pairs(fields.iter().map(|(key, value)| (key, value)));
         let response = agent()
             .get(url.as_str())
-            .set("Accept", "application/json")
+            .header("Accept", "application/json")
             .call()
             .map_err(|error| scrobbling_request_error(provider, error))?;
-        read_response(response)
+        read_response(response.into_body())
     })();
     for value in fields.values_mut() {
         value.zeroize();
@@ -784,10 +784,10 @@ fn api_signature(fields: &BTreeMap<String, String>, secret: &str) -> String {
 
 fn scrobbling_request_error(provider: Provider, error: ureq::Error) -> String {
     match error {
-        ureq::Error::Status(status, _) => {
+        ureq::Error::StatusCode(status) => {
             format!("{} request failed with HTTP {status}.", provider.label())
         }
-        ureq::Error::Transport(_) => format!(
+        _ => format!(
             "{} request failed due to a network or TLS error.",
             provider.label()
         ),
@@ -805,12 +805,12 @@ fn listenbrainz_submit(
     let authorization = Zeroizing::new(format!("Token {token}"));
     let response = agent()
         .post(LISTENBRAINZ_API)
-        .set("Authorization", &authorization)
-        .set("Content-Type", "application/json")
-        .set("Accept", "application/json")
-        .send_string(&body)
-        .map_err(|error| format!("ListenBrainz submission failed: {error}"))?;
-    let _ = read_response(response)?;
+        .header("Authorization", authorization.as_str())
+        .header("Content-Type", "application/json")
+        .header("Accept", "application/json")
+        .send(body.as_str())
+        .map_err(|error| scrobbling_request_error(Provider::ListenBrainz, error))?;
+    let _ = read_response(response.into_body())?;
     Ok(())
 }
 
@@ -820,11 +820,11 @@ fn clear_listenbrainz_now_playing(credentials: &Credentials, ui: &slint::Weak<Ma
         let authorization = Zeroizing::new(format!("Token {token}"));
         let result = agent()
             .post("https://api.listenbrainz.org/1/playing-now/delete")
-            .set("Authorization", &authorization)
-            .set("Content-Type", "application/json")
-            .send_string(body)
-            .map_err(|error| format!("Could not clear ListenBrainz now-playing status: {error}"))
-            .and_then(|response| read_response(response).map(|_| ()));
+            .header("Authorization", authorization.as_str())
+            .header("Content-Type", "application/json")
+            .send(body)
+            .map_err(|error| scrobbling_request_error(Provider::ListenBrainz, error))
+            .and_then(|response| read_response(response.into_body()).map(|_| ()));
         report_result(ui, Provider::ListenBrainz, result);
     }
 }
@@ -982,10 +982,9 @@ fn complete_authorization(
     })
 }
 
-fn read_response(response: ureq::Response) -> Result<Zeroizing<String>, String> {
+fn read_response(body: ureq::Body) -> Result<Zeroizing<String>, String> {
     let mut bytes = Vec::new();
-    response
-        .into_reader()
+    body.into_reader()
         .take(MAX_RESPONSE_BYTES + 1)
         .read_to_end(&mut bytes)
         .map_err(|error| format!("Could not read scrobbling service response: {error}"))?;
@@ -998,11 +997,13 @@ fn read_response(response: ureq::Response) -> Result<Zeroizing<String>, String> 
 }
 
 fn agent() -> ureq::Agent {
-    ureq::AgentBuilder::new()
-        .timeout_connect(API_TIMEOUT)
-        .timeout_read(API_TIMEOUT)
-        .timeout_write(API_TIMEOUT)
+    ureq::Agent::config_builder()
+        .timeout_global(Some(API_TIMEOUT))
+        .timeout_connect(Some(API_TIMEOUT))
+        .timeout_per_read(Some(API_TIMEOUT))
+        .timeout_per_write(Some(API_TIMEOUT))
         .build()
+        .into()
 }
 
 fn load_credentials() -> Result<Credentials, String> {
