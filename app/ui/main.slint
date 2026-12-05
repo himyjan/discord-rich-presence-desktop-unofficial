@@ -454,6 +454,10 @@ export component MainWindow inherits Window {
     in-out property<string> custom-button1-url: "";
     in-out property<string> custom-button2-label: "";
     in-out property<string> custom-button2-url: "";
+    in-out property<string> rpc-timestamp-mode: "Media / App (default)";
+    in-out property<string> rpc-start-timestamp-ms: "";
+    in-out property<string> rpc-end-timestamp-ms: "";
+    in-out property<string> rpc-preset-name: "";
 
     // ---- callbacks (Rust contract) ----
     callback connect-requested();
@@ -481,6 +485,8 @@ export component MainWindow inherits Window {
     callback rpc-mode-toggled(string, bool);
     callback custom-presence-update-requested();
     callback rpc-application-ids-changed();
+    callback presence-preset-save-requested(string);
+    callback presence-preset-load-requested(string);
 
     function navigate(page: string) { root.current-page = page; }
     function openDrawer() { root.drawer-open = true; }
@@ -683,10 +689,29 @@ export component MainWindow inherits Window {
                         enabled: !root.rpc-manual-enabled;
                         edited => { root.rpc-application-ids-changed(); }
                     }
+                    RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Preset name"); value <=> root.rpc-preset-name; placeholder: "My activity"; }
+                    HorizontalLayout {
+                        spacing: 8px;
+                        GhostButton { label: AppLocalization.translate(AppLocalization.current_locale, "Save preset"); clicked => { root.presence-preset-save-requested("Manual"); } }
+                        GhostButton { label: AppLocalization.translate(AppLocalization.current_locale, "Load preset"); clicked => { root.presence-preset-load-requested("Manual"); } }
+                    }
                     SubtitleText { label: AppLocalization.translate(AppLocalization.current_locale, "Advanced Settings"); }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Name"); value <=> root.activity-name; placeholder: "Discord Rich Presence Desktop (UnOfficial)"; }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Details"); value <=> root.activity-details; placeholder: AppLocalization.translate(AppLocalization.current_locale, "Listening to music"); }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity State"); value <=> root.activity-state; placeholder: AppLocalization.translate(AppLocalization.current_locale, "Artist · Album"); }
+                    Text { text: AppLocalization.translate(AppLocalization.current_locale, "Supported placeholders: {{media_title}}, {{media_artist}}, {{media_album}}, {{media_duration}}, {{media_position}}, {{playback}}, {{media_app}}, {{media_source}}, {{media_site}}, {{media_kind}}."); color: AppTheme.on-surface-variant; font-size: 12px; wrap: word-wrap; }
+                    SubtitleText { label: AppLocalization.translate(AppLocalization.current_locale, "Timestamp Mode"); }
+                    HorizontalLayout {
+                        spacing: 8px;
+                        GhostButton { label: AppLocalization.translate(AppLocalization.current_locale, "Media / App (default)"); active: root.rpc-timestamp-mode == "Media / App (default)"; clicked => { root.rpc-timestamp-mode = "Media / App (default)"; } }
+                        GhostButton { label: AppLocalization.translate(AppLocalization.current_locale, "Same as current time of day"); active: root.rpc-timestamp-mode == "Same as current time of day"; clicked => { root.rpc-timestamp-mode = "Same as current time of day"; } }
+                        GhostButton { label: AppLocalization.translate(AppLocalization.current_locale, "Custom"); active: root.rpc-timestamp-mode == "Custom"; clicked => { root.rpc-timestamp-mode = "Custom"; } }
+                    }
+                    if root.rpc-timestamp-mode == "Custom": VerticalLayout {
+                        spacing: 8px;
+                        RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Start Timestamp (in milliseconds)"); value <=> root.rpc-start-timestamp-ms; placeholder: "Unix milliseconds"; }
+                        RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "End Timestamp (in milliseconds)"); value <=> root.rpc-end-timestamp-ms; placeholder: "Unix milliseconds"; }
+                    }
                     SubtitleText { label: AppLocalization.translate(AppLocalization.current_locale, "RPC buttons"); }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Button 1 Label"); value <=> root.button1-label; placeholder: AppLocalization.translate(AppLocalization.current_locale, "Open"); }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Button 1 URL"); value <=> root.button1-url; placeholder: "https://…"; }
@@ -715,9 +740,28 @@ export component MainWindow inherits Window {
                         enabled: !root.rpc-custom-enabled;
                         edited => { root.rpc-application-ids-changed(); }
                     }
+                    RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Preset name"); value <=> root.rpc-preset-name; placeholder: "My activity"; }
+                    HorizontalLayout {
+                        spacing: 8px;
+                        GhostButton { label: AppLocalization.translate(AppLocalization.current_locale, "Save preset"); clicked => { root.presence-preset-save-requested("Custom"); } }
+                        GhostButton { label: AppLocalization.translate(AppLocalization.current_locale, "Load preset"); clicked => { root.presence-preset-load-requested("Custom"); } }
+                    }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Name"); value <=> root.custom-name; placeholder: "Discord Rich Presence Desktop (UnOfficial)"; }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Details"); value <=> root.custom-details; placeholder: AppLocalization.translate(AppLocalization.current_locale, "Listening to music"); }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity State"); value <=> root.custom-state; placeholder: AppLocalization.translate(AppLocalization.current_locale, "Artist · Album"); }
+                    Text { text: AppLocalization.translate(AppLocalization.current_locale, "Supported placeholders: {{media_title}}, {{media_artist}}, {{media_album}}, {{media_duration}}, {{media_position}}, {{playback}}, {{media_app}}, {{media_source}}, {{media_site}}, {{media_kind}}."); color: AppTheme.on-surface-variant; font-size: 12px; wrap: word-wrap; }
+                    SubtitleText { label: AppLocalization.translate(AppLocalization.current_locale, "Timestamp Mode"); }
+                    HorizontalLayout {
+                        spacing: 8px;
+                        GhostButton { label: AppLocalization.translate(AppLocalization.current_locale, "Media / App (default)"); active: root.rpc-timestamp-mode == "Media / App (default)"; clicked => { root.rpc-timestamp-mode = "Media / App (default)"; } }
+                        GhostButton { label: AppLocalization.translate(AppLocalization.current_locale, "Same as current time of day"); active: root.rpc-timestamp-mode == "Same as current time of day"; clicked => { root.rpc-timestamp-mode = "Same as current time of day"; } }
+                        GhostButton { label: AppLocalization.translate(AppLocalization.current_locale, "Custom"); active: root.rpc-timestamp-mode == "Custom"; clicked => { root.rpc-timestamp-mode = "Custom"; } }
+                    }
+                    if root.rpc-timestamp-mode == "Custom": VerticalLayout {
+                        spacing: 8px;
+                        RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Start Timestamp (in milliseconds)"); value <=> root.rpc-start-timestamp-ms; placeholder: "Unix milliseconds"; }
+                        RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "End Timestamp (in milliseconds)"); value <=> root.rpc-end-timestamp-ms; placeholder: "Unix milliseconds"; }
+                    }
                     SubtitleText { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Type"); }
                     HorizontalLayout {
                         spacing: 8px;

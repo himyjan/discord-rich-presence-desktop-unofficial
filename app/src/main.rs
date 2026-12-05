@@ -5,6 +5,7 @@ mod media_detector;
 mod oauth;
 mod oauth_protocol;
 mod presence;
+mod presence_settings;
 mod rpc_settings;
 mod scrobbling;
 mod token_store;
@@ -14,7 +15,11 @@ use bot_gateway::Command as GatewayCommand;
 use discord_rpc::{Command as RpcCommand, Mode as RpcMode};
 use localization::Localizer;
 use oauth::Command as OAuthCommand;
-use presence::{DetectedMedia, PresenceDraft, presence_from_detected, youtube_music_search_url};
+use presence::{
+    DetectedMedia, PresenceDraft, TimestampMode, apply_media_placeholders, presence_from_detected,
+    youtube_music_search_url,
+};
+use presence_settings::PresetMode;
 use scrobbling::{Command as ScrobbleCommand, Provider as ScrobbleProvider, ScrobbleTrack};
 use slint::{ComponentHandle, ModelRc, SharedString, VecModel};
 use std::{
@@ -774,6 +779,56 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         }
     });
 
+    let save_preset_ui = window.as_weak();
+    window.on_presence_preset_save_requested(move |mode_label| {
+        let Some(window) = save_preset_ui.upgrade() else {
+            return;
+        };
+        let Some(mode) = PresetMode::from_label(mode_label.as_str()) else {
+            window.set_rpc_mode_status("Unknown RPC preset mode.".into());
+            return;
+        };
+        let draft = match mode {
+            PresetMode::Manual => presence_for_preset_from_ui(&window),
+            PresetMode::Custom => custom_presence_for_preset_from_ui(&window),
+        };
+        match draft {
+            Ok(draft) => {
+                match presence_settings::save(window.get_rpc_preset_name().as_str(), mode, &draft) {
+                    Ok(()) => window
+                        .set_rpc_mode_status(format!("Saved {} RPC preset.", mode.label()).into()),
+                    Err(error) => window.set_rpc_mode_status(error.into()),
+                }
+            }
+            Err(error) => window.set_rpc_mode_status(error.into()),
+        }
+    });
+
+    let load_preset_ui = window.as_weak();
+    window.on_presence_preset_load_requested(move |mode_label| {
+        let Some(window) = load_preset_ui.upgrade() else {
+            return;
+        };
+        let Some(mode) = PresetMode::from_label(mode_label.as_str()) else {
+            window.set_rpc_mode_status("Unknown RPC preset mode.".into());
+            return;
+        };
+        match presence_settings::load(window.get_rpc_preset_name().as_str(), mode) {
+            Ok(Some(draft)) => {
+                apply_presence_preset(&window, mode, &draft);
+                window.set_rpc_mode_status(
+                    format!(
+                        "Loaded {} RPC preset. Apply it to update the current presence.",
+                        mode.label()
+                    )
+                    .into(),
+                );
+            }
+            Ok(None) => window.set_rpc_mode_status("No saved RPC preset has that name.".into()),
+            Err(error) => window.set_rpc_mode_status(error.into()),
+        }
+    });
+
     let run_result = window.run();
     drop(window);
     oauth_stopping.store(true, Ordering::Relaxed);
@@ -943,7 +998,17 @@ fn scrobble_track_from_ui(window: &MainWindow) -> Result<Option<ScrobbleTrack>, 
 }
 
 fn media_presence_from_ui(window: &MainWindow) -> Result<PresenceDraft, String> {
-    let media = DetectedMedia {
+    let media = detected_media_from_ui(window)?;
+    presence_from_detected(
+        &media,
+        &window.get_media_activity_type(),
+        window.get_media_show_album(),
+        &window.get_status_display_type(),
+    )
+}
+
+fn detected_media_from_ui(window: &MainWindow) -> Result<DetectedMedia, String> {
+    Ok(DetectedMedia {
         title: window.get_media_title().to_string(),
         artist: window.get_media_artist().to_string(),
         album: window.get_media_album().to_string(),
@@ -958,17 +1023,24 @@ fn media_presence_from_ui(window: &MainWindow) -> Result<PresenceDraft, String> 
         source: window.get_media_source().to_string(),
         app: window.get_detected_app().to_string(),
         status: String::new(),
-    };
-    presence_from_detected(
-        &media,
-        &window.get_media_activity_type(),
-        window.get_media_show_album(),
-        &window.get_status_display_type(),
-    )
+    })
 }
 
 fn custom_presence_from_ui(window: &MainWindow) -> Result<PresenceDraft, String> {
-    let draft = PresenceDraft {
+    custom_presence_from_ui_with_templates(window, true)
+}
+
+fn custom_presence_for_preset_from_ui(window: &MainWindow) -> Result<PresenceDraft, String> {
+    custom_presence_from_ui_with_templates(window, false)
+}
+
+fn custom_presence_from_ui_with_templates(
+    window: &MainWindow,
+    expand_templates: bool,
+) -> Result<PresenceDraft, String> {
+    let (timestamp_mode, custom_start_timestamp_ms, custom_end_timestamp_ms) =
+        timestamp_settings_from_ui(window)?;
+    let mut draft = PresenceDraft {
         name: window.get_custom_name().to_string(),
         details: window.get_custom_details().to_string(),
         state: window.get_custom_state().to_string(),
@@ -992,13 +1064,35 @@ fn custom_presence_from_ui(window: &MainWindow) -> Result<PresenceDraft, String>
         button1_url: window.get_custom_button1_url().to_string(),
         button2_label: window.get_custom_button2_label().to_string(),
         button2_url: window.get_custom_button2_url().to_string(),
+        timestamp_mode,
+        custom_start_timestamp_ms,
+        custom_end_timestamp_ms,
     };
+    if expand_templates {
+        apply_media_placeholders(&mut draft, &detected_media_from_ui(window)?);
+    }
     draft.validate()?;
     Ok(draft)
 }
 
 fn presence_from_ui(window: &MainWindow) -> Result<PresenceDraft, String> {
+    presence_from_ui_with_templates(window, true)
+}
+
+fn presence_for_preset_from_ui(window: &MainWindow) -> Result<PresenceDraft, String> {
+    presence_from_ui_with_templates(window, false)
+}
+
+fn presence_from_ui_with_templates(
+    window: &MainWindow,
+    expand_templates: bool,
+) -> Result<PresenceDraft, String> {
     let is_media = window.get_rpc_mode() == "Media RPC";
+    let (timestamp_mode, custom_start_timestamp_ms, custom_end_timestamp_ms) = if is_media {
+        (TimestampMode::Media, None, None)
+    } else {
+        timestamp_settings_from_ui(window)?
+    };
     let (name, details, state, activity_type, playing, duration, position) = if is_media {
         let title = window.get_media_title().to_string();
         if title.trim().is_empty() {
@@ -1045,7 +1139,7 @@ fn presence_from_ui(window: &MainWindow) -> Result<PresenceDraft, String> {
         )
     };
 
-    let draft = PresenceDraft {
+    let mut draft = PresenceDraft {
         name,
         details,
         state,
@@ -1064,9 +1158,113 @@ fn presence_from_ui(window: &MainWindow) -> Result<PresenceDraft, String> {
         button1_url: window.get_button1_url().to_string(),
         button2_label: window.get_button2_label().to_string(),
         button2_url: window.get_button2_url().to_string(),
+        timestamp_mode,
+        custom_start_timestamp_ms,
+        custom_end_timestamp_ms,
     };
+    if expand_templates {
+        apply_media_placeholders(&mut draft, &detected_media_from_ui(window)?);
+    }
     draft.validate()?;
     Ok(draft)
+}
+
+fn timestamp_settings_from_ui(
+    window: &MainWindow,
+) -> Result<(TimestampMode, Option<i64>, Option<i64>), String> {
+    let mode = TimestampMode::from_label(&window.get_rpc_timestamp_mode());
+    if mode != TimestampMode::Custom {
+        return Ok((mode, None, None));
+    }
+
+    let parse = |value: &str, field: &str| -> Result<Option<i64>, String> {
+        let value = value.trim();
+        if value.is_empty() {
+            return Ok(None);
+        }
+        let timestamp = value.parse::<i64>().map_err(|_| {
+            format!("{field} must be a non-negative Unix timestamp in milliseconds.")
+        })?;
+        if timestamp < 0 {
+            return Err(format!(
+                "{field} must be a non-negative Unix timestamp in milliseconds."
+            ));
+        }
+        Ok(Some(timestamp))
+    };
+
+    Ok((
+        mode,
+        parse(&window.get_rpc_start_timestamp_ms(), "Start timestamp")?,
+        parse(&window.get_rpc_end_timestamp_ms(), "End timestamp")?,
+    ))
+}
+
+fn apply_presence_preset(window: &MainWindow, mode: PresetMode, draft: &PresenceDraft) {
+    let activity_type = match draft.activity_type {
+        1 => "Streaming",
+        2 => "Listening",
+        3 => "Watching",
+        5 => "Competing",
+        _ => "Playing",
+    };
+    match mode {
+        PresetMode::Manual => {
+            window.set_activity_name(draft.name.clone().into());
+            window.set_activity_details(draft.details.clone().into());
+            window.set_activity_state(draft.state.clone().into());
+            window.set_activity_type(activity_type.into());
+            window.set_large_image(draft.large_image.clone().into());
+            window.set_large_text(draft.large_text.clone().into());
+            window.set_details_url(draft.details_url.clone().into());
+            window.set_state_url(draft.state_url.clone().into());
+            window.set_large_url(draft.large_url.clone().into());
+            window.set_small_url(draft.small_url.clone().into());
+            window.set_button1_label(draft.button1_label.clone().into());
+            window.set_button1_url(draft.button1_url.clone().into());
+            window.set_button2_label(draft.button2_label.clone().into());
+            window.set_button2_url(draft.button2_url.clone().into());
+        }
+        PresetMode::Custom => {
+            window.set_custom_name(draft.name.clone().into());
+            window.set_custom_details(draft.details.clone().into());
+            window.set_custom_state(draft.state.clone().into());
+            window.set_custom_activity_type(activity_type.into());
+            window.set_custom_large_image(draft.large_image.clone().into());
+            window.set_custom_large_text(draft.large_text.clone().into());
+            window.set_custom_details_url(draft.details_url.clone().into());
+            window.set_custom_state_url(draft.state_url.clone().into());
+            window.set_custom_large_url(draft.large_url.clone().into());
+            window.set_custom_button1_label(draft.button1_label.clone().into());
+            window.set_custom_button1_url(draft.button1_url.clone().into());
+            window.set_custom_button2_label(draft.button2_label.clone().into());
+            window.set_custom_button2_url(draft.button2_url.clone().into());
+        }
+    }
+
+    window.set_status_display_type(draft.status_display_type.clone().into());
+    window.set_rpc_timestamp_mode(
+        match draft.timestamp_mode {
+            TimestampMode::Media => "Media / App (default)",
+            TimestampMode::CurrentTime => "Same as current time of day",
+            TimestampMode::Custom => "Custom",
+        }
+        .into(),
+    );
+    window.set_rpc_start_timestamp_ms(
+        draft
+            .custom_start_timestamp_ms
+            .map(|timestamp| timestamp.to_string())
+            .unwrap_or_default()
+            .into(),
+    );
+    window.set_rpc_end_timestamp_ms(
+        draft
+            .custom_end_timestamp_ms
+            .map(|timestamp| timestamp.to_string())
+            .unwrap_or_default()
+            .into(),
+    );
 }
 
 fn parse_seconds(value: &str, field: &str) -> Result<u64, String> {

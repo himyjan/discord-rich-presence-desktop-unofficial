@@ -1,3 +1,5 @@
+use chrono::{Local, Timelike};
+use serde::{Deserialize, Serialize};
 use std::time::{SystemTime, UNIX_EPOCH};
 
 use discord_rich_presence::activity::{self, Activity, Assets, Button, Timestamps};
@@ -51,6 +53,25 @@ fn status_display_code(value: &str) -> Option<u8> {
         "State" => Some(1),
         "Details" => Some(2),
         _ => None,
+    }
+}
+
+#[derive(Clone, Copy, Debug, Default, Deserialize, PartialEq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum TimestampMode {
+    #[default]
+    Media,
+    CurrentTime,
+    Custom,
+}
+
+impl TimestampMode {
+    pub fn from_label(value: &str) -> Self {
+        match value {
+            "Same as current time of day" => Self::CurrentTime,
+            "Custom" => Self::Custom,
+            _ => Self::Media,
+        }
     }
 }
 
@@ -145,9 +166,81 @@ pub fn presence_from_detected(
         button1_url,
         button2_label: truncate_button_label(button2_label),
         button2_url,
+        timestamp_mode: TimestampMode::Media,
+        custom_start_timestamp_ms: None,
+        custom_end_timestamp_ms: None,
     };
     draft.validate()?;
     Ok(draft)
+}
+
+pub fn apply_media_placeholders(draft: &mut PresenceDraft, media: &DetectedMedia) {
+    let duration = format_duration(media.duration_seconds);
+    let position = format_duration(media.position_seconds);
+    let values = [
+        ("media_title", media.title.as_str()),
+        ("media_artist", media.artist.as_str()),
+        ("media_album", media.album.as_str()),
+        ("media_duration", duration.as_str()),
+        ("media_position", position.as_str()),
+        ("playback", if media.playing { "Playing" } else { "Paused" }),
+        ("media_app", media.app.as_str()),
+        ("media_source", media.source.as_str()),
+        ("media_site", media.site.as_str()),
+        (
+            "media_kind",
+            if media.watching {
+                "Music video"
+            } else {
+                "Song"
+            },
+        ),
+    ];
+
+    for field in [
+        &mut draft.name,
+        &mut draft.details,
+        &mut draft.state,
+        &mut draft.large_text,
+        &mut draft.button1_label,
+        &mut draft.button2_label,
+    ] {
+        *field = expand_placeholders(field, &values);
+    }
+}
+
+fn expand_placeholders(value: &str, values: &[(&str, &str)]) -> String {
+    let mut expanded = String::with_capacity(value.len());
+    let mut remaining = value;
+    while let Some(open) = remaining.find("{{") {
+        expanded.push_str(&remaining[..open]);
+        let placeholder_start = open + 2;
+        let Some(close) = remaining[placeholder_start..].find("}}") else {
+            expanded.push_str(&remaining[open..]);
+            return expanded;
+        };
+        let placeholder_end = placeholder_start + close;
+        let name = &remaining[placeholder_start..placeholder_end];
+        if let Some((_, replacement)) = values.iter().find(|(key, _)| *key == name) {
+            expanded.push_str(replacement);
+        } else {
+            expanded.push_str(&remaining[open..placeholder_end + 2]);
+        }
+        remaining = &remaining[placeholder_end + 2..];
+    }
+    expanded.push_str(remaining);
+    expanded
+}
+
+fn format_duration(seconds: u64) -> String {
+    let hours = seconds / 3600;
+    let minutes = (seconds % 3600) / 60;
+    let seconds = seconds % 60;
+    if hours > 0 {
+        format!("{hours}:{minutes:02}:{seconds:02}")
+    } else {
+        format!("{minutes}:{seconds:02}")
+    }
 }
 
 fn truncate_button_label(label: String) -> String {
@@ -157,7 +250,7 @@ fn truncate_button_label(label: String) -> String {
     label.chars().take(32).collect()
 }
 
-#[derive(Clone, Debug)]
+#[derive(Clone, Debug, Deserialize, PartialEq, Serialize)]
 pub struct PresenceDraft {
     pub name: String,
     pub details: String,
@@ -183,6 +276,9 @@ pub struct PresenceDraft {
     pub button1_url: String,
     pub button2_label: String,
     pub button2_url: String,
+    pub timestamp_mode: TimestampMode,
+    pub custom_start_timestamp_ms: Option<i64>,
+    pub custom_end_timestamp_ms: Option<i64>,
 }
 
 impl PresenceDraft {
@@ -209,6 +305,22 @@ impl PresenceDraft {
 
         if self.position_seconds > self.duration_seconds && self.duration_seconds > 0 {
             return Err("Playback position cannot exceed the track duration.".into());
+        }
+
+        if self.timestamp_mode == TimestampMode::Custom
+            && let (Some(start), Some(end)) =
+                (self.custom_start_timestamp_ms, self.custom_end_timestamp_ms)
+            && end <= start
+        {
+            return Err("End timestamp must be later than start timestamp.".into());
+        }
+        if self
+            .custom_start_timestamp_ms
+            .into_iter()
+            .chain(self.custom_end_timestamp_ms)
+            .any(|timestamp| timestamp < 0)
+        {
+            return Err("Custom timestamps must be non-negative Unix milliseconds.".into());
         }
 
         if self.playing && self.duration_seconds > 0 {
@@ -278,34 +390,25 @@ impl PresenceDraft {
         .collect();
         activity = activity.buttons(buttons);
 
-        if self.playing && self.duration_seconds > 0 {
-            let now = unix_seconds();
-            let start = now.saturating_sub(self.position_seconds);
-            activity = activity.timestamps(
-                Timestamps::new()
-                    .start(start as i64 * 1000)
-                    .end((start + self.duration_seconds) as i64 * 1000),
-            );
+        if let Some((start, end)) = self.timestamps() {
+            let mut timestamps = Timestamps::new();
+            if let Some(start) = start {
+                timestamps = timestamps.start(start);
+            }
+            if let Some(end) = end {
+                timestamps = timestamps.end(end);
+            }
+            activity = activity.timestamps(timestamps);
         }
 
         activity
     }
 
     pub fn gateway_activity(&self) -> GatewayActivity {
-        let now = unix_seconds();
-        let timestamps = if self.playing && self.duration_seconds > 0 {
-            let start = now.saturating_sub(self.position_seconds);
-            Some(ActivityTimestamps {
-                start: Some(start.saturating_mul(1000)),
-                end: Some(
-                    start
-                        .saturating_add(self.duration_seconds)
-                        .saturating_mul(1000),
-                ),
-            })
-        } else {
-            None
-        };
+        let timestamps = self.timestamps().map(|(start, end)| ActivityTimestamps {
+            start: start.and_then(|timestamp| u64::try_from(timestamp).ok()),
+            end: end.and_then(|timestamp| u64::try_from(timestamp).ok()),
+        });
         let buttons = [
             (&self.button1_label, &self.button1_url),
             (&self.button2_label, &self.button2_url),
@@ -351,6 +454,30 @@ impl PresenceDraft {
             url: None,
             status_display_type: status_display_code(&self.status_display_type)
                 .map(ActivityStatusDisplayType::from),
+        }
+    }
+
+    fn timestamps(&self) -> Option<(Option<i64>, Option<i64>)> {
+        match self.timestamp_mode {
+            TimestampMode::Media if self.playing && self.duration_seconds > 0 => {
+                let start = unix_seconds().saturating_sub(self.position_seconds);
+                let end = start.saturating_add(self.duration_seconds);
+                Some((
+                    Some(i64::try_from(start.checked_mul(1000)?).ok()?),
+                    Some(i64::try_from(end.checked_mul(1000)?).ok()?),
+                ))
+            }
+            TimestampMode::CurrentTime => {
+                let seconds_since_midnight =
+                    u64::from(Local::now().time().num_seconds_from_midnight());
+                let start = unix_seconds().saturating_sub(seconds_since_midnight);
+                Some((Some(i64::try_from(start.checked_mul(1000)?).ok()?), None))
+            }
+            TimestampMode::Custom => {
+                let timestamps = (self.custom_start_timestamp_ms, self.custom_end_timestamp_ms);
+                (timestamps.0.is_some() || timestamps.1.is_some()).then_some(timestamps)
+            }
+            TimestampMode::Media => None,
         }
     }
 }
@@ -423,7 +550,10 @@ fn nonempty(value: &str) -> Option<String> {
 
 #[cfg(test)]
 mod tests {
-    use super::{DetectedMedia, PresenceDraft, presence_from_detected, youtube_music_search_url};
+    use super::{
+        DetectedMedia, PresenceDraft, TimestampMode, apply_media_placeholders,
+        presence_from_detected, unix_seconds, youtube_music_search_url,
+    };
     use twilight_model::gateway::presence::ActivityStatusDisplayType;
 
     fn draft() -> PresenceDraft {
@@ -446,6 +576,9 @@ mod tests {
             button1_url: "https://music.youtube.com/watch?v=abc".into(),
             button2_label: String::new(),
             button2_url: String::new(),
+            timestamp_mode: TimestampMode::Media,
+            custom_start_timestamp_ms: None,
+            custom_end_timestamp_ms: None,
         }
     }
 
@@ -554,5 +687,82 @@ mod tests {
 
         presence.playing = false;
         assert!(presence.gateway_activity().timestamps.is_none());
+    }
+
+    #[test]
+    fn custom_timestamps_are_shared_by_ipc_and_gateway_presence() {
+        let mut presence = draft();
+        presence.timestamp_mode = TimestampMode::Custom;
+        presence.custom_start_timestamp_ms = Some(1_700_000_000_000);
+        presence.custom_end_timestamp_ms = Some(1_700_000_060_000);
+
+        let activity = presence.gateway_activity();
+        let timestamps = activity.timestamps.expect("custom timestamps are set");
+        assert_eq!(
+            timestamps.start.and_then(|value| i64::try_from(value).ok()),
+            presence.custom_start_timestamp_ms
+        );
+        assert_eq!(
+            timestamps.end.and_then(|value| i64::try_from(value).ok()),
+            presence.custom_end_timestamp_ms
+        );
+
+        let ipc = serde_json::to_value(presence.ipc_activity()).unwrap();
+        assert_eq!(ipc["timestamps"]["start"], 1_700_000_000_000_i64);
+        assert_eq!(ipc["timestamps"]["end"], 1_700_000_060_000_i64);
+    }
+
+    #[test]
+    fn current_time_mode_uses_local_midnight_as_elapsed_start() {
+        let mut presence = draft();
+        presence.playing = false;
+        presence.timestamp_mode = TimestampMode::CurrentTime;
+
+        let timestamps = presence
+            .gateway_activity()
+            .timestamps
+            .expect("current-time mode creates a start timestamp");
+        let start =
+            i64::try_from(timestamps.start.expect("elapsed start timestamp is set")).unwrap();
+        assert!(timestamps.end.is_none());
+
+        let now_ms = i64::try_from(unix_seconds() * 1000).unwrap();
+        assert!(start <= now_ms);
+        assert!(now_ms - start < 24 * 60 * 60 * 1000);
+    }
+
+    #[test]
+    fn custom_timestamp_range_must_be_ordered() {
+        let mut presence = draft();
+        presence.timestamp_mode = TimestampMode::Custom;
+        presence.custom_start_timestamp_ms = Some(200);
+        presence.custom_end_timestamp_ms = Some(100);
+
+        assert!(presence.validate().is_err());
+    }
+
+    #[test]
+    fn expands_media_placeholders_without_reprocessing_inserted_text() {
+        let mut presence = draft();
+        presence.details = "{{media_title}} · {{media_duration}} · {{playback}}".into();
+        presence.state = "{{media_artist}} — {{media_album}}".into();
+        presence.button1_label = "Open {{media_site}}".into();
+        presence.button2_label = "{{unknown}}".into();
+        let media = DetectedMedia {
+            title: "Track {{media_artist}}".into(),
+            artist: "Artist".into(),
+            album: "Album".into(),
+            duration_seconds: 212,
+            playing: true,
+            site: "YouTube".into(),
+            ..DetectedMedia::default()
+        };
+
+        apply_media_placeholders(&mut presence, &media);
+
+        assert_eq!(presence.details, "Track {{media_artist}} · 3:32 · Playing");
+        assert_eq!(presence.state, "Artist — Album");
+        assert_eq!(presence.button1_label, "Open YouTube");
+        assert_eq!(presence.button2_label, "{{unknown}}");
     }
 }

@@ -1134,6 +1134,7 @@ dependencies = [
  "aes-gcm",
  "base64 0.22.1",
  "block2 0.6.2",
+ "chrono",
  "discord-rich-presence",
  "dispatch2",
  "getrandom 0.4.3",

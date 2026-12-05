@@ -349,7 +349,7 @@ fn application_id_conflicts<'a>(
 #[cfg(test)]
 mod tests {
     use super::{Mode, application_id_conflicts, validate, validate_presence};
-    use crate::presence::PresenceDraft;
+    use crate::presence::{PresenceDraft, TimestampMode};
 
     fn presence() -> PresenceDraft {
         PresenceDraft {
@@ -371,6 +371,9 @@ mod tests {
             button1_url: String::new(),
             button2_label: String::new(),
             button2_url: String::new(),
+            timestamp_mode: TimestampMode::Media,
+            custom_start_timestamp_ms: None,
+            custom_end_timestamp_ms: None,
         }
     }
 

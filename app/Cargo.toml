@@ -8,6 +8,7 @@ description = "Unofficial Discord Rich Presence desktop client built with Rust a
 [dependencies]
 aes-gcm = "0.11"
 base64 = "0.22"
+chrono = "0.4"
 discord-rich-presence = "1.1"
 getrandom = "0.4.3"
 keyring = "4.2"

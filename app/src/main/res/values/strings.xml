@@ -180,6 +180,7 @@
     <string name="timestamp_mode_default">Media / App (default)</string>
     <string name="timestamp_mode_current">Same as current time of day</string>
     <string name="timestamp_mode_custom">Custom</string>
+    <string name="presence_template_placeholders">Supported placeholders: {{media_title}}, {{media_artist}}, {{media_album}}, {{media_duration}}, {{media_position}}, {{playback}}, {{media_app}}, {{media_source}}, {{media_site}}, {{media_kind}}.</string>
     <string name="time_elapsed">%1$s elapsed</string>
     <string name="time_left">%1$s left</string>
 
@@ -245,6 +246,9 @@
     <!-- Config management dialogs and directory settings -->
     <string name="preview_rpc">Preview RPC</string>
     <string name="config_name">Config name</string>
+    <string name="presence_preset_name">Preset name</string>
+    <string name="presence_preset_save">Save preset</string>
+    <string name="presence_preset_load">Load preset</string>
     <string name="config_name_empty">Config name cannot be empty</string>
     <string name="load_config">Load From Files</string>
     <string name="save_config">Save Config</string>
