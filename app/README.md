@@ -53,6 +53,20 @@ desktop with the public Application ID from the Discord Developer Portal.
 Choose **Media RPC** instead to enter a track or video and its timeline
 manually.
 
+Manual and Custom RPC support three timestamp modes: use the media/app
+timeline, show elapsed time since the current local midnight, or provide custom
+Unix timestamps in milliseconds. Activity text fields also support
+`{{media_title}}`, `{{media_artist}}`, `{{media_album}}`, `{{media_duration}}`,
+`{{media_position}}`, `{{playback}}`, `{{media_app}}`, `{{media_source}}`,
+`{{media_site}}`, and `{{media_kind}}`. Placeholders are expanded when an
+activity is applied. Named Manual and Custom presets are stored separately as
+bounded, versioned JSON in the user configuration directory; they contain
+presence settings, not credentials.
+
+The Android platform-spoofer option is intentionally not ported. Desktop
+Rich Presence uses Discord's local IPC, while Bot Gateway uses an official bot
+token; this app does not impersonate a mobile, console, or browser client.
+
 ## Scrobbling
 
 The **Scrobbling** page supports Last.fm, ListenBrainz and Libre.fm. Last.fm

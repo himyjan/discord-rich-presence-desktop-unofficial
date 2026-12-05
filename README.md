@@ -49,9 +49,9 @@ operating system and processor architecture.
   enabled. Videos are converted on the fly and may take a few seconds to load.
 - **Paused media:** optionally keep paused playback in your status for as long
   as you want.
-- **Spotify podcasts:** show podcasts as "Listening to a Podcast" with Music
-  Presence while leaving Spotify music to the official Spotify integration, or
-  customize podcast sharing in Discord Rich Presence Desktop (UnOfficial).
+- **Spotify podcasts:** show podcasts as "Listening to a Podcast" in Discord
+  Rich Presence Desktop (UnOfficial) while leaving Spotify music to the official
+  Spotify integration, or customize podcast sharing in the app.
 - **Player links and extra artists:** show a "Play on" button for Apple Music,
   TIDAL, Deezer and Spotify, and optionally show additional artists. Button
   availability depends on the player's API and may be affected by rate limits.
