@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test ${{ matrix.label }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: xcode-27
+            target: aarch64-apple-darwin
+            label: macOS ARM64
+          - os: macos-26-intel
+            target: x86_64-apple-darwin
+            label: macOS x86-64
+          - os: windows-2025
+            target: x86_64-pc-windows-msvc
+            label: Windows x86-64
+          - os: ubuntu-24.04
+            target: x86_64-unknown-linux-gnu
+            label: Linux x86-64
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Install Linux build dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes \
+            libfontconfig1-dev \
+            libwayland-dev \
+            libx11-dev \
+            libxkbcommon-dev \
+            libxkbcommon-x11-dev \
+            pkg-config
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+          components: rustfmt
+
+      - name: Cache Rust build
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: app -> app/target
+
+      - name: Check formatting
+        working-directory: app
+        run: cargo fmt --all -- --check
+
+      - name: Run tests
+        working-directory: app
+        run: cargo test --locked --target "${{ matrix.target }}"
