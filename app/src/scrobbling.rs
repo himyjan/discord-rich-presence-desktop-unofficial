@@ -772,7 +772,14 @@ fn api_signature(fields: &BTreeMap<String, String>, secret: &str) -> String {
         digest.update(value.as_bytes());
     }
     digest.update(secret.as_bytes());
-    format!("{:x}", digest.finalize())
+    let digest = digest.finalize();
+    let mut signature = String::with_capacity(digest.len() * 2);
+    for byte in digest {
+        const HEX: &[u8; 16] = b"0123456789abcdef";
+        signature.push(HEX[(byte >> 4) as usize] as char);
+        signature.push(HEX[(byte & 0x0f) as usize] as char);
+    }
+    signature
 }
 
 fn scrobbling_request_error(provider: Provider, error: ureq::Error) -> String {
