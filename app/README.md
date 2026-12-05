@@ -71,6 +71,8 @@ presence settings, not credentials.
 `{{battery}}` is reported as a percentage when the operating system exposes a
 battery; it is empty on desktops without a battery or where battery telemetry
 is unavailable.
+Manual and Custom RPC include an in-app draft preview; it is a text preview and
+does not claim to reproduce Discord's exact rendering.
 
 The Android platform-spoofer option is intentionally not ported. Desktop
 Rich Presence uses Discord's local IPC, while Bot Gateway uses an official bot
