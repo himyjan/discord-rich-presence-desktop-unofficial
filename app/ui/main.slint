@@ -331,7 +331,7 @@ component DrawerRow inherits Rectangle {
 // Main window
 // ---------------------------------------------------------------------------
 export component MainWindow inherits Window {
-    title: "Music Presence";
+    title: "Discord Rich Presence Desktop (UnOfficial)";
     preferred-width: 560px;
     preferred-height: 880px;
     min-width: 420px;
@@ -344,7 +344,7 @@ export component MainWindow inherits Window {
     in-out property<string> rpc-manual-application-id: "";
     in-out property<string> rpc-custom-application-id: "";
     in-out property<string> rpc-mode: "Custom RPC";
-    in-out property<string> activity-name: "Music Presence";
+    in-out property<string> activity-name: "Discord Rich Presence Desktop (UnOfficial)";
     in-out property<string> activity-details: "Listening to music";
     in-out property<string> activity-state: "";
     in-out property<string> activity-type: "Listening";
@@ -441,7 +441,7 @@ export component MainWindow inherits Window {
     in-out property<bool> language-follow-system: false;
     in-out property<string> language: "en";
 
-    in-out property<string> custom-name: "Music Presence";
+    in-out property<string> custom-name: "Discord Rich Presence Desktop (UnOfficial)";
     in-out property<string> custom-details: "";
     in-out property<string> custom-state: "";
     in-out property<string> custom-activity-type: "Listening";
@@ -684,7 +684,7 @@ export component MainWindow inherits Window {
                         edited => { root.rpc-application-ids-changed(); }
                     }
                     SubtitleText { label: AppLocalization.translate(AppLocalization.current_locale, "Advanced Settings"); }
-                    RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Name"); value <=> root.activity-name; placeholder: "Music Presence"; }
+                    RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Name"); value <=> root.activity-name; placeholder: "Discord Rich Presence Desktop (UnOfficial)"; }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Details"); value <=> root.activity-details; placeholder: AppLocalization.translate(AppLocalization.current_locale, "Listening to music"); }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity State"); value <=> root.activity-state; placeholder: AppLocalization.translate(AppLocalization.current_locale, "Artist · Album"); }
                     SubtitleText { label: AppLocalization.translate(AppLocalization.current_locale, "RPC buttons"); }
@@ -715,7 +715,7 @@ export component MainWindow inherits Window {
                         enabled: !root.rpc-custom-enabled;
                         edited => { root.rpc-application-ids-changed(); }
                     }
-                    RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Name"); value <=> root.custom-name; placeholder: "Music Presence"; }
+                    RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Name"); value <=> root.custom-name; placeholder: "Discord Rich Presence Desktop (UnOfficial)"; }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Details"); value <=> root.custom-details; placeholder: AppLocalization.translate(AppLocalization.current_locale, "Listening to music"); }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Activity State"); value <=> root.custom-state; placeholder: AppLocalization.translate(AppLocalization.current_locale, "Artist · Album"); }
                     SubtitleText { label: AppLocalization.translate(AppLocalization.current_locale, "Activity Type"); }
@@ -925,7 +925,7 @@ export component MainWindow inherits Window {
                     Card {
                         VerticalLayout { spacing: 8px;
                             Text { text: AppLocalization.translate(AppLocalization.current_locale, "About"); color: AppTheme.on-surface; font-size: 20px; font-weight: 700; }
-                            Text { text: AppLocalization.translate(AppLocalization.current_locale, "Music Presence — a desktop reproduction of Kizzy Enhanced."); color: AppTheme.on-surface-variant; font-size: 14px; wrap: word-wrap; }
+                            Text { text: AppLocalization.translate(AppLocalization.current_locale, "Discord Rich Presence Desktop (UnOfficial) — a desktop reproduction of Kizzy Enhanced."); color: AppTheme.on-surface-variant; font-size: 14px; wrap: word-wrap; }
                         }
                     }
                 }
@@ -956,7 +956,7 @@ export component MainWindow inherits Window {
                     Card {
                         VerticalLayout { spacing: 8px;
                             Text { text: AppLocalization.translate(AppLocalization.current_locale, "About"); color: AppTheme.on-surface; font-size: 20px; font-weight: 700; }
-                            Text { text: AppLocalization.translate(AppLocalization.current_locale, "Music Presence — a desktop reproduction of Kizzy Enhanced."); color: AppTheme.on-surface-variant; font-size: 14px; wrap: word-wrap; }
+                            Text { text: AppLocalization.translate(AppLocalization.current_locale, "Discord Rich Presence Desktop (UnOfficial) — a desktop reproduction of Kizzy Enhanced."); color: AppTheme.on-surface-variant; font-size: 14px; wrap: word-wrap; }
                         }
                     }
                 }
@@ -1009,7 +1009,7 @@ export component MainWindow inherits Window {
                         }
                         VerticalLayout {
                             horizontal-stretch: 1;
-                            Text { text: root.oauth-display-name.is-empty ? "Music Presence" : root.oauth-display-name; color: AppTheme.on-secondary-container; font-size: 20px; font-weight: 600; overflow: elide; }
+                            Text { text: root.oauth-display-name.is-empty ? "Discord Rich Presence Desktop (UnOfficial)" : root.oauth-display-name; color: AppTheme.on-secondary-container; font-size: 20px; font-weight: 600; overflow: elide; }
                             Text { text: root.oauth-username.is-empty ? AppLocalization.translate(AppLocalization.current_locale, "Not signed in") : root.oauth-username; color: AppTheme.on-secondary-container; font-size: 14px; overflow: elide; }
                         }
                     }

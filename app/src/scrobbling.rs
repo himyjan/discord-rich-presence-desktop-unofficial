@@ -13,6 +13,7 @@ use zeroize::{Zeroize, Zeroizing};
 
 use crate::MainWindow;
 
+// Keep the legacy keyring namespace so upgraded installs can still find saved secrets.
 const KEYRING_SERVICE: &str = "app.musicpresence.discord";
 const KEYRING_ACCOUNT: &str = "scrobbling-services";
 const LASTFM_API: &str = "https://ws.audioscrobbler.com/2.0/";
@@ -151,10 +152,10 @@ pub enum Command {
     Authorize {
         provider: Provider,
         api_key: String,
-        api_secret: String,
+        api_secret: Zeroizing<String>,
     },
     CompleteAuthorization(Provider),
-    SaveListenBrainzToken(String),
+    SaveListenBrainzToken(Zeroizing<String>),
     Disconnect(Provider),
     SetTrack(Option<ScrobbleTrack>),
 }
@@ -211,7 +212,7 @@ pub fn run_worker(commands: Receiver<Command>, ui: slint::Weak<MainWindow>) {
                             false,
                             true,
                             format!(
-                                "Authorize Music Presence in your browser, then click Finish sign-in."
+                                "Authorize Discord Rich Presence Desktop (UnOfficial) in your browser, then click Finish sign-in."
                             ),
                         );
                     }
@@ -728,7 +729,7 @@ fn signed_form_response(
             .post(endpoint)
             .set("Accept", "application/json")
             .send_form(&form)
-            .map_err(|error| format!("{} request failed: {error}", provider.label()))?;
+            .map_err(|error| scrobbling_request_error(provider, error))?;
         read_response(response)
     })();
     for value in fields.values_mut() {
@@ -755,7 +756,7 @@ fn signed_get_response(
             .get(url.as_str())
             .set("Accept", "application/json")
             .call()
-            .map_err(|error| format!("{} request failed: {error}", provider.label()))?;
+            .map_err(|error| scrobbling_request_error(provider, error))?;
         read_response(response)
     })();
     for value in fields.values_mut() {
@@ -774,6 +775,18 @@ fn api_signature(fields: &BTreeMap<String, String>, secret: &str) -> String {
     format!("{:x}", digest.finalize())
 }
 
+fn scrobbling_request_error(provider: Provider, error: ureq::Error) -> String {
+    match error {
+        ureq::Error::Status(status, _) => {
+            format!("{} request failed with HTTP {status}.", provider.label())
+        }
+        ureq::Error::Transport(_) => format!(
+            "{} request failed due to a network or TLS error.",
+            provider.label()
+        ),
+    }
+}
+
 fn listenbrainz_submit(
     token: &str,
     playback: &ActivePlayback,
@@ -782,9 +795,10 @@ fn listenbrainz_submit(
     let payload = listenbrainz_payload(playback, playing_now);
     let body = serde_json::to_string(&payload)
         .map_err(|error| format!("Could not encode ListenBrainz listen: {error}"))?;
+    let authorization = Zeroizing::new(format!("Token {token}"));
     let response = agent()
         .post(LISTENBRAINZ_API)
-        .set("Authorization", &format!("Token {token}"))
+        .set("Authorization", &authorization)
         .set("Content-Type", "application/json")
         .set("Accept", "application/json")
         .send_string(&body)
@@ -795,10 +809,11 @@ fn listenbrainz_submit(
 
 fn clear_listenbrainz_now_playing(credentials: &Credentials, ui: &slint::Weak<MainWindow>) {
     if let Some(token) = &credentials.listenbrainz_token {
-        let body = r#"{"client":"Music Presence"}"#;
+        let body = r#"{"client":"Discord Rich Presence Desktop (UnOfficial)"}"#;
+        let authorization = Zeroizing::new(format!("Token {token}"));
         let result = agent()
             .post("https://api.listenbrainz.org/1/playing-now/delete")
-            .set("Authorization", &format!("Token {token}"))
+            .set("Authorization", &authorization)
             .set("Content-Type", "application/json")
             .send_string(body)
             .map_err(|error| format!("Could not clear ListenBrainz now-playing status: {error}"))
@@ -812,7 +827,7 @@ fn listenbrainz_payload(playback: &ActivePlayback, playing_now: bool) -> Value {
         "artist_name": playback.artist,
         "track_name": playback.title,
         "additional_info": {
-            "submission_client": "Music Presence",
+            "submission_client": "Discord Rich Presence Desktop (UnOfficial)",
             "submission_client_version": env!("CARGO_PKG_VERSION")
         }
     });
@@ -835,7 +850,7 @@ fn listenbrainz_payload(playback: &ActivePlayback, playing_now: bool) -> Value {
 fn begin_authorization(
     provider: Provider,
     api_key: String,
-    api_secret: String,
+    api_secret: Zeroizing<String>,
 ) -> Result<PendingAuthorization, String> {
     let api_key = api_key.trim().to_owned();
     let api_secret = Zeroizing::new(api_secret.trim().to_owned());

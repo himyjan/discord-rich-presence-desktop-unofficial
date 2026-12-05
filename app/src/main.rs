@@ -25,6 +25,7 @@ use std::{
     },
     thread,
 };
+use zeroize::Zeroizing;
 
 /// Independent on/off flags for the separate desktop RPC sessions.
 pub(crate) struct RpcModeFlags {
@@ -68,7 +69,8 @@ fn set_macos_application_icon() -> Result<(), Box<dyn std::error::Error>> {
     use objc2_app_kit::{NSApplication, NSImage};
     use objc2_foundation::NSData;
 
-    const ICON_SVG: &[u8] = include_bytes!("../packaging/music-presence.svg");
+    const ICON_SVG: &[u8] =
+        include_bytes!("../packaging/discord-rich-presence-desktop-unofficial.svg");
 
     let main_thread = MainThreadMarker::new().ok_or_else(|| {
         std::io::Error::other("Could not set the macOS app icon outside the main thread.")
@@ -76,7 +78,9 @@ fn set_macos_application_icon() -> Result<(), Box<dyn std::error::Error>> {
     let icon_data =
         unsafe { NSData::dataWithBytes_length(ICON_SVG.as_ptr().cast(), ICON_SVG.len()) };
     let icon = NSImage::initWithData(NSImage::alloc(), &icon_data).ok_or_else(|| {
-        std::io::Error::other("Could not load the Music Presence SVG app icon on macOS.")
+        std::io::Error::other(
+            "Could not load the Discord Rich Presence Desktop (UnOfficial) SVG app icon on macOS.",
+        )
     })?;
     let application = NSApplication::sharedApplication(main_thread);
     unsafe {
@@ -85,7 +89,7 @@ fn set_macos_application_icon() -> Result<(), Box<dyn std::error::Error>> {
     Ok(())
 }
 
-fn register_kizzy_fonts() {
+fn register_application_fonts() {
     use slint::fontique_012::fontique;
     let mut collection = fontique::Collection::new(fontique::CollectionOptions {
         system_fonts: true,
@@ -118,7 +122,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         return Ok(());
     }
 
-    register_kizzy_fonts();
+    register_application_fonts();
     let window = MainWindow::new()?;
     let rpc_modes = Arc::new(RpcModeFlags::default());
     match rpc_settings::load() {
@@ -174,7 +178,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     });
 
     #[cfg(target_os = "linux")]
-    slint::set_xdg_app_id("music-presence")?;
+    slint::set_xdg_app_id("discord-rich-presence-desktop-unofficial")?;
     #[cfg(target_os = "macos")]
     let _macos_icon_timer = {
         let timer = slint::Timer::default();
@@ -362,7 +366,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         match presence_from_ui(&window) {
             Ok(presence) => {
                 let command = GatewayCommand::Login {
-                    token: window.get_gateway_token().to_string(),
+                    token: Zeroizing::new(window.get_gateway_token().to_string()),
                     remember: window.get_remember_gateway_token(),
                     presence,
                 };
@@ -370,6 +374,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     window.set_gateway_connecting(false);
                     window.set_gateway_status(format!("Could not start bot login: {error}").into());
                 } else {
+                    window.set_gateway_token("".into());
                     set_scrobble_track(&login_scrobble_tx, &window);
                 }
             }
@@ -456,10 +461,11 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             ScrobbleCommand::Authorize {
                 provider: ScrobbleProvider::LastFm,
                 api_key: window.get_scrobble_lastfm_api_key().to_string(),
-                api_secret: window.get_scrobble_lastfm_api_secret().to_string(),
+                api_secret: Zeroizing::new(window.get_scrobble_lastfm_api_secret().to_string()),
             },
             ScrobbleProvider::LastFm,
         );
+        window.set_scrobble_lastfm_api_secret("".into());
     });
 
     let scrobble_lastfm_finish_tx = scrobble_tx.clone();
@@ -497,11 +503,12 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         send_scrobble_command(
             &scrobble_listenbrainz_save_tx,
             &window,
-            ScrobbleCommand::SaveListenBrainzToken(
+            ScrobbleCommand::SaveListenBrainzToken(Zeroizing::new(
                 window.get_scrobble_listenbrainz_token().to_string(),
-            ),
+            )),
             ScrobbleProvider::ListenBrainz,
         );
+        window.set_scrobble_listenbrainz_token("".into());
     });
 
     let scrobble_listenbrainz_disconnect_tx = scrobble_tx.clone();
@@ -529,10 +536,11 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             ScrobbleCommand::Authorize {
                 provider: ScrobbleProvider::LibreFm,
                 api_key: window.get_scrobble_librefm_api_key().to_string(),
-                api_secret: window.get_scrobble_librefm_api_secret().to_string(),
+                api_secret: Zeroizing::new(window.get_scrobble_librefm_api_secret().to_string()),
             },
             ScrobbleProvider::LibreFm,
         );
+        window.set_scrobble_librefm_api_secret("".into());
     });
 
     let scrobble_librefm_finish_tx = scrobble_tx.clone();

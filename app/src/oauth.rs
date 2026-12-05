@@ -18,6 +18,7 @@ use zeroize::{Zeroize, Zeroizing};
 
 use crate::{MainWindow, oauth_protocol};
 
+// Keep the legacy keyring namespace so upgraded installs can still find saved secrets.
 const SERVICE: &str = "app.musicpresence.discord";
 const ACCOUNT: &str = "oauth2-identity-session";
 const DEFAULT_CLIENT_ID: &str = "1571063796418744412";
@@ -61,6 +62,15 @@ struct TokenResponse {
     access_token: String,
     refresh_token: Option<String>,
     expires_in: u64,
+}
+
+impl Drop for TokenResponse {
+    fn drop(&mut self) {
+        self.access_token.zeroize();
+        if let Some(refresh_token) = &mut self.refresh_token {
+            refresh_token.zeroize();
+        }
+    }
 }
 
 #[derive(Clone, Deserialize, Serialize)]
@@ -180,8 +190,8 @@ fn login(
         .map_err(|error| format!("Could not prepare OAuth callback listener: {error}"))?;
     oauth_protocol::register_handler()?;
 
-    let state = random_hex(32)?;
-    let verifier = random_hex(32)?;
+    let state = Zeroizing::new(random_hex(32)?);
+    let verifier = Zeroizing::new(random_hex(32)?);
     let challenge = URL_SAFE_NO_PAD.encode(Sha256::digest(verifier.as_bytes()));
     let mut authorize_url = Url::parse(AUTHORIZE_URL)
         .map_err(|error| format!("Invalid Discord authorization URL: {error}"))?;
@@ -210,7 +220,7 @@ fn login(
     }
     let code = callback?;
 
-    let response: TokenResponse = post_form(
+    let mut response: TokenResponse = post_form(
         TOKEN_URL,
         &[
             ("client_id", client_id),
@@ -220,7 +230,7 @@ fn login(
             ("code_verifier", verifier.as_str()),
         ],
     )?;
-    let access_token = Zeroizing::new(response.access_token);
+    let access_token = Zeroizing::new(std::mem::take(&mut response.access_token));
     let user = get_current_user(&access_token)?;
     let username = profile_display_name(&user);
     let images = fetch_profile_images(&user);
@@ -229,7 +239,7 @@ fn login(
         Session {
             client_id: client_id.to_owned(),
             access_token: access_token.to_string(),
-            refresh_token: response.refresh_token,
+            refresh_token: response.refresh_token.take(),
             expires_at: unix_seconds().saturating_add(response.expires_in),
             username,
             profile: Some(user),
@@ -245,7 +255,7 @@ fn receive_callback(
     stopping: &AtomicBool,
     cancel_login: &AtomicBool,
     ui: &slint::Weak<MainWindow>,
-) -> Result<Result<String, String>, String> {
+) -> Result<Result<Zeroizing<String>, String>, String> {
     if stopping.load(Ordering::Relaxed) || cancel_login.load(Ordering::Relaxed) {
         return Ok(Err("Discord OAuth2 login cancelled.".into()));
     }
@@ -281,7 +291,7 @@ fn receive_callback(
         match listener.accept() {
             Ok((mut stream, _)) => match read_callback_request(&mut stream) {
                 Ok(Some(path)) => {
-                    if path != "/oauth/relay" && !path.starts_with("/oauth/relay?") {
+                    if path.as_str() != "/oauth/relay" && !path.starts_with("/oauth/relay?") {
                         respond(&mut stream, 404, "Not found.")?;
                         continue;
                     }
@@ -309,11 +319,11 @@ fn receive_callback(
     }
 }
 
-fn read_callback_request(stream: &mut TcpStream) -> Result<Option<String>, String> {
+fn read_callback_request(stream: &mut TcpStream) -> Result<Option<Zeroizing<String>>, String> {
     stream
         .set_read_timeout(Some(Duration::from_secs(3)))
         .map_err(|error| format!("Could not set OAuth callback timeout: {error}"))?;
-    let mut request = Vec::with_capacity(1024);
+    let mut request = Zeroizing::new(Vec::with_capacity(1024));
     let mut buffer = [0; 1024];
     while request.len() <= 8192 {
         let count = stream
@@ -339,26 +349,27 @@ fn read_callback_request(stream: &mut TcpStream) -> Result<Option<String>, Strin
     if parts.next() != Some("GET") {
         return Ok(None);
     }
-    Ok(parts.next().map(str::to_owned))
+    Ok(parts.next().map(|path| Zeroizing::new(path.to_owned())))
 }
 
-fn parse_callback(path: &str, expected_state: &str) -> Result<String, String> {
-    let url = Url::parse(&format!("http://127.0.0.1{path}"))
+fn parse_callback(path: &str, expected_state: &str) -> Result<Zeroizing<String>, String> {
+    let callback_url = Zeroizing::new(format!("http://127.0.0.1{path}"));
+    let url = Url::parse(&callback_url)
         .map_err(|_| "Discord returned an invalid OAuth callback.".to_string())?;
-    let mut code = None;
-    let mut state = None;
+    let mut code: Option<Zeroizing<String>> = None;
+    let mut state: Option<Zeroizing<String>> = None;
     let mut issuer = None;
     let mut oauth_error = None;
     for (key, value) in url.query_pairs() {
         match key.as_ref() {
-            "code" => code = Some(value.into_owned()),
-            "state" => state = Some(value.into_owned()),
+            "code" => code = Some(Zeroizing::new(value.into_owned())),
+            "state" => state = Some(Zeroizing::new(value.into_owned())),
             "iss" => issuer = Some(value.into_owned()),
             "error" => oauth_error = Some(value.into_owned()),
             _ => {}
         }
     }
-    if state.as_deref() != Some(expected_state) {
+    if state.as_deref().map(String::as_str) != Some(expected_state) {
         return Err("Discord OAuth state did not match; login was rejected.".into());
     }
     if issuer.as_deref() != Some("https://discord.com") {
@@ -375,8 +386,9 @@ fn parse_callback(path: &str, expected_state: &str) -> Result<String, String> {
         .ok_or_else(|| "Discord did not return an authorization code.".into())
 }
 
-fn parse_relay_callback(path: &str, expected_state: &str) -> Result<String, String> {
-    let relay_url = Url::parse(&format!("http://127.0.0.1{path}"))
+fn parse_relay_callback(path: &str, expected_state: &str) -> Result<Zeroizing<String>, String> {
+    let relay_path = Zeroizing::new(format!("http://127.0.0.1{path}"));
+    let relay_url = Url::parse(&relay_path)
         .map_err(|_| "The OAuth callback relay request was invalid.".to_string())?;
     if relay_url.path() != "/oauth/relay" {
         return Err("The OAuth callback relay path was invalid.".into());
@@ -384,7 +396,7 @@ fn parse_relay_callback(path: &str, expected_state: &str) -> Result<String, Stri
 
     let callback_uri = relay_url
         .query_pairs()
-        .find_map(|(key, value)| (key == "uri").then(|| value.into_owned()))
+        .find_map(|(key, value)| (key == "uri").then(|| Zeroizing::new(value.into_owned())))
         .ok_or_else(|| "The OAuth callback relay URL was missing.".to_string())?;
     let callback_url = Url::parse(&callback_uri)
         .map_err(|_| "Discord returned an invalid OAuth callback URL.".to_string())?;
@@ -395,10 +407,10 @@ fn parse_relay_callback(path: &str, expected_state: &str) -> Result<String, Stri
         return Err("Discord returned an unexpected OAuth callback URL.".into());
     }
 
-    let callback_path = format!(
+    let callback_path = Zeroizing::new(format!(
         "/oauth/callback?{}",
         callback_url.query().unwrap_or_default()
-    );
+    ));
     parse_callback(&callback_path, expected_state)
 }
 
@@ -418,9 +430,10 @@ fn post_form(url: &str, form: &[(&str, &str)]) -> Result<TokenResponse, String> 
 }
 
 fn get_current_user(token: &str) -> Result<DiscordUser, String> {
+    let authorization = Zeroizing::new(format!("Bearer {token}"));
     let response = agent()
         .get(USER_URL)
-        .set("Authorization", &format!("Bearer {token}"))
+        .set("Authorization", &authorization)
         .set("Accept", "application/json")
         .call()
         .map_err(|error| http_error("Discord identity request", error))?;
@@ -667,7 +680,7 @@ fn refresh_session(session: &mut Session) -> Result<(), String> {
         .refresh_token
         .as_deref()
         .ok_or_else(|| "Discord OAuth session has expired; sign in again.".to_string())?;
-    let response: TokenResponse = post_form(
+    let mut response: TokenResponse = post_form(
         TOKEN_URL,
         &[
             ("client_id", session.client_id.as_str()),
@@ -676,8 +689,11 @@ fn refresh_session(session: &mut Session) -> Result<(), String> {
         ],
     )?;
     session.access_token.zeroize();
-    session.access_token = response.access_token;
-    if let Some(refresh_token) = response.refresh_token {
+    session.access_token = std::mem::take(&mut response.access_token);
+    if let Some(refresh_token) = response.refresh_token.take() {
+        if let Some(previous) = &mut session.refresh_token {
+            previous.zeroize();
+        }
         session.refresh_token = Some(refresh_token);
     }
     session.expires_at = unix_seconds().saturating_add(response.expires_in);
@@ -861,7 +877,8 @@ mod tests {
                 "/oauth/callback?code=auth-code&state=state-1&iss=https%3A%2F%2Fdiscord.com",
                 "state-1"
             )
-            .expect("valid callback should succeed"),
+            .expect("valid callback should succeed")
+            .as_str(),
             "auth-code"
         );
         assert!(
@@ -885,7 +902,8 @@ mod tests {
         let relay_path = "/oauth/relay?uri=kizzy%3A%2F%2Foauth2%2Fcallback%3Fcode%3Dauth-code%26state%3Dstate-1%26iss%3Dhttps%253A%252F%252Fdiscord.com";
         assert_eq!(
             parse_relay_callback(relay_path, "state-1")
-                .expect("valid Kizzy callback should succeed"),
+                .expect("valid Kizzy callback should succeed")
+                .as_str(),
             "auth-code"
         );
         assert!(
@@ -917,7 +935,10 @@ mod tests {
 
     #[test]
     fn derives_profile_fallback_initials() {
-        assert_eq!(profile_initials("Music Presence"), "MP");
+        assert_eq!(
+            profile_initials("Discord Rich Presence Desktop (UnOfficial)"),
+            "DR"
+        );
         assert_eq!(profile_initials("Discord"), "D");
         assert_eq!(profile_initials("   "), "?");
     }

@@ -5,11 +5,13 @@ use aes_gcm::{
 use keyring::{Entry, Error as KeyringError};
 use zeroize::Zeroizing;
 
+// Keep the legacy keyring namespace so upgraded installs can still find saved secrets.
 const SERVICE: &str = "app.musicpresence.discord";
 const TOKEN_USER: &str = "bot-token-ciphertext";
 const KEY_USER: &str = "bot-token-encryption-key";
 const VERSION: u8 = 1;
 const NONCE_LENGTH: usize = 12;
+// The v1 associated data is part of the stored ciphertext format.
 const AAD: &[u8] = b"music-presence:discord-bot-token:v1";
 
 pub fn save(token: &str) -> Result<(), String> {

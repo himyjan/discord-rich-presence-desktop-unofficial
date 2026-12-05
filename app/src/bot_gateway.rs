@@ -9,7 +9,7 @@ use crate::{MainWindow, presence::PresenceDraft, token_store};
 
 pub enum Command {
     Login {
-        token: String,
+        token: Zeroizing<String>,
         remember: bool,
         presence: PresenceDraft,
     },

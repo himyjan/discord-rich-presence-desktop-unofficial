@@ -11,13 +11,15 @@ use std::{fs, path::Path, path::PathBuf};
 
 use url::Url;
 
+// This scheme is registered with Discord for the existing OAuth application.
 const SCHEME: &str = "kizzy";
 const CALLBACK_HOST: &str = "oauth2";
 const CALLBACK_PATH: &str = "/callback";
 const CALLBACK_PORT: u16 = 49153;
+const MAX_CALLBACK_URI_BYTES: usize = 8 * 1024;
 const MAX_RELAY_RESPONSE_BYTES: usize = 16 * 1024;
 #[cfg(target_os = "macos")]
-const MACOS_HANDLER_BUNDLE_ID: &str = "com.musicpresence.oauth-handler";
+const MACOS_HANDLER_BUNDLE_ID: &str = "com.discord.richpresence.desktop.unofficial.oauth-handler";
 
 pub fn callback_argument() -> Option<String> {
     env::args_os().skip(1).find_map(|argument| {
@@ -56,7 +58,7 @@ pub fn forward_callback(uri: &str) -> Result<(), String> {
     let response = read_bounded_response(stream)
         .map_err(|error| format!("Could not read the OAuth relay response: {error}"))?;
     let status_line = response.lines().next().unwrap_or_default();
-    if status_line.contains(" 200 ") {
+    if response_status_code(&response) == Some(200) {
         Ok(())
     } else {
         Err(format!(
@@ -75,6 +77,16 @@ fn read_bounded_response(reader: impl Read) -> Result<String, String> {
         return Err("OAuth relay response exceeded the size limit.".into());
     }
     String::from_utf8(response).map_err(|_| "OAuth relay response was not valid UTF-8.".into())
+}
+
+fn response_status_code(response: &str) -> Option<u16> {
+    response
+        .lines()
+        .next()?
+        .split_whitespace()
+        .nth(1)?
+        .parse()
+        .ok()
 }
 
 pub fn register_handler() -> Result<(), String> {
@@ -97,12 +109,19 @@ pub fn register_handler() -> Result<(), String> {
 }
 
 fn validate_callback_uri(uri: &str) -> Result<Url, String> {
+    if uri.len() > MAX_CALLBACK_URI_BYTES {
+        return Err("The OAuth callback URL exceeded the size limit.".into());
+    }
     let url = Url::parse(uri)
         .map_err(|_| "Discord returned an invalid OAuth callback URL.".to_string())?;
     if url.scheme() != SCHEME
         || url.host_str() != Some(CALLBACK_HOST)
         || url.path() != CALLBACK_PATH
         || url.query().is_none()
+        || !url.username().is_empty()
+        || url.password().is_some()
+        || url.port().is_some()
+        || url.fragment().is_some()
     {
         return Err("The OAuth callback URL has an unexpected scheme or path.".into());
     }
@@ -118,16 +137,23 @@ fn register_windows() -> Result<(), String> {
     let command_key = format!(r"HKCU\Software\Classes\{SCHEME}\shell\open\command");
 
     run_command(
-        Command::new("reg.exe").args(["add", &key, "/ve", "/d", "URL:Kizzy OAuth Protocol", "/f"]),
-        "Could not register the Kizzy OAuth URL protocol",
+        Command::new("reg.exe").args([
+            "add",
+            &key,
+            "/ve",
+            "/d",
+            "Discord Rich Presence Desktop (UnOfficial) OAuth Protocol",
+            "/f",
+        ]),
+        "Could not register the OAuth URL protocol",
     )?;
     run_command(
         Command::new("reg.exe").args(["add", &key, "/v", "URL Protocol", "/d", "", "/f"]),
-        "Could not mark the Kizzy OAuth URL protocol",
+        "Could not mark the OAuth URL protocol",
     )?;
     run_command(
         Command::new("reg.exe").args(["add", &command_key, "/ve", "/d", &command, "/f"]),
-        "Could not register the Kizzy OAuth callback command",
+        "Could not register the OAuth callback command",
     )
 }
 
@@ -147,19 +173,23 @@ fn register_linux() -> Result<(), String> {
     let applications = data_home.join("applications");
     fs::create_dir_all(&applications)
         .map_err(|error| format!("Could not create the user applications directory: {error}"))?;
-    let desktop_file = applications.join("music-presence-oauth.desktop");
+    let desktop_file = applications.join("discord-rich-presence-desktop-unofficial-oauth.desktop");
     fs::write(
         &desktop_file,
         format!(
-            "[Desktop Entry]\nType=Application\nName=Music Presence OAuth Callback\nNoDisplay=true\nTerminal=false\nExec={exec_argument} %u\nMimeType=x-scheme-handler/{SCHEME};\n"
+            "[Desktop Entry]\nType=Application\nName=Discord Rich Presence Desktop (UnOfficial) OAuth Callback\nNoDisplay=true\nTerminal=false\nExec={exec_argument} %u\nMimeType=x-scheme-handler/{SCHEME};\n"
         ),
     )
     .map_err(|error| format!("Could not write the OAuth desktop handler: {error}"))?;
 
     let mime_type = format!("x-scheme-handler/{SCHEME}");
     run_command(
-        Command::new("xdg-mime").args(["default", "music-presence-oauth.desktop", &mime_type]),
-        "Could not set the Kizzy OAuth URL handler",
+        Command::new("xdg-mime").args([
+            "default",
+            "discord-rich-presence-desktop-unofficial-oauth.desktop",
+            &mime_type,
+        ]),
+        "Could not set the OAuth URL handler",
     )
 }
 
@@ -186,10 +216,11 @@ fn register_macos() -> Result<(), String> {
     let home = env::var_os("HOME")
         .map(PathBuf::from)
         .ok_or_else(|| "Could not locate the current user's home directory.".to_string())?;
-    let support_dir = home.join("Library/Application Support/Music Presence");
+    let support_dir =
+        home.join("Library/Application Support/discord-rich-presence-desktop-unofficial");
     fs::create_dir_all(&support_dir)
         .map_err(|error| format!("Could not create the OAuth handler directory: {error}"))?;
-    let app_bundle = support_dir.join("Kizzy OAuth Callback.app");
+    let app_bundle = support_dir.join("Discord Rich Presence Desktop OAuth Callback.app");
     let info_plist = app_bundle.join("Contents/Info.plist");
 
     let needs_build = if app_bundle.exists() {
@@ -258,7 +289,7 @@ end run
 "#
     );
 
-    let source = support_dir.join("kizzy-oauth-callback.applescript");
+    let source = support_dir.join("discord-rich-presence-desktop-oauth-callback.applescript");
     fs::write(&source, applescript)
         .map_err(|error| format!("Could not write the OAuth callback handler: {error}"))?;
     let compile_result = Command::new("/usr/bin/osacompile")
@@ -310,7 +341,9 @@ fn configure_macos_handler(info_plist: &Path) -> Result<(), String> {
 
     run_plist("Add :CFBundleURLTypes array")?;
     run_plist("Add :CFBundleURLTypes:0 dict")?;
-    run_plist("Add :CFBundleURLTypes:0:CFBundleURLName string Music Presence OAuth Callback")?;
+    run_plist(
+        "Add :CFBundleURLTypes:0:CFBundleURLName string Discord Rich Presence Desktop (UnOfficial) OAuth Callback",
+    )?;
     run_plist("Add :CFBundleURLTypes:0:CFBundleURLSchemes array")?;
     run_plist(&format!(
         "Add :CFBundleURLTypes:0:CFBundleURLSchemes:0 string {SCHEME}"
@@ -390,7 +423,10 @@ fn run_command(command: &mut Command, action: &str) -> Result<(), String> {
 
 #[cfg(test)]
 mod tests {
-    use super::{MAX_RELAY_RESPONSE_BYTES, read_bounded_response, validate_callback_uri};
+    use super::{
+        MAX_CALLBACK_URI_BYTES, MAX_RELAY_RESPONSE_BYTES, read_bounded_response,
+        response_status_code, validate_callback_uri,
+    };
     use std::io::Cursor;
 
     #[cfg(target_os = "linux")]
@@ -403,6 +439,17 @@ mod tests {
         );
         assert!(validate_callback_uri("https://example.com/callback?code=auth-code").is_err());
         assert!(validate_callback_uri("kizzy://other/callback?code=auth-code").is_err());
+        assert!(validate_callback_uri("kizzy://user@oauth2/callback?code=auth-code").is_err());
+        assert!(validate_callback_uri("kizzy://oauth2/callback?code=auth-code#fragment").is_err());
+    }
+
+    #[test]
+    fn limits_callback_uri_size() {
+        let uri = format!(
+            "kizzy://oauth2/callback?code={}",
+            "a".repeat(MAX_CALLBACK_URI_BYTES)
+        );
+        assert!(validate_callback_uri(&uri).is_err());
     }
 
     #[test]
@@ -411,16 +458,30 @@ mod tests {
         assert!(read_bounded_response(Cursor::new(response)).is_err());
     }
 
+    #[test]
+    fn parses_only_the_http_status_code() {
+        assert_eq!(response_status_code("HTTP/1.1 200 OK\r\n\r\n"), Some(200));
+        assert_eq!(response_status_code("not HTTP/1.1 200 OK"), None);
+        assert_eq!(
+            response_status_code("HTTP/1.1 400 Bad Request\r\nX-Note: 200\r\n"),
+            Some(400)
+        );
+    }
+
     #[cfg(target_os = "linux")]
     #[test]
     fn quotes_linux_handler_paths_for_desktop_entries() {
         assert_eq!(
-            desktop_exec_argument("/home/user/Music Presence/music-presence"),
-            "\"/home/user/Music Presence/music-presence\""
+            desktop_exec_argument(
+                "/home/user/Discord Rich Presence Desktop (UnOfficial)/discord-rich-presence-desktop-unofficial"
+            ),
+            "\"/home/user/Discord Rich Presence Desktop (UnOfficial)/discord-rich-presence-desktop-unofficial\""
         );
         assert_eq!(
-            desktop_exec_argument("/home/user/50% complete/music-presence"),
-            "\"/home/user/50%% complete/music-presence\""
+            desktop_exec_argument(
+                "/home/user/50% complete/discord-rich-presence-desktop-unofficial"
+            ),
+            "\"/home/user/50%% complete/discord-rich-presence-desktop-unofficial\""
         );
     }
 }
