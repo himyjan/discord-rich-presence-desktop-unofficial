@@ -232,6 +232,52 @@ component Card inherits Rectangle {
     }
 }
 
+component ActivityPreview inherits Card {
+    in property<string> activity-name;
+    in property<string> activity-type;
+    in property<string> details;
+    in property<string> state;
+    in property<string> large-image;
+    in property<string> button1-label;
+    in property<string> button2-label;
+    pad: 16px;
+    Text {
+        text: AppLocalization.translate(AppLocalization.current_locale, "Local draft preview");
+        color: AppTheme.on-surface-variant;
+        font-size: 12px;
+    }
+    Text {
+        text: root.activity-type + " · " + (root.activity-name.is-empty ? "Discord Rich Presence Desktop (UnOfficial)" : root.activity-name);
+        color: AppTheme.on-surface;
+        font-size: 17px;
+        font-weight: 600;
+        wrap: word-wrap;
+    }
+    if !root.details.is-empty: Text {
+        text: root.details;
+        color: AppTheme.on-surface;
+        font-size: 14px;
+        wrap: word-wrap;
+    }
+    if !root.state.is-empty: Text {
+        text: root.state;
+        color: AppTheme.on-surface-variant;
+        font-size: 13px;
+        wrap: word-wrap;
+    }
+    if !root.large-image.is-empty: Text {
+        text: AppLocalization.translate(AppLocalization.current_locale, "Image asset") + ": " + root.large-image;
+        color: AppTheme.on-surface-variant;
+        font-size: 12px;
+        wrap: word-wrap;
+    }
+    if !root.button1-label.is-empty || !root.button2-label.is-empty: Text {
+        text: root.button1-label + (root.button1-label.is-empty || root.button2-label.is-empty ? "" : "  ·  ") + root.button2-label;
+        color: AppTheme.primary;
+        font-size: 12px;
+        wrap: word-wrap;
+    }
+}
 
 component ThemeChoice inherits Rectangle {
     in property<string> label;
@@ -462,6 +508,7 @@ export component MainWindow inherits Window {
     in-out property<string> rpc-start-timestamp-ms: "";
     in-out property<string> rpc-end-timestamp-ms: "";
     in-out property<string> rpc-preset-name: "";
+    in-out property<bool> rpc-preview-visible: false;
 
     // ---- callbacks (Rust contract) ----
     callback connect-requested();
@@ -726,6 +773,19 @@ export component MainWindow inherits Window {
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "State URL"); value <=> root.state-url; placeholder: "https://…"; }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Large Image URL"); value <=> root.large-url; placeholder: "https://…"; }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Small Image URL"); value <=> root.small-url; placeholder: "https://…"; }
+                    GhostButton {
+                        label: AppLocalization.translate(AppLocalization.current_locale, root.rpc-preview-visible ? "Hide preview" : "Preview activity");
+                        clicked => { root.rpc-preview-visible = !root.rpc-preview-visible; }
+                    }
+                    if root.rpc-preview-visible: ActivityPreview {
+                        activity-name: root.activity-name;
+                        activity-type: root.activity-type;
+                        details: root.activity-details;
+                        state: root.activity-state;
+                        large-image: root.large-image;
+                        button1-label: root.button1-label;
+                        button2-label: root.button2-label;
+                    }
                     AccentButton { label: AppLocalization.translate(AppLocalization.current_locale, "Update presence"); active: root.connected || root.gateway-connected; clicked => { root.presence-update-requested(); } }
                 }
 
@@ -784,6 +844,19 @@ export component MainWindow inherits Window {
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Button 1 URL"); value <=> root.custom-button1-url; placeholder: "https://…"; }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Button 2 Label"); value <=> root.custom-button2-label; placeholder: AppLocalization.translate(AppLocalization.current_locale, "Channel"); }
                     RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Button 2 URL"); value <=> root.custom-button2-url; placeholder: "https://…"; }
+                    GhostButton {
+                        label: AppLocalization.translate(AppLocalization.current_locale, root.rpc-preview-visible ? "Hide preview" : "Preview activity");
+                        clicked => { root.rpc-preview-visible = !root.rpc-preview-visible; }
+                    }
+                    if root.rpc-preview-visible: ActivityPreview {
+                        activity-name: root.custom-name;
+                        activity-type: root.custom-activity-type;
+                        details: root.custom-details;
+                        state: root.custom-state;
+                        large-image: root.custom-large-image;
+                        button1-label: root.custom-button1-label;
+                        button2-label: root.custom-button2-label;
+                    }
                     AccentButton { label: AppLocalization.translate(AppLocalization.current_locale, "Apply custom presence"); clicked => { root.custom-presence-update-requested(); } }
                 }
 

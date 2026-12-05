@@ -181,6 +181,10 @@
     <string name="timestamp_mode_current">Same as current time of day</string>
     <string name="timestamp_mode_custom">Custom</string>
     <string name="presence_template_placeholders">Supported placeholders: {{media_title}}, {{media_artist}}, {{media_author}}, {{media_album}}, {{media_album_artist}}, {{media_writer}}, {{media_composer}}, {{media_duration}}, {{media_position}}, {{playback}}, {{media_app}}, {{app_name}}, {{battery}}, {{media_source}}, {{media_site}}, {{media_kind}}.</string>
+    <string name="preview_activity">Preview activity</string>
+    <string name="hide_preview">Hide preview</string>
+    <string name="local_draft_preview">Local draft preview</string>
+    <string name="image_asset">Image asset</string>
     <string name="time_elapsed">%1$s elapsed</string>
     <string name="time_left">%1$s left</string>
 
