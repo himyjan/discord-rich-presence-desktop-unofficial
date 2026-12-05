@@ -1,11 +1,10 @@
-![Music Presence running in the system tray and showing a Discord status](./assets/banner.png)
+![Discord Rich Presence Desktop (Unofficial) running in the system tray and showing a Discord status](./assets/banner.png)
 
 [![GitHub stars](https://img.shields.io/github/stars/himyjan/discord-rich-presence-desktop-unofficial?style=flat&label=Stars&logo=github&labelColor=444&color=DAAA3F&cacheSeconds=3600)](https://star-history.com/#himyjan/discord-rich-presence-desktop-unofficial&Date)
 &nbsp;[![Total downloads](https://img.shields.io/github/downloads/himyjan/discord-rich-presence-desktop-unofficial/total?style=flat&label=Downloads&labelColor=444&logo=hack-the-box&logoColor=white&cacheSeconds=600)](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/releases)
 &nbsp;[![Latest release downloads](https://img.shields.io/github/downloads/himyjan/discord-rich-presence-desktop-unofficial/latest/total?style=flat&label=Downloads%20@latest&labelColor=444&logo=hack-the-box&logoColor=white&cacheSeconds=600)](https://github.com/himyjan/discord-rich-presence-desktop-unofficial/releases/latest)
-&nbsp;[![Discord community](https://img.shields.io/discord/1224509771068211292?logo=discord&logoColor=eee&label=Discord&labelColor=464ce5&color=fff&cacheSeconds=43200)](https://discord-invite.musicpresence.app)
 
-# Music Presence — Discord Rich Presence Desktop (Unofficial)
+# Discord Rich Presence Desktop (Unofficial)
 
 Share what you listen to on Discord. Music Presence detects playback from more
 than 100 media players and displays it as a Discord Rich Presence status, with
