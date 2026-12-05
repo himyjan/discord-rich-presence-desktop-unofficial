@@ -6,7 +6,7 @@ use std::{
     time::Duration,
 };
 
-use crate::localization::preference_path;
+use crate::localization::{preference_path, read_preference_file};
 
 const FILE_NAME: &str = "rpc-application-ids.json";
 const SAVE_DEBOUNCE: Duration = Duration::from_millis(400);
@@ -45,9 +45,7 @@ impl ApplicationIds {
 }
 
 pub fn load() -> Result<ApplicationIds, String> {
-    let path = preference_path(FILE_NAME)
-        .map_err(|error| format!("Could not locate saved RPC settings: {error}"))?;
-    let contents = match fs::read_to_string(path) {
+    let contents = match read_preference_file(FILE_NAME) {
         Ok(contents) => contents,
         Err(error) if error.kind() == ErrorKind::NotFound => {
             return Ok(ApplicationIds::default());
