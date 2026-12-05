@@ -44,7 +44,7 @@ dispatch2 = "0.3"
 libloading = "0.9"
 
 [target.'cfg(target_os = "windows")'.dependencies]
-windows = { version = "0.62", features = ["Media_Control", "Foundation", "Storage_Streams"] }
+windows = { version = "0.101", features = ["Media_Control", "Foundation", "Storage_Streams"] }
 
 [target.'cfg(target_os = "linux")'.dependencies]
 zbus = "5"
