@@ -62,6 +62,7 @@ pub struct RpcManager {
 struct RpcManagerInner {
     sessions: HashMap<String, RpcSession>,
     active_types: Vec<RpcType>,
+    application_ids: HashMap<String, String>,
     transition_seq: u64,
     switching: HashMap<String, u64>,
     ignore_until_ms: u64,
@@ -74,6 +75,7 @@ impl RpcManager {
             inner: Mutex::new(RpcManagerInner {
                 sessions: HashMap::new(),
                 active_types: Vec::new(),
+                application_ids: HashMap::new(),
                 transition_seq: 0,
                 switching: HashMap::new(),
                 ignore_until_ms: 0,
@@ -162,10 +164,26 @@ impl RpcManager {
 
     /// Registers an already-connected [`RpcSession`] for `instance_id` so future
     /// `update_presence` / `clear_presence` calls route to it.
-    pub fn register_session(&self, instance_id: &str, session: RpcSession) -> Result<(), String> {
+    pub fn register_session(
+        &self,
+        instance_id: &str,
+        application_id: &str,
+        session: RpcSession,
+    ) -> Result<(), String> {
         let mut inner = self.inner.lock().map_err(|e| format!("lock poisoned: {e}"))?;
+        inner
+            .application_ids
+            .insert(instance_id.to_owned(), application_id.to_owned());
         inner.sessions.insert(instance_id.to_owned(), session);
         Ok(())
+    }
+
+    /// Returns the stored application id for `instance_id`, if any.
+    pub fn application_id_for(&self, instance_id: &str) -> Option<String> {
+        self.inner
+            .lock()
+            .ok()
+            .and_then(|inner| inner.application_ids.get(instance_id).cloned())
     }
 
     /// Stops a specific instance, removing its session.
@@ -176,6 +194,7 @@ impl RpcManager {
             let _ = session.clear_presence();
             let _ = session.close();
         }
+        inner.application_ids.remove(instance_id);
         inner.active_types.retain(|t| t.instance_id() != instance_id);
         Ok(())
     }
@@ -202,6 +221,7 @@ impl RpcManager {
                 let _ = session.clear_presence();
                 let _ = session.close();
             }
+            inner.application_ids.remove(id.as_str());
         }
 
         inner.active_types.retain(|t| !rpc_types.contains(t));
@@ -215,11 +235,16 @@ impl RpcManager {
         const SERVICE_GRACE_PERIOD_MS: u64 = 600;
         inner.ignore_until_ms = now_ms() + SERVICE_GRACE_PERIOD_MS + 800;
 
+        let session_ids: Vec<String> = inner.sessions.keys().cloned().collect();
         for (_, mut session) in inner.sessions.drain() {
             let _ = session.clear_presence();
             let _ = session.close();
         }
+        for id in &session_ids {
+            inner.application_ids.remove(id);
+        }
         inner.active_types.clear();
+        inner.application_ids.clear();
 
         Ok(self.state_snapshot(&inner))
     }

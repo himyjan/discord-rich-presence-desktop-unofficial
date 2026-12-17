@@ -230,6 +230,16 @@ fn handle_start(
                     let _ = session.clear_presence();
                 }
             }
+            // Register the session with the manager so future Update/Clear route to it.
+            if let Err(error) = manager.register_session(mode.instance_id(), &application_id, session) {
+                set_ui_state(
+                    ui,
+                    mode_flags,
+                    false,
+                    format!("Could not register {} RPC session: {error}", mode.label()),
+                );
+                return;
+            }
             // Mark the mode as active in the manager.
             let _ = manager.switch_to_one(mode.rpc_type(), true, &application_id);
             set_ui_state(
@@ -264,7 +274,10 @@ fn handle_update(
         set_ui_state(ui, mode_flags, false, message);
         return;
     }
-    let common = draft_to_common(&presence, mode.instance_id());
+    let application_id = manager
+        .application_id_for(mode.instance_id())
+        .unwrap_or_else(|| mode.instance_id().to_owned());
+    let common = draft_to_common(&presence, &application_id);
     let result = manager.update_presence(
         mode.instance_id(),
         &common,
