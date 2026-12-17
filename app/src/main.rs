@@ -38,6 +38,7 @@ pub(crate) struct RpcModeFlags {
     media: Arc<AtomicBool>,
     manual: Arc<AtomicBool>,
     custom: Arc<AtomicBool>,
+    app_detection: Arc<AtomicBool>,
     gateway: Arc<AtomicBool>,
 }
 
@@ -47,6 +48,7 @@ impl Default for RpcModeFlags {
             media: Arc::new(AtomicBool::new(false)),
             manual: Arc::new(AtomicBool::new(false)),
             custom: Arc::new(AtomicBool::new(false)),
+            app_detection: Arc::new(AtomicBool::new(false)),
             gateway: Arc::new(AtomicBool::new(false)),
         }
     }
@@ -58,6 +60,7 @@ impl RpcModeFlags {
             RpcMode::Media => &self.media,
             RpcMode::Manual => &self.manual,
             RpcMode::Custom => &self.custom,
+            RpcMode::AppDetection => &self.app_detection,
             RpcMode::Gateway => &self.gateway,
         };
         flag.store(value, Ordering::Relaxed);
@@ -67,6 +70,7 @@ impl RpcModeFlags {
         self.media.load(Ordering::Relaxed)
             || self.manual.load(Ordering::Relaxed)
             || self.custom.load(Ordering::Relaxed)
+            || self.app_detection.load(Ordering::Relaxed)
             || self.gateway.load(Ordering::Relaxed)
     }
 }
@@ -251,6 +255,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let detector_media_enabled = Arc::clone(&rpc_modes.media);
     let detector_manual_enabled = Arc::clone(&rpc_modes.manual);
     let detector_custom_enabled = Arc::clone(&rpc_modes.custom);
+    let detector_app_detection_enabled = Arc::clone(&rpc_modes.app_detection);
     let detector_worker =
         thread::Builder::new()
             .name("media-detector".into())
@@ -264,6 +269,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     detector_media_enabled,
                     detector_manual_enabled,
                     detector_custom_enabled,
+                    detector_app_detection_enabled,
                 )
             })?;
 
@@ -746,6 +752,8 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             RpcMode::Media => media_presence_from_ui(&window).map(Some),
             RpcMode::Manual => presence_from_ui(&window).map(Some),
             RpcMode::Custom => custom_presence_from_ui(&window).map(Some),
+            // App Detection RPC presence is driven automatically by the media detector.
+            RpcMode::AppDetection => Ok(None),
             RpcMode::Gateway => Ok(None),
         };
         match presence {
@@ -978,6 +986,7 @@ fn rpc_application_id_for_mode(window: &MainWindow, mode: RpcMode) -> String {
         RpcMode::Media => window.get_rpc_media_application_id(),
         RpcMode::Manual => window.get_rpc_manual_application_id(),
         RpcMode::Custom => window.get_rpc_custom_application_id(),
+        RpcMode::AppDetection => window.get_rpc_app_detection_application_id(),
         RpcMode::Gateway => window.get_rpc_gateway_application_id(),
     };
     let configured = configured.trim();
@@ -994,6 +1003,7 @@ fn application_id_is_unique(window: &MainWindow, mode: RpcMode, flags: &RpcModeF
         (RpcMode::Media, flags.media.load(Ordering::Relaxed)),
         (RpcMode::Manual, flags.manual.load(Ordering::Relaxed)),
         (RpcMode::Custom, flags.custom.load(Ordering::Relaxed)),
+        (RpcMode::AppDetection, flags.app_detection.load(Ordering::Relaxed)),
         (RpcMode::Gateway, flags.gateway.load(Ordering::Relaxed)),
     ]
     .into_iter()
@@ -1009,6 +1019,8 @@ fn set_rpc_mode_enabled(window: &MainWindow, mode: RpcMode, enabled: bool) {
         RpcMode::Media => window.set_rpc_media_enabled(enabled),
         RpcMode::Manual => window.set_rpc_manual_enabled(enabled),
         RpcMode::Custom => window.set_rpc_custom_enabled(enabled),
+        // App Detection mode is tracked in `mode_flags` but has no dedicated Slint toggle yet.
+        RpcMode::AppDetection => {}
         // Gateway mode is tracked in `mode_flags` but has no dedicated Slint toggle yet.
         RpcMode::Gateway => {}
     }
@@ -1138,6 +1150,8 @@ fn presence_template_from_ui(
         RpcMode::Media => Ok(None),
         RpcMode::Manual => presence_for_preset_from_ui(window).map(Some),
         RpcMode::Custom => custom_presence_for_preset_from_ui(window).map(Some),
+        // App Detection RPC presence is driven automatically by the media detector.
+        RpcMode::AppDetection => Ok(None),
         // Gateway RPC uses bot presence, not media templates.
         RpcMode::Gateway => Ok(None),
     }

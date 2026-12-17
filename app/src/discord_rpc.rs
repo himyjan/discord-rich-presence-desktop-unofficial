@@ -34,13 +34,14 @@ pub enum Command {
     Stop(Mode),
 }
 
-/// RPC entry mode. Media, Manual, Custom and Gateway are the four supported
-/// RPC types; each runs in its own isolated session.
+/// RPC entry mode. Media, Manual, Custom, App Detection and Gateway are
+/// the five supported RPC types; each runs in its own isolated session.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 pub enum Mode {
     Media,
     Manual,
     Custom,
+    AppDetection,
     Gateway,
 }
 
@@ -50,6 +51,7 @@ impl Mode {
             "Media" => Some(Self::Media),
             "Manual" => Some(Self::Manual),
             "Custom" => Some(Self::Custom),
+            "App Detection" => Some(Self::AppDetection),
             "Gateway" => Some(Self::Gateway),
             _ => None,
         }
@@ -60,6 +62,7 @@ impl Mode {
             Self::Media => "Media",
             Self::Manual => "Manual",
             Self::Custom => "Custom",
+            Self::AppDetection => "App Detection",
             Self::Gateway => "Gateway",
         }
     }
@@ -69,6 +72,7 @@ impl Mode {
             Self::Media => RpcType::Media,
             Self::Manual => RpcType::Manual,
             Self::Custom => RpcType::Custom,
+            Self::AppDetection => RpcType::AppDetection,
             Self::Gateway => RpcType::Gateway,
         }
     }
@@ -214,7 +218,7 @@ fn handle_start(
             // via `token_store`) rather than a local IPC socket.
             start_gateway_session(&manager, mode.instance_id(), &application_id, presence)
         }
-        Mode::Media | Mode::Manual | Mode::Custom => {
+        Mode::Media | Mode::Manual | Mode::Custom | Mode::AppDetection => {
             let mut session = RpcSession::connect_local(&application_id)?;
             match presence {
                 Some(p) => {
@@ -583,6 +587,7 @@ mod tests {
         assert_eq!(Mode::parse("Media"), Some(Mode::Media));
         assert_eq!(Mode::parse("Manual"), Some(Mode::Manual));
         assert_eq!(Mode::parse("Custom"), Some(Mode::Custom));
+        assert_eq!(Mode::parse("App Detection"), Some(Mode::AppDetection));
         assert_eq!(Mode::parse("Gateway"), Some(Mode::Gateway));
         assert_eq!(Mode::parse("Unknown"), None);
     }

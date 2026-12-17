@@ -2,20 +2,22 @@
 //!
 //! Mirrors Kizzy-Enhanced's `MultiRpcManager`: owns isolated [`RpcSession`]
 //! instances per RPC mode/instance, coordinates start/stop without races, and
-//! tracks active instances across Media, Manual, Custom and Gateway RPC types.
+//! tracks active instances across Media, Manual, Custom, App Detection and
+//! Gateway RPC types.
 
 use crate::rpc_core::models::CommonRpc;
 use crate::rpc_core::session::RpcSession;
 use std::collections::HashMap;
 use std::sync::Mutex;
 
-/// RPC instance type. Media, Manual, Custom and Gateway are the four supported
-/// RPC entry modes; each runs in its own isolated session.
+/// RPC instance type. Media, Manual, Custom, App Detection and Gateway are
+/// the five supported RPC entry modes; each runs in its own isolated session.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 pub enum RpcType {
     Media,
     Manual,
     Custom,
+    AppDetection,
     Gateway,
 }
 
@@ -26,6 +28,7 @@ impl RpcType {
             RpcType::Media => "media_rpc",
             RpcType::Manual => "manual_rpc",
             RpcType::Custom => "custom_rpc",
+            RpcType::AppDetection => "app_detection_rpc",
             RpcType::Gateway => "gateway_rpc",
         }
     }
@@ -35,6 +38,7 @@ impl RpcType {
             RpcType::Media => "Media RPC",
             RpcType::Manual => "Manual RPC",
             RpcType::Custom => "Custom RPC",
+            RpcType::AppDetection => "App Detection RPC",
             RpcType::Gateway => "Gateway RPC",
         }
     }
@@ -46,6 +50,7 @@ pub struct RpcState {
     pub media: bool,
     pub manual: bool,
     pub custom: bool,
+    pub app_detection: bool,
     pub gateway: bool,
 }
 
@@ -269,6 +274,7 @@ impl RpcManager {
                 RpcType::Media => state.media = true,
                 RpcType::Manual => state.manual = true,
                 RpcType::Custom => state.custom = true,
+                RpcType::AppDetection => state.app_detection = true,
                 RpcType::Gateway => state.gateway = true,
             }
         }
@@ -325,11 +331,18 @@ mod tests {
     fn instance_ids_are_unique_per_type() {
         assert_ne!(RpcType::Media.instance_id(), RpcType::Manual.instance_id());
         assert_ne!(RpcType::Custom.instance_id(), RpcType::Gateway.instance_id());
+        assert_ne!(RpcType::AppDetection.instance_id(), RpcType::Gateway.instance_id());
     }
 
     #[test]
     fn labels_are_non_empty() {
-        for t in [RpcType::Media, RpcType::Manual, RpcType::Custom, RpcType::Gateway] {
+        for t in [
+            RpcType::Media,
+            RpcType::Manual,
+            RpcType::Custom,
+            RpcType::AppDetection,
+            RpcType::Gateway,
+        ] {
             assert!(!t.label().is_empty());
         }
     }

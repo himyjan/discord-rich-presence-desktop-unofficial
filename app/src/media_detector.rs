@@ -85,6 +85,7 @@ pub fn run_worker(
     media_rpc_enabled: Arc<std::sync::atomic::AtomicBool>,
     manual_rpc_enabled: Arc<std::sync::atomic::AtomicBool>,
     custom_rpc_enabled: Arc<std::sync::atomic::AtomicBool>,
+    app_detection_enabled: Arc<std::sync::atomic::AtomicBool>,
 ) {
     let mut settings = Settings::default();
     let mut running = false;
@@ -198,6 +199,7 @@ pub fn run_worker(
                 RpcMode::Media => false,
                 RpcMode::Manual => manual_rpc_enabled.load(std::sync::atomic::Ordering::Relaxed),
                 RpcMode::Custom => custom_rpc_enabled.load(std::sync::atomic::Ordering::Relaxed),
+                RpcMode::AppDetection => app_detection_enabled.load(std::sync::atomic::Ordering::Relaxed),
                 // Gateway RPC is bot-gateway driven, not media-template driven.
                 RpcMode::Gateway => false,
             };
