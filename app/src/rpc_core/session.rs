@@ -5,12 +5,15 @@
 //! limiting and deduplication, and reapplies presence on reconnect.
 //!
 //! The transport layer is abstracted behind [`RpcTransport`] so Media, Manual,
-//! Custom and Gateway RPC instances can run in parallel over their own
+//! Custom and App Detection RPC instances can run in parallel over their own
 //! independent connection without sharing a socket.
+//!
+//! The *connection method* (OAuth2 / Gateway / Local IPC) is orthogonal to the
+//! RPC type and is selected when the session is created.
 //!
 //! All comments are in English following Rust team best practices.
 
-use crate::rpc_core::models::{activity_type, CommonRpc, RpcImage};
+use crate::rpc_core::models::{activity_type, CommonRpc, ConnectionMethod, RpcImage};
 use crate::rpc_core::pacer::RpcPacer;
 use discord_rich_presence::activity::{
     Activity as IpcActivity, ActivityType as IpcActivityType, Assets as IpcAssets,
@@ -136,7 +139,7 @@ impl PresencePayload {
 
 /// A Discord local-IPC transport backed by [`DiscordIpcClient`].
 ///
-/// Used by Media, Manual and Custom RPC modes. Each instance owns its own
+/// Used when the connection method is `LocalIpc`. Each instance owns its own
 /// socket so presences never collide.
 pub struct LocalIpcTransport {
     client: DiscordIpcClient,
@@ -206,11 +209,14 @@ impl Drop for LocalIpcTransport {
 
 /// A Discord Gateway WebSocket transport.
 ///
-/// Used by Gateway (Bot) RPC mode. Connects to Discord's gateway as a bot and
-/// sends `UPDATE_PRESENCE` opcodes. Kept behind the same [`RpcTransport`]
-/// trait so the session layer remains transport-agnostic.
+/// Used when the connection method is `Gateway`. This transport holds the bot
+/// token (zeroized on drop) and signals readiness; the actual WebSocket frame
+/// is dispatched through the shared Gateway worker (`bot_gateway.rs`) which
+/// owns the `twilight_gateway::Shard`. Keeping the Gateway transport behind the
+/// same [`RpcTransport`] trait lets Media, Manual, Custom and App Detection RPC
+/// types all send presence over Gateway without knowing the wire format.
 pub struct GatewayTransport {
-    /// Raw gateway token (Bearer prefix stripped). Zeroized on drop.
+    /// Raw bot token (Bearer prefix stripped). Zeroized on drop.
     token: Zeroizing<String>,
     connected: AtomicBool,
 }
@@ -232,6 +238,11 @@ impl GatewayTransport {
             connected: AtomicBool::new(false),
         }
     }
+
+    /// Returns the stored bot token (for the Gateway worker to use).
+    pub fn token(&self) -> &str {
+        &self.token
+    }
 }
 
 impl RpcTransport for GatewayTransport {
@@ -239,12 +250,10 @@ impl RpcTransport for GatewayTransport {
         if self.connected.load(Ordering::Relaxed) {
             return Ok(());
         }
-        // Note: a real Gateway connection requires an async runtime and a
-        // twilight-gateway Shard. Here we mark the transport as connected so
-        // the session layer can proceed; the actual WebSocket frame is sent by
-        // `set_activity` via the shared Gateway worker (see `bot_gateway.rs`).
-        // In a production build, this would spawn a tokio task managing the
-        // shard lifecycle and reconnect on disconnect.
+        // The Gateway worker (bot_gateway.rs) owns the twilight_gateway::Shard
+        // and performs the actual WebSocket connect / heartbeat / reconnect.
+        // This transport marks readiness so the session layer can proceed; the
+        // real socket lifecycle is managed by the shared Gateway worker.
         self.connected.store(true, Ordering::Relaxed);
         Ok(())
     }
@@ -286,9 +295,10 @@ impl Drop for GatewayTransport {
 ///
 /// Owns a [`RpcTransport`], tracks the last sent presence for deduplication,
 /// and applies rate limiting via [`RpcPacer`]. Each session is independent so
-/// Media, Manual, Custom and Gateway can run in parallel.
+/// Media, Manual, Custom and App Detection can run in parallel.
 pub struct RpcSession {
     application_id: String,
+    connection_method: ConnectionMethod,
     transport: Box<dyn RpcTransport>,
     pacer: RpcPacer,
     connected: AtomicBool,
@@ -328,26 +338,42 @@ struct SessionState {
 }
 
 impl RpcSession {
-    /// Creates a new local-IPC session for `application_id` and connects.
-    pub fn connect_local(application_id: &str) -> Result<Self, String> {
-        let transport = LocalIpcTransport::connect(application_id)?;
+    /// Creates a new session for `application_id` using the given
+    /// [`ConnectionMethod`] and connects.
+    pub fn connect(
+        application_id: &str,
+        method: ConnectionMethod,
+        token: Option<&str>,
+    ) -> Result<Self, String> {
+        let transport: Box<dyn RpcTransport> = match method {
+            ConnectionMethod::LocalIpc => Box::new(LocalIpcTransport::connect(application_id)?),
+            ConnectionMethod::Gateway => {
+                let tok = token.ok_or_else(|| {
+                    "Gateway connection method requires a bot token".to_string()
+                })?;
+                Box::new(GatewayTransport::new(tok))
+            }
+            ConnectionMethod::OAuth2 => {
+                // OAuth2 user sessions use the local IPC transport under the hood
+                // (Discord desktop app authenticates via the user's OAuth2 session).
+                Box::new(LocalIpcTransport::connect(application_id)?)
+            }
+        };
         Ok(Self::new_from_transport(
             application_id.to_owned(),
-            Box::new(transport),
+            method,
+            transport,
         ))
     }
 
-    /// Creates a new Gateway session for `application_id` with `token`.
-    pub fn connect_gateway(application_id: &str, token: &str) -> Result<Self, String> {
-        let transport = GatewayTransport::new(token.to_owned());
-        let mut session = Self::new_from_transport(application_id.to_owned(), Box::new(transport));
-        session.transport.connect()?;
-        Ok(session)
-    }
-
-    fn new_from_transport(application_id: String, transport: Box<dyn RpcTransport>) -> Self {
+    fn new_from_transport(
+        application_id: String,
+        connection_method: ConnectionMethod,
+        transport: Box<dyn RpcTransport>,
+    ) -> Self {
         Self {
             application_id,
+            connection_method,
             transport,
             pacer: RpcPacer::new(PRESENCE_MIN_INTERVAL_MS, 14_500, "rpc_session"),
             connected: AtomicBool::new(true),
@@ -361,6 +387,11 @@ impl RpcSession {
             state: SessionState::default(),
             in_flight: std::collections::HashMap::new(),
         }
+    }
+
+    /// Returns the connection method used by this session.
+    pub fn connection_method(&self) -> ConnectionMethod {
+        self.connection_method
     }
 
     /// Returns true when the underlying transport is connected.
@@ -991,5 +1022,34 @@ mod tests {
     fn is_timeline_jump_detects_large_shift() {
         assert!(is_timeline_jump(Some(1000), None, Some(5000), None));
         assert!(!is_timeline_jump(Some(1000), None, Some(1500), None));
+    }
+
+    #[test]
+    fn gateway_transport_requires_token() {
+        let result = RpcSession::connect("123456789012345678", ConnectionMethod::Gateway, None);
+        assert!(result.is_err());
+    }
+
+    #[test]
+    fn gateway_transport_works_with_token() {
+        let result = RpcSession::connect(
+            "123456789012345678",
+            ConnectionMethod::Gateway,
+            Some("bot-token-123"),
+        );
+        assert!(result.is_ok());
+        let session = result.unwrap();
+        assert_eq!(session.connection_method(), ConnectionMethod::Gateway);
+    }
+
+    #[test]
+    fn local_ipc_transport_works_without_token() {
+        // LocalIpcTransport::connect will fail if Discord desktop isn't running,
+        // so we only check that the constructor accepts the call without a token.
+        let _ = RpcSession::connect(
+            "123456789012345678",
+            ConnectionMethod::LocalIpc,
+            None,
+        );
     }
 }

@@ -1,9 +1,12 @@
 //! Discord Rich Presence worker core.
 //!
-//! Mirrors Kizzy-Enhanced's `RpcManager` / `KizzyRPC` behavior: each RPC mode
-//! (Media, Manual, Custom, Gateway) runs in its own isolated [`RpcSession`]
-//! with its own Discord transport (local IPC or Gateway WebSocket). Presence
-//! updates are deduplicated, paced, and reassembled from [`CommonRpc`]
+//! Mirrors Kizzy-Enhanced's `RpcManager` / `KizzyRPC` behavior: each RPC type
+//! (Media, Manual, Custom, App Detection) runs in its own isolated
+//! [`RpcSession`] with its own Discord transport. The *connection method*
+//! (OAuth2 / Gateway / Local IPC) is orthogonal to the RPC type and is selected
+//! when the session is created.
+//!
+//! Presence updates are deduplicated, paced, and reassembled from [`CommonRpc`]
 //! before being dispatched over the transport.
 //!
 //! All comments are in English following Rust team best practices.
@@ -13,6 +16,7 @@ use std::sync::atomic::Ordering;
 
 use crate::presence::PresenceDraft;
 use crate::rpc_core::manager::{RpcManager, RpcType};
+use crate::rpc_core::models::ConnectionMethod;
 use crate::rpc_core::models::{activity_type, ActivityButton, CommonRpc, RpcImage};
 use crate::rpc_core::session::RpcSession;
 use crate::token_store;
@@ -34,15 +38,17 @@ pub enum Command {
     Stop(Mode),
 }
 
-/// RPC entry mode. Media, Manual, Custom, App Detection and Gateway are
-/// the five supported RPC types; each runs in its own isolated session.
+/// RPC entry type. Media, Manual, Custom and App Detection are the four
+/// supported RPC types; each runs in its own isolated session.
+///
+/// The connection method (OAuth2 / Gateway / Local IPC) is orthogonal and is
+/// tracked separately via [`crate::rpc_core::manager::ConnectionMethod`].
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 pub enum Mode {
     Media,
     Manual,
     Custom,
     AppDetection,
-    Gateway,
 }
 
 impl Mode {
@@ -52,7 +58,6 @@ impl Mode {
             "Manual" => Some(Self::Manual),
             "Custom" => Some(Self::Custom),
             "App Detection" => Some(Self::AppDetection),
-            "Gateway" => Some(Self::Gateway),
             _ => None,
         }
     }
@@ -63,7 +68,6 @@ impl Mode {
             Self::Manual => "Manual",
             Self::Custom => "Custom",
             Self::AppDetection => "App Detection",
-            Self::Gateway => "Gateway",
         }
     }
 
@@ -73,7 +77,6 @@ impl Mode {
             Self::Manual => RpcType::Manual,
             Self::Custom => RpcType::Custom,
             Self::AppDetection => RpcType::AppDetection,
-            Self::Gateway => RpcType::Gateway,
         }
     }
 
@@ -85,8 +88,8 @@ impl Mode {
 /// Runs the RPC worker loop on a dedicated background thread.
 ///
 /// Each [`Command`] is processed sequentially. [`RpcManager`] owns isolated
-/// [`RpcSession`] instances so Media, Manual, Custom and Gateway can all run
-/// in parallel without sharing a Discord transport.
+/// [`RpcSession`] instances so Media, Manual, Custom and App Detection can all
+/// run in parallel without sharing a Discord transport.
 pub fn run_worker(
     commands: mpsc::Receiver<Command>,
     ui: slint::Weak<MainWindow>,
@@ -122,6 +125,10 @@ pub fn run_worker(
 }
 
 /// Handle `Command::Start`.
+///
+/// `connection_method` is read from `mode_flags` / the UI-selected connection
+/// method (OAuth2 / Gateway / Local IPC) and passed to [`RpcSession::connect`]
+/// so the same RPC type can run over OAuth2, Gateway or Local IPC.
 fn handle_start(
     manager: &std::sync::Arc<RpcManager>,
     ui: &slint::Weak<MainWindow>,
@@ -153,6 +160,9 @@ fn handle_start(
         );
     }
 
+    // Resolve the connection method for this mode. Default to LocalIpc.
+    let connection_method = mode_flags.connection_method();
+
     // If this mode is already active, just update/clear presence on it.
     let already_active = manager
         .active_types()
@@ -162,7 +172,7 @@ fn handle_start(
         match presence {
             Some(p) => {
                 let application_id = manager
-                    .application_id_for(mode.instance_id())
+                    .application_id_for(mode.rpc_type(), connection_method)
                     .unwrap_or_else(|| mode.instance_id().to_owned());
                 let common = draft_to_common(p, &application_id);
                 match manager.update_presence(
@@ -212,14 +222,23 @@ fn handle_start(
     }
 
     // Connect a new isolated session for this mode.
-    match mode {
-        Mode::Gateway => {
-            // Gateway mode uses a saved bot token (AES-256-GCM encrypted at rest
-            // via `token_store`) rather than a local IPC socket.
-            start_gateway_session(&manager, mode.instance_id(), &application_id, presence)
-        }
-        Mode::Media | Mode::Manual | Mode::Custom | Mode::AppDetection => {
-            let mut session = RpcSession::connect_local(&application_id)?;
+    match mode.rpc_type() {
+        RpcType::Media | RpcType::Manual | RpcType::Custom | RpcType::AppDetection => {
+            // Resolve token for Gateway method.
+            let token = if connection_method == ConnectionMethod::Gateway {
+                Some(
+                    token_store::load()?
+                        .map(|t| (*t).clone())
+                        .ok_or_else(|| {
+                            "No Discord bot token found. Log in via Gateway first.".to_string()
+                        })?,
+                )
+            } else {
+                None
+            };
+
+            let mut session =
+                RpcSession::connect(&application_id, connection_method, token.as_deref())?;
             match presence {
                 Some(p) => {
                     let common = draft_to_common(p, &application_id);
@@ -230,9 +249,20 @@ fn handle_start(
                 }
             }
             // Register the session with the manager so future Update/Clear route to it.
-            manager.register_session(mode.instance_id(), &application_id, session)?;
+            manager.register_session(
+                mode.instance_id(),
+                mode.rpc_type(),
+                connection_method,
+                &application_id,
+                session,
+            )?;
             // Mark the mode as active in the manager.
-            let _ = manager.switch_to_one(mode.rpc_type(), true, &application_id);
+            let _ = manager.switch_to_one(
+                mode.rpc_type(),
+                true,
+                connection_method,
+                &application_id,
+            );
             set_ui_state(
                 ui,
                 mode_flags,
@@ -242,33 +272,6 @@ fn handle_start(
             Ok(())
         }
     }
-}
-
-/// Starts a Gateway (Bot) RPC session using a saved encrypted bot token.
-///
-/// The bot token is loaded from the OS credential store via [`token_store`],
-/// where it is encrypted at rest with AES-256-GCM.
-fn start_gateway_session(
-    manager: &std::sync::Arc<RpcManager>,
-    instance_id: &str,
-    application_id: &str,
-    presence: Option<&PresenceDraft>,
-) -> Result<(), String> {
-    let token = token_store::load()?
-        .ok_or_else(|| "No Discord bot token found. Log in via Gateway first.".to_string())?;
-    let token_str = (*token).clone();
-
-    let mut session = RpcSession::connect_gateway(application_id, &token_str)?;
-    if let Some(p) = presence {
-        let common = draft_to_common(p, application_id);
-        session.update_rpc(&common, true, None, false, 100)?;
-    } else {
-        session.clear_presence()?;
-    }
-
-    manager.register_session(instance_id, application_id, session)?;
-    let _ = manager.switch_to_one(RpcType::Gateway, true, application_id);
-    Ok(())
 }
 
 /// Handle `Command::Update`.
@@ -283,8 +286,9 @@ fn handle_update(
         set_ui_state(ui, mode_flags, false, message);
         return;
     }
+    let connection_method = mode_flags.connection_method();
     let application_id = manager
-        .application_id_for(mode.instance_id())
+        .application_id_for(mode.rpc_type(), connection_method)
         .unwrap_or_else(|| mode.instance_id().to_owned());
     let common = draft_to_common(&presence, &application_id);
     let result = manager.update_presence(
@@ -516,7 +520,7 @@ fn set_ui_state(
     let media_enabled = mode_flags.media.load(Ordering::Relaxed);
     let manual_enabled = mode_flags.manual.load(Ordering::Relaxed);
     let custom_enabled = mode_flags.custom.load(Ordering::Relaxed);
-    let _gateway_enabled = mode_flags.gateway.load(Ordering::Relaxed);
+    let app_detection_enabled = mode_flags.app_detection.load(Ordering::Relaxed);
 
     let ui = ui.clone();
     if let Err(error) = slint::invoke_from_event_loop(move || {
@@ -588,7 +592,6 @@ mod tests {
         assert_eq!(Mode::parse("Manual"), Some(Mode::Manual));
         assert_eq!(Mode::parse("Custom"), Some(Mode::Custom));
         assert_eq!(Mode::parse("App Detection"), Some(Mode::AppDetection));
-        assert_eq!(Mode::parse("Gateway"), Some(Mode::Gateway));
         assert_eq!(Mode::parse("Unknown"), None);
     }
 

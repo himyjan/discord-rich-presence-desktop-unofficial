@@ -14,6 +14,7 @@ mod urls;
 
 use bot_gateway::Command as GatewayCommand;
 use discord_rpc::{Command as RpcCommand, Mode as RpcMode};
+use rpc_core::models::ConnectionMethod;
 use localization::Localizer;
 use oauth::Command as OAuthCommand;
 use presence::{
@@ -33,13 +34,14 @@ use std::{
 };
 use zeroize::Zeroizing;
 
-/// Independent on/off flags for the separate desktop RPC sessions.
+/// Independent on/off flags for the separate desktop RPC sessions,
+/// plus the selected connection method (OAuth2 / Gateway / Local IPC).
 pub(crate) struct RpcModeFlags {
     media: Arc<AtomicBool>,
     manual: Arc<AtomicBool>,
     custom: Arc<AtomicBool>,
     app_detection: Arc<AtomicBool>,
-    gateway: Arc<AtomicBool>,
+    connection_method: Arc<std::sync::Mutex<ConnectionMethod>>,
 }
 
 impl Default for RpcModeFlags {
@@ -49,7 +51,9 @@ impl Default for RpcModeFlags {
             manual: Arc::new(AtomicBool::new(false)),
             custom: Arc::new(AtomicBool::new(false)),
             app_detection: Arc::new(AtomicBool::new(false)),
-            gateway: Arc::new(AtomicBool::new(false)),
+            connection_method: Arc::new(std::sync::Mutex::new(
+                ConnectionMethod::default(),
+            )),
         }
     }
 }
@@ -61,9 +65,18 @@ impl RpcModeFlags {
             RpcMode::Manual => &self.manual,
             RpcMode::Custom => &self.custom,
             RpcMode::AppDetection => &self.app_detection,
-            RpcMode::Gateway => &self.gateway,
         };
         flag.store(value, Ordering::Relaxed);
+    }
+
+    /// Returns the currently selected connection method.
+    pub(crate) fn connection_method(&self) -> ConnectionMethod {
+        *self.connection_method.lock().unwrap()
+    }
+
+    /// Sets the connection method (OAuth2 / Gateway / Local IPC).
+    pub(crate) fn set_connection_method(&self, method: ConnectionMethod) {
+        *self.connection_method.lock().unwrap() = method;
     }
 
     fn any(&self) -> bool {
@@ -71,7 +84,6 @@ impl RpcModeFlags {
             || self.manual.load(Ordering::Relaxed)
             || self.custom.load(Ordering::Relaxed)
             || self.app_detection.load(Ordering::Relaxed)
-            || self.gateway.load(Ordering::Relaxed)
     }
 }
 
@@ -693,7 +705,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         if let Some(window) = mode_ui.upgrade() {
             window.set_rpc_mode_status(
                 format!(
-                    "Media RPC {} · Manual RPC {} · Custom RPC {} · Gateway RPC {}",
+                    "Media RPC {} · Manual RPC {} · Custom RPC {} · App Detection RPC {}",
                     if mode_flags.media.load(Ordering::Relaxed) {
                         "on"
                     } else {
@@ -709,7 +721,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     } else {
                         "off"
                     },
-                    if mode_flags.gateway.load(Ordering::Relaxed) {
+                    if mode_flags.app_detection.load(Ordering::Relaxed) {
                         "on"
                     } else {
                         "off"
@@ -754,7 +766,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             RpcMode::Custom => custom_presence_from_ui(&window).map(Some),
             // App Detection RPC presence is driven automatically by the media detector.
             RpcMode::AppDetection => Ok(None),
-            RpcMode::Gateway => Ok(None),
         };
         match presence {
             Ok(presence) => {
@@ -987,7 +998,6 @@ fn rpc_application_id_for_mode(window: &MainWindow, mode: RpcMode) -> String {
         RpcMode::Manual => window.get_rpc_manual_application_id(),
         RpcMode::Custom => window.get_rpc_custom_application_id(),
         RpcMode::AppDetection => window.get_rpc_app_detection_application_id(),
-        RpcMode::Gateway => window.get_rpc_gateway_application_id(),
     };
     let configured = configured.trim();
     if configured.is_empty() {
@@ -1004,7 +1014,6 @@ fn application_id_is_unique(window: &MainWindow, mode: RpcMode, flags: &RpcModeF
         (RpcMode::Manual, flags.manual.load(Ordering::Relaxed)),
         (RpcMode::Custom, flags.custom.load(Ordering::Relaxed)),
         (RpcMode::AppDetection, flags.app_detection.load(Ordering::Relaxed)),
-        (RpcMode::Gateway, flags.gateway.load(Ordering::Relaxed)),
     ]
     .into_iter()
     .all(|(other_mode, enabled)| {
@@ -1021,8 +1030,6 @@ fn set_rpc_mode_enabled(window: &MainWindow, mode: RpcMode, enabled: bool) {
         RpcMode::Custom => window.set_rpc_custom_enabled(enabled),
         // App Detection mode is tracked in `mode_flags` but has no dedicated Slint toggle yet.
         RpcMode::AppDetection => {}
-        // Gateway mode is tracked in `mode_flags` but has no dedicated Slint toggle yet.
-        RpcMode::Gateway => {}
     }
 }
 
@@ -1152,8 +1159,6 @@ fn presence_template_from_ui(
         RpcMode::Custom => custom_presence_for_preset_from_ui(window).map(Some),
         // App Detection RPC presence is driven automatically by the media detector.
         RpcMode::AppDetection => Ok(None),
-        // Gateway RPC uses bot presence, not media templates.
-        RpcMode::Gateway => Ok(None),
     }
 }
 

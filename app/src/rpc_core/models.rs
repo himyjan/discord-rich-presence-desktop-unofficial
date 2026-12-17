@@ -322,3 +322,28 @@ pub mod status_display {
     pub const DETAILS: i32 = 1;
     pub const STATE: i32 = 2;
 }
+
+/// How a Discord presence session connects and authenticates.
+///
+/// The connection method is orthogonal to the RPC type. OAuth2 authenticates
+/// as a user via Discord OAuth2 (token stored at rest AES-256-GCM encrypted in
+/// `token_store`). Gateway authenticates as a bot over Discord's Gateway
+/// WebSocket. LocalIpc connects to the locally installed Discord desktop app
+/// over IPC (no token required).
+#[derive(Clone, Copy, Debug, Default, Eq, Hash, PartialEq)]
+pub enum ConnectionMethod {
+    #[default]
+    OAuth2,
+    Gateway,
+    LocalIpc,
+}
+
+impl ConnectionMethod {
+    pub fn label(self) -> &'static str {
+        match self {
+            ConnectionMethod::OAuth2 => "OAuth2",
+            ConnectionMethod::Gateway => "Gateway",
+            ConnectionMethod::LocalIpc => "Local Discord App (IPC)",
+        }
+    }
+}

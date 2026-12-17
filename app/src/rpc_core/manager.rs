@@ -2,23 +2,32 @@
 //!
 //! Mirrors Kizzy-Enhanced's `MultiRpcManager`: owns isolated [`RpcSession`]
 //! instances per RPC mode/instance, coordinates start/stop without races, and
-//! tracks active instances across Media, Manual, Custom, App Detection and
-//! Gateway RPC types.
+//! tracks active instances across Media, Manual, Custom and App Detection RPC
+//! types.
+//!
+//! RPC *types* (Media / Manual / Custom / App Detection) are independent of
+//! the *connection method* (OAuth2 / Gateway / Local IPC). Each RPC type owns
+//! its own [`RpcSession`] with its own Discord transport, so any number of
+//! RPCs can run in parallel.
+//!
+//! All comments are in English following Rust team best practices.
 
-use crate::rpc_core::models::CommonRpc;
+use crate::rpc_core::models::{CommonRpc, ConnectionMethod};
 use crate::rpc_core::session::RpcSession;
 use std::collections::HashMap;
 use std::sync::Mutex;
 
-/// RPC instance type. Media, Manual, Custom, App Detection and Gateway are
-/// the five supported RPC entry modes; each runs in its own isolated session.
+/// RPC entry type. Media, Manual, Custom and App Detection are the four
+/// supported RPC entry modes; each runs in its own isolated session.
+///
+/// The connection method (OAuth2 / Gateway / Local IPC) is orthogonal and
+/// is tracked separately via [`ConnectionMethod`].
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 pub enum RpcType {
     Media,
     Manual,
     Custom,
     AppDetection,
-    Gateway,
 }
 
 /// Canonical instance id for each built-in [`RpcType`].
@@ -29,7 +38,6 @@ impl RpcType {
             RpcType::Manual => "manual_rpc",
             RpcType::Custom => "custom_rpc",
             RpcType::AppDetection => "app_detection_rpc",
-            RpcType::Gateway => "gateway_rpc",
         }
     }
 
@@ -39,7 +47,6 @@ impl RpcType {
             RpcType::Manual => "Manual RPC",
             RpcType::Custom => "Custom RPC",
             RpcType::AppDetection => "App Detection RPC",
-            RpcType::Gateway => "Gateway RPC",
         }
     }
 }
@@ -51,15 +58,16 @@ pub struct RpcState {
     pub manual: bool,
     pub custom: bool,
     pub app_detection: bool,
-    pub gateway: bool,
+    /// The connection method currently in use for active sessions.
+    pub connection_method: ConnectionMethod,
 }
 
 /// Centralized coordinator for isolated RPC sessions.
 ///
-/// Every RPC type owns an independent [`RpcSession`] (its own Discord IPC
-/// socket), so any number of RPCs can run in parallel. Start/stop transitions
-/// are serialized with a monotonic transition token to prevent double-tap
-/// races.
+/// Every RPC type owns an independent [`RpcSession`] (its own Discord
+/// transport), so any number of RPCs can run in parallel. Start/stop
+/// transitions are serialized with a monotonic transition token to prevent
+/// double-tap races.
 pub struct RpcManager {
     inner: Mutex<RpcManagerInner>,
 }
@@ -67,7 +75,8 @@ pub struct RpcManager {
 struct RpcManagerInner {
     sessions: HashMap<String, RpcSession>,
     active_types: Vec<RpcType>,
-    application_ids: HashMap<String, String>,
+    application_ids: HashMap<(RpcType, ConnectionMethod), String>,
+    connection_method: ConnectionMethod,
     transition_seq: u64,
     switching: HashMap<String, u64>,
     ignore_until_ms: u64,
@@ -81,11 +90,39 @@ impl RpcManager {
                 sessions: HashMap::new(),
                 active_types: Vec::new(),
                 application_ids: HashMap::new(),
+                connection_method: ConnectionMethod::default(),
                 transition_seq: 0,
                 switching: HashMap::new(),
                 ignore_until_ms: 0,
             }),
         }
+    }
+
+    /// Returns the connection method currently in use.
+    pub fn connection_method(&self) -> ConnectionMethod {
+        self.inner
+            .lock()
+            .map(|inner| inner.connection_method)
+            .unwrap_or(ConnectionMethod::default())
+    }
+
+    /// Sets the connection method for future sessions.
+    pub fn set_connection_method(&self, method: ConnectionMethod) -> Result<(), String> {
+        let mut inner = self.inner.lock().map_err(|e| format!("lock poisoned: {e}"))?;
+        inner.connection_method = method;
+        Ok(())
+    }
+
+    /// Returns the stored application id for an [`RpcType`] + [`ConnectionMethod`].
+    pub fn application_id_for(
+        &self,
+        rpc_type: RpcType,
+        method: ConnectionMethod,
+    ) -> Option<String> {
+        self.inner
+            .lock()
+            .ok()
+            .and_then(|inner| inner.application_ids.get(&(rpc_type, method)).cloned())
     }
 
     /// Marks `instance_id` as transitioning and schedules an automatic unlock
@@ -111,31 +148,37 @@ impl RpcManager {
 
     /// Returns true when `instance_id` is currently undergoing a transition.
     pub fn is_switching(&self, instance_id: &str) -> bool {
-        self.inner.lock().map(|inner| inner.switching.contains_key(instance_id))
+        self.inner
+            .lock()
+            .map(|inner| inner.switching.contains_key(instance_id))
             .unwrap_or(false)
     }
 
     /// Returns the set of currently active RPC types.
     pub fn active_types(&self) -> Vec<RpcType> {
-        self.inner.lock().map(|inner| inner.active_types.clone()).unwrap_or_default()
+        self.inner
+            .lock()
+            .map(|inner| inner.active_types.clone())
+            .unwrap_or_default()
     }
 
     /// Returns true when any RPC is active.
     pub fn any_active(&self) -> bool {
-        self.inner.lock().map(|inner| !inner.active_types.is_empty()).unwrap_or(false)
+        self.inner
+            .lock()
+            .map(|inner| !inner.active_types.is_empty())
+            .unwrap_or(false)
     }
 
     /// Activates or adds `rpc_types`. When `add` is true, starts the requested
     /// types while preserving all other active RPCs. When false, stops only the
     /// requested types (or everything if empty/None).
-    ///
-    /// Note: `RpcSession` instances are created by the caller (in `discord_rpc.rs`)
-    /// and passed in via `register_session`. This manager tracks active types only.
     pub fn switch_to(
         &self,
         rpc_types: &[RpcType],
         add: bool,
-        _application_id: &str,
+        connection_method: ConnectionMethod,
+        application_id: &str,
     ) -> Result<RpcState, String> {
         let mut inner = self.inner.lock().map_err(|e| format!("lock poisoned: {e}"))?;
 
@@ -150,9 +193,18 @@ impl RpcManager {
 
         // Suppress service detection briefly after start calls.
         inner.ignore_until_ms = now_ms() + 600;
+        inner.connection_method = connection_method;
 
         // No mutual exclusivity: every RPC type runs in its own isolated session.
         inner.active_types = rpc_types.to_vec();
+
+        // Store the application id per (type, method) so future updates route
+        // to the correct Discord Application ID.
+        for rpc_type in rpc_types {
+            inner
+                .application_ids
+                .insert((*rpc_type, connection_method), application_id.to_owned());
+        }
 
         Ok(self.state_snapshot(&inner))
     }
@@ -162,9 +214,10 @@ impl RpcManager {
         &self,
         rpc_type: RpcType,
         add: bool,
+        connection_method: ConnectionMethod,
         application_id: &str,
     ) -> Result<RpcState, String> {
-        self.switch_to(&[rpc_type], add, application_id)
+        self.switch_to(&[rpc_type], add, connection_method, application_id)
     }
 
     /// Registers an already-connected [`RpcSession`] for `instance_id` so future
@@ -172,23 +225,17 @@ impl RpcManager {
     pub fn register_session(
         &self,
         instance_id: &str,
+        rpc_type: RpcType,
+        connection_method: ConnectionMethod,
         application_id: &str,
         session: RpcSession,
     ) -> Result<(), String> {
         let mut inner = self.inner.lock().map_err(|e| format!("lock poisoned: {e}"))?;
         inner
             .application_ids
-            .insert(instance_id.to_owned(), application_id.to_owned());
+            .insert((rpc_type, connection_method), application_id.to_owned());
         inner.sessions.insert(instance_id.to_owned(), session);
         Ok(())
-    }
-
-    /// Returns the stored application id for `instance_id`, if any.
-    pub fn application_id_for(&self, instance_id: &str) -> Option<String> {
-        self.inner
-            .lock()
-            .ok()
-            .and_then(|inner| inner.application_ids.get(instance_id).cloned())
     }
 
     /// Stops a specific instance, removing its session.
@@ -199,7 +246,6 @@ impl RpcManager {
             let _ = session.clear_presence();
             let _ = session.close();
         }
-        inner.application_ids.remove(instance_id);
         inner.active_types.retain(|t| t.instance_id() != instance_id);
         Ok(())
     }
@@ -226,7 +272,6 @@ impl RpcManager {
                 let _ = session.clear_presence();
                 let _ = session.close();
             }
-            inner.application_ids.remove(id.as_str());
         }
 
         inner.active_types.retain(|t| !rpc_types.contains(t));
@@ -246,10 +291,14 @@ impl RpcManager {
             let _ = session.close();
         }
         for id in &session_ids {
-            inner.application_ids.remove(id);
+            inner.application_ids.retain(|(_, _), _| {
+                // Keep application ids keyed by type/method; only drop sessions.
+                let _ = id;
+                true
+            });
         }
         inner.active_types.clear();
-        inner.application_ids.clear();
+        inner.connection_method = ConnectionMethod::default();
 
         Ok(self.state_snapshot(&inner))
     }
@@ -275,9 +324,9 @@ impl RpcManager {
                 RpcType::Manual => state.manual = true,
                 RpcType::Custom => state.custom = true,
                 RpcType::AppDetection => state.app_detection = true,
-                RpcType::Gateway => state.gateway = true,
             }
         }
+        state.connection_method = inner.connection_method;
         state
     }
 
@@ -330,8 +379,8 @@ mod tests {
     #[test]
     fn instance_ids_are_unique_per_type() {
         assert_ne!(RpcType::Media.instance_id(), RpcType::Manual.instance_id());
-        assert_ne!(RpcType::Custom.instance_id(), RpcType::Gateway.instance_id());
-        assert_ne!(RpcType::AppDetection.instance_id(), RpcType::Gateway.instance_id());
+        assert_ne!(RpcType::Custom.instance_id(), RpcType::AppDetection.instance_id());
+        assert_ne!(RpcType::AppDetection.instance_id(), RpcType::Media.instance_id());
     }
 
     #[test]
@@ -341,9 +390,19 @@ mod tests {
             RpcType::Manual,
             RpcType::Custom,
             RpcType::AppDetection,
-            RpcType::Gateway,
         ] {
             assert!(!t.label().is_empty());
+        }
+    }
+
+    #[test]
+    fn connection_method_labels_are_non_empty() {
+        for m in [
+            ConnectionMethod::OAuth2,
+            ConnectionMethod::Gateway,
+            ConnectionMethod::LocalIpc,
+        ] {
+            assert!(!m.label().is_empty());
         }
     }
 }
