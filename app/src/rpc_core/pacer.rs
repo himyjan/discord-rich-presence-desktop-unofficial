@@ -21,7 +21,11 @@ pub struct RpcPacer {
 
 impl RpcPacer {
     /// Creates a new pacer with the given intervals.
-    pub fn new(min_interval_ms: u64, max_idle_interval_ms: u64, debug_tag: impl Into<String>) -> Self {
+    pub fn new(
+        min_interval_ms: u64,
+        max_idle_interval_ms: u64,
+        debug_tag: impl Into<String>,
+    ) -> Self {
         Self {
             min_interval_ms,
             max_idle_interval_ms,
@@ -43,20 +47,17 @@ impl RpcPacer {
     ///
     /// - `has_meaningful_change`: whether the payload differs from the last sent one.
     /// - `force_refresh`: whether the caller explicitly requests a forced send.
-    pub fn acquire_send_slot(
-        &mut self,
-        has_meaningful_change: bool,
-        force_refresh: bool,
-    ) -> bool {
+    pub fn acquire_send_slot(&mut self, has_meaningful_change: bool, force_refresh: bool) -> bool {
         let now = Instant::now();
 
         // A forced refresh always grants a slot (respecting cooldown below).
+        if force_refresh
+            && let Some(last) = self.last_force_time
+            && now.duration_since(last).as_millis() < self.min_interval_ms as u128
+        {
+            return false;
+        }
         if force_refresh {
-            if let Some(last) = self.last_force_time {
-                if now.duration_since(last).as_millis() < self.min_interval_ms as u128 {
-                    return false;
-                }
-            }
             self.last_force_time = Some(now);
             self.last_send_time = Some(now);
             return true;
@@ -81,10 +82,10 @@ impl RpcPacer {
         }
 
         // Meaningful change: respect the min interval.
-        if let Some(last) = self.last_send_time {
-            if now.duration_since(last).as_millis() < self.min_interval_ms as u128 {
-                return false;
-            }
+        if let Some(last) = self.last_send_time
+            && now.duration_since(last).as_millis() < self.min_interval_ms as u128
+        {
+            return false;
         }
 
         self.last_send_time = Some(now);

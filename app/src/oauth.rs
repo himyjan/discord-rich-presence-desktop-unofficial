@@ -137,7 +137,9 @@ pub fn run_worker(
                                     &ui,
                                     true,
                                     false,
-                                    format!("Signed in to Discord as {username}. OAuth is for identity only.").into(),
+                                    format!(
+                                        "Signed in to Discord as {username}. OAuth is for identity only."
+                                    ),
                                     Some(true),
                                 );
                             }
@@ -145,12 +147,14 @@ pub fn run_worker(
                                 &ui,
                                 false,
                                 false,
-                                format!("Discord authorized the app, but the session could not be saved: {error}").into(),
+                                format!(
+                                    "Discord authorized the app, but the session could not be saved: {error}"
+                                ),
                                 None,
                             ),
                         }
                     }
-                    Err(error) => set_ui(&ui, false, false, error.into(), None),
+                    Err(error) => set_ui(&ui, false, false, error, None),
                 }
             }
             Command::Logout => {
@@ -159,9 +163,9 @@ pub fn run_worker(
                 match result {
                     Ok(status) => {
                         set_profile(&ui, None, ProfileImages::default());
-                        set_ui(&ui, false, false, status.into(), Some(false));
+                        set_ui(&ui, false, false, status, Some(false));
                     }
-                    Err(error) => set_ui(&ui, false, false, error.into(), None),
+                    Err(error) => set_ui(&ui, false, false, error, None),
                 }
             }
         }
@@ -554,7 +558,7 @@ fn decode_png(bytes: &[u8]) -> Result<DecodedImage, String> {
     match info.color_type {
         png::ColorType::Rgba => rgba.extend_from_slice(pixels),
         png::ColorType::Rgb => {
-            for pixel in pixels.chunks_exact(3) {
+            for pixel in pixels.as_chunks::<3>().0 {
                 rgba.extend_from_slice(&[pixel[0], pixel[1], pixel[2], 255]);
             }
         }
@@ -564,7 +568,7 @@ fn decode_png(bytes: &[u8]) -> Result<DecodedImage, String> {
             }
         }
         png::ColorType::GrayscaleAlpha => {
-            for pixel in pixels.chunks_exact(2) {
+            for pixel in pixels.as_chunks::<2>().0 {
                 rgba.extend_from_slice(&[pixel[0], pixel[0], pixel[0], pixel[1]]);
             }
         }

@@ -11,13 +11,13 @@
 //!
 //! All comments are in English following Rust team best practices.
 
-use std::sync::mpsc;
 use std::sync::atomic::Ordering;
+use std::sync::mpsc;
 
 use crate::presence::PresenceDraft;
 use crate::rpc_core::manager::{RpcManager, RpcType};
 use crate::rpc_core::models::ConnectionMethod;
-use crate::rpc_core::models::{activity_type, ActivityButton, CommonRpc, RpcImage};
+use crate::rpc_core::models::{ActivityButton, CommonRpc, RpcImage, activity_type};
 use crate::rpc_core::session::RpcSession;
 use crate::token_store;
 use crate::{MainWindow, RpcModeFlags};
@@ -105,9 +105,14 @@ pub fn run_worker(
                 application_id,
                 presence,
             } => {
-                if let Err(error) =
-                    handle_start(&manager, &ui, &mode_flags, mode, &application_id, presence.as_ref())
-                {
+                if let Err(error) = handle_start(
+                    &manager,
+                    &ui,
+                    &mode_flags,
+                    mode,
+                    &application_id,
+                    presence.as_ref(),
+                ) {
                     set_ui_state(&ui, &mode_flags, false, error);
                 }
             }
@@ -155,9 +160,7 @@ fn handle_start(
         .iter()
         .any(|t| t.instance_id() != mode.instance_id() && app_id_for_type(t) == application_id)
     {
-        return Err(
-            "Each active RPC mode needs a different Discord Application ID.".into(),
-        );
+        return Err("Each active RPC mode needs a different Discord Application ID.".into());
     }
 
     // Resolve the connection method for this mode. Default to LocalIpc.
@@ -175,14 +178,7 @@ fn handle_start(
                     .application_id_for(mode.rpc_type(), connection_method)
                     .unwrap_or_else(|| mode.instance_id().to_owned());
                 let common = draft_to_common(p, &application_id);
-                match manager.update_presence(
-                    mode.instance_id(),
-                    &common,
-                    true,
-                    None,
-                    false,
-                    100,
-                ) {
+                match manager.update_presence(mode.instance_id(), &common, true, None, false, 100) {
                     Ok(true) => set_ui_state(
                         ui,
                         mode_flags,
@@ -226,13 +222,9 @@ fn handle_start(
         RpcType::Media | RpcType::Manual | RpcType::Custom | RpcType::AppDetection => {
             // Resolve token for Gateway method.
             let token = if connection_method == ConnectionMethod::Gateway {
-                Some(
-                    token_store::load()?
-                        .map(|t| (*t).clone())
-                        .ok_or_else(|| {
-                            "No Discord bot token found. Log in via Gateway first.".to_string()
-                        })?,
-                )
+                Some(token_store::load()?.map(|t| (*t).clone()).ok_or_else(|| {
+                    "No Discord bot token found. Log in via Gateway first.".to_string()
+                })?)
             } else {
                 None
             };
@@ -257,12 +249,8 @@ fn handle_start(
                 session,
             )?;
             // Mark the mode as active in the manager.
-            let _ = manager.switch_to_one(
-                mode.rpc_type(),
-                true,
-                connection_method,
-                &application_id,
-            );
+            let _ =
+                manager.switch_to_one(mode.rpc_type(), true, connection_method, &application_id);
             set_ui_state(
                 ui,
                 mode_flags,
@@ -291,14 +279,7 @@ fn handle_update(
         .application_id_for(mode.rpc_type(), connection_method)
         .unwrap_or_else(|| mode.instance_id().to_owned());
     let common = draft_to_common(&presence, &application_id);
-    let result = manager.update_presence(
-        mode.instance_id(),
-        &common,
-        true,
-        None,
-        false,
-        100,
-    );
+    let result = manager.update_presence(mode.instance_id(), &common, true, None, false, 100);
     match result {
         Ok(true) => set_ui_state(
             ui,
@@ -511,6 +492,7 @@ fn set_ui_connecting(ui: &slint::Weak<MainWindow>, connecting: bool, message: &s
     }
 }
 
+#[allow(unused_variables)]
 fn set_ui_state(
     ui: &slint::Weak<MainWindow>,
     mode_flags: &std::sync::Arc<RpcModeFlags>,
@@ -520,7 +502,7 @@ fn set_ui_state(
     let media_enabled = mode_flags.media.load(Ordering::Relaxed);
     let manual_enabled = mode_flags.manual.load(Ordering::Relaxed);
     let custom_enabled = mode_flags.custom.load(Ordering::Relaxed);
-    let app_detection_enabled = mode_flags.app_detection.load(Ordering::Relaxed);
+    let _app_detection_enabled = mode_flags.app_detection.load(Ordering::Relaxed);
 
     let ui = ui.clone();
     if let Err(error) = slint::invoke_from_event_loop(move || {

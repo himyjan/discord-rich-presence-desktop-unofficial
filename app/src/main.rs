@@ -1,3 +1,4 @@
+#![allow(dead_code)]
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 mod bot_gateway;
@@ -11,13 +12,12 @@ mod presence_settings;
 mod rpc_core;
 mod rpc_settings;
 mod scrobbling;
-mod tray;
 mod token_store;
+mod tray;
 mod urls;
 
 use bot_gateway::Command as GatewayCommand;
 use discord_rpc::{Command as RpcCommand, Mode as RpcMode};
-use rpc_core::models::ConnectionMethod;
 use localization::Localizer;
 use oauth::Command as OAuthCommand;
 use presence::{
@@ -25,6 +25,7 @@ use presence::{
     youtube_music_search_url,
 };
 use presence_settings::PresetMode;
+use rpc_core::models::ConnectionMethod;
 use scrobbling::{Command as ScrobbleCommand, Provider as ScrobbleProvider, ScrobbleTrack};
 use slint::{ComponentHandle, ModelRc, SharedString, VecModel};
 use std::{
@@ -54,9 +55,7 @@ impl Default for RpcModeFlags {
             manual: Arc::new(AtomicBool::new(false)),
             custom: Arc::new(AtomicBool::new(false)),
             app_detection: Arc::new(AtomicBool::new(false)),
-            connection_method: Arc::new(std::sync::Mutex::new(
-                ConnectionMethod::default(),
-            )),
+            connection_method: Arc::new(std::sync::Mutex::new(ConnectionMethod::default())),
         }
     }
 }
@@ -275,17 +274,17 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         thread::Builder::new()
             .name("media-detector".into())
             .spawn(move || {
-                media_detector::run_worker(
-                    detector_rx,
-                    detector_ui,
-                    detector_rpc_tx,
-                    detector_gateway_tx,
-                    detector_scrobble_tx,
-                    detector_media_enabled,
-                    detector_manual_enabled,
-                    detector_custom_enabled,
-                    detector_app_detection_enabled,
-                )
+                media_detector::run_worker(media_detector::DetectorWorkerConfig {
+                    rx: detector_rx,
+                    ui: detector_ui,
+                    rpc_tx: detector_rpc_tx,
+                    gateway_tx: detector_gateway_tx,
+                    scrobble_tx: detector_scrobble_tx,
+                    media_rpc_enabled: detector_media_enabled,
+                    manual_rpc_enabled: detector_manual_enabled,
+                    custom_rpc_enabled: detector_custom_enabled,
+                    app_detection_enabled: detector_app_detection_enabled,
+                })
             })?;
 
     let connect_tx = rpc_tx.clone();
@@ -646,9 +645,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         let Some(window) = detect_now_ui.upgrade() else {
             return;
         };
-        let _ = detect_now_tx.send(media_detector::Control::Configure(
+        let _ = detect_now_tx.send(media_detector::Control::Configure(Box::new(
             detector_settings_from_ui(&window),
-        ));
+        )));
         if let Err(error) = detect_now_tx.send(media_detector::Control::DetectNow) {
             window.set_detection_status(format!("Could not start detection: {error}").into());
         }
@@ -660,9 +659,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         let Some(window) = auto_detect_ui.upgrade() else {
             return;
         };
-        let _ = auto_detect_tx.send(media_detector::Control::Configure(
+        let _ = auto_detect_tx.send(media_detector::Control::Configure(Box::new(
             detector_settings_from_ui(&window),
-        ));
+        )));
         let control = if enabled {
             media_detector::Control::Start
         } else {
@@ -677,9 +676,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let detector_settings_ui = window.as_weak();
     window.on_detector_settings_changed(move || {
         if let Some(window) = detector_settings_ui.upgrade() {
-            let _ = detector_settings_tx.send(media_detector::Control::Configure(
+            let _ = detector_settings_tx.send(media_detector::Control::Configure(Box::new(
                 detector_settings_from_ui(&window),
-            ));
+            )));
         }
     });
 
@@ -734,12 +733,12 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             );
         }
         if !enabled {
-            if let Err(error) = mode_tx.send(RpcCommand::Stop(mode)) {
-                if let Some(window) = mode_ui.upgrade() {
-                    window.set_rpc_mode_status(
-                        format!("Could not stop {} RPC: {error}", mode.label()).into(),
-                    );
-                }
+            if let Err(error) = mode_tx.send(RpcCommand::Stop(mode))
+                && let Some(window) = mode_ui.upgrade()
+            {
+                window.set_rpc_mode_status(
+                    format!("Could not stop {} RPC: {error}", mode.label()).into(),
+                );
             }
             if let Err(error) = set_presence_template(&mode_detector_tx, mode, None)
                 && let Some(window) = mode_ui.upgrade()
@@ -1022,7 +1021,10 @@ fn application_id_is_unique(window: &MainWindow, mode: RpcMode, flags: &RpcModeF
         (RpcMode::Media, flags.media.load(Ordering::Relaxed)),
         (RpcMode::Manual, flags.manual.load(Ordering::Relaxed)),
         (RpcMode::Custom, flags.custom.load(Ordering::Relaxed)),
-        (RpcMode::AppDetection, flags.app_detection.load(Ordering::Relaxed)),
+        (
+            RpcMode::AppDetection,
+            flags.app_detection.load(Ordering::Relaxed),
+        ),
     ]
     .into_iter()
     .all(|(other_mode, enabled)| {
@@ -1179,13 +1181,16 @@ fn set_presence_template(
     if mode == RpcMode::Media {
         return Ok(());
     }
-    tx.send(media_detector::Control::SetPresenceTemplate { mode, draft })
-        .map_err(|error| {
-            format!(
-                "Could not configure live {} placeholder updates: {error}",
-                mode.label()
-            )
-        })
+    tx.send(media_detector::Control::SetPresenceTemplate {
+        mode,
+        draft: Box::new(draft),
+    })
+    .map_err(|error| {
+        format!(
+            "Could not configure live {} placeholder updates: {error}",
+            mode.label()
+        )
+    })
 }
 
 fn custom_presence_from_ui_with_templates(

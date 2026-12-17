@@ -12,11 +12,11 @@
 //!
 //! All comments are in English following Rust team best practices.
 
-use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::Arc;
+use std::sync::atomic::{AtomicBool, Ordering};
 
 use slint::{Weak, invoke_from_event_loop};
-use tray_icon::menu::{Menu, MenuEvent, MenuItem, PredefinedMenuItem};
+use tray_icon::menu::{Menu, MenuItem, PredefinedMenuItem};
 use tray_icon::{Icon, TrayIconBuilder};
 
 /// Handle to the system tray icon and its menu items.
@@ -67,7 +67,8 @@ impl TrayApp {
         let quit_id_str = format!("{:?}", quit_item.id());
 
         menu.append(&toggle_item).expect("tray menu append toggle");
-        menu.append(&PredefinedMenuItem::separator()).expect("tray menu append separator");
+        menu.append(&PredefinedMenuItem::separator())
+            .expect("tray menu append separator");
         menu.append(&quit_item).expect("tray menu append quit");
 
         let icon = load_icon(include_bytes!("../assets/icon.png"));
@@ -96,13 +97,11 @@ impl TrayApp {
                         enabled.store(!current, Ordering::Relaxed);
                         let _ = invoke_from_event_loop(move || {
                             if let Some(window) = weak.upgrade() {
-                                window.set_connection_status(
-                                    if !current {
-                                        "RPC enabled from tray".into()
-                                    } else {
-                                        "RPC paused from tray".into()
-                                    },
-                                );
+                                window.set_connection_status(if !current {
+                                    "RPC enabled from tray".into()
+                                } else {
+                                    "RPC paused from tray".into()
+                                });
                             }
                         });
                     }

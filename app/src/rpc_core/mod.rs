@@ -6,20 +6,17 @@
 //! and media-placeholder template expansion (`TemplateProcessor`).
 //!
 //! Every field maps 1:1 to Discord's Social SDK Activity / gateway payload
-//! fields so Media, Manual, Custom and Gateway RPC instances can run in
-//! parallel without stomping on each other.
+//! fields so Media, Manual, Custom and App Detection RPC instances can run
+//! in parallel without stomping on each other.
+//!
+//! The connection method (OAuth2 / Gateway / Local IPC) is orthogonal to the
+//! RPC type and is selected when a session is created.
+
+// Public API re-exports — allowed to be unused within this crate until the
+// full UI integration is complete.
 
 pub mod manager;
 pub mod models;
 pub mod pacer;
 pub mod session;
 pub mod template;
-
-pub use manager::{RpcManager, RpcState, RpcType};
-pub use models::{
-    ActivityAssets, ActivityButton, ActivityParty, ActivitySecrets, CommonRpc, DesiredPresence,
-    RpcImage,
-};
-pub use pacer::RpcPacer;
-pub use session::RpcSession;
-pub use template::TemplateProcessor;

@@ -33,11 +33,15 @@ pub enum Control {
     /// Run a single detection pass immediately.
     DetectNow,
     /// Replace the user-configured source toggles / behaviour.
-    Configure(Settings),
+    ///
+    /// `Settings` is boxed to keep this enum small (avoids large variant size
+    /// difference between `Configure` and the unit variants).
+    Configure(Box<Settings>),
     /// Keep a raw activity draft for live media placeholder expansion.
     SetPresenceTemplate {
         mode: RpcMode,
-        draft: Option<PresenceDraft>,
+        /// `draft` is boxed to keep this enum small.
+        draft: Box<Option<PresenceDraft>>,
     },
 }
 
@@ -74,19 +78,34 @@ impl Default for Settings {
     }
 }
 
+/// Configuration for the detector worker, grouping all channels and RPC mode
+/// flags into a single struct to avoid a long parameter list.
+pub struct DetectorWorkerConfig {
+    pub rx: mpsc::Receiver<Control>,
+    pub ui: slint::Weak<MainWindow>,
+    pub rpc_tx: mpsc::Sender<discord_rpc::Command>,
+    pub gateway_tx: mpsc::Sender<bot_gateway::Command>,
+    pub scrobble_tx: mpsc::Sender<scrobbling::Command>,
+    pub media_rpc_enabled: Arc<std::sync::atomic::AtomicBool>,
+    pub manual_rpc_enabled: Arc<std::sync::atomic::AtomicBool>,
+    pub custom_rpc_enabled: Arc<std::sync::atomic::AtomicBool>,
+    pub app_detection_enabled: Arc<std::sync::atomic::AtomicBool>,
+}
+
 /// Spawn the detector loop. `ui` is only ever touched through the Slint event
 /// loop, so it is safe to call from this worker thread.
-pub fn run_worker(
-    rx: mpsc::Receiver<Control>,
-    ui: slint::Weak<MainWindow>,
-    rpc_tx: mpsc::Sender<discord_rpc::Command>,
-    gateway_tx: mpsc::Sender<bot_gateway::Command>,
-    scrobble_tx: mpsc::Sender<scrobbling::Command>,
-    media_rpc_enabled: Arc<std::sync::atomic::AtomicBool>,
-    manual_rpc_enabled: Arc<std::sync::atomic::AtomicBool>,
-    custom_rpc_enabled: Arc<std::sync::atomic::AtomicBool>,
-    app_detection_enabled: Arc<std::sync::atomic::AtomicBool>,
-) {
+pub fn run_worker(config: DetectorWorkerConfig) {
+    let DetectorWorkerConfig {
+        rx,
+        ui,
+        rpc_tx,
+        gateway_tx,
+        scrobble_tx,
+        media_rpc_enabled,
+        manual_rpc_enabled,
+        custom_rpc_enabled,
+        app_detection_enabled,
+    } = config;
     let mut settings = Settings::default();
     let mut running = false;
     let mut last_signature = String::new();
@@ -120,19 +139,21 @@ pub fn run_worker(
                 force_update = true;
             }
             Some(Control::Configure(next)) => {
-                settings = next;
+                settings = *next;
                 force_update = true;
             }
-            Some(Control::SetPresenceTemplate { mode, draft }) => {
-                if mode != RpcMode::Media {
-                    if let Some(draft) = draft {
+            Some(Control::SetPresenceTemplate { mode, draft }) if mode != RpcMode::Media => {
+                match *draft {
+                    Some(draft) => {
                         presence_templates.insert(mode, draft);
-                    } else {
+                    }
+                    None => {
                         presence_templates.remove(&mode);
                     }
-                    last_template_updates.remove(&mode);
                 }
+                last_template_updates.remove(&mode);
             }
+            Some(Control::SetPresenceTemplate { .. }) => {}
             None => {}
         }
 
@@ -199,7 +220,9 @@ pub fn run_worker(
                 RpcMode::Media => false,
                 RpcMode::Manual => manual_rpc_enabled.load(std::sync::atomic::Ordering::Relaxed),
                 RpcMode::Custom => custom_rpc_enabled.load(std::sync::atomic::Ordering::Relaxed),
-                RpcMode::AppDetection => app_detection_enabled.load(std::sync::atomic::Ordering::Relaxed),
+                RpcMode::AppDetection => {
+                    app_detection_enabled.load(std::sync::atomic::Ordering::Relaxed)
+                }
             };
             if !mode_enabled {
                 continue;
@@ -322,20 +345,20 @@ pub fn detect_all(settings: &Settings) -> DetectedMedia {
     let battery_percent = battery_percentage();
     let mut candidates = Vec::new();
 
-    if settings.native {
-        if let Some(media) = native_now_playing() {
-            candidates.push(media);
-        }
+    if settings.native
+        && let Some(media) = native_now_playing()
+    {
+        candidates.push(media);
     }
-    if settings.players {
-        if let Some(media) = player_apps() {
-            candidates.push(media);
-        }
+    if settings.players
+        && let Some(media) = player_apps()
+    {
+        candidates.push(media);
     }
-    if settings.browser {
-        if let Some(media) = browser_tab() {
-            candidates.push(media);
-        }
+    if settings.browser
+        && let Some(media) = browser_tab()
+    {
+        candidates.push(media);
     }
 
     if candidates.is_empty() {

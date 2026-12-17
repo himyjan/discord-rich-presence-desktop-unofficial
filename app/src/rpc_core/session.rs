@@ -13,11 +13,11 @@
 //!
 //! All comments are in English following Rust team best practices.
 
-use crate::rpc_core::models::{activity_type, CommonRpc, ConnectionMethod, RpcImage};
+use crate::rpc_core::models::{CommonRpc, ConnectionMethod, RpcImage, activity_type};
 use crate::rpc_core::pacer::RpcPacer;
 use discord_rich_presence::activity::{
     Activity as IpcActivity, ActivityType as IpcActivityType, Assets as IpcAssets,
-    Button as IpcButton, StatusDisplayType as IpcStatusDisplayType, Timestamps as IpcTimestamps,
+    Button as IpcButton, Timestamps as IpcTimestamps,
 };
 use discord_rich_presence::{DiscordIpc, DiscordIpcClient};
 use std::sync::atomic::{AtomicBool, Ordering};
@@ -228,11 +228,10 @@ impl GatewayTransport {
     /// the transport normalizes it internally).
     pub fn new(token: impl Into<String>) -> Self {
         let token = token.into();
-        let token = if token.starts_with("Bot ") {
-            token[4..].to_owned()
-        } else {
-            token
-        };
+        let token = token
+            .strip_prefix("Bot ")
+            .unwrap_or(token.as_str())
+            .to_owned();
         Self {
             token: Zeroizing::new(token),
             connected: AtomicBool::new(false),
@@ -296,6 +295,7 @@ impl Drop for GatewayTransport {
 /// Owns a [`RpcTransport`], tracks the last sent presence for deduplication,
 /// and applies rate limiting via [`RpcPacer`]. Each session is independent so
 /// Media, Manual, Custom and App Detection can run in parallel.
+#[allow(dead_code)]
 pub struct RpcSession {
     application_id: String,
     connection_method: ConnectionMethod,
@@ -337,6 +337,7 @@ struct SessionState {
     buttons: Vec<(Option<String>, Option<String>)>,
 }
 
+#[allow(dead_code)]
 impl RpcSession {
     /// Creates a new session for `application_id` using the given
     /// [`ConnectionMethod`] and connects.
@@ -348,9 +349,8 @@ impl RpcSession {
         let transport: Box<dyn RpcTransport> = match method {
             ConnectionMethod::LocalIpc => Box::new(LocalIpcTransport::connect(application_id)?),
             ConnectionMethod::Gateway => {
-                let tok = token.ok_or_else(|| {
-                    "Gateway connection method requires a bot token".to_string()
-                })?;
+                let tok = token
+                    .ok_or_else(|| "Gateway connection method requires a bot token".to_string())?;
                 Box::new(GatewayTransport::new(tok))
             }
             ConnectionMethod::OAuth2 => {
@@ -511,8 +511,7 @@ impl RpcSession {
         let clean_label = sanitize_button_label(label.as_deref());
         let clean_url = sanitize_button_url(url.as_deref());
         if clean_label.is_some() && clean_url.is_some() && self.state.buttons.len() < MAX_BUTTONS {
-            self.state
-                .buttons.push((clean_label, clean_url));
+            self.state.buttons.push((clean_label, clean_url));
         }
     }
 
@@ -554,10 +553,7 @@ impl RpcSession {
         self.set_start_offset_ms(resolved_start);
         self.set_end_offset_ms(resolved_end);
         self.set_large_image(common.large_image.clone(), common.large_text.clone());
-        self.set_small_image(
-            common.small_image.clone(),
-            common.small_text.clone(),
-        );
+        self.set_small_image(common.small_image.clone(), common.small_text.clone());
         self.set_small_url(
             common
                 .small_url
@@ -666,12 +662,16 @@ impl RpcSession {
             .unwrap_or("Discord Rich Presence Desktop")
             .to_string();
 
-        let large_image = self.state.large_image.as_ref().map(|i| {
-            resolve_rpc_image(i).unwrap_or_else(|| i.as_str().to_owned())
-        });
-        let small_image = self.state.small_image.as_ref().map(|i| {
-            resolve_rpc_image(i).unwrap_or_else(|| i.as_str().to_owned())
-        });
+        let large_image = self
+            .state
+            .large_image
+            .as_ref()
+            .map(|i| resolve_rpc_image(i).unwrap_or_else(|| i.as_str().to_owned()));
+        let small_image = self
+            .state
+            .small_image
+            .as_ref()
+            .map(|i| resolve_rpc_image(i).unwrap_or_else(|| i.as_str().to_owned()));
 
         Ok(PresencePayload {
             name: sanitize_text(&effective_name),
@@ -785,7 +785,11 @@ fn presence_hash(common: &CommonRpc, buttons: &[(Option<String>, Option<String>)
         .and_then(|a| a.small_text.as_deref())
         .unwrap_or("")
         .hash(&mut hasher);
-    common.details_url.as_deref().unwrap_or("").hash(&mut hasher);
+    common
+        .details_url
+        .as_deref()
+        .unwrap_or("")
+        .hash(&mut hasher);
     common.state_url.as_deref().unwrap_or("").hash(&mut hasher);
     common.large_url.as_deref().unwrap_or("").hash(&mut hasher);
     common.small_url.as_deref().unwrap_or("").hash(&mut hasher);
@@ -834,15 +838,15 @@ fn is_timeline_jump(
     if next_start.is_none() && next_end.is_none() {
         return false;
     }
-    if let (Some(ns), Some(ps)) = (next_start, prev_start) {
-        if (ns - ps).abs() > TIMELINE_JUMP_TOLERANCE_MS {
-            return true;
-        }
+    if let (Some(ns), Some(ps)) = (next_start, prev_start)
+        && (ns - ps).abs() > TIMELINE_JUMP_TOLERANCE_MS
+    {
+        return true;
     }
-    if let (Some(ne), Some(pe)) = (next_end, prev_end) {
-        if (ne - pe).abs() > TIMELINE_JUMP_TOLERANCE_MS {
-            return true;
-        }
+    if let (Some(ne), Some(pe)) = (next_end, prev_end)
+        && (ne - pe).abs() > TIMELINE_JUMP_TOLERANCE_MS
+    {
+        return true;
     }
     false
 }
@@ -885,7 +889,9 @@ fn resolve_rpc_image(image: &RpcImage) -> Option<String> {
         return None; // raw URLs rejected — Discord renders as '?'
     }
     if trimmed.len() >= 4
-        && trimmed.chars().all(|c| c.is_alphanumeric() || c == '-' || c == '_')
+        && trimmed
+            .chars()
+            .all(|c| c.is_alphanumeric() || c == '-' || c == '_')
     {
         return Some(format!("mp:external/{trimmed}"));
     }
@@ -1015,7 +1021,10 @@ mod tests {
         let img = RpcImage::DiscordImage {
             image: "mp:assets/abc123".into(),
         };
-        assert_eq!(resolve_rpc_image(&img), Some("mp:assets/abc123".to_string()));
+        assert_eq!(
+            resolve_rpc_image(&img),
+            Some("mp:assets/abc123".to_string())
+        );
     }
 
     #[test]
@@ -1046,10 +1055,6 @@ mod tests {
     fn local_ipc_transport_works_without_token() {
         // LocalIpcTransport::connect will fail if Discord desktop isn't running,
         // so we only check that the constructor accepts the call without a token.
-        let _ = RpcSession::connect(
-            "123456789012345678",
-            ConnectionMethod::LocalIpc,
-            None,
-        );
+        let _ = RpcSession::connect("123456789012345678", ConnectionMethod::LocalIpc, None);
     }
 }

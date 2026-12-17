@@ -31,6 +31,7 @@ pub enum RpcType {
 }
 
 /// Canonical instance id for each built-in [`RpcType`].
+#[allow(dead_code)]
 impl RpcType {
     pub fn instance_id(self) -> &'static str {
         match self {
@@ -53,6 +54,7 @@ impl RpcType {
 
 /// Coordinated RPC state across all active instances.
 #[derive(Clone, Debug, Default)]
+#[allow(dead_code)]
 pub struct RpcState {
     pub media: bool,
     pub manual: bool,
@@ -82,6 +84,7 @@ struct RpcManagerInner {
     ignore_until_ms: u64,
 }
 
+#[allow(dead_code)]
 impl RpcManager {
     /// Creates a new manager with no active sessions.
     pub fn new() -> Self {
@@ -103,12 +106,15 @@ impl RpcManager {
         self.inner
             .lock()
             .map(|inner| inner.connection_method)
-            .unwrap_or(ConnectionMethod::default())
+            .unwrap_or_default()
     }
 
     /// Sets the connection method for future sessions.
     pub fn set_connection_method(&self, method: ConnectionMethod) -> Result<(), String> {
-        let mut inner = self.inner.lock().map_err(|e| format!("lock poisoned: {e}"))?;
+        let mut inner = self
+            .inner
+            .lock()
+            .map_err(|e| format!("lock poisoned: {e}"))?;
         inner.connection_method = method;
         Ok(())
     }
@@ -180,7 +186,10 @@ impl RpcManager {
         connection_method: ConnectionMethod,
         application_id: &str,
     ) -> Result<RpcState, String> {
-        let mut inner = self.inner.lock().map_err(|e| format!("lock poisoned: {e}"))?;
+        let mut inner = self
+            .inner
+            .lock()
+            .map_err(|e| format!("lock poisoned: {e}"))?;
 
         if !add {
             let types: Vec<RpcType> = rpc_types.to_vec();
@@ -230,7 +239,10 @@ impl RpcManager {
         application_id: &str,
         session: RpcSession,
     ) -> Result<(), String> {
-        let mut inner = self.inner.lock().map_err(|e| format!("lock poisoned: {e}"))?;
+        let mut inner = self
+            .inner
+            .lock()
+            .map_err(|e| format!("lock poisoned: {e}"))?;
         inner
             .application_ids
             .insert((rpc_type, connection_method), application_id.to_owned());
@@ -240,19 +252,27 @@ impl RpcManager {
 
     /// Stops a specific instance, removing its session.
     pub fn stop_instance(&self, instance_id: &str) -> Result<(), String> {
-        let mut inner = self.inner.lock().map_err(|e| format!("lock poisoned: {e}"))?;
+        let mut inner = self
+            .inner
+            .lock()
+            .map_err(|e| format!("lock poisoned: {e}"))?;
         Self::mark_switching(&mut inner, instance_id);
         if let Some(mut session) = inner.sessions.remove(instance_id) {
             let _ = session.clear_presence();
             let _ = session.close();
         }
-        inner.active_types.retain(|t| t.instance_id() != instance_id);
+        inner
+            .active_types
+            .retain(|t| t.instance_id() != instance_id);
         Ok(())
     }
 
     /// Stops all RPC types matching `rpc_types`, leaving unrelated ones running.
     pub fn stop_types(&self, rpc_types: &[RpcType]) -> Result<RpcState, String> {
-        let mut inner = self.inner.lock().map_err(|e| format!("lock poisoned: {e}"))?;
+        let mut inner = self
+            .inner
+            .lock()
+            .map_err(|e| format!("lock poisoned: {e}"))?;
         const SERVICE_GRACE_PERIOD_MS: u64 = 600;
         inner.ignore_until_ms = now_ms() + SERVICE_GRACE_PERIOD_MS + 800;
 
@@ -281,7 +301,10 @@ impl RpcManager {
 
     /// Stops all RPC sessions.
     pub fn stop_all(&self) -> Result<RpcState, String> {
-        let mut inner = self.inner.lock().map_err(|e| format!("lock poisoned: {e}"))?;
+        let mut inner = self
+            .inner
+            .lock()
+            .map_err(|e| format!("lock poisoned: {e}"))?;
         const SERVICE_GRACE_PERIOD_MS: u64 = 600;
         inner.ignore_until_ms = now_ms() + SERVICE_GRACE_PERIOD_MS + 800;
 
@@ -312,7 +335,10 @@ impl RpcManager {
 
     /// Returns a snapshot of current RPC state.
     pub fn state(&self) -> Result<RpcState, String> {
-        let inner = self.inner.lock().map_err(|e| format!("lock poisoned: {e}"))?;
+        let inner = self
+            .inner
+            .lock()
+            .map_err(|e| format!("lock poisoned: {e}"))?;
         Ok(self.state_snapshot(&inner))
     }
 
@@ -340,7 +366,10 @@ impl RpcManager {
         force_refresh: bool,
         priority: i32,
     ) -> Result<bool, String> {
-        let mut inner = self.inner.lock().map_err(|e| format!("lock poisoned: {e}"))?;
+        let mut inner = self
+            .inner
+            .lock()
+            .map_err(|e| format!("lock poisoned: {e}"))?;
         let session = inner
             .sessions
             .get_mut(instance_id)
@@ -350,7 +379,10 @@ impl RpcManager {
 
     /// Clears presence for `instance_id`.
     pub fn clear_presence(&self, instance_id: &str) -> Result<(), String> {
-        let mut inner = self.inner.lock().map_err(|e| format!("lock poisoned: {e}"))?;
+        let mut inner = self
+            .inner
+            .lock()
+            .map_err(|e| format!("lock poisoned: {e}"))?;
         if let Some(session) = inner.sessions.get_mut(instance_id) {
             session.clear_presence()
         } else {
@@ -379,8 +411,14 @@ mod tests {
     #[test]
     fn instance_ids_are_unique_per_type() {
         assert_ne!(RpcType::Media.instance_id(), RpcType::Manual.instance_id());
-        assert_ne!(RpcType::Custom.instance_id(), RpcType::AppDetection.instance_id());
-        assert_ne!(RpcType::AppDetection.instance_id(), RpcType::Media.instance_id());
+        assert_ne!(
+            RpcType::Custom.instance_id(),
+            RpcType::AppDetection.instance_id()
+        );
+        assert_ne!(
+            RpcType::AppDetection.instance_id(),
+            RpcType::Media.instance_id()
+        );
     }
 
     #[test]

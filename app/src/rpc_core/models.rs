@@ -28,6 +28,7 @@ use std::time::Duration;
 /// - [status_display_type] → which field shows in member-list status text
 /// - [status] → online / idle / dnd / invisible
 #[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[allow(dead_code)]
 pub struct DesiredPresence {
     /// Primary activity name shown on Discord (e.g., app name / track title).
     pub name: String,
@@ -74,6 +75,7 @@ pub struct DesiredPresence {
     pub updated_at: u64,
 }
 
+#[allow(dead_code)]
 impl DesiredPresence {
     /// True when there is nothing meaningful to show (presence should be cleared).
     pub fn is_empty(&self) -> bool {
@@ -86,6 +88,7 @@ impl DesiredPresence {
 /// Image fields accept a Discord asset key (`mp:…`, `app-assets/…`) or an
 /// external image URL that gets resolved at the gateway layer.
 #[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[allow(dead_code)]
 pub struct ActivityAssets {
     /// Uploaded asset key or external image URL for the main/large artwork.
     pub large_image: Option<String>,
@@ -105,6 +108,7 @@ pub struct ActivityAssets {
 ///
 /// The (x of y) party counter renders alongside [state] when size is provided.
 #[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[allow(dead_code)]
 pub struct ActivityParty {
     /// Identifier shared by members of the same party so invites/joins work consistently.
     pub id: String,
@@ -116,6 +120,7 @@ pub struct ActivityParty {
 
 /// Join/spectate/match tokens for game invites and party joins, matching `secrets`.
 #[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[allow(dead_code)]
 pub struct ActivitySecrets {
     /// Secret token used when accepting a join request or joining a party.
     pub join: Option<String>,
@@ -129,6 +134,7 @@ pub struct ActivitySecrets {
 ///
 /// Discord allows up to two buttons per activity.
 #[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[allow(dead_code)]
 pub struct ActivityButton {
     /// Button label text (max 32 chars).
     pub label: String,
@@ -141,6 +147,7 @@ pub struct ActivityButton {
 /// Image fields ([large_image], [small_image]) hold unresolved [`RpcImage`]
 /// sources that are resolved to Discord asset keys at the session layer.
 #[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[allow(dead_code)]
 pub struct CommonRpc {
     /// Primary activity name displayed on the presence.
     pub name: String,
@@ -227,6 +234,7 @@ pub struct CommonRpc {
     pub is_music_metadata: bool,
 }
 
+#[allow(dead_code)]
 impl CommonRpc {
     /// Converts this [`CommonRpc`] into a domain-level [`DesiredPresence`].
     pub fn to_desired_presence(&self) -> DesiredPresence {
@@ -270,6 +278,7 @@ impl CommonRpc {
 ///   into canonical Discord asset references.
 /// - Raw `http(s)://` URLs are never sent directly to Discord (they render as `?`).
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[allow(dead_code)]
 pub enum RpcImage {
     /// An already-resolved Discord asset reference (or a bare asset id).
     /// No bytes are uploaded and no network call is made.
@@ -289,6 +298,7 @@ impl Default for RpcImage {
     }
 }
 
+#[allow(dead_code)]
 impl RpcImage {
     /// Returns the raw underlying string, if any.
     pub fn as_str(&self) -> &str {
@@ -316,13 +326,6 @@ pub mod activity_type {
     pub const KNOWN: [i32; 5] = [PLAYING, STREAMING, LISTENING, WATCHING, COMPETING];
 }
 
-/// Status display type ids (which field shows in member-list status text).
-pub mod status_display {
-    pub const NAME: i32 = 0;
-    pub const DETAILS: i32 = 1;
-    pub const STATE: i32 = 2;
-}
-
 /// How a Discord presence session connects and authenticates.
 ///
 /// The connection method is orthogonal to the RPC type. OAuth2 authenticates
@@ -338,6 +341,7 @@ pub enum ConnectionMethod {
     LocalIpc,
 }
 
+#[allow(dead_code)]
 impl ConnectionMethod {
     pub fn label(self) -> &'static str {
         match self {
@@ -346,4 +350,12 @@ impl ConnectionMethod {
             ConnectionMethod::LocalIpc => "Local Discord App (IPC)",
         }
     }
+}
+
+/// Status display type ids (which field shows in member-list status text).
+#[allow(dead_code)]
+pub mod status_display {
+    pub const NAME: i32 = 0;
+    pub const DETAILS: i32 = 1;
+    pub const STATE: i32 = 2;
 }

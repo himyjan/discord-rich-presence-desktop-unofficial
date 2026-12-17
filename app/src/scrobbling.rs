@@ -211,9 +211,7 @@ pub fn run_worker(commands: Receiver<Command>, ui: slint::Weak<MainWindow>) {
                             is_connected(&credentials, provider),
                             false,
                             true,
-                            format!(
-                                "Authorize Discord Rich Presence Desktop (UnOfficial) in your browser, then click Finish sign-in."
-                            ),
+                            "Authorize Discord Rich Presence Desktop (UnOfficial) in your browser, then click Finish sign-in.".to_string(),
                         );
                     }
                     Err(error) => set_provider_state(
@@ -750,8 +748,7 @@ fn signed_get_response(
         fields.insert("format".into(), "json".into());
         let mut url = Url::parse(endpoint)
             .map_err(|error| format!("Invalid {} API URL: {error}", provider.label()))?;
-        url.query_pairs_mut()
-            .extend_pairs(fields.iter().map(|(key, value)| (key, value)));
+        url.query_pairs_mut().extend_pairs(fields.iter());
         let response = agent()
             .get(url.as_str())
             .header("Accept", "application/json")

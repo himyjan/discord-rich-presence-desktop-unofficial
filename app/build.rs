@@ -112,10 +112,10 @@ fn main() {
 
         if strings_path.is_file() {
             for (key, translated) in read_strings(&strings_path) {
-                if let Some(source) = english.get(&key) {
-                    if translated != *source {
-                        localized.entry(source.clone()).or_insert(translated);
-                    }
+                if let Some(source) = english.get(&key)
+                    && translated != *source
+                {
+                    localized.entry(source.clone()).or_insert(translated);
                 }
             }
         }

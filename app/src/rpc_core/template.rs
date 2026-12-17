@@ -35,7 +35,11 @@ pub fn media_values(media: &DetectedMedia) -> Vec<(&'static str, String)> {
         .battery_percent
         .map(|percent| format!("{percent}%"))
         .unwrap_or_default();
-    let kind = if media.watching { "Music video" } else { "Song" };
+    let kind = if media.watching {
+        "Music video"
+    } else {
+        "Song"
+    };
 
     vec![
         (keys::MEDIA_TITLE, media.title.clone()),
@@ -145,10 +149,7 @@ mod tests {
         let media = media();
         let proc = TemplateProcessor::new(Some(&media));
         let out = proc.process("{{media_title}} · {{media_artist}} · {{unknown_token}}");
-        assert_eq!(
-            out,
-            "Bohemian Rhapsody · Queen · {{unknown_token}}"
-        );
+        assert_eq!(out, "Bohemian Rhapsody · Queen · {{unknown_token}}");
     }
 
     #[test]

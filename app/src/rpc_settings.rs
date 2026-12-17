@@ -221,8 +221,11 @@ mod tests {
     fn atomically_replaces_saved_settings() {
         let directory = tempfile::tempdir().expect("temporary directory should be available");
         let path = directory.path().join("rpc-application-ids.json");
-        fs::write(&path, br#"{"media":"111","manual":"","custom":"","gateway":""}"#)
-            .expect("initial file should be written");
+        fs::write(
+            &path,
+            br#"{"media":"111","manual":"","custom":"","gateway":""}"#,
+        )
+        .expect("initial file should be written");
 
         save_to_path(&path, &ids()).expect("settings should save");
 
