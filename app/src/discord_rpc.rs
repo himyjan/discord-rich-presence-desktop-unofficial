@@ -2,20 +2,20 @@
 //!
 //! Mirrors Kizzy-Enhanced's `RpcManager` / `KizzyRPC` behavior: each RPC mode
 //! (Media, Manual, Custom, Gateway) runs in its own isolated [`RpcSession`]
-//! with its own Discord IPC socket. Presence updates are deduplicated, paced,
-//! and reassembled from [`CommonRpc`] before being dispatched over IPC.
+//! with its own Discord transport (local IPC or Gateway WebSocket). Presence
+//! updates are deduplicated, paced, and reassembled from [`CommonRpc`]
+//! before being dispatched over the transport.
 //!
-//! All comments are in English.
+//! All comments are in English following Rust team best practices.
 
 use std::sync::mpsc;
 use std::sync::atomic::Ordering;
 
 use crate::presence::PresenceDraft;
 use crate::rpc_core::manager::{RpcManager, RpcType};
-use crate::rpc_core::models::{
-    activity_type, ActivityButton, CommonRpc, RpcImage,
-};
+use crate::rpc_core::models::{activity_type, ActivityButton, CommonRpc, RpcImage};
 use crate::rpc_core::session::RpcSession;
+use crate::token_store;
 use crate::{MainWindow, RpcModeFlags};
 
 /// Commands accepted by the RPC worker.
@@ -82,7 +82,7 @@ impl Mode {
 ///
 /// Each [`Command`] is processed sequentially. [`RpcManager`] owns isolated
 /// [`RpcSession`] instances so Media, Manual, Custom and Gateway can all run
-/// in parallel without sharing a Discord IPC socket.
+/// in parallel without sharing a Discord transport.
 pub fn run_worker(
     commands: mpsc::Receiver<Command>,
     ui: slint::Weak<MainWindow>,
@@ -98,7 +98,11 @@ pub fn run_worker(
                 application_id,
                 presence,
             } => {
-                handle_start(&manager, &ui, &mode_flags, mode, &application_id, presence.as_ref());
+                if let Err(error) =
+                    handle_start(&manager, &ui, &mode_flags, mode, &application_id, presence.as_ref())
+                {
+                    set_ui_state(&ui, &mode_flags, false, error);
+                }
             }
             Command::Update { mode, presence } => {
                 handle_update(&manager, &ui, &mode_flags, mode, presence);
@@ -121,20 +125,15 @@ fn handle_start(
     mode: Mode,
     application_id: &str,
     presence: Option<&PresenceDraft>,
-) {
-    set_ui_connecting(ui, true, "Connecting to Discord desktop...");
+) -> Result<(), String> {
+    set_ui_connecting(ui, true, "Connecting to Discord...");
 
     // Validate application id and presence before starting.
     if let Some(presence) = presence {
-        if let Err(message) = validate_application_id(application_id)
-            .and_then(|()| validate_presence(presence))
-        {
-            set_ui_state(ui, mode_flags, false, message);
-            return;
-        }
-    } else if let Err(message) = validate_application_id(application_id) {
-        set_ui_state(ui, mode_flags, false, message);
-        return;
+        validate_application_id(application_id)?;
+        validate_presence(presence)?;
+    } else {
+        validate_application_id(application_id)?;
     }
 
     let application_id = application_id.trim().to_owned();
@@ -145,13 +144,9 @@ fn handle_start(
         .iter()
         .any(|t| t.instance_id() != mode.instance_id() && app_id_for_type(t) == application_id)
     {
-        set_ui_state(
-            ui,
-            mode_flags,
-            false,
+        return Err(
             "Each active RPC mode needs a different Discord Application ID.".into(),
         );
-        return;
     }
 
     // If this mode is already active, just update/clear presence on it.
@@ -162,6 +157,9 @@ fn handle_start(
     if already_active {
         match presence {
             Some(p) => {
+                let application_id = manager
+                    .application_id_for(mode.instance_id())
+                    .unwrap_or_else(|| mode.instance_id().to_owned());
                 let common = draft_to_common(p, &application_id);
                 match manager.update_presence(
                     mode.instance_id(),
@@ -204,62 +202,69 @@ fn handle_start(
             ui,
             mode_flags,
             false,
-            format!("{} RPC connected to Discord desktop.", mode.label()),
+            format!("{} RPC connected to Discord.", mode.label()),
         );
-        return;
+        return Ok(());
     }
 
     // Connect a new isolated session for this mode.
-    match RpcSession::connect(&application_id) {
-        Ok(mut session) => {
+    match mode {
+        Mode::Gateway => {
+            // Gateway mode uses a saved bot token (AES-256-GCM encrypted at rest
+            // via `token_store`) rather than a local IPC socket.
+            start_gateway_session(&manager, mode.instance_id(), &application_id, presence)
+        }
+        Mode::Media | Mode::Manual | Mode::Custom => {
+            let mut session = RpcSession::connect_local(&application_id)?;
             match presence {
                 Some(p) => {
                     let common = draft_to_common(p, &application_id);
-                    if let Err(error) = session.update_rpc(&common, true, None, false, 100) {
-                        let _ = session.close();
-                        set_ui_state(
-                            ui,
-                            mode_flags,
-                            false,
-                            format!("Could not set activity: {error}"),
-                        );
-                        return;
-                    }
+                    session.update_rpc(&common, true, None, false, 100)?;
                 }
                 None => {
-                    let _ = session.clear_presence();
+                    session.clear_presence()?;
                 }
             }
             // Register the session with the manager so future Update/Clear route to it.
-            if let Err(error) = manager.register_session(mode.instance_id(), &application_id, session) {
-                set_ui_state(
-                    ui,
-                    mode_flags,
-                    false,
-                    format!("Could not register {} RPC session: {error}", mode.label()),
-                );
-                return;
-            }
+            manager.register_session(mode.instance_id(), &application_id, session)?;
             // Mark the mode as active in the manager.
             let _ = manager.switch_to_one(mode.rpc_type(), true, &application_id);
             set_ui_state(
                 ui,
                 mode_flags,
                 false,
-                format!("{} RPC connected to Discord desktop.", mode.label()),
+                format!("{} RPC connected to Discord.", mode.label()),
             );
-        }
-        Err(error) => {
-            set_ui_state(
-                ui,
-                mode_flags,
-                false,
-                format!(
-                    "Could not connect to Discord desktop. Make sure Discord is running: {error}"
-                ),
-            );
+            Ok(())
         }
     }
+}
+
+/// Starts a Gateway (Bot) RPC session using a saved encrypted bot token.
+///
+/// The bot token is loaded from the OS credential store via [`token_store`],
+/// where it is encrypted at rest with AES-256-GCM.
+fn start_gateway_session(
+    manager: &std::sync::Arc<RpcManager>,
+    instance_id: &str,
+    application_id: &str,
+    presence: Option<&PresenceDraft>,
+) -> Result<(), String> {
+    let token = token_store::load()?
+        .ok_or_else(|| "No Discord bot token found. Log in via Gateway first.".to_string())?;
+    let token_str = (*token).clone();
+
+    let mut session = RpcSession::connect_gateway(application_id, &token_str)?;
+    if let Some(p) = presence {
+        let common = draft_to_common(p, application_id);
+        session.update_rpc(&common, true, None, false, 100)?;
+    } else {
+        session.clear_presence()?;
+    }
+
+    manager.register_session(instance_id, application_id, session)?;
+    let _ = manager.switch_to_one(RpcType::Gateway, true, application_id);
+    Ok(())
 }
 
 /// Handle `Command::Update`.
@@ -362,8 +367,6 @@ fn draft_to_common(draft: &PresenceDraft, application_id: &str) -> CommonRpc {
         _ => activity_type::PLAYING,
     };
 
-    let status_display = status_display_code(&draft.status_display_type);
-
     let mut buttons = Vec::new();
     if !draft.button1_label.trim().is_empty() && !draft.button1_url.trim().is_empty() {
         buttons.push((
@@ -426,7 +429,7 @@ fn draft_to_common(draft: &PresenceDraft, application_id: &str) -> CommonRpc {
         platform: None,
         flags: 0,
         url: nonempty(&draft.large_url).or_else(|| nonempty(&draft.details_url)),
-        status_display_type: status_display,
+        status_display_type: status_display_code(&draft.status_display_type),
         status: None,
         source: "desktop".into(),
         large_image,

@@ -1,3 +1,10 @@
+//! RPC application-id settings persistence.
+//!
+//! Stores per-mode Discord Application IDs (Media, Manual, Custom, Gateway)
+//! in a JSON preference file with atomic writes and debounced saves.
+//!
+//! All comments are in English following Rust team best practices.
+
 use serde::{Deserialize, Serialize};
 use std::{
     fs,
@@ -11,26 +18,39 @@ use crate::localization::{preference_path, read_preference_file};
 const FILE_NAME: &str = "rpc-application-ids.json";
 const SAVE_DEBOUNCE: Duration = Duration::from_millis(400);
 
+/// Saved Discord Application IDs per RPC mode.
+///
+/// Each field holds the numeric Application ID from the Discord Developer Portal.
+/// An empty string means "fall back to the global Application ID".
 #[derive(Debug, Default, Deserialize, PartialEq, Serialize)]
 #[serde(default)]
 pub struct ApplicationIds {
+    /// Media RPC application id.
     pub media: String,
+    /// Manual RPC application id.
     pub manual: String,
+    /// Custom RPC application id.
     pub custom: String,
+    /// Gateway (Bot) RPC application id.
+    pub gateway: String,
 }
 
 impl ApplicationIds {
+    /// Trims whitespace from every field.
     fn normalize(&mut self) {
         self.media = self.media.trim().to_owned();
         self.manual = self.manual.trim().to_owned();
         self.custom = self.custom.trim().to_owned();
+        self.gateway = self.gateway.trim().to_owned();
     }
 
+    /// Validates that every non-empty id contains only ASCII digits.
     fn validate(&self) -> Result<(), String> {
         for (mode, application_id) in [
             ("Media", self.media.as_str()),
             ("Manual", self.manual.as_str()),
             ("Custom", self.custom.as_str()),
+            ("Gateway", self.gateway.as_str()),
         ] {
             if !application_id.is_empty()
                 && !application_id.bytes().all(|byte| byte.is_ascii_digit())
@@ -44,6 +64,9 @@ impl ApplicationIds {
     }
 }
 
+/// Loads saved RPC application ids from the preference store.
+///
+/// Returns the default (all empty) when no file exists yet.
 pub fn load() -> Result<ApplicationIds, String> {
     let contents = match read_preference_file(FILE_NAME) {
         Ok(contents) => contents,
@@ -56,6 +79,7 @@ pub fn load() -> Result<ApplicationIds, String> {
     parse(&contents)
 }
 
+/// Persists RPC application ids to the preference store.
 pub fn save(ids: &ApplicationIds) -> Result<(), String> {
     let path = settings_path()?;
     save_to_path(&path, ids)
@@ -78,6 +102,7 @@ fn save_to_path(path: &std::path::Path, ids: &ApplicationIds) -> Result<(), Stri
         media: ids.media.clone(),
         manual: ids.manual.clone(),
         custom: ids.custom.clone(),
+        gateway: ids.gateway.clone(),
     };
     normalized.normalize();
     normalized.validate()?;
@@ -103,6 +128,10 @@ fn save_to_path(path: &std::path::Path, ids: &ApplicationIds) -> Result<(), Stri
         .map_err(|error| format!("Could not atomically save RPC settings: {}", error.error))
 }
 
+/// Background worker that debounces and persists [`ApplicationIds`].
+///
+/// Receives settings updates on `commands`, debounces them by `SAVE_DEBOUNCE`,
+/// and writes to disk atomically via a temporary file + persist.
 pub fn run_worker(commands: Receiver<ApplicationIds>, ui: slint::Weak<crate::MainWindow>) {
     let mut pending = match commands.recv() {
         Ok(settings) => settings,
@@ -150,6 +179,7 @@ mod tests {
             media: "123456789012345678".into(),
             manual: String::new(),
             custom: "987654321098765432".into(),
+            gateway: String::new(),
         }
     }
 
@@ -168,19 +198,30 @@ mod tests {
     }
 
     #[test]
+    fn rejects_non_numeric_gateway_id() {
+        let ids = ApplicationIds {
+            gateway: "not-an-id".into(),
+            ..ApplicationIds::default()
+        };
+        assert!(ids.validate().is_err());
+    }
+
+    #[test]
     fn normalizes_and_round_trips_application_ids() {
-        let parsed =
-            parse(r#"{"media":" 123456789012345678 ","manual":"","custom":"987654321098765432"}"#)
-                .expect("numeric settings should parse");
+        let parsed = parse(
+            r#"{"media":" 123456789012345678 ","manual":"","custom":"987654321098765432","gateway":""}"#,
+        )
+        .expect("numeric settings should parse");
         assert_eq!(parsed.media, "123456789012345678");
         assert_eq!(parsed.custom, "987654321098765432");
+        assert_eq!(parsed.gateway, "");
     }
 
     #[test]
     fn atomically_replaces_saved_settings() {
         let directory = tempfile::tempdir().expect("temporary directory should be available");
         let path = directory.path().join("rpc-application-ids.json");
-        fs::write(&path, br#"{"media":"111","manual":"","custom":""}"#)
+        fs::write(&path, br#"{"media":"111","manual":"","custom":"","gateway":""}"#)
             .expect("initial file should be written");
 
         save_to_path(&path, &ids()).expect("settings should save");

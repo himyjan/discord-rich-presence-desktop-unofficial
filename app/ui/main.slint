@@ -389,6 +389,7 @@ export component MainWindow inherits Window {
     in-out property<string> rpc-media-application-id: "";
     in-out property<string> rpc-manual-application-id: "";
     in-out property<string> rpc-custom-application-id: "";
+    in-out property<string> rpc-gateway-application-id: "";
     in-out property<string> rpc-mode: "Custom RPC";
     in-out property<string> activity-name: "Discord Rich Presence Desktop (UnOfficial)";
     in-out property<string> activity-details: "Listening to music";
@@ -486,6 +487,7 @@ export component MainWindow inherits Window {
     in-out property<bool> media-auto-activity-type: true;
     in-out property<bool> rpc-manual-enabled: false;
     in-out property<bool> rpc-custom-enabled: false;
+    in-out property<bool> rpc-gateway-enabled: false;
     in-out property<string> rpc-mode-status: "All RPC modes off";
     in-out property<string> theme-style: "DiscordDark";
     in-out property<bool> language-follow-system: false;
@@ -659,6 +661,14 @@ export component MainWindow inherits Window {
                         page: "Custom"; current-page <=> root.current-page;
                         checked <=> root.rpc-custom-enabled;
                         toggled(v) => { root.rpc-mode-toggled("Custom", v); }
+                        navigate(p) => { root.navigate(p); }
+                    }
+                    FeatureCard {
+                        icon: @image-url("icons/ic_discord.svg");
+                        title: AppLocalization.translate(AppLocalization.current_locale, "Gateway RPC");
+                        page: "Gateway"; current-page <=> root.current-page;
+                        checked <=> root.rpc-gateway-enabled;
+                        toggled(v) => { root.rpc-mode-toggled("Gateway", v); }
                         navigate(p) => { root.navigate(p); }
                     }
                 }
@@ -858,6 +868,26 @@ export component MainWindow inherits Window {
                         button2-label: root.custom-button2-label;
                     }
                     AccentButton { label: AppLocalization.translate(AppLocalization.current_locale, "Apply custom presence"); clicked => { root.custom-presence-update-requested(); } }
+                }
+
+                // ===================== GATEWAY RPC =====================
+                if root.current-page == "Gateway": VerticalLayout {
+                    spacing: 10px;
+                    SwitchBar {
+                        title: AppLocalization.translate(AppLocalization.current_locale, "Enable Gateway RPC");
+                        checked <=> root.rpc-gateway-enabled;
+                        toggled => { root.rpc-mode-toggled("Gateway", root.rpc-gateway-enabled); }
+                    }
+                    RpcField {
+                        label: AppLocalization.translate(AppLocalization.current_locale, "Gateway RPC Application ID");
+                        value <=> root.rpc-gateway-application-id;
+                        placeholder: AppLocalization.translate(AppLocalization.current_locale, "Numeric Application ID");
+                        enabled: !root.rpc-gateway-enabled;
+                        edited => { root.rpc-application-ids-changed(); }
+                    }
+                    SubtitleText { label: AppLocalization.translate(AppLocalization.current_locale, "Bot Gateway"); }
+                    RpcField { label: AppLocalization.translate(AppLocalization.current_locale, "Bot token"); value <=> root.gateway-token; secret: true; placeholder: AppLocalization.translate(AppLocalization.current_locale, "Discord bot token"); }
+                    Text { text: AppLocalization.translate(AppLocalization.current_locale, "Gateway RPC uses the saved Discord bot token (AES-256-GCM encrypted at rest) to send presence over Discord's gateway WebSocket."); color: AppTheme.on-surface-variant; font-size: 12px; wrap: word-wrap; }
                 }
 
                 // ===================== APP DETECTION =====================

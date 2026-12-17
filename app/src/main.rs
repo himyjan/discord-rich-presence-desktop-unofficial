@@ -969,6 +969,7 @@ fn rpc_application_ids_from_ui(window: &MainWindow) -> rpc_settings::Application
         media: window.get_rpc_media_application_id().to_string(),
         manual: window.get_rpc_manual_application_id().to_string(),
         custom: window.get_rpc_custom_application_id().to_string(),
+        gateway: window.get_rpc_gateway_application_id().to_string(),
     }
 }
 
@@ -977,7 +978,7 @@ fn rpc_application_id_for_mode(window: &MainWindow, mode: RpcMode) -> String {
         RpcMode::Media => window.get_rpc_media_application_id(),
         RpcMode::Manual => window.get_rpc_manual_application_id(),
         RpcMode::Custom => window.get_rpc_custom_application_id(),
-        RpcMode::Gateway => window.get_application_id(),
+        RpcMode::Gateway => window.get_rpc_gateway_application_id(),
     };
     let configured = configured.trim();
     if configured.is_empty() {
