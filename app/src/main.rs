@@ -1,3 +1,5 @@
+#![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
+
 mod bot_gateway;
 mod discord_rpc;
 mod localization;
@@ -9,6 +11,7 @@ mod presence_settings;
 mod rpc_core;
 mod rpc_settings;
 mod scrobbling;
+mod tray;
 mod token_store;
 mod urls;
 
@@ -934,9 +937,15 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         }
     });
 
+    // System tray icon (Menu Bar / System Tray) — cross-platform, native APIs only.
+    // Kept alive for the lifetime of the window so the tray icon remains visible.
+    let tray_rpc_enabled = Arc::new(AtomicBool::new(false));
+    let _tray_app = tray::TrayApp::new(window.as_weak(), Arc::clone(&tray_rpc_enabled));
+
     let run_result = window.run();
     drop(window);
     oauth_stopping.store(true, Ordering::Relaxed);
+    drop(_tray_app);
     drop(rpc_tx);
     drop(gateway_tx);
     drop(oauth_tx);

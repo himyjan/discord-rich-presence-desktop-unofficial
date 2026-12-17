@@ -12,6 +12,7 @@ battery = "0.7.8"
 chrono = "0.4"
 discord-rich-presence = "1.1"
 getrandom = "0.4.3"
+image = { version = "0.25", default-features = false, features = ["png"] }
 keyring = "4.2"
 md-5 = "0.11"
 png = "0.18"
@@ -21,6 +22,7 @@ sha2 = "0.11"
 slint = { version = "1.19.1", default-features = false, features = ["std", "backend-winit", "renderer-software", "compat-1-18", "unstable-fontique-012", "image-default-formats"] }
 tempfile = "3.27"
 tokio = { version = "1", features = ["macros", "rt", "time", "net", "sync"] }
+tray-icon = "0.21"
 twilight-gateway = { version = "0.18", default-features = false, features = ["rustls-native-roots"] }
 twilight-model = "0.18"
 ureq = { version = "3.0", default-features = false, features = ["rustls"] }
