@@ -6,6 +6,7 @@ mod oauth;
 mod oauth_protocol;
 mod presence;
 mod presence_settings;
+mod rpc_core;
 mod rpc_settings;
 mod scrobbling;
 mod token_store;
@@ -37,6 +38,7 @@ pub(crate) struct RpcModeFlags {
     media: Arc<AtomicBool>,
     manual: Arc<AtomicBool>,
     custom: Arc<AtomicBool>,
+    gateway: Arc<AtomicBool>,
 }
 
 impl Default for RpcModeFlags {
@@ -45,6 +47,7 @@ impl Default for RpcModeFlags {
             media: Arc::new(AtomicBool::new(false)),
             manual: Arc::new(AtomicBool::new(false)),
             custom: Arc::new(AtomicBool::new(false)),
+            gateway: Arc::new(AtomicBool::new(false)),
         }
     }
 }
@@ -55,6 +58,7 @@ impl RpcModeFlags {
             RpcMode::Media => &self.media,
             RpcMode::Manual => &self.manual,
             RpcMode::Custom => &self.custom,
+            RpcMode::Gateway => &self.gateway,
         };
         flag.store(value, Ordering::Relaxed);
     }
@@ -63,6 +67,7 @@ impl RpcModeFlags {
         self.media.load(Ordering::Relaxed)
             || self.manual.load(Ordering::Relaxed)
             || self.custom.load(Ordering::Relaxed)
+            || self.gateway.load(Ordering::Relaxed)
     }
 }
 
@@ -682,7 +687,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         if let Some(window) = mode_ui.upgrade() {
             window.set_rpc_mode_status(
                 format!(
-                    "Media RPC {} · Manual RPC {} · Custom RPC {}",
+                    "Media RPC {} · Manual RPC {} · Custom RPC {} · Gateway RPC {}",
                     if mode_flags.media.load(Ordering::Relaxed) {
                         "on"
                     } else {
@@ -694,6 +699,11 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                         "off"
                     },
                     if mode_flags.custom.load(Ordering::Relaxed) {
+                        "on"
+                    } else {
+                        "off"
+                    },
+                    if mode_flags.gateway.load(Ordering::Relaxed) {
                         "on"
                     } else {
                         "off"
@@ -736,6 +746,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             RpcMode::Media => media_presence_from_ui(&window).map(Some),
             RpcMode::Manual => presence_from_ui(&window).map(Some),
             RpcMode::Custom => custom_presence_from_ui(&window).map(Some),
+            RpcMode::Gateway => Ok(None),
         };
         match presence {
             Ok(presence) => {
@@ -966,6 +977,7 @@ fn rpc_application_id_for_mode(window: &MainWindow, mode: RpcMode) -> String {
         RpcMode::Media => window.get_rpc_media_application_id(),
         RpcMode::Manual => window.get_rpc_manual_application_id(),
         RpcMode::Custom => window.get_rpc_custom_application_id(),
+        RpcMode::Gateway => window.get_application_id(),
     };
     let configured = configured.trim();
     if configured.is_empty() {
@@ -981,6 +993,7 @@ fn application_id_is_unique(window: &MainWindow, mode: RpcMode, flags: &RpcModeF
         (RpcMode::Media, flags.media.load(Ordering::Relaxed)),
         (RpcMode::Manual, flags.manual.load(Ordering::Relaxed)),
         (RpcMode::Custom, flags.custom.load(Ordering::Relaxed)),
+        (RpcMode::Gateway, flags.gateway.load(Ordering::Relaxed)),
     ]
     .into_iter()
     .all(|(other_mode, enabled)| {
@@ -995,6 +1008,8 @@ fn set_rpc_mode_enabled(window: &MainWindow, mode: RpcMode, enabled: bool) {
         RpcMode::Media => window.set_rpc_media_enabled(enabled),
         RpcMode::Manual => window.set_rpc_manual_enabled(enabled),
         RpcMode::Custom => window.set_rpc_custom_enabled(enabled),
+        // Gateway mode is tracked in `mode_flags` but has no dedicated Slint toggle yet.
+        RpcMode::Gateway => {}
     }
 }
 
@@ -1122,6 +1137,8 @@ fn presence_template_from_ui(
         RpcMode::Media => Ok(None),
         RpcMode::Manual => presence_for_preset_from_ui(window).map(Some),
         RpcMode::Custom => custom_presence_for_preset_from_ui(window).map(Some),
+        // Gateway RPC uses bot presence, not media templates.
+        RpcMode::Gateway => Ok(None),
     }
 }
 

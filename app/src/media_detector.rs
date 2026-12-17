@@ -198,6 +198,8 @@ pub fn run_worker(
                 RpcMode::Media => false,
                 RpcMode::Manual => manual_rpc_enabled.load(std::sync::atomic::Ordering::Relaxed),
                 RpcMode::Custom => custom_rpc_enabled.load(std::sync::atomic::Ordering::Relaxed),
+                // Gateway RPC is bot-gateway driven, not media-template driven.
+                RpcMode::Gateway => false,
             };
             if !mode_enabled {
                 continue;

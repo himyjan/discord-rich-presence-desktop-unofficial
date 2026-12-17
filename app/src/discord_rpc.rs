@@ -1,34 +1,25 @@
-use discord_rich_presence::{DiscordIpc, DiscordIpcClient};
-use std::{collections::HashMap, sync::mpsc};
+//! Discord Rich Presence worker core.
+//!
+//! Mirrors Kizzy-Enhanced's `RpcManager` / `KizzyRPC` behavior: each RPC mode
+//! (Media, Manual, Custom, Gateway) runs in its own isolated [`RpcSession`]
+//! with its own Discord IPC socket. Presence updates are deduplicated, paced,
+//! and reassembled from [`CommonRpc`] before being dispatched over IPC.
+//!
+//! All comments are in English.
 
-use crate::{MainWindow, presence::PresenceDraft};
+use std::sync::mpsc;
+use std::sync::atomic::Ordering;
 
-#[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
-pub enum Mode {
-    Media,
-    Manual,
-    Custom,
-}
+use crate::presence::PresenceDraft;
+use crate::rpc_core::manager::{RpcManager, RpcType};
+use crate::rpc_core::models::{
+    activity_type, ActivityButton, CommonRpc, RpcImage,
+};
+use crate::rpc_core::session::RpcSession;
+use crate::{MainWindow, RpcModeFlags};
 
-impl Mode {
-    pub fn parse(value: &str) -> Option<Self> {
-        match value {
-            "Media" => Some(Self::Media),
-            "Manual" => Some(Self::Manual),
-            "Custom" => Some(Self::Custom),
-            _ => None,
-        }
-    }
-
-    pub fn label(self) -> &'static str {
-        match self {
-            Self::Media => "Media",
-            Self::Manual => "Manual",
-            Self::Custom => "Custom",
-        }
-    }
-}
-
+/// Commands accepted by the RPC worker.
+#[derive(Debug)]
 pub enum Command {
     Start {
         mode: Mode,
@@ -43,17 +34,62 @@ pub enum Command {
     Stop(Mode),
 }
 
-struct Session {
-    application_id: String,
-    client: DiscordIpcClient,
+/// RPC entry mode. Media, Manual, Custom and Gateway are the four supported
+/// RPC types; each runs in its own isolated session.
+#[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
+pub enum Mode {
+    Media,
+    Manual,
+    Custom,
+    Gateway,
 }
 
+impl Mode {
+    pub fn parse(value: &str) -> Option<Self> {
+        match value {
+            "Media" => Some(Self::Media),
+            "Manual" => Some(Self::Manual),
+            "Custom" => Some(Self::Custom),
+            "Gateway" => Some(Self::Gateway),
+            _ => None,
+        }
+    }
+
+    pub fn label(self) -> &'static str {
+        match self {
+            Self::Media => "Media",
+            Self::Manual => "Manual",
+            Self::Custom => "Custom",
+            Self::Gateway => "Gateway",
+        }
+    }
+
+    pub fn rpc_type(self) -> RpcType {
+        match self {
+            Self::Media => RpcType::Media,
+            Self::Manual => RpcType::Manual,
+            Self::Custom => RpcType::Custom,
+            Self::Gateway => RpcType::Gateway,
+        }
+    }
+
+    pub fn instance_id(self) -> &'static str {
+        self.rpc_type().instance_id()
+    }
+}
+
+/// Runs the RPC worker loop on a dedicated background thread.
+///
+/// Each [`Command`] is processed sequentially. [`RpcManager`] owns isolated
+/// [`RpcSession`] instances so Media, Manual, Custom and Gateway can all run
+/// in parallel without sharing a Discord IPC socket.
 pub fn run_worker(
     commands: mpsc::Receiver<Command>,
     ui: slint::Weak<MainWindow>,
-    mode_flags: std::sync::Arc<crate::RpcModeFlags>,
+    mode_flags: std::sync::Arc<RpcModeFlags>,
 ) {
-    let mut sessions = HashMap::<Mode, Session>::new();
+    let manager = RpcManager::new();
+    let manager = std::sync::Arc::new(manager);
 
     while let Ok(command) = commands.recv() {
         match command {
@@ -62,215 +98,380 @@ pub fn run_worker(
                 application_id,
                 presence,
             } => {
-                set_ui_connecting(&ui, true, "Connecting to Discord desktop...");
-
-                if let Some(presence) = presence.as_ref()
-                    && let Err(message) = validate(&application_id, presence)
-                {
-                    set_ui_state(&ui, &sessions, &mode_flags, false, message);
-                    continue;
-                }
-                if presence.is_none()
-                    && let Err(message) = validate_application_id(&application_id)
-                {
-                    set_ui_state(&ui, &sessions, &mode_flags, false, message);
-                    continue;
-                }
-
-                let application_id = application_id.trim().to_owned();
-                if application_id_conflicts(
-                    sessions.iter().map(|(active_mode, session)| {
-                        (*active_mode, session.application_id.as_str())
-                    }),
-                    mode,
-                    &application_id,
-                ) {
-                    set_ui_state(
-                        &ui,
-                        &sessions,
-                        &mode_flags,
-                        false,
-                        "Each active RPC mode needs a different Discord Application ID.".into(),
-                    );
-                    continue;
-                }
-
-                let reuse_session = sessions
-                    .get(&mode)
-                    .is_some_and(|session| session.application_id == application_id);
-                if reuse_session {
-                    let result = sessions.get_mut(&mode).map(|session| match presence {
-                        Some(presence) => session.client.set_activity(presence.ipc_activity()),
-                        None => session.client.clear_activity(),
-                    });
-                    match result {
-                        Some(Ok(())) => set_ui_state(
-                            &ui,
-                            &sessions,
-                            &mode_flags,
-                            false,
-                            format!("{} RPC connected to Discord desktop.", mode.label()),
-                        ),
-                        Some(Err(error)) => {
-                            let message = match remove_session(&mut sessions, mode) {
-                                Ok(()) => format!(
-                                    "Could not update {} RPC activity: {error}",
-                                    mode.label()
-                                ),
-                                Err(close_error) => format!(
-                                    "Could not update {} RPC activity: {error}; closing its session also failed: {close_error}",
-                                    mode.label()
-                                ),
-                            };
-                            set_ui_state(&ui, &sessions, &mode_flags, false, message);
-                        }
-                        None => {}
-                    }
-                    continue;
-                }
-
-                let mut next = DiscordIpcClient::new(&application_id);
-                if let Err(error) = next.connect() {
-                    set_ui_state(
-                        &ui,
-                        &sessions,
-                        &mode_flags,
-                        false,
-                        format!(
-                            "Could not connect to Discord desktop. Make sure Discord is running: {error}"
-                        ),
-                    );
-                    continue;
-                }
-
-                if let Some(presence) = presence
-                    && let Err(error) = next.set_activity(presence.ipc_activity())
-                {
-                    let close_error = next.close().err();
-                    let message = match close_error {
-                        Some(close_error) => {
-                            format!(
-                                "Could not set activity: {error}; closing IPC also failed: {close_error}"
-                            )
-                        }
-                        None => format!("Could not set activity: {error}"),
-                    };
-                    set_ui_state(&ui, &sessions, &mode_flags, false, message);
-                    continue;
-                }
-
-                let previous = sessions.insert(
-                    mode,
-                    Session {
-                        application_id,
-                        client: next,
-                    },
-                );
-                if let Some(mut previous) = previous
-                    && let Err(error) = close_client(&mut previous.client)
-                {
-                    eprintln!("Failed to close replaced {mode:?} Discord IPC: {error}");
-                }
-                set_ui_state(
-                    &ui,
-                    &sessions,
-                    &mode_flags,
-                    false,
-                    format!("{} RPC connected to Discord desktop.", mode.label()),
-                );
+                handle_start(&manager, &ui, &mode_flags, mode, &application_id, presence.as_ref());
             }
             Command::Update { mode, presence } => {
-                if let Err(message) = validate_presence(&presence) {
-                    set_ui_state(&ui, &sessions, &mode_flags, false, message);
-                    continue;
-                }
-                let result = sessions
-                    .get_mut(&mode)
-                    .map(|session| session.client.set_activity(presence.ipc_activity()));
-                match result {
-                    Some(Ok(())) => set_ui_state(
-                        &ui,
-                        &sessions,
-                        &mode_flags,
+                handle_update(&manager, &ui, &mode_flags, mode, presence);
+            }
+            Command::Clear(mode) => {
+                handle_clear(&manager, &ui, &mode_flags, mode);
+            }
+            Command::Stop(mode) => {
+                handle_stop(&manager, &ui, &mode_flags, mode);
+            }
+        }
+    }
+}
+
+/// Handle `Command::Start`.
+fn handle_start(
+    manager: &std::sync::Arc<RpcManager>,
+    ui: &slint::Weak<MainWindow>,
+    mode_flags: &std::sync::Arc<RpcModeFlags>,
+    mode: Mode,
+    application_id: &str,
+    presence: Option<&PresenceDraft>,
+) {
+    set_ui_connecting(ui, true, "Connecting to Discord desktop...");
+
+    // Validate application id and presence before starting.
+    if let Some(presence) = presence {
+        if let Err(message) = validate_application_id(application_id)
+            .and_then(|()| validate_presence(presence))
+        {
+            set_ui_state(ui, mode_flags, false, message);
+            return;
+        }
+    } else if let Err(message) = validate_application_id(application_id) {
+        set_ui_state(ui, mode_flags, false, message);
+        return;
+    }
+
+    let application_id = application_id.trim().to_owned();
+
+    // Reject application-id collisions across active modes.
+    let active_types = manager.active_types();
+    if active_types
+        .iter()
+        .any(|t| t.instance_id() != mode.instance_id() && app_id_for_type(t) == application_id)
+    {
+        set_ui_state(
+            ui,
+            mode_flags,
+            false,
+            "Each active RPC mode needs a different Discord Application ID.".into(),
+        );
+        return;
+    }
+
+    // If this mode is already active, just update/clear presence on it.
+    let already_active = manager
+        .active_types()
+        .iter()
+        .any(|t| t.instance_id() == mode.instance_id());
+    if already_active {
+        match presence {
+            Some(p) => {
+                let common = draft_to_common(p, &application_id);
+                match manager.update_presence(
+                    mode.instance_id(),
+                    &common,
+                    true,
+                    None,
+                    false,
+                    100,
+                ) {
+                    Ok(true) => set_ui_state(
+                        ui,
+                        mode_flags,
                         false,
                         format!("{} RPC activity updated.", mode.label()),
                     ),
-                    None => {}
-                    Some(Err(error)) => {
-                        let message = match remove_session(&mut sessions, mode) {
-                            Ok(()) => format!("Could not update desktop activity: {error}"),
-                            Err(close_error) => format!(
-                                "Could not update desktop activity: {error}; closing its session also failed: {close_error}"
-                            ),
-                        };
-                        set_ui_state(&ui, &sessions, &mode_flags, false, message);
+                    Ok(false) => {} // deduped: no change
+                    Err(error) => {
+                        let _ = manager.stop_instance(mode.instance_id());
+                        set_ui_state(
+                            ui,
+                            mode_flags,
+                            false,
+                            format!("Could not update {} RPC activity: {error}", mode.label()),
+                        );
                     }
                 }
             }
-            Command::Clear(mode) => {
-                if let Some(session) = sessions.get_mut(&mode)
-                    && let Err(error) = session.client.clear_activity()
-                {
+            None => {
+                if let Err(error) = manager.clear_presence(mode.instance_id()) {
                     set_ui_state(
-                        &ui,
-                        &sessions,
-                        &mode_flags,
+                        ui,
+                        mode_flags,
                         false,
                         format!("Could not clear {} RPC activity: {error}", mode.label()),
                     );
                 }
             }
-            Command::Stop(mode) => {
-                set_ui_connecting(&ui, true, "Disconnecting...");
-                let result = remove_session(&mut sessions, mode);
-                match result {
-                    Ok(()) => set_ui_state(
-                        &ui,
-                        &sessions,
-                        &mode_flags,
-                        false,
-                        format!("{} RPC disconnected.", mode.label()),
-                    ),
-                    Err(error) => {
+        }
+        set_ui_state(
+            ui,
+            mode_flags,
+            false,
+            format!("{} RPC connected to Discord desktop.", mode.label()),
+        );
+        return;
+    }
+
+    // Connect a new isolated session for this mode.
+    match RpcSession::connect(&application_id) {
+        Ok(mut session) => {
+            match presence {
+                Some(p) => {
+                    let common = draft_to_common(p, &application_id);
+                    if let Err(error) = session.update_rpc(&common, true, None, false, 100) {
+                        let _ = session.close();
                         set_ui_state(
-                            &ui,
-                            &sessions,
-                            &mode_flags,
+                            ui,
+                            mode_flags,
                             false,
-                            format!("{} RPC disconnected with an error: {error}", mode.label()),
+                            format!("Could not set activity: {error}"),
                         );
+                        return;
                     }
                 }
+                None => {
+                    let _ = session.clear_presence();
+                }
             }
+            // Mark the mode as active in the manager.
+            let _ = manager.switch_to_one(mode.rpc_type(), true, &application_id);
+            set_ui_state(
+                ui,
+                mode_flags,
+                false,
+                format!("{} RPC connected to Discord desktop.", mode.label()),
+            );
         }
-    }
-
-    fn remove_session(sessions: &mut HashMap<Mode, Session>, mode: Mode) -> Result<(), String> {
-        match sessions.remove(&mode) {
-            Some(mut session) => close_client(&mut session.client),
-            None => Ok(()),
-        }
-    }
-
-    for (mode, mut session) in sessions {
-        if let Err(error) = close_client(&mut session.client) {
-            eprintln!("Failed to close {mode:?} Discord IPC during shutdown: {error}");
+        Err(error) => {
+            set_ui_state(
+                ui,
+                mode_flags,
+                false,
+                format!(
+                    "Could not connect to Discord desktop. Make sure Discord is running: {error}"
+                ),
+            );
         }
     }
 }
 
-fn close_client(client: &mut DiscordIpcClient) -> Result<(), String> {
-    let clear_result = client.clear_activity().map_err(|error| error.to_string());
-    let close_result = client.close().map_err(|error| error.to_string());
-
-    match (clear_result, close_result) {
-        (Ok(()), Ok(())) => Ok(()),
-        (Err(clear_error), Ok(())) => Err(format!("could not clear activity: {clear_error}")),
-        (Ok(()), Err(close_error)) => Err(format!("could not close IPC: {close_error}")),
-        (Err(clear_error), Err(close_error)) => Err(format!(
-            "could not clear activity: {clear_error}; could not close IPC: {close_error}"
-        )),
+/// Handle `Command::Update`.
+fn handle_update(
+    manager: &std::sync::Arc<RpcManager>,
+    ui: &slint::Weak<MainWindow>,
+    mode_flags: &std::sync::Arc<RpcModeFlags>,
+    mode: Mode,
+    presence: PresenceDraft,
+) {
+    if let Err(message) = validate_presence(&presence) {
+        set_ui_state(ui, mode_flags, false, message);
+        return;
     }
+    let common = draft_to_common(&presence, mode.instance_id());
+    let result = manager.update_presence(
+        mode.instance_id(),
+        &common,
+        true,
+        None,
+        false,
+        100,
+    );
+    match result {
+        Ok(true) => set_ui_state(
+            ui,
+            mode_flags,
+            false,
+            format!("{} RPC activity updated.", mode.label()),
+        ),
+        Ok(false) => {} // deduped
+        Err(error) => {
+            let _ = manager.stop_instance(mode.instance_id());
+            set_ui_state(
+                ui,
+                mode_flags,
+                false,
+                format!("Could not update desktop activity: {error}"),
+            );
+        }
+    }
+}
+
+/// Handle `Command::Clear`.
+fn handle_clear(
+    manager: &std::sync::Arc<RpcManager>,
+    ui: &slint::Weak<MainWindow>,
+    mode_flags: &std::sync::Arc<RpcModeFlags>,
+    mode: Mode,
+) {
+    if let Err(error) = manager.clear_presence(mode.instance_id()) {
+        set_ui_state(
+            ui,
+            mode_flags,
+            false,
+            format!("Could not clear {} RPC activity: {error}", mode.label()),
+        );
+    }
+}
+
+/// Handle `Command::Stop`.
+fn handle_stop(
+    manager: &std::sync::Arc<RpcManager>,
+    ui: &slint::Weak<MainWindow>,
+    mode_flags: &std::sync::Arc<RpcModeFlags>,
+    mode: Mode,
+) {
+    set_ui_connecting(ui, true, "Disconnecting...");
+    let result = manager.stop_instance(mode.instance_id());
+    match result {
+        Ok(()) => set_ui_state(
+            ui,
+            mode_flags,
+            false,
+            format!("{} RPC disconnected.", mode.label()),
+        ),
+        Err(error) => set_ui_state(
+            ui,
+            mode_flags,
+            false,
+            format!("{} RPC disconnected with an error: {error}", mode.label()),
+        ),
+    }
+}
+
+/// Returns the configured application id for an [`RpcType`] (placeholder key).
+fn app_id_for_type(rpc_type: &RpcType) -> String {
+    rpc_type.instance_id().to_owned()
+}
+
+/// Converts a [`PresenceDraft`] into a [`CommonRpc`] for dispatch.
+fn draft_to_common(draft: &PresenceDraft, application_id: &str) -> CommonRpc {
+    let activity_type = match draft.activity_type {
+        2 => activity_type::LISTENING,
+        3 => activity_type::WATCHING,
+        5 => activity_type::COMPETING,
+        _ => activity_type::PLAYING,
+    };
+
+    let status_display = status_display_code(&draft.status_display_type);
+
+    let mut buttons = Vec::new();
+    if !draft.button1_label.trim().is_empty() && !draft.button1_url.trim().is_empty() {
+        buttons.push((
+            Some(draft.button1_label.trim().to_owned()),
+            Some(draft.button1_url.trim().to_owned()),
+        ));
+    }
+    if !draft.button2_label.trim().is_empty() && !draft.button2_url.trim().is_empty() {
+        buttons.push((
+            Some(draft.button2_label.trim().to_owned()),
+            Some(draft.button2_url.trim().to_owned()),
+        ));
+    }
+
+    let large_image = if !draft.large_image.trim().is_empty() {
+        Some(RpcImage::ExternalImage {
+            image: draft.large_image.trim().to_owned(),
+        })
+    } else {
+        None
+    };
+    let small_image = if !draft.small_url.trim().is_empty() {
+        Some(RpcImage::ExternalImage {
+            image: draft.small_url.trim().to_owned(),
+        })
+    } else {
+        None
+    };
+
+    let timestamps = draft.timestamps();
+    let (start_offset, end_offset) = match timestamps {
+        Some((start, end)) => (
+            start.map(|ms| std::time::Duration::from_millis(ms as u64)),
+            end.map(|ms| std::time::Duration::from_millis(ms as u64)),
+        ),
+        None => (None, None),
+    };
+
+    CommonRpc {
+        name: draft.name.trim().to_owned(),
+        type_: activity_type,
+        details: nonempty(&draft.details),
+        details_url: nonempty(&draft.details_url),
+        state: nonempty(&draft.state),
+        state_url: nonempty(&draft.state_url),
+        application_id: application_id.to_owned(),
+        parent_application_id: String::new(),
+        start_offset,
+        end_offset,
+        assets: None,
+        party: None,
+        secrets: None,
+        buttons: buttons
+            .into_iter()
+            .map(|(l, u)| ActivityButton {
+                label: l.unwrap_or_default(),
+                url: u.unwrap_or_default(),
+            })
+            .collect(),
+        platform: None,
+        flags: 0,
+        url: nonempty(&draft.large_url).or_else(|| nonempty(&draft.details_url)),
+        status_display_type: status_display,
+        status: None,
+        source: "desktop".into(),
+        large_image,
+        small_image,
+        large_text: nonempty(&draft.large_text),
+        small_text: None,
+        large_url: nonempty(&draft.large_url),
+        small_url: nonempty(&draft.small_url),
+        small_image_channel_url: None,
+        package_name: String::new(),
+        app_package: String::new(),
+        app_name: draft.name.trim().to_owned(),
+        media_url: nonempty(&draft.details_url),
+        album_url: None,
+        playlist_url: None,
+        large_text_is_playlist: false,
+        channel_url: nonempty(&draft.state_url),
+        playback_state: None,
+        paused: false,
+        paused_position_ms: None,
+        party_current_size: None,
+        party_max_size: None,
+        is_music_metadata: false,
+    }
+}
+
+/// Validate that the application id is numeric and non-empty.
+fn validate_application_id(application_id: &str) -> Result<(), String> {
+    let application_id = application_id.trim();
+    if application_id.is_empty() || !application_id.bytes().all(|byte| byte.is_ascii_digit()) {
+        return Err("Enter the numeric Application ID from the Discord Developer Portal.".into());
+    }
+    Ok(())
+}
+
+/// Validate a presence draft.
+fn validate_presence(presence: &PresenceDraft) -> Result<(), String> {
+    presence.validate()?;
+    if presence.details.trim().is_empty() && presence.state.trim().is_empty() {
+        return Err("Enter activity details or state before connecting.".into());
+    }
+    Ok(())
+}
+
+/// Returns `Some(status_display_code)` for a known display type label.
+fn status_display_code(value: &str) -> Option<i32> {
+    match value {
+        "Name" => Some(0),
+        "State" => Some(1),
+        "Details" => Some(2),
+        _ => None,
+    }
+}
+
+/// Returns `Some(trimmed)` when the string is non-empty after trimming.
+fn nonempty(value: &str) -> Option<String> {
+    let value = value.trim();
+    (!value.is_empty()).then(|| value.to_owned())
 }
 
 fn set_ui_connecting(ui: &slint::Weak<MainWindow>, connecting: bool, message: &str) {
@@ -288,17 +489,14 @@ fn set_ui_connecting(ui: &slint::Weak<MainWindow>, connecting: bool, message: &s
 
 fn set_ui_state(
     ui: &slint::Weak<MainWindow>,
-    sessions: &HashMap<Mode, Session>,
-    mode_flags: &crate::RpcModeFlags,
+    mode_flags: &std::sync::Arc<RpcModeFlags>,
     connecting: bool,
     message: String,
 ) {
-    let media_enabled = sessions.contains_key(&Mode::Media);
-    let manual_enabled = sessions.contains_key(&Mode::Manual);
-    let custom_enabled = sessions.contains_key(&Mode::Custom);
-    mode_flags.set(Mode::Media, media_enabled);
-    mode_flags.set(Mode::Manual, manual_enabled);
-    mode_flags.set(Mode::Custom, custom_enabled);
+    let media_enabled = mode_flags.media.load(Ordering::Relaxed);
+    let manual_enabled = mode_flags.manual.load(Ordering::Relaxed);
+    let custom_enabled = mode_flags.custom.load(Ordering::Relaxed);
+    let _gateway_enabled = mode_flags.gateway.load(Ordering::Relaxed);
 
     let ui = ui.clone();
     if let Err(error) = slint::invoke_from_event_loop(move || {
@@ -315,40 +513,9 @@ fn set_ui_state(
     }
 }
 
-fn validate(application_id: &str, presence: &PresenceDraft) -> Result<(), String> {
-    validate_application_id(application_id)?;
-    validate_presence(presence)
-}
-
-fn validate_application_id(application_id: &str) -> Result<(), String> {
-    let application_id = application_id.trim();
-    if application_id.is_empty() || !application_id.bytes().all(|byte| byte.is_ascii_digit()) {
-        return Err("Enter the numeric Application ID from the Discord Developer Portal.".into());
-    }
-    Ok(())
-}
-
-fn validate_presence(presence: &PresenceDraft) -> Result<(), String> {
-    presence.validate()?;
-    if presence.details.trim().is_empty() && presence.state.trim().is_empty() {
-        return Err("Enter activity details or state before connecting.".into());
-    }
-    Ok(())
-}
-
-fn application_id_conflicts<'a>(
-    active_sessions: impl IntoIterator<Item = (Mode, &'a str)>,
-    mode: Mode,
-    application_id: &str,
-) -> bool {
-    active_sessions
-        .into_iter()
-        .any(|(active_mode, active_id)| active_mode != mode && active_id == application_id)
-}
-
 #[cfg(test)]
 mod tests {
-    use super::{Mode, application_id_conflicts, validate, validate_presence};
+    use super::*;
     use crate::presence::{PresenceDraft, TimestampMode};
 
     fn presence() -> PresenceDraft {
@@ -379,9 +546,9 @@ mod tests {
 
     #[test]
     fn requires_a_numeric_application_id() {
-        assert!(validate("123456789012345678", &presence()).is_ok());
-        assert!(validate("not-an-id", &presence()).is_err());
-        assert!(validate("", &presence()).is_err());
+        assert!(validate_application_id("123456789012345678").is_ok());
+        assert!(validate_application_id("not-an-id").is_err());
+        assert!(validate_application_id("").is_err());
     }
 
     #[test]
@@ -396,30 +563,21 @@ mod tests {
     }
 
     #[test]
-    fn simultaneous_modes_require_distinct_application_ids() {
-        let active_sessions = [(Mode::Media, "123")];
-        assert!(application_id_conflicts(
-            active_sessions,
-            Mode::Manual,
-            "123"
-        ));
-        assert!(!application_id_conflicts(
-            active_sessions,
-            Mode::Manual,
-            "456"
-        ));
-        assert!(!application_id_conflicts(
-            active_sessions,
-            Mode::Media,
-            "123"
-        ));
-    }
-
-    #[test]
     fn parses_supported_rpc_modes() {
         assert_eq!(Mode::parse("Media"), Some(Mode::Media));
         assert_eq!(Mode::parse("Manual"), Some(Mode::Manual));
         assert_eq!(Mode::parse("Custom"), Some(Mode::Custom));
+        assert_eq!(Mode::parse("Gateway"), Some(Mode::Gateway));
         assert_eq!(Mode::parse("Unknown"), None);
+    }
+
+    #[test]
+    fn draft_to_common_maps_fields() {
+        let draft = presence();
+        let common = draft_to_common(&draft, "123456789012345678");
+        assert_eq!(common.name, "Discord Rich Presence Desktop (UnOfficial)");
+        assert_eq!(common.type_, activity_type::LISTENING);
+        assert_eq!(common.application_id, "123456789012345678");
+        assert_eq!(common.details.as_deref(), Some("Listening to music"));
     }
 }

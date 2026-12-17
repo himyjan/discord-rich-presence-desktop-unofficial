@@ -472,7 +472,7 @@ impl PresenceDraft {
         }
     }
 
-    fn timestamps(&self) -> Option<(Option<i64>, Option<i64>)> {
+    pub fn timestamps(&self) -> Option<(Option<i64>, Option<i64>)> {
         match self.timestamp_mode {
             TimestampMode::Media if self.playing && self.duration_seconds > 0 => {
                 let start = unix_seconds().saturating_sub(self.position_seconds);
