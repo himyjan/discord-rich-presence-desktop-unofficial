@@ -1078,6 +1078,7 @@ export component MainWindow inherits Window {
                         VerticalLayout { spacing: 8px;
                             Text { text: AppLocalization.translate(AppLocalization.current_locale, "About"); color: AppTheme.on-surface; font-size: 20px; font-weight: 700; }
                             Text { text: AppLocalization.translate(AppLocalization.current_locale, "Discord Rich Presence Desktop (UnOfficial) — a desktop reproduction of Kizzy Enhanced."); color: AppTheme.on-surface-variant; font-size: 14px; wrap: word-wrap; }
+                            Text { text: "Built with Slint UI framework."; color: AppTheme.on-surface-variant; font-size: 12px; wrap: word-wrap; }
                         }
                     }
                 }
@@ -1103,12 +1104,6 @@ export component MainWindow inherits Window {
                                 selected(value) => { AppLocalization.language_selected(value); }
                             }
                             GhostButton { label: AppLocalization.translate(AppLocalization.current_locale, "Reset to English"); clicked => { AppLocalization.language_selected("English"); } }
-                        }
-                    }
-                    Card {
-                        VerticalLayout { spacing: 8px;
-                            Text { text: AppLocalization.translate(AppLocalization.current_locale, "About"); color: AppTheme.on-surface; font-size: 20px; font-weight: 700; }
-                            Text { text: AppLocalization.translate(AppLocalization.current_locale, "Discord Rich Presence Desktop (UnOfficial) — a desktop reproduction of Kizzy Enhanced."); color: AppTheme.on-surface-variant; font-size: 14px; wrap: word-wrap; }
                         }
                     }
                 }
