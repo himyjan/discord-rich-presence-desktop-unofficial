@@ -21,6 +21,7 @@ use discord_rich_presence::activity::{
 };
 use discord_rich_presence::{DiscordIpc, DiscordIpcClient};
 use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::{Arc, Mutex};
 use std::time::{SystemTime, UNIX_EPOCH};
 use zeroize::{Zeroize, Zeroizing};
 
@@ -137,13 +138,35 @@ impl PresencePayload {
     }
 }
 
+/// Delay in ms before pushing the follow-up duplicate frame on a fresh activity.
+///
+/// Discord's local IPC client can ACK `SET_ACTIVITY` yet keep rendering a cached
+/// card until a follow-up frame arrives. A single delayed duplicate on first
+/// activity registration (and after an explicit clear) forces the client to
+/// register the new presence. Rapid subsequent updates with only timestamp
+/// changes must not cancel or restart this boost.
+const FIRST_ACTIVITY_BOOST_DELAY_MS: u64 = 500;
+
+/// Delay in ms between clearing the cached activity and publishing a new one
+/// when the activity identity (name / application id) changes.
+const IDENTITY_CLEAR_DELAY_MS: u64 = 120;
+
 /// A Discord local-IPC transport backed by [`DiscordIpcClient`].
 ///
 /// Used when the connection method is `LocalIpc`. Each instance owns its own
 /// socket so presences never collide.
 pub struct LocalIpcTransport {
-    client: DiscordIpcClient,
+    /// Shared IPC socket; the delayed boost task uses the same connection via
+    /// this mutex, matching Kizzy-Enhanced's `LocalDiscordWebSocket` behavior.
+    client: Arc<Mutex<DiscordIpcClient>>,
     connected: bool,
+    /// Whether the delayed follow-up frame has been scheduled for the current
+    /// activity registration cycle. Reset on clear so it re-fires after a track
+    /// or application id change.
+    first_activity_pushed: bool,
+    /// Latest serialized IPC activity payload, used by the delayed boost so it
+    /// always sends the freshest activity rather than a stale one.
+    latest_activity: Arc<Mutex<Option<IpcActivity<'static>>>>,
 }
 
 impl LocalIpcTransport {
@@ -154,8 +177,10 @@ impl LocalIpcTransport {
             .connect()
             .map_err(|error| format!("Could not connect to Discord desktop: {error}"))?;
         Ok(Self {
-            client,
+            client: Arc::new(Mutex::new(client)),
             connected: true,
+            first_activity_pushed: false,
+            latest_activity: Arc::new(Mutex::new(None)),
         })
     }
 }
@@ -169,29 +194,84 @@ impl RpcTransport for LocalIpcTransport {
         client
             .connect()
             .map_err(|error| format!("Failed to reconnect Discord IPC: {error}"))?;
-        self.client = client;
+        self.client = Arc::new(Mutex::new(client));
         self.connected = true;
+        self.first_activity_pushed = false;
+        *self
+            .latest_activity
+            .lock()
+            .unwrap_or_else(|e| e.into_inner()) = None;
         Ok(())
     }
 
     fn set_activity(&mut self, payload: PresencePayload) -> Result<bool, String> {
         let activity = build_ipc_activity(&payload)?;
-        self.client
-            .set_activity(activity)
-            .map(|()| true)
-            .map_err(|error| error.to_string())
+        {
+            let mut client = self.client.lock().unwrap_or_else(|e| e.into_inner());
+            client
+                .set_activity(activity.clone())
+                .map_err(|error| error.to_string())?;
+        }
+
+        // Track the latest payload so a pending boost never resurrects a stale
+        // activity after track changes or teardown.
+        let is_first = !self.first_activity_pushed;
+        *self
+            .latest_activity
+            .lock()
+            .unwrap_or_else(|e| e.into_inner()) = Some(activity);
+        if is_first {
+            self.first_activity_pushed = true;
+            let client = Arc::clone(&self.client);
+            let latest_activity = Arc::clone(&self.latest_activity);
+            std::thread::spawn(move || {
+                std::thread::sleep(std::time::Duration::from_millis(
+                    FIRST_ACTIVITY_BOOST_DELAY_MS,
+                ));
+                // Nulling latest_activity on clear guarantees a pending boost
+                // cannot resurrect presence after teardown.
+                let boost = latest_activity
+                    .lock()
+                    .unwrap_or_else(|e| e.into_inner())
+                    .clone();
+                if let Some(activity) = boost
+                    && let Ok(mut client) = client.lock()
+                {
+                    let _ = client.set_activity(activity);
+                }
+            });
+        }
+        Ok(true)
     }
 
     fn clear_activity(&mut self) -> Result<bool, String> {
-        self.client
-            .clear_activity()
-            .map(|()| true)
-            .map_err(|error| error.to_string())
+        {
+            let mut client = self.client.lock().unwrap_or_else(|e| e.into_inner());
+            client.clear_activity().map_err(|error| error.to_string())?;
+        }
+        // A clear invalidates the registration cycle so the next fresh activity
+        // receives a delayed boost. Nulling latest_activity guarantees a pending
+        // boost cannot resurrect presence after teardown.
+        self.first_activity_pushed = false;
+        *self
+            .latest_activity
+            .lock()
+            .unwrap_or_else(|e| e.into_inner()) = None;
+        Ok(true)
     }
 
     fn close(&mut self) -> Result<(), String> {
-        self.client.close().map_err(|error| error.to_string())?;
+        self.client
+            .lock()
+            .unwrap_or_else(|e| e.into_inner())
+            .close()
+            .map_err(|error| error.to_string())?;
         self.connected = false;
+        self.first_activity_pushed = false;
+        *self
+            .latest_activity
+            .lock()
+            .unwrap_or_else(|e| e.into_inner()) = None;
         Ok(())
     }
 
@@ -202,8 +282,16 @@ impl RpcTransport for LocalIpcTransport {
 
 impl Drop for LocalIpcTransport {
     fn drop(&mut self) {
-        let _ = self.client.clear_activity();
-        let _ = self.client.close();
+        // Null out the cached activity first so any in-flight delayed boost
+        // becomes a no-op before we close the socket.
+        *self
+            .latest_activity
+            .lock()
+            .unwrap_or_else(|e| e.into_inner()) = None;
+        if let Ok(mut client) = self.client.lock() {
+            let _ = client.clear_activity();
+            let _ = client.close();
+        }
     }
 }
 
@@ -309,6 +397,11 @@ pub struct RpcSession {
     last_presence_time_ms: u64,
     last_presence_start_offset: Option<i64>,
     last_presence_end_offset: Option<i64>,
+    /// Last published activity name / application id. Discord's local IPC client
+    /// can ACK SET_ACTIVITY yet keep rendering a cached card when either changes,
+    /// so a clear frame is sent on the identity boundary before publishing.
+    last_sent_activity_name: Option<String>,
+    last_sent_application_id: Option<String>,
     /// Cached builder state applied on each `update_rpc` call.
     state: SessionState,
     /// In-flight update deduplication keyed by payload hash.
@@ -384,6 +477,8 @@ impl RpcSession {
             last_presence_time_ms: 0,
             last_presence_start_offset: None,
             last_presence_end_offset: None,
+            last_sent_activity_name: None,
+            last_sent_application_id: None,
             state: SessionState::default(),
             in_flight: std::collections::HashMap::new(),
         }
@@ -406,6 +501,8 @@ impl RpcSession {
         self.last_presence_time_ms = 0;
         self.last_presence_start_offset = None;
         self.last_presence_end_offset = None;
+        self.last_sent_activity_name = None;
+        self.last_sent_application_id = None;
         self.state = SessionState::default();
         self.pacer.reset();
         Ok(())
@@ -640,6 +737,24 @@ impl RpcSession {
         }
 
         let payload = self.build_presence_payload()?;
+
+        // Discord's local IPC client can ACK SET_ACTIVITY yet keep rendering the
+        // previous activity card when the activity name or application id changes
+        // (e.g., a new song). Clearing once on that identity boundary forces the
+        // client to invalidate its cached presence before publishing the new one.
+        let current_name = payload.name.clone();
+        let current_app_id = payload.application_id.clone();
+        let identity_changed = identity_changed(
+            self.last_sent_activity_name.as_deref(),
+            self.last_sent_application_id.as_deref(),
+            &current_name,
+            &current_app_id,
+        );
+        if identity_changed {
+            let _ = self.transport.clear_activity();
+            std::thread::sleep(std::time::Duration::from_millis(IDENTITY_CLEAR_DELAY_MS));
+        }
+
         let sent = self.transport.set_activity(payload);
 
         if sent.is_ok() {
@@ -649,6 +764,8 @@ impl RpcSession {
             self.last_presence_hash = hash;
             self.last_presence_start_offset = resolved_start_for(common);
             self.last_presence_end_offset = resolved_end_for(common);
+            self.last_sent_activity_name = Some(current_name);
+            self.last_sent_application_id = Some(current_app_id);
         }
         sent
     }
@@ -719,6 +836,8 @@ impl RpcSession {
         // Invalidate dedup cache so presence re-applies on the new socket.
         self.last_presence_hash = -1;
         self.last_presence_time_ms = 0;
+        self.last_sent_activity_name = None;
+        self.last_sent_application_id = None;
         Ok(())
     }
 }
@@ -849,6 +968,17 @@ fn is_timeline_jump(
         return true;
     }
     false
+}
+
+/// Returns `true` when the activity name or application id changed from the
+/// last successfully published activity, requiring a clear frame first.
+fn identity_changed(
+    prev_name: Option<&str>,
+    prev_app_id: Option<&str>,
+    next_name: &str,
+    next_app_id: &str,
+) -> bool {
+    prev_name.is_some() && (prev_name != Some(next_name) || prev_app_id != Some(next_app_id))
 }
 
 fn sanitize_button_label(raw: Option<&str>) -> Option<String> {
@@ -1031,6 +1161,33 @@ mod tests {
     fn is_timeline_jump_detects_large_shift() {
         assert!(is_timeline_jump(Some(1000), None, Some(5000), None));
         assert!(!is_timeline_jump(Some(1000), None, Some(1500), None));
+    }
+
+    #[test]
+    fn identity_changed_detects_track_or_app_id_switch() {
+        // First activity never requires an identity clear.
+        assert!(!identity_changed(None, None, "Song A", "123"));
+        // Same identity: no clear needed.
+        assert!(!identity_changed(
+            Some("Song A"),
+            Some("123"),
+            "Song A",
+            "123"
+        ));
+        // Track changed: clear needed.
+        assert!(identity_changed(
+            Some("Song A"),
+            Some("123"),
+            "Song B",
+            "123"
+        ));
+        // Application id changed: clear needed.
+        assert!(identity_changed(
+            Some("Song A"),
+            Some("123"),
+            "Song A",
+            "456"
+        ));
     }
 
     #[test]

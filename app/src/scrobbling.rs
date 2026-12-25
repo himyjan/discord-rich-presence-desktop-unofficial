@@ -23,6 +23,9 @@ const API_TIMEOUT: Duration = Duration::from_secs(15);
 const MAX_RESPONSE_BYTES: u64 = 64 * 1024;
 const SCROBBLE_LIMIT_SECONDS: u64 = 240;
 const SCROBBLE_CHECK_INTERVAL: Duration = Duration::from_secs(5);
+/// Now-playing state is ephemeral: retry quickly after a transient failure so a
+/// single dropped request cannot cost the whole song's "scrobbling now" state.
+const NOW_PLAYING_RETRY_BACKOFF: Duration = Duration::from_secs(10);
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub enum Provider {
@@ -179,9 +182,10 @@ pub fn run_worker(commands: Receiver<Command>, ui: slint::Weak<MainWindow>) {
     let mut playback: Option<ActivePlayback> = None;
     loop {
         let should_check_timer = playback.as_ref().is_some_and(|active| {
-            active.started_at.is_some()
+            (active.started_at.is_some()
                 && scrobble_threshold(active.duration_seconds).is_some()
-                && has_pending_provider(active, &credentials)
+                && has_pending_provider(active, &credentials))
+                || active.now_playing_retry_after.is_some()
         });
         let received = if should_check_timer {
             commands.recv_timeout(SCROBBLE_CHECK_INTERVAL)
@@ -396,6 +400,13 @@ pub fn run_worker(commands: Receiver<Command>, ui: slint::Weak<MainWindow>) {
             }
             Err(RecvTimeoutError::Timeout) => {
                 if let Some(active) = playback.as_mut() {
+                    // Recover a transient now-playing failure within the same song.
+                    if active
+                        .now_playing_retry_after
+                        .is_some_and(|after| Instant::now() >= after)
+                    {
+                        notify_now_playing(active, &credentials, &ui);
+                    }
                     scrobble_if_due(active, &credentials, &ui);
                 }
             }
@@ -417,6 +428,11 @@ struct ActivePlayback {
     played_before: Duration,
     started_at: Option<Instant>,
     scrobbled: ScrobbleAttempts,
+    /// Providers that have successfully accepted the now-playing update for
+    /// this track. Prevents duplicate submissions during periodic retry.
+    now_playing_sent: ScrobbleAttempts,
+    /// Earliest instant a failed now-playing update may be retried.
+    now_playing_retry_after: Option<Instant>,
 }
 
 #[derive(Default)]
@@ -515,9 +531,11 @@ fn update_playback(
         played_before: Duration::from_secs(track.position_seconds),
         started_at: track.playing.then(Instant::now),
         scrobbled: ScrobbleAttempts::default(),
+        now_playing_sent: ScrobbleAttempts::default(),
+        now_playing_retry_after: None,
     };
     if track.playing {
-        notify_now_playing(&active, credentials, ui);
+        notify_now_playing(&mut active, credentials, ui);
     }
     scrobble_if_due(&mut active, credentials, ui);
     *playback = Some(active);
@@ -568,32 +586,68 @@ fn scrobble_threshold(duration_seconds: Option<u64>) -> Option<Duration> {
     }
 }
 
+/// Sends now-playing updates to every configured provider that has not yet
+/// accepted one for the current track. On failure, schedules a short retry
+/// (`NOW_PLAYING_RETRY_BACKOFF`) so a transient error does not lose the track's
+/// now-playing state.
 fn notify_now_playing(
-    playback: &ActivePlayback,
+    playback: &mut ActivePlayback,
     credentials: &Credentials,
     ui: &slint::Weak<MainWindow>,
 ) {
-    if let Some(legacy) = &credentials.lastfm {
+    let mut any_failed = false;
+
+    if let Some(legacy) = &credentials.lastfm
+        && !playback.now_playing_sent.lastfm
+    {
+        let ok = legacy_now_playing(Provider::LastFm, legacy, playback).is_ok();
         report_result(
             ui,
             Provider::LastFm,
-            legacy_now_playing(Provider::LastFm, legacy, playback),
+            if ok {
+                Ok(())
+            } else {
+                Err("Last.fm now-playing update failed".into())
+            },
         );
+        playback.now_playing_sent.lastfm = ok;
+        any_failed |= !ok;
     }
-    if let Some(token) = &credentials.listenbrainz_token {
+    if let Some(token) = &credentials.listenbrainz_token
+        && !playback.now_playing_sent.listenbrainz
+    {
+        let ok = listenbrainz_submit(token, playback, true).is_ok();
         report_result(
             ui,
             Provider::ListenBrainz,
-            listenbrainz_submit(token, playback, true),
+            if ok {
+                Ok(())
+            } else {
+                Err("ListenBrainz now-playing update failed".into())
+            },
         );
+        playback.now_playing_sent.listenbrainz = ok;
+        any_failed |= !ok;
     }
-    if let Some(legacy) = &credentials.librefm {
+    if let Some(legacy) = &credentials.librefm
+        && !playback.now_playing_sent.librefm
+    {
+        let ok = legacy_now_playing(Provider::LibreFm, legacy, playback).is_ok();
         report_result(
             ui,
             Provider::LibreFm,
-            legacy_now_playing(Provider::LibreFm, legacy, playback),
+            if ok {
+                Ok(())
+            } else {
+                Err("Libre.fm now-playing update failed".into())
+            },
         );
+        playback.now_playing_sent.librefm = ok;
+        any_failed |= !ok;
     }
+
+    playback.now_playing_retry_after =
+        any_failed.then(|| Instant::now() + NOW_PLAYING_RETRY_BACKOFF);
 }
 
 fn submit_scrobble(
@@ -1162,8 +1216,9 @@ fn unix_seconds() -> u64 {
 #[cfg(test)]
 mod tests {
     use super::{
-        ActivePlayback, Credentials, LegacyCredentials, Provider, ScrobbleTrack, api_signature,
-        has_pending_provider, listenbrainz_payload, scrobble_threshold, should_scrobble,
+        ActivePlayback, Credentials, LegacyCredentials, NOW_PLAYING_RETRY_BACKOFF, Provider,
+        SCROBBLE_CHECK_INTERVAL, ScrobbleTrack, api_signature, has_pending_provider,
+        listenbrainz_payload, scrobble_threshold, should_scrobble,
     };
     use std::{collections::BTreeMap, time::Duration};
 
@@ -1177,6 +1232,8 @@ mod tests {
             played_before: Duration::ZERO,
             started_at: None,
             scrobbled: Default::default(),
+            now_playing_sent: Default::default(),
+            now_playing_retry_after: None,
         }
     }
 
@@ -1192,6 +1249,12 @@ mod tests {
         );
         assert_eq!(scrobble_threshold(None), Some(Duration::from_secs(240)));
         assert_eq!(scrobble_threshold(Some(29)), None);
+    }
+
+    #[test]
+    fn now_playing_retries_faster_than_scrobble_submissions() {
+        assert_eq!(NOW_PLAYING_RETRY_BACKOFF, Duration::from_secs(10));
+        assert!(NOW_PLAYING_RETRY_BACKOFF < SCROBBLE_CHECK_INTERVAL * 3);
     }
 
     #[test]
